@@ -5,6 +5,9 @@ import com.google.gson.GsonBuilder;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import spmovesets.spmovesets.movesets.FruitUtils;
 import java.util.Set;
 import java.util.UUID;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -67,6 +70,12 @@ public class OathfallFruits {
     public double weaponBonus = 0.1;
     /** Extra attack damage on the fruit's own weapon, the reward for having every move. */
     public double fruitWeaponBonus = 6;
+    /** Every move's damage, so that the fruit adds a real share of a fight next to the weapon. */
+    public double moveDamage = 1.8;
+    /** And per fruit on top, to even out the thirteen. A fruit that is not listed has 1. */
+    public Map<String, Double> fruitDamage = new LinkedHashMap<>(Map.ofEntries(Map.entry("NITA", 1.1), Map.entry("NEBU", 1.1),
+        Map.entry("LECTRO", 1.5), Map.entry("ZYRA", 0.85), Map.entry("SONNA", 1.5), Map.entry("DARKY", 1.3), Map.entry("VITA", 1.5), Map.entry("FRYDA", 1.5),
+        Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 2.4)));
     /** Whether moves can hit other players. Off: a partner is safe without making a party. */
     public boolean friendlyFire = false;
     public boolean logHits = false;
@@ -126,7 +135,8 @@ public class OathfallFruits {
     ResourceLocation type = event.getSource().typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
     double power = gearPower(player);
     Settings s = settings();
-    double factor = factor(power, isWeapon(player.getMainHandItem()));
+    double factor = factor(power, isWeapon(player.getMainHandItem()))
+        * s.moveDamage * s.fruitDamage.getOrDefault(FruitUtils.getPlayerFruitType(player), 1.0);
     if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power);
     event.setAmount((float) (event.getAmount() * factor));
   }

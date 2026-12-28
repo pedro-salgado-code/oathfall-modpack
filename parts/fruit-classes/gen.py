@@ -24,6 +24,12 @@ for act, list_ in BOSSES.items():
 (here.parent / "quests/source/07_fruit_bosses.toml").write_text("\n".join(toml) + "\n")
 
 balance = json.loads(Path(sys.argv[1]).read_text()); b = balance["bosses"]
+# The mod's moves wait 30 to 150 seconds, too long for the class a player is built on: fruit moves wait half that.
+# The input is the mod's default file, so this is applied once.
+COOLDOWN = 0.5
+for section, moves in balance.items():
+    if section.endswith("Cooldwn") and section != "armasCooldwn":
+        balance[section] = {k: round(v * COOLDOWN) if v >= 200 else v for k, v in moves.items()}
 for act, list_ in BOSSES.items():
     health, hit = TIER[act]
     for name, *_ in list_:
