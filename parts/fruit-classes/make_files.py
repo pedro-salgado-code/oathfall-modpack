@@ -37,9 +37,18 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"for your spell table", "for better tools"),
         (r"your spells, and your wings", "your fruit's moves, and your wings")]
 
+GONE = set(json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/removed.json").read_text()))
+
+def without_gone(text):
+    """Takes the removed mage gear out of a reward table, and picks a new icon if the old one went."""
+    text = re.sub(r'\n\t\t\{\n(?:\t\t\t.*\n)*?\t\t\}', lambda m: "" if set(re.findall(r'"([a-z0-9_]+:[a-z0-9_]+)"', m[0])) & GONE else m[0], text)
+    left = re.search(r'item: "([^"]+)"', text)
+    return re.sub(r'(?m)^(\ticon: )"([^"]+)"', lambda m: f'{m[1]}"{left[1]}"' if left and m[2] in GONE else m[0], text)
+
 for f in sorted((base / BOOK).rglob("*.snbt")):
     rel = f.relative_to(base); old = text = f.read_text()
     for a, b in SWAP: text = re.sub(a, b, text)
+    if f.parent.name == "reward_tables": text = without_gone(text)
     if f.name == "getting_started.snbt":
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="minecraft:golden_apple", subtitle="Your fruit is your class",
             text=["Type &e/fruit&r in the chat and click one of the thirteen. It is your class for the whole journey.",
@@ -104,6 +113,11 @@ for name, data in (("category", category), ("definitions", definitions), ("skill
     put(f"{pack}/{tree}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more
 put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_scripts/oathfall_no_spell_items.js").read_text())
+# The mage gear goes: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
+# on the other armor that only had it for staffs
+put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
+put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
+put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
 (out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
 for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera

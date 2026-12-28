@@ -21,6 +21,9 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
   A weapon is anything that hits or shoots except pickaxes, shovels and hoes. Each says its share on its tooltip.
 - Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
 - Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
+- Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
+  outfits, and runes. Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay. The six armor
+  sets that only had magic power added for staffs keep their armor and lose that bonus.
 
 ## Next
 1. Pedro plays it; tune damage, boss strength, unlock pace.
