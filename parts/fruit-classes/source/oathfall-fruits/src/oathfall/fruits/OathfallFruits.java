@@ -1,0 +1,91 @@
+package oathfall.fruits;
+
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.MobType;
+import net.minecraft.world.entity.ai.attributes.Attribute;
+import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.entity.living.LivingHurtEvent;
+import net.minecraftforge.eventbus.api.EventPriority;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.loading.FMLPaths;
+import net.minecraftforge.registries.ForgeRegistries;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+/**
+ * Fruit moves do fixed damage. Here they are multiplied by the player's "gear power": the higher of the melee
+ * damage of what they hold (with Sharpness) and their best school spell power, which armor and jewelry raise too.
+ * ("generic" spell power is left out: its base value is 100.)
+ */
+@Mod("oathfall_fruits")
+public class OathfallFruits {
+  private static final Logger LOG = LoggerFactory.getLogger("fruits");
+
+  public static class Settings {
+    public boolean spellsOff = true;
+    /** Gear power at or below this leaves a move at its own damage (6 is an iron sword). */
+    public double baseline = 6;
+    /** Extra share of damage for each point of gear power above the baseline. */
+    public double perPoint = 0.12;
+    public double maxFactor = 4;
+    /** Weapon damage counts this much more than spell power: end-game weapons have smaller numbers than staffs. */
+    public double meleeWeight = 1.4;
+    public boolean logHits = false;
+  }
+
+  private static Settings settings;
+
+  public static synchronized Settings settings() {
+    if (settings != null) return settings;
+    Path file = FMLPaths.CONFIGDIR.get().resolve("oathfall_fruits.json");
+    Gson gson = new GsonBuilder().setPrettyPrinting().create();
+    try {
+      if (Files.exists(file)) settings = gson.fromJson(Files.readString(file), Settings.class);
+      else {
+        settings = new Settings();
+        Files.writeString(file, gson.toJson(settings));
+      }
+    } catch (IOException e) {
+      throw new IllegalStateException("Cannot read " + file, e);
+    }
+    return settings;
+  }
+
+  public OathfallFruits() {
+    settings();
+    MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
+  }
+
+  private void scale(LivingHurtEvent event) {
+    if (!(event.getSource().getEntity() instanceof ServerPlayer player) || event.getEntity() == player) return;
+    ResourceLocation type = event.getSource().typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
+    // "generic" with a player behind it only comes from a fruit move (see OwnedDamageMixin)
+    if (type == null || !(type.getNamespace().equals("spmovesets") || type.toString().equals("minecraft:generic"))) return;
+    double power = gearPower(player);
+    Settings s = settings();
+    double factor = Math.min(s.maxFactor, 1 + s.perPoint * Math.max(0, power - s.baseline));
+    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power);
+    event.setAmount((float) (event.getAmount() * factor));
+  }
+
+  static double gearPower(ServerPlayer player) {
+    double melee = player.getAttributeValue(Attributes.ATTACK_DAMAGE) + EnchantmentHelper.getDamageBonus(player.getMainHandItem(), MobType.UNDEFINED);
+    double spell = 0;
+    for (Attribute attribute : ForgeRegistries.ATTRIBUTES.getValues()) {
+      ResourceLocation id = ForgeRegistries.ATTRIBUTES.getKey(attribute);
+      if (id == null || !id.getNamespace().equals("spell_power") || id.getPath().contains("critical") || id.getPath().equals("haste") || id.getPath().equals("generic")) continue;
+      AttributeInstance value = player.getAttribute(attribute);
+      if (value != null) spell = Math.max(spell, value.getValue());
+    }
+    return Math.max(melee * settings().meleeWeight, spell);
+  }
+}

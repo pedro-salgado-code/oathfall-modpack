@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_fruits"
+version="0.1.0"
+displayName="Oathfall Fruit Classes"
+description="Fruit moves grow with your gear, and the old class spells are switched off."
+[[dependencies.oathfall_fruits]]
+modId="spell_engine"
+mandatory=true
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_fruits]]
+modId="spmovesets"
+mandatory=true
+versionRange="[2.0,)"
+ordering="AFTER"
+side="BOTH"

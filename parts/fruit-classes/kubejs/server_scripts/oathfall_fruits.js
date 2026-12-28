@@ -1,0 +1,83 @@
+// Your fruit is your class. Pick one with /fruit, earn more moves by beating act bosses.
+const FRUITS = {
+  nowy: { name: 'Nowy (frost)', moves: 7 },
+  pyro: { name: 'Pyro (fire)', moves: 7 },
+  zyra: { name: 'Zyra (brawler)', moves: 6 }
+}
+const START_MOVES = 2        // moves you have on choosing
+const BOSSES_PER_MOVE = 2    // different act bosses for each further move, so all are yours around the end of Act 2
+const ACT_BOSSES = ["mowziesmobs:umvuthi", "mowziesmobs:frostmaw", "cataclysm:amethyst_crab", "legendary_monsters:mossy_golem", "legendary_monsters:overgrown_colossus", "mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:sculptor", "legendary_monsters:dune_sentinel", "legendary_monsters:frostbitten_golem", "legendary_monsters:cloud_golem", "block_factorys_bosses:yeti", "block_factorys_bosses:sandworm", "monsterexpansion:ignathos", "cataclysm:coralssus", "block_factorys_bosses:infernal_dragon", "threateningly_mobs:ferox_death_worm", "legendary_monsters:lava_eater", "legendary_monsters:skeletosaurus", "legendary_monsters:warped_fungussus", "legendary_monsters:withered_abomination", "netherman:gilded_golem", "aether:slider", "aether:valkyrie_queen", "aether:sun_spirit", "minecraft:wither", "cataclysm:wadjet", "block_factorys_bosses:underworld_knight", "legendary_monsters:beheaded_knight", "legendary_monsters:resurrected_knight", "legendary_monsters:posessed_paladin", "legendary_monsters:ancient_guardian", "block_factorys_bosses:kraken", "monsterexpansion:skrythe", "monsterexpansion:rakoth", "eeeabsmobs:nameless_guardian", "eeeabsmobs:relic_annihilator", "eeeabsmobs:immortal", "cataclysm:aptrgangr", "deeperdarker:stalker", "minecraft:warden", "ydtwo:twisted_warden", "threateningly_mobs:terra_dragon_re", "threateningly_mobs:the_inferno", "threateningly_mobs:ferox_iceworm", "minecraft:ender_dragon", "legendary_monsters:shulker_mimic", "legendary_monsters:endersent", "legendary_monsters:annihilation_pursuer", "monsterexpansion:rhyza", "monsterexpansion:leivekilth", "cataclysm:ender_golem", "cataclysm:the_harbinger", "cataclysm:netherite_monstrosity", "eeeabsmobs:realm_warden", "cataclysm:ender_guardian", "threateningly_mobs:titan_rabbit_re", "threateningly_mobs:abyss_fang", "cataclysm:the_prowler", "cataclysm:kobolediator", "cataclysm:clawdian", "netherman:bell_guardian", "cataclysm:ancient_remnant", "cataclysm:maledictus", "cataclysm:the_leviathan", "cataclysm:scylla", "legendary_monsters:the_obliterator", "netherman:azazel", "netherman:azazel_human", "cataclysm:ignis", "threateningly_mobs:corrupted_heroicsoul", "threateningly_mobs:hypocritical_saint"]
+
+function fruitBosses(player) {
+  const list = String(player.persistentData.getString('fruit_bosses'))
+  return list ? list.split(' ') : []
+}
+function fruitMoves(player, fruit) {
+  const test = player.persistentData.getInt('fruit_test')
+  return Math.min(FRUITS[fruit].moves, test || START_MOVES + Math.floor(fruitBosses(player).length / BOSSES_PER_MOVE))
+}
+// Takes away every fruit and gives back the chosen one with the moves earned
+function fruitApply(player) {
+  const run = c => player.server.runCommandSilent(c)
+  const who = player.username
+  const fruit = String(player.persistentData.getString('fruit'))
+  Object.keys(FRUITS).forEach(f => {
+    run('advancement revoke ' + who + ' only spmovesets:' + f)
+    for (let i = 1; i <= 7; i++) run('advancement revoke ' + who + ' only spmovesets:' + f + '_ab' + i)
+  })
+  if (!FRUITS[fruit]) return
+  const moves = fruitMoves(player, fruit)
+  run('advancement grant ' + who + ' only spmovesets:' + fruit)
+  for (let i = 1; i <= moves; i++) run('advancement grant ' + who + ' only spmovesets:' + fruit + '_ab' + i)
+  // energy level 3, then 4 (no more leaking) from the fifth move
+  for (let i = 1; i <= (moves >= 5 ? 4 : 3); i++) run('advancement grant ' + who + ' only spmovesets:energylvl' + i)
+}
+function fruitMenu(player) {
+  player.tell(Text.gold('Choose your fruit. It is your class:'))
+  Object.keys(FRUITS).forEach(f => player.tell(Text.aqua('  [ ' + FRUITS[f].name + ' ]').clickRunCommand('/fruit choose ' + f)))
+}
+
+PlayerEvents.loggedIn(event => {
+  if (!String(event.player.persistentData.getString('fruit'))) fruitMenu(event.player)
+})
+
+EntityEvents.death(event => {
+  const id = String(event.entity.type)
+  if (ACT_BOSSES.indexOf(id) < 0) return
+  event.server.players.filter(p => p.level.dimension == event.entity.level.dimension && p.distanceToEntitySqr(event.entity) < 4096).forEach(p => {
+    const fruit = String(p.persistentData.getString('fruit'))
+    const beaten = fruitBosses(p)
+    if (beaten.indexOf(id) >= 0) return
+    const before = FRUITS[fruit] ? fruitMoves(p, fruit) : 0
+    beaten.push(id)
+    p.persistentData.putString('fruit_bosses', beaten.join(' '))
+    if (FRUITS[fruit] && fruitMoves(p, fruit) > before) {
+      fruitApply(p)
+      p.tell(Text.gold('Your fruit grows stronger: you have a new move.'))
+    }
+  })
+})
+
+ServerEvents.commandRegistry(event => {
+  const C = event.commands, A = event.arguments
+  event.register(C.literal('fruit')
+    .executes(ctx => { fruitMenu(ctx.source.playerOrException); return 1 })
+    .then(C.literal('choose').then(C.argument('fruit', A.WORD.create(event)).executes(ctx => {
+      const player = ctx.source.playerOrException
+      const fruit = String(A.WORD.getResult(ctx, 'fruit'))
+      if (!FRUITS[fruit]) { fruitMenu(player); return 0 }
+      const old = String(player.persistentData.getString('fruit'))
+      if (old && !ctx.source.hasPermission(2)) { player.tell('You already have a fruit. An operator can change it.'); return 0 }
+      player.persistentData.putString('fruit', fruit)
+      fruitApply(player)
+      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. Press X to switch the fruit on, then 1 to ' + fruitMoves(player, fruit) + ' for your moves. Hold I to charge energy.'))
+      return 1
+    })))
+    // for testing: /fruit moves 7 gives that many moves; /fruit moves 0 goes back to what you earned
+    .then(C.literal('moves').requires(s => s.hasPermission(2)).then(C.argument('count', A.INTEGER.create(event)).executes(ctx => {
+      const player = ctx.source.playerOrException
+      player.persistentData.putInt('fruit_test', Math.max(0, A.INTEGER.getResult(ctx, 'count')))
+      fruitApply(player)
+      return 1
+    }))))
+})
