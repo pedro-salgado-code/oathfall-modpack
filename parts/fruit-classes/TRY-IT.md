@@ -16,7 +16,7 @@ Do the same in a copy of the server folder, never the live one. If you use the l
 SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/spmovesets/files/9975065
 
 ## In the game
-- `/fruit` and click one of the 13 fruits. An operator can change it later.
+- A menu with the 13 fruits opens by itself after you pick your race. Click one to see its moves, then **Choose this fruit** twice. If you closed it, press F6 (on a Mac, fn + F6). An operator can change it later with `/fruit choose <name>`.
 - The fruit is on as soon as you choose it (X switches it off for your hotbar, and on again). Number keys are the moves, hold I to charge energy, Z locks on to an enemy, \ opens the fruit menu.
 - A line above the hotbar says for each move whether you press, hold, or press again.
 - You start with 2 moves and get 1 more for every 2 different bosses. A complete fruit gives you its weapon.

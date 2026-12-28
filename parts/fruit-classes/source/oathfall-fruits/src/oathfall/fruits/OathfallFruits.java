@@ -101,6 +101,8 @@ public class OathfallFruits {
 
   public OathfallFruits() {
     settings();
+    FruitMenu.register();
+    MinecraftForge.EVENT_BUS.addListener(FruitMenu::joined);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);
     MinecraftForge.EVENT_BUS.addListener(this::oldOffers);

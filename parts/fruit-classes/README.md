@@ -4,7 +4,8 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 
 ## Files
 - `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <out.jar>`
-- `kubejs/server_scripts/oathfall_fruits.js`: `/fruit`, moves earned from act and fruit bosses
+- The add-on jar has the choice menu (`FruitMenu`, `FruitScreen`): it opens for a player without a fruit, F6 reopens it.
+- `kubejs/server_scripts/oathfall_fruits.js`: `/fruit choose` (the menu sends it), moves earned from act and fruit bosses
 - `gen.py`: fruit boss list, their quest source and their numbers (`config/spmovesets_balance.json`)
 - `make_files.py`: makes the overlay on a release (quest changes, datapack, jar). Its output zipped is `fruit-full.zip`
 - Settings: `config/oathfall_fruits.json` (written on first start)

@@ -85,5 +85,7 @@
  "oathfall_fruits.hint.fryda.5": "Mach Breaker: press to run, press again on the beat.",
  "oathfall_fruits.hint.fryda.6": "Moon Palace: press once.",
  "oathfall_fruits.weapon": "Fruit moves: +%s%% with this in hand",
- "oathfall_fruits.lock": "  [%s: lock]"
+ "oathfall_fruits.lock": "  [%s: lock]",
+ "key.oathfall_fruits.choose": "Choose your fruit",
+ "key.categories.oathfall_fruits": "Fruit classes"
 }

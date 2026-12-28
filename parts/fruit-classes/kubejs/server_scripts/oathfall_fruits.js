@@ -1,4 +1,4 @@
-// Your fruit is your class. Pick one with /fruit, earn more moves by beating act bosses.
+// Your fruit is your class. Pick one in the menu (it sends /fruit choose), earn more moves by beating act bosses.
 const FRUITS = {
   nowy: { name: 'Nowy, frost', moves: 7, weapon: 'spmovesets:lanza_glacial' },
   pyro: { name: 'Pyro, fire', moves: 7, weapon: 'spmovesets:colmillo_salamandra' },
@@ -51,14 +51,9 @@ function fruitApply(player) {
   // energy level 3, then 4 (no more leaking) from the fifth move
   for (let i = 1; i <= (moves >= FRUITS[fruit].moves ? 5 : moves >= 5 ? 4 : 3); i++) run('advancement grant ' + who + ' only spmovesets:energylvl' + i)
 }
-function fruitMenu(player) {
-  player.tell(Text.gold('Choose your fruit. It is your class:'))
-  Object.keys(FRUITS).forEach(f => player.tell(Text.aqua('  [ ' + FRUITS[f].name + ' ]').clickRunCommand('/fruit choose ' + f)))
-}
-
 PlayerEvents.loggedIn(event => {
-  if (!String(event.player.persistentData.getString('fruit'))) fruitMenu(event.player)
-  else fruitApply(event.player)   // brings a fruit chosen in an earlier version up to date
+  // the choice menu opens from our jar; this brings a fruit chosen in an earlier version up to date
+  if (String(event.player.persistentData.getString('fruit'))) fruitApply(event.player)
 })
 
 EntityEvents.death(event => {
@@ -82,11 +77,10 @@ EntityEvents.death(event => {
 ServerEvents.commandRegistry(event => {
   const C = event.commands, A = event.arguments
   event.register(C.literal('fruit')
-    .executes(ctx => { fruitMenu(ctx.source.playerOrException); return 1 })
     .then(C.literal('choose').then(C.argument('fruit', A.WORD.create(event)).executes(ctx => {
       const player = ctx.source.playerOrException
       const fruit = String(A.WORD.getResult(ctx, 'fruit'))
-      if (!FRUITS[fruit]) { fruitMenu(player); return 0 }
+      if (!FRUITS[fruit]) return 0
       const old = String(player.persistentData.getString('fruit'))
       if (old && !ctx.source.hasPermission(2)) { player.tell('You already have a fruit. An operator can change it.'); return 0 }
       player.persistentData.putString('fruit', fruit)

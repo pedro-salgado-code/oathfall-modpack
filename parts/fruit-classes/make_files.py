@@ -51,7 +51,7 @@ for f in sorted((base / BOOK).rglob("*.snbt")):
     if f.parent.name == "reward_tables": text = without_gone(text)
     if f.name == "getting_started.snbt":
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="minecraft:golden_apple", subtitle="Your fruit is your class",
-            text=["Type &e/fruit&r in the chat and click one of the thirteen. It is your class for the whole journey.",
+            text=["A menu with the thirteen fruits opens when you arrive. Press &eF6&r if you closed it. Your fruit is your class for the whole journey.",
                   "", "Press &eX&r to switch it on, then the number keys for your moves. Hold &eI&r to charge energy. &eZ&r locks on to an enemy.",
                   "", "You start with two moves. Every two different bosses give you one more, and a complete fruit brings its own weapon."],
             task={"type": "advancement", "title": "Choose a fruit", "icon": "minecraft:golden_apple", "advancement": "oathfall:fruit_chosen", "criterion": ""}))
