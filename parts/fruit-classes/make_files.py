@@ -118,6 +118,9 @@ put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_s
 put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
 put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
+
+# Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
+if len(sys.argv) > 4: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
 (out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
 for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera

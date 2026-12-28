@@ -13,8 +13,11 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 ## What it does
 - 13 fruits. 2 moves at the start, 1 more for every 2 different act or fruit bosses. A complete fruit gives its weapon (+6 damage).
 - All Spell Engine spells are off, the class skill tree and spell scroll loot are removed, rune rewards are now experience bottles.
-- 18 fruit bosses, one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
+- 22 fruit bosses (four behind portals that open without keys), one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
   while the world stays in SPMovesets' Server mode (mixins), closer together and in more biomes than the mod's own.
+- The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery", a tree of plain stats. First win over a fruit boss gives an artifact.
+- Moves spare tamed animals and villagers, including the burning and frost they leave.
+- Shoulder Surfing camera (coupled to the player, dynamic crosshair).
 - A line above the hotbar says how each move works. Keys that collided with fruit keys are moved (list in TRY-IT.md).
 - Fruit damage x (1 + 0.12 per point of gear power above 6, plus 0.1 for any weapon in the main hand, at most 4).
   Gear power is the best of weapon damage x 1.4, best school spell power x 1.4, and bow or crossbow damage.
@@ -24,6 +27,9 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
   outfits, and runes. Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay. The six armor
   sets that only had magic power added for staffs keep their armor and lose that bonus.
+
+Later the same day: a portal opened and led to the Nebula Leviathan (1000 health); every move of all 13 fruits cast with no
+errors or crashes; the crosshair lands where the move goes. No full boss fight.
 
 ## Next
 1. Pedro plays it; tune damage, boss strength, unlock pace.
@@ -38,7 +44,7 @@ new quest tab showing. The boss takes at most about 50 damage from one hit (the 
 the first test still apply.
 
 ## Not tested
-Ophanim, Fallen Seraph, Nebula Leviathan and Star Weaver (portal arenas, left out). Fights against most fruit bosses, two players, shaders, Apex, updating a world with progress, Mac.
+Fights against most fruit bosses, two players, shaders, Apex, updating a world with progress, Mac.
 
 ## Weapons measured in game (factor on fruit damage, no armor unless said)
 | In hand | Factor | In hand | Factor |

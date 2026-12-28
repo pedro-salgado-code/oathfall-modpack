@@ -91,7 +91,7 @@ ServerEvents.commandRegistry(event => {
       if (old && !ctx.source.hasPermission(2)) { player.tell('You already have a fruit. An operator can change it.'); return 0 }
       player.persistentData.putString('fruit', fruit)
       fruitApply(player)
-      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. Press X to switch the fruit on, then 1 to ' + fruitMoves(player, fruit) + ' for your moves. Hold I to charge energy, Z locks on to an enemy.'))
+      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. Your fruit is on (X switches it off and on): 1 to ' + fruitMoves(player, fruit) + ' are your moves. Hold I to charge energy, Z locks on to an enemy.'))
       return 1
     })))
     // for testing: /fruit moves 7 gives that many moves; /fruit moves 0 goes back to what you earned
