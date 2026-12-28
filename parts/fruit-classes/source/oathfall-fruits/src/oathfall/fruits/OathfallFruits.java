@@ -21,6 +21,14 @@ import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.PickaxeItem;
+import net.minecraft.world.item.ShovelItem;
+import net.minecraft.world.item.HoeItem;
+import net.minecraft.world.item.ProjectileWeaponItem;
+import net.minecraft.world.item.TridentItem;
+import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
@@ -31,8 +39,8 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * Fruit moves do fixed damage. Here they are multiplied by the player's "gear power": the higher of the melee
- * damage of what they hold (with Sharpness) and their best school spell power, which armor and jewelry raise too.
+ * Fruit moves do fixed damage. Here they are multiplied by the player's "gear power": the best of their melee
+ * damage (with Sharpness), their bow or crossbow damage and their best school spell power, which armor and jewelry raise too.
  * ("generic" spell power is left out: its base value is 100.)
  */
 @Mod("oathfall_fruits")
@@ -48,6 +56,12 @@ public class OathfallFruits {
     public double maxFactor = 4;
     /** Weapon damage counts this much more than spell power: end-game weapons have smaller numbers than staffs. */
     public double meleeWeight = 1.4;
+    /** The same for spell power, so that a staff is worth about as much as a sword of its tier. */
+    public double spellWeight = 1.4;
+    /** And for the damage of bows and crossbows, whose numbers are already about a sword's after its weight. */
+    public double rangedWeight = 1;
+    /** Every weapon in the main hand adds this, so that even the weakest one helps the fruit. */
+    public double weaponBonus = 0.1;
     /** Extra attack damage on the fruit's own weapon, the reward for having every move. */
     public double fruitWeaponBonus = 6;
     public boolean logHits = false;
@@ -95,7 +109,7 @@ public class OathfallFruits {
     ResourceLocation type = event.getSource().typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
     double power = gearPower(player);
     Settings s = settings();
-    double factor = Math.min(s.maxFactor, 1 + s.perPoint * Math.max(0, power - s.baseline));
+    double factor = factor(power, isWeapon(player.getMainHandItem()));
     if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power);
     event.setAmount((float) (event.getAmount() * factor));
   }
@@ -110,15 +124,53 @@ public class OathfallFruits {
     event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(BONUS, "Fruit weapon", settings().fruitWeaponBonus, AttributeModifier.Operation.ADDITION));
   }
 
+  private static final ResourceLocation RANGED_DAMAGE = new ResourceLocation("ranged_weapon", "damage");
+
+  /** Anything meant to hit or shoot with: not pickaxes, shovels or hoes. */
+  public static boolean isWeapon(ItemStack stack) {
+    Item item = stack.getItem();
+    if (item instanceof PickaxeItem || item instanceof ShovelItem || item instanceof HoeItem) return false;
+    if (item instanceof ProjectileWeaponItem || item instanceof TridentItem) return true;
+    return stack.getAttributeModifiers(EquipmentSlot.MAINHAND).keySet().stream().anyMatch(a -> a == Attributes.ATTACK_DAMAGE || spellSchool(a));
+  }
+
+  private static boolean spellSchool(Attribute attribute) {
+    ResourceLocation id = ForgeRegistries.ATTRIBUTES.getKey(attribute);
+    return id != null && id.getNamespace().equals("spell_power") && !id.getPath().contains("critical") && !id.getPath().equals("haste") && !id.getPath().equals("generic");
+  }
+
+  static double factor(double power, boolean weapon) {
+    Settings s = settings();
+    return Math.min(s.maxFactor, 1 + s.perPoint * Math.max(0, power - s.baseline) + (weapon ? s.weaponBonus : 0));
+  }
+
+  private static double power(double attack, double spell, double ranged, ItemStack held) {
+    Settings s = settings();
+    double melee = attack + EnchantmentHelper.getDamageBonus(held, MobType.UNDEFINED);
+    double shot = ranged * (1 + 0.1 * EnchantmentHelper.getItemEnchantmentLevel(Enchantments.POWER_ARROWS, held));
+    return Math.max(shot * s.rangedWeight, Math.max(melee * s.meleeWeight, spell * s.spellWeight));
+  }
+
   static double gearPower(ServerPlayer player) {
-    double melee = player.getAttributeValue(Attributes.ATTACK_DAMAGE) + EnchantmentHelper.getDamageBonus(player.getMainHandItem(), MobType.UNDEFINED);
-    double spell = 0;
+    double spell = 0, ranged = 0;
     for (Attribute attribute : ForgeRegistries.ATTRIBUTES.getValues()) {
-      ResourceLocation id = ForgeRegistries.ATTRIBUTES.getKey(attribute);
-      if (id == null || !id.getNamespace().equals("spell_power") || id.getPath().contains("critical") || id.getPath().equals("haste") || id.getPath().equals("generic")) continue;
       AttributeInstance value = player.getAttribute(attribute);
-      if (value != null) spell = Math.max(spell, value.getValue());
+      if (value == null) continue;
+      if (spellSchool(attribute)) spell = Math.max(spell, value.getValue());
+      else if (RANGED_DAMAGE.equals(ForgeRegistries.ATTRIBUTES.getKey(attribute))) ranged = value.getValue();
     }
-    return Math.max(melee * settings().meleeWeight, spell);
+    return power(player.getAttributeValue(Attributes.ATTACK_DAMAGE), spell, ranged, player.getMainHandItem());
+  }
+
+  /** What a weapon gives by itself, without armor, jewelry or skills. */
+  static double itemFactor(ItemStack stack) {
+    double attack = 1, spell = 0, ranged = 0;
+    for (var entry : stack.getAttributeModifiers(EquipmentSlot.MAINHAND).entries()) {
+      double amount = entry.getValue().getAmount();
+      if (entry.getKey() == Attributes.ATTACK_DAMAGE) attack += amount;
+      else if (spellSchool(entry.getKey())) spell = Math.max(spell, amount);
+      else if (RANGED_DAMAGE.equals(ForgeRegistries.ATTRIBUTES.getKey(entry.getKey()))) ranged += amount;
+    }
+    return factor(power(attack, spell, ranged, stack), true);
   }
 }

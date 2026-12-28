@@ -102,6 +102,8 @@ category = json.loads(zipfile.ZipFile(next((base / "mods").glob("skill_tree*.jar
 category |= {"title": "Fruit Mastery", "spent_points_limit": 18, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
 for name, data in (("category", category), ("definitions", definitions), ("skills", skills), ("connections", {"normal": {"bidirectional": links}})):
     put(f"{pack}/{tree}/{name}.json", json.dumps(data))
+# What only served spells cannot be made any more
+put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_scripts/oathfall_no_spell_items.js").read_text())
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
 (out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
 for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
