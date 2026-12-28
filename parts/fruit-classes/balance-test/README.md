@@ -31,6 +31,7 @@ cooldowns and the first damage multipliers.
 After that table Zyra was lowered (1.2 to 0.85) and Pyro, Lectro and Sonna raised (to 2.4, 1.5, 1.5). Boss fights with
 those last values were run only for the four of them on two bosses, and for every fruit on the Frostbitten Golem.
 
-Boss fights (one fighter, one fight each, so single results are noisy): most fruits beat the act boss as fast as the weapon
-alone or up to 3 times faster. Ignis was not beaten by the weapon alone in 5 minutes and was by most fruits.
+Boss fights (one fighter, one fight each, so single results are noisy): of 83 fights with a fruit (Yeti left out), 58 were as
+fast as the weapon alone or faster, 12 slower, and in 10 the fruit fighter did not win in 5 minutes where the weapon alone
+did (mostly Ope, Goddy, Darky and Atsu). Ignis was not beaten by the weapon alone and was by most fruits.
 The Yeti never engaged the fighter, so Act 2 used the Frostbitten Golem.
