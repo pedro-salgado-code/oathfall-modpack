@@ -1,0 +1,18 @@
+{
+	id: "24B4CC4DE4A5630F"
+	order_index: 24
+	title: "Choose one"
+	icon: "minecraft:dragon_head"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:medium_proc_attack_damage"
+		}
+		{
+			item: "relics_rpgs:medium_proc_ranged_damage"
+		}
+		{
+			item: "relics_rpgs:medium_proc_spell_power"
+		}
+	]
+}

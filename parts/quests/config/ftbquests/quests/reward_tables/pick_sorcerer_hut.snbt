@@ -1,0 +1,21 @@
+{
+	id: "74D003A6C8E1DB8F"
+	order_index: 5
+	title: "Choose one"
+	icon: "minecraft:purple_banner"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 24
+		}
+		{
+			item: "runes:fire_stone"
+			count: 24
+		}
+		{
+			item: "runes:frost_stone"
+			count: 24
+		}
+	]
+}

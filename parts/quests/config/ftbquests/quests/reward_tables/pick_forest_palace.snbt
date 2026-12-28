@@ -1,0 +1,30 @@
+{
+	id: "22C04BBF1ED4B01A"
+	order_index: 21
+	title: "Choose one"
+	icon: "minecraft:mossy_cobblestone"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:healing_stone"
+			count: 64
+		}
+		{
+			item: "relics_rpgs:medium_proc_evasion"
+		}
+		{
+			item: {
+				id: "minecraft:enchanted_book"
+				Count: 1
+				tag: {
+					StoredEnchantments: [
+						{
+							id: "minecraft:unbreaking"
+							lvl: 3
+						}
+					]
+				}
+			}
+		}
+	]
+}

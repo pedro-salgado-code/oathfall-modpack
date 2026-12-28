@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/rapier"
+ },
+ "result": "bards_rpg:unique_rapier_1",
+ "count": 1
+}

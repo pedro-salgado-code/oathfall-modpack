@@ -1,0 +1,4 @@
+[Gui]
+	"Enables Aether menu button" = false
+	"Enables toggle world button" = false
+	"Enables quick load button" = false

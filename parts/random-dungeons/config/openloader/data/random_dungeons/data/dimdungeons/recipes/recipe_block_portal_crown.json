@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "dimdungeons:block_gilded_portal"
+  },
+  {
+   "item": "minecraft:echo_shard"
+  }
+ ],
+ "result": {
+  "item": "dimdungeons:block_portal_crown"
+ }
+}

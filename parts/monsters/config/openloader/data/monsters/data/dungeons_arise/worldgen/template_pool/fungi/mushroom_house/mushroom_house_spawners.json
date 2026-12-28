@@ -1,0 +1,261 @@
+{
+ "name": "dungeons_arise:fungi/mushroom_house/mushroom_house_spawners",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:mushroom_house/mushroom_house_piglin_0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:forest_drake"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:thicket"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:mushroom_house/mushroom_house_piglin_1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:forest_drake"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:mushroom_house/mushroom_house_piglin_2",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:forest_drake"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:thicket"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  }
+ ]
+}

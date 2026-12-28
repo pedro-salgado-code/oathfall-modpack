@@ -1,0 +1,68 @@
+{
+	id: "602CF5A4FADAC179"
+	order_index: 18
+	title: "Act 4 find"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 48
+		}
+		{
+			item: "runes:fire_stone"
+			count: 48
+		}
+		{
+			item: "runes:frost_stone"
+			count: 48
+		}
+		{
+			item: "runes:healing_stone"
+			count: 48
+		}
+		{
+			item: "runes:lightning_stone"
+			count: 48
+		}
+		{
+			item: "runes:soul_stone"
+			count: 48
+		}
+		{
+			item: "jewelry:ruby"
+			count: 3
+		}
+		{
+			item: "jewelry:topaz"
+			count: 3
+		}
+		{
+			item: "jewelry:citrine"
+			count: 3
+		}
+		{
+			item: "jewelry:jade"
+			count: 3
+		}
+		{
+			item: "jewelry:sapphire"
+			count: 3
+		}
+		{
+			item: "jewelry:tanzanite"
+			count: 3
+		}
+		{
+			item: "minecraft:diamond"
+			count: 4
+		}
+		{
+			item: "minecraft:netherite_scrap"
+		}
+		{
+			item: "minecraft:experience_bottle"
+			count: 16
+		}
+	]
+}

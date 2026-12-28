@@ -1,0 +1,129 @@
+{
+	id: "704ACF5610B32207"
+	order_index: 1013
+	title: "Surprise named weapon"
+	icon: "simplyswords:emberblade"
+	loot_size: 1
+	rewards: [
+		{
+			item: "simplyswords:watcher_claymore"
+		}
+		{
+			item: "simplyswords:brimstone_claymore"
+		}
+		{
+			item: "simplyswords:storms_edge"
+		}
+		{
+			item: "simplyswords:stormscale"
+		}
+		{
+			item: "simplyswords:stormbringer"
+		}
+		{
+			item: "simplyswords:bramblethorn"
+		}
+		{
+			item: "simplyswords:watching_warglaive"
+		}
+		{
+			item: "simplyswords:toxic_longsword"
+		}
+		{
+			item: "simplyswords:emberblade"
+		}
+		{
+			item: "simplyswords:frostfall"
+		}
+		{
+			item: "simplyswords:soulpyre"
+		}
+		{
+			item: "simplyswords:molten_edge"
+		}
+		{
+			item: "simplyswords:livyatan"
+		}
+		{
+			item: "simplyswords:icewhisper"
+		}
+		{
+			item: "simplyswords:arcanethyst"
+		}
+		{
+			item: "simplyswords:thunderbrand"
+		}
+		{
+			item: "simplyswords:hearthflame"
+		}
+		{
+			item: "simplyswords:twisted_blade"
+		}
+		{
+			item: "simplyswords:soulrender"
+		}
+		{
+			item: "simplyswords:soulkeeper"
+		}
+		{
+			item: "simplyswords:soulstealer"
+		}
+		{
+			item: "simplyswords:mjolnir"
+		}
+		{
+			item: "simplyswords:slumbering_lichblade"
+		}
+		{
+			item: "simplyswords:shadowsting"
+		}
+		{
+			item: "simplyswords:dormant_relic"
+		}
+		{
+			item: "simplyswords:whisperwind"
+		}
+		{
+			item: "simplyswords:emberlash"
+		}
+		{
+			item: "simplyswords:waxweaver"
+		}
+		{
+			item: "simplyswords:hiveheart"
+		}
+		{
+			item: "simplyswords:stars_edge"
+		}
+		{
+			item: "simplyswords:wickpiercer"
+		}
+		{
+			item: "simplyswords:tempest"
+		}
+		{
+			item: "simplyswords:flamewind"
+		}
+		{
+			item: "simplyswords:ribboncleaver"
+		}
+		{
+			item: "simplyswords:riftmane"
+		}
+		{
+			item: "simplyswords:dawnquiver"
+		}
+		{
+			item: "simplyswords:caelestis"
+		}
+		{
+			item: "simplyswords:wraithfang"
+		}
+		{
+			item: "simplyswords:bloodwake"
+		}
+		{
+			item: "simplyswords:chompolotl"
+		}
+	]
+}

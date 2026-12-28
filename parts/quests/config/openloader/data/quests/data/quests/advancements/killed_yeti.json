@@ -1,0 +1,1 @@
+{"criteria": {"killed": {"trigger": "minecraft:player_killed_entity", "conditions": {"entity": {"type": "block_factorys_bosses:yeti"}}}}, "rewards": {"function": "quests:killed_yeti"}}

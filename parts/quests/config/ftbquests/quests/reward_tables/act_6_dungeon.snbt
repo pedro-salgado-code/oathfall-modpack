@@ -1,0 +1,64 @@
+{
+	id: "71FFE907173EEE68"
+	order_index: 32
+	title: "Act 6 find"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 64
+		}
+		{
+			item: "runes:fire_stone"
+			count: 64
+		}
+		{
+			item: "runes:frost_stone"
+			count: 64
+		}
+		{
+			item: "runes:healing_stone"
+			count: 64
+		}
+		{
+			item: "runes:lightning_stone"
+			count: 64
+		}
+		{
+			item: "runes:soul_stone"
+			count: 64
+		}
+		{
+			item: "jewelry:ruby"
+			count: 6
+		}
+		{
+			item: "jewelry:topaz"
+			count: 6
+		}
+		{
+			item: "jewelry:citrine"
+			count: 6
+		}
+		{
+			item: "jewelry:jade"
+			count: 6
+		}
+		{
+			item: "jewelry:sapphire"
+			count: 6
+		}
+		{
+			item: "jewelry:tanzanite"
+			count: 6
+		}
+		{
+			item: "minecraft:netherite_ingot"
+		}
+		{
+			item: "minecraft:experience_bottle"
+			count: 48
+		}
+	]
+}

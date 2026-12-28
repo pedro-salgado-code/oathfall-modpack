@@ -1,0 +1,18 @@
+{
+	id: "239A14CE46F1D3F9"
+	order_index: 12
+	title: "Choose one"
+	icon: "minecraft:skeleton_skull"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:lesser_use_health"
+		}
+		{
+			item: "relics_rpgs:lesser_use_damage"
+		}
+		{
+			item: "relics_rpgs:lesser_use_spell_power"
+		}
+	]
+}

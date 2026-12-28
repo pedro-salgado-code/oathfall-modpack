@@ -1,0 +1,16 @@
+{
+	id: "7BF49FA94F0C3F42"
+	order_index: 20
+	title: "Choose one"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "minecraft:netherite_ingot"
+			count: 4
+		}
+		{
+			item: "jewelry:netherite_ruby_necklace"
+		}
+	]
+}

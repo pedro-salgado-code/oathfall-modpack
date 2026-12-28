@@ -1,0 +1,266 @@
+{
+ "epicpaladins:cryorium_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "monsterexpansion:leivekilth_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2125
+    }
+   ]
+  }
+ },
+ "monsterexpansion:leivekilth_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2125
+    }
+   ]
+  }
+ },
+ "monsterexpansion:leivekilth_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2125
+    }
+   ]
+  }
+ },
+ "monsterexpansion:leivekilth_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2125
+    }
+   ]
+  }
+ },
+ "cataclysm:cursium_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "cataclysm:cursium_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "cataclysm:cursium_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "cataclysm:cursium_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "spell_power:water",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "spell_power:air",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:air",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "spell_power:air",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "spell_power:air",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    }
+   ]
+  }
+ },
+ "cataclysm:bone_reptile_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "spell_power:earth",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "cataclysm:bone_reptile_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:earth",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "legendary_monsters:mossy_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.15
+    }
+   ]
+  }
+ }
+}

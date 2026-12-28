@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "threateningly_mobs:forestpalace",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 44,
+  "separation": 30,
+  "salt": 412744232
+ }
+}

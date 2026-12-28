@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  [
+   {
+    "item": "rogues:netherite_sickle"
+   }
+  ]
+ ],
+ "result": {
+  "item": "arsenal:unique_sickle_1"
+ }
+}

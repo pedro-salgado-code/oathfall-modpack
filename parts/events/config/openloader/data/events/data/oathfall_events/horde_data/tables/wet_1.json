@@ -1,0 +1,18 @@
+[
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 164
+ },
+ {
+  "entity": "minecraft:zombie",
+  "weight": 273
+ },
+ {
+  "entity": "threateningly_mobs:mega_aphid",
+  "weight": 400
+ },
+ {
+  "entity": "variantsandventures:verdant",
+  "weight": 164
+ }
+]

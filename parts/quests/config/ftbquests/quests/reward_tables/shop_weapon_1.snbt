@@ -1,0 +1,66 @@
+{
+	id: "679568D75D9EB7B1"
+	order_index: 1001
+	title: "Iron class weapon"
+	icon: "rogues:iron_double_axe"
+	loot_size: 1
+	rewards: [
+		{
+			item: "rogues:iron_dagger"
+		}
+		{
+			item: "rogues:iron_sickle"
+		}
+		{
+			item: "rogues:iron_double_axe"
+		}
+		{
+			item: "rogues:iron_glaive"
+		}
+		{
+			item: "bards_rpg:iron_rapier"
+		}
+		{
+			item: "bards_rpg:wooden_lute"
+		}
+		{
+			item: "bards_rpg:harp_crossbow"
+		}
+		{
+			item: "berserker_rpg:iron_berserker_axe"
+		}
+		{
+			item: "wizards:staff_wizard"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_elemental"
+		}
+		{
+			item: "paladins:iron_claymore"
+		}
+		{
+			item: "paladins:iron_great_hammer"
+		}
+		{
+			item: "paladins:iron_mace"
+		}
+		{
+			item: "paladins:holy_wand"
+		}
+		{
+			item: "paladins:holy_staff"
+		}
+		{
+			item: "paladins:iron_kite_shield"
+		}
+		{
+			item: "archers:iron_spear"
+		}
+		{
+			item: "archers:composite_longbow"
+		}
+		{
+			item: "forcemaster_rpg:iron_knuckle"
+		}
+	]
+}

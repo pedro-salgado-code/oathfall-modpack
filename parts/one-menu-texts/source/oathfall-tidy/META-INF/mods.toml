@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_tidy"
+version="1.0.0"
+displayName="Oathfall Tidy"
+description="One accessories menu instead of two, and the missing enchantment descriptions."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_tidy]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

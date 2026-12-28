@@ -1,0 +1,14 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "minecraft:entities/warden"
+  },
+  {
+   "condition": "minecraft:killed_by_player"
+  }
+ ],
+ "loot_table": "oathfall_enchants:books/act_4_gate",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

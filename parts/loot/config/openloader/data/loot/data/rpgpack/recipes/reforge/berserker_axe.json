@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  [
+   {
+    "item": "berserker_rpg:netherite_berserker_axe"
+   }
+  ]
+ ],
+ "result": {
+  "item": "berserker_rpg:unique_berserker_axe_1"
+ }
+}

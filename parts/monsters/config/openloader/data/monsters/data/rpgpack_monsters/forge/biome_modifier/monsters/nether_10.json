@@ -1,0 +1,42 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#rpgpack_monsters:monsters/nether_10",
+ "spawners": [
+  {
+   "type": "threateningly_mobs:flamelarva",
+   "weight": 13,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:nibbler",
+   "weight": 9,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:fire_lizard",
+   "weight": 11,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "threateningly_mobs:flower_of_dragon",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:scorch_golem",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:basalt_wyvern",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

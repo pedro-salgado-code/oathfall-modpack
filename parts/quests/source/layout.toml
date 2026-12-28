@@ -1,0 +1,166 @@
+# The tabs in the list on the left of the quest book. The missions themselves are in the act files.
+#
+# An act tab (map = true) is one big map. Its missions carry `at` and `needs` in the act file.
+# A Side Quests tab lists its missions here, one line per row, one column per word:
+#   a > b     b comes after a
+#   a . b     next to each other, no order
+#   -         empty column
+#   ^a        a comes after the mission above it
+# A mission without an arrow opens with the boss that opens its act.
+# needs.<mission> replaces what the rows say. doors: missions of other tabs to show as a shortcut under the rows.
+# A mission named in a side tab leaves its act's map; any mission named nowhere stays on it.
+# labels: a short name for each row, for the art.
+
+[[group]]
+title = "Act 1: The Wild Lands"
+icon = "minecraft:oak_sapling"
+
+[[group]]
+title = "Act 2: Castles and Crypts"
+icon = "minecraft:chiseled_stone_bricks"
+
+[[group]]
+title = "Act 3: Fire and Sky"
+icon = "minecraft:blaze_powder"
+
+[[group]]
+title = "Act 4: The Deep and the Fallen Kingdom"
+icon = "minecraft:sculk_shrieker"
+
+[[group]]
+title = "Act 5: The End and the Old Powers"
+icon = "minecraft:ender_eye"
+
+[[group]]
+title = "Act 6: The Last Hunt"
+icon = "netherman:azazel_trophy"
+
+[[tab]]
+file = "getting_started"
+title = "Getting Started"
+goal = "Set up your hero, then open Act 1."
+icon = "minecraft:writable_book"
+rows = ["race > party - - - skills . class", "welcome > wood > stone_tools > smelt_iron > iron_tools > iron_armor > iron", "village first_meal first_fight", "waystone field first_chest"]
+labels = ["Your hero", "First steps", "Around you", "Make it yours"]
+start = "welcome"
+needs = { race = ["welcome"], skills = ["iron_armor"], class = ["iron"], village = ["welcome"], first_meal = ["wood"], first_fight = ["stone_tools"], waystone = ["village"], field = ["first_meal"], first_chest = ["first_fight"] }
+
+# Act 1
+
+[[tab]]
+file = "act_1"
+map = 1
+group = "Act 1: The Wild Lands"
+title = "Main Quests"
+goal = "Follow the illagers and wake the beast in the snow. Armor to wear: iron."
+icon = "minecraft:oak_sapling"
+
+[[tab]]
+file = "act_1_side"
+group = "Act 1: The Wild Lands"
+title = "Side Quests"
+goal = "Backpacks, a home, better gear and your first dragon."
+icon = "sophisticatedbackpacks:backpack"
+rows = ["backpack > iron_backpack", "bed_roll > cook . villager_care . wayfarer", "lava_bucket > diamond > obsidian > enchant > enchant_item", "ivy > dragon_first . forest_drake . mossy_golem", "racial_seal . tame_animal . shield_block . jewelry . runes", "looter_1 . wings"]
+labels = ["Bags and storage", "Home", "Gear and magic", "Dragons and friends", "New things to try", "Challenges"]
+needs = { racial_seal = ["race"], runes = ["class"], ivy = ["druid_camp"], mossy_golem = ["colossus"] }
+
+# Act 2
+
+[[tab]]
+file = "act_2"
+map = 2
+group = "Act 2: Castles and Crypts"
+title = "Main Quests"
+goal = "The old kingdom, three guardians and a dragon. Armor to wear: iron to diamond."
+icon = "minecraft:chiseled_stone_bricks"
+
+[[tab]]
+file = "act_2_side"
+group = "Act 2: Castles and Crypts"
+title = "Side Quests"
+goal = "Diamond gear, a dragon to ride and a busier village."
+icon = "minecraft:diamond_chestplate"
+rows = ["diamond_backpack . villager_breeder > iron_farm", "diamond_set > trim . infuser . jeweler", "codex > saddle > dragon_family . hakuguma > varasuchus", "raid_captain > hero . totem", "looter_2 . slayer . goat"]
+labels = ["Home and storage", "Gear and magic", "Dragons", "New things to try", "Challenges"]
+needs = { totem = ["mansion"] }
+
+# Act 3
+
+[[tab]]
+file = "act_3"
+map = 3
+group = "Act 3: Fire and Sky"
+title = "Main Quests"
+goal = "Bring fire, soul and sunlight to Helvar. Armor to wear: diamond."
+icon = "minecraft:blaze_powder"
+
+[[tab]]
+file = "act_3_side"
+group = "Act 3: Fire and Sky"
+title = "Side Quests"
+goal = "Netherite, potions, a beacon and a dragon of fire."
+icon = "minecraft:brewing_stand"
+rows = ["storage > crafting_terminal > pocket_storage . stack_upgrade . nether_waystone", "ancient_debris > netherite . blaze_rod > brewing . first_beacon", "ignivorus > ignivorus_tame . skeloraptor", "wither_skull . ghast_return . respawn_anchor . race_relic > race_altar > race_evolve", "looter_3 . uneasy_alliance . strider . nether_tourist"]
+labels = ["Home and storage", "Gear and magic", "Dragons and friends", "New things to try", "Challenges"]
+needs = { blaze_rod = ["nether_fortress"], ancient_debris = ["enter_nether"], wither_skull = ["nether_fortress"], ghast_return = ["enter_nether"], respawn_anchor = ["enter_nether"], nether_waystone = ["enter_nether"], storage = ["enter_nether"], first_beacon = ["wither"], uneasy_alliance = ["enter_nether"], strider = ["enter_nether"], nether_tourist = ["enter_nether"], skeloraptor = ["skeletosaurus"] }
+
+# Act 4
+
+[[tab]]
+file = "act_4"
+map = 4
+group = "Act 4: The Deep and the Fallen Kingdom"
+title = "Main Quests"
+goal = "Three relics open the city without light. Armor to wear: diamond to netherite."
+icon = "minecraft:sculk_shrieker"
+
+[[tab]]
+file = "act_4_side"
+group = "Act 4: The Deep and the Fallen Kingdom"
+title = "Side Quests"
+goal = "Netherite weapons, armor from monsters and guards for your village."
+icon = "minecraft:netherite_sword"
+rows = ["auto_trader . village_guards", "netherite_weapon > netherite_jewelry . advanced_infuser . monster_armor . warden_armor", "kobeko . knight_summoner", "quiet_steps . sculk_bloom . allay", "looter_4 . slayer_2 . wings_2 . sharpshooter . shut_down"]
+labels = ["Home", "Gear and magic", "Friends", "New things to try", "Challenges"]
+needs = { monster_armor = ["skrythe"], warden_armor = ["ancient_temple"], kobeko = ["skrythe"], knight_summoner = ["possessed_paladin"], shut_down = ["warden"] }
+
+# Act 5
+
+[[tab]]
+file = "act_5"
+map = 5
+group = "Act 5: The End and the Old Powers"
+title = "Main Quests"
+goal = "Past the dragon to the three keepers of the seal. Armor to wear: netherite."
+icon = "minecraft:ender_eye"
+
+[[tab]]
+file = "act_5_side"
+group = "Act 5: The End and the Old Powers"
+title = "Side Quests"
+goal = "Full netherite, the best bags and what the End leaves behind."
+icon = "minecraft:shulker_box"
+rows = ["netherite_backpack . wireless_terminal . shulker_shell > shulker_box . end_waystone", "netherite_set > armor_upgrade . dragon_breath", "draconian_nucleus . nulljaw", "ender_chest . chorus", "looter_5 . long_flight . levitate . dragon_again"]
+labels = ["Travel and storage", "Gear and magic", "Dragons", "New things to try", "Challenges"]
+needs = { chorus = ["end_city"], shulker_shell = ["end_city"], end_waystone = ["enter_end"], dragon_breath = ["ender_dragon"], draconian_nucleus = ["dragon_skeleton"], nulljaw = ["dragon_skeleton"], levitate = ["end_city"], dragon_again = ["ender_dragon"] }
+
+# Act 6
+
+[[tab]]
+file = "act_6"
+map = 6
+group = "Act 6: The Last Hunt"
+title = "Main Quests"
+goal = "Five sworn lords, one mask, and the name at the end of the maze. Armor to wear: upgraded class sets."
+icon = "netherman:azazel_trophy"
+
+[[tab]]
+file = "act_6_side"
+group = "Act 6: The Last Hunt"
+title = "Side Quests"
+goal = "The greatest gear, and the last things worth bragging about."
+icon = "minecraft:beacon"
+rows = ["great_set > legendary_weapon . ignitium . beacon", "slayer_6 . cataclysmfarer . adventuring_time", "sky_dive . netherite_hoe . bullseye . portrait"]
+labels = ["Gear", "Challenges", "Silly ideas"]
+needs = { ignitium = ["ignis"], cataclysmfarer = ["ignis"] }

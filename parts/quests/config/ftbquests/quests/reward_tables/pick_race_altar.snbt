@@ -1,0 +1,39 @@
+{
+	id: "2361192DB2B91A8A"
+	order_index: 17
+	title: "Choose one"
+	icon: "elementary_races:triton_ritual_altar"
+	loot_size: 1
+	rewards: [
+		{
+			item: "elementary_races:human_ritual_altar"
+		}
+		{
+			item: "elementary_races:elf_ritual_altar"
+		}
+		{
+			item: "elementary_races:dwarf_ritual_altar"
+		}
+		{
+			item: "elementary_races:orc_ritual_altar"
+		}
+		{
+			item: "elementary_races:giant_ritual_altar"
+		}
+		{
+			item: "elementary_races:tiefling_ritual_altar"
+		}
+		{
+			item: "elementary_races:fairy_ritual_altar"
+		}
+		{
+			item: "elementary_races:triton_ritual_altar"
+		}
+		{
+			item: "elementary_races:lupine_ritual_altar"
+		}
+		{
+			item: "elementary_races:faun_ritual_altar"
+		}
+	]
+}

@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "relics_rpgs:medium_proc_water_power",
+  "relics_rpgs:medium_proc_air_power",
+  "relics_rpgs:medium_proc_earth_power",
+  "relics_rpgs:medium_proc_nature_power"
+ ]
+}

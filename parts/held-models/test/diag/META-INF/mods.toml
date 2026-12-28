@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="held_diag"
+version="1.0.0"
+displayName="Held Diag"
+description="Shows lutes, lyres and knuckles in the hand instead of a purple cube."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.held_diag]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

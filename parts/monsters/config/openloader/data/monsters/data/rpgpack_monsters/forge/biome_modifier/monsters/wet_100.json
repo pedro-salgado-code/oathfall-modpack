@@ -1,0 +1,60 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#rpgpack_monsters:monsters/wet_100",
+ "spawners": [
+  {
+   "type": "threateningly_mobs:mega_aphid",
+   "weight": 120,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:cannon_crab",
+   "weight": 80,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:beast_horsehoe_crab",
+   "weight": 80,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:elite_zombie_warrior",
+   "weight": 45,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:tall_mouse",
+   "weight": 30,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:flower_of_dragon",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:re_rock_snail",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:lich_re",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:hydra",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

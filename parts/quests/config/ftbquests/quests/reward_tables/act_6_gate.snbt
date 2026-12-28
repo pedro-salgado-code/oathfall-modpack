@@ -1,0 +1,16 @@
+{
+	id: "71321BD8601D47EA"
+	order_index: 31
+	title: "Choose one"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "armory_rpgs:epic_armor_upgrade"
+			count: 2
+		}
+		{
+			item: "minecraft:netherite_block"
+		}
+	]
+}

@@ -1,0 +1,108 @@
+{
+	id: "7B3B55BA419B297D"
+	order_index: 1011
+	title: "Netherite class weapon"
+	icon: "rogues:netherite_double_axe"
+	loot_size: 1
+	rewards: [
+		{
+			item: "rogues:netherite_dagger"
+		}
+		{
+			item: "rogues:netherite_sickle"
+		}
+		{
+			item: "rogues:netherite_double_axe"
+		}
+		{
+			item: "rogues:netherite_glaive"
+		}
+		{
+			item: "bards_rpg:netherite_rapier"
+		}
+		{
+			item: "bards_rpg:netherite_lute"
+		}
+		{
+			item: "bards_rpg:netherite_lyre"
+		}
+		{
+			item: "bards_rpg:netherite_harp_crossbow"
+		}
+		{
+			item: "berserker_rpg:netherite_berserker_axe"
+		}
+		{
+			item: "wizards:wand_netherite_arcane"
+		}
+		{
+			item: "wizards:wand_netherite_fire"
+		}
+		{
+			item: "wizards:wand_netherite_frost"
+		}
+		{
+			item: "wizards:staff_netherite_arcane"
+		}
+		{
+			item: "wizards:staff_netherite_fire"
+		}
+		{
+			item: "wizards:staff_netherite_frost"
+		}
+		{
+			item: "elemental_wizards_rpg:wand_netherite_aqua"
+		}
+		{
+			item: "elemental_wizards_rpg:wand_netherite_terra"
+		}
+		{
+			item: "elemental_wizards_rpg:wand_netherite_wind"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_netherite_aqua"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_netherite_terra"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_netherite_wind"
+		}
+		{
+			item: "paladins:netherite_claymore"
+		}
+		{
+			item: "paladins:netherite_great_hammer"
+		}
+		{
+			item: "paladins:netherite_mace"
+		}
+		{
+			item: "paladins:netherite_holy_wand"
+		}
+		{
+			item: "paladins:netherite_holy_staff"
+		}
+		{
+			item: "paladins:netherite_kite_shield"
+		}
+		{
+			item: "archers:netherite_spear"
+		}
+		{
+			item: "archers:netherite_rapid_crossbow"
+		}
+		{
+			item: "archers:netherite_heavy_crossbow"
+		}
+		{
+			item: "archers:netherite_shortbow"
+		}
+		{
+			item: "archers:netherite_longbow"
+		}
+		{
+			item: "forcemaster_rpg:netherite_knuckle"
+		}
+	]
+}

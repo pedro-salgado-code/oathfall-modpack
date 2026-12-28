@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:upgrade_crystals"
+ },
+ "result": "more_rpg_classes:virtuoso_upgrade_crystal",
+ "count": 1
+}

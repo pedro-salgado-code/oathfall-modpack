@@ -1,0 +1,26 @@
+[
+ {
+  "file": "entityculling-forge-1.12.3-mc1.20.1.jar",
+  "project": 448233,
+  "id": 10144385,
+  "side": "client"
+ },
+ {
+  "file": "ImmediatelyFast-Forge-1.5.6-1.20.4.jar",
+  "project": 686911,
+  "id": 10309432,
+  "side": "client"
+ },
+ {
+  "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+  "project": 256717,
+  "id": 5278538,
+  "side": "both"
+ },
+ {
+  "file": "radium-re-reforged-mc1.20.1-0.15.0-git.626588c.jar",
+  "project": 1649038,
+  "id": 9434151,
+  "side": "both"
+ }
+]

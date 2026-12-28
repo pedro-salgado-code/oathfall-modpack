@@ -1,0 +1,19 @@
+{
+	id: "0394659174FDCAE9"
+	order_index: 7
+	title: "Choose one"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "minecraft:diamond"
+			count: 8
+		}
+		{
+			item: "jewelry:ruby_necklace"
+		}
+		{
+			item: "runes:medium_rune_pouch"
+		}
+	]
+}

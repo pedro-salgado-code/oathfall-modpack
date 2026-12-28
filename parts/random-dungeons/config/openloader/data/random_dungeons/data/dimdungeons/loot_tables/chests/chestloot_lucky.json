@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "rpgpack:chests/act_3_treasure",
+     "weight": 100
+    }
+   ]
+  }
+ ]
+}

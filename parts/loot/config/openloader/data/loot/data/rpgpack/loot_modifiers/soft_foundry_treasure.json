@@ -1,0 +1,11 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "dungeons_arise:chests/foundry/foundry_treasure"
+  }
+ ],
+ "loot_table": "rpgpack:chests/act_2_treasure",
+ "loot_table_to_inject_into": "dungeons_arise:chests/foundry/foundry_treasure"
+}

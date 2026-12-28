@@ -1,0 +1,405 @@
+{
+ "name": "dungeons_arise:eerie/aviary/aviary_spawners",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:aviary/aviary_charged_creeper_0",
+    "processors": "minecraft:empty",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:aviary/aviary_phantom_0",
+    "processors": "minecraft:empty",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:aviary/aviary_skeleton_ranged_0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:verdant"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:surrendered"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:stray"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:elite_zombie_warrior"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 1,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:necromancer"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:aviary/aviary_skeleton_melee_1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:verdant"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:surrendered"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:stray"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:elite_zombie_warrior"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 1,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:necromancer"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:aviary/aviary_guardian_3",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:verdant"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:surrendered"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:stray"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:elite_zombie_warrior"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 1,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:necromancer"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  }
+ ]
+}

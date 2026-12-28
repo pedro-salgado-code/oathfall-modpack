@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_martyr"
+version="1.0.0"
+displayName="Oathfall Martyrfall fix"
+description="Cindervane no longer dies from its own Martyrfall blast."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_martyr]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

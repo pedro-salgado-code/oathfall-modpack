@@ -1,0 +1,36 @@
+{
+	id: "586C0F1BA203DBBA"
+	order_index: 11
+	title: "Choose one"
+	icon: "monsterexpansion:ignathos_beak"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:fire_stone"
+			count: 32
+		}
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:long_fire_resistance"
+				}
+			}
+		}
+		{
+			item: {
+				id: "minecraft:enchanted_book"
+				Count: 1
+				tag: {
+					StoredEnchantments: [
+						{
+							id: "minecraft:flame"
+							lvl: 1
+						}
+					]
+				}
+			}
+		}
+	]
+}

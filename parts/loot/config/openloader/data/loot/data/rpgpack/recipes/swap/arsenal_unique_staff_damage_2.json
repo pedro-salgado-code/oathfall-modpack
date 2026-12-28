@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/staff_damage"
+ },
+ "result": "arsenal:unique_staff_damage_2",
+ "count": 1
+}

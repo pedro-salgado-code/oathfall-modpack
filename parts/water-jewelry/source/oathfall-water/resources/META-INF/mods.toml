@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_water"
+version="1.1.0"
+displayName="Oathfall Elemental Jewelry"
+description="Rings, necklaces and trinkets for water, wind, earth and nature spell power."
+[[dependencies.oathfall_water]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.oathfall_water]]
+modId="jewelry"
+mandatory=true
+versionRange="[2.4.0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_water]]
+modId="relics_rpgs"
+mandatory=true
+versionRange="[1.4.0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_water]]
+modId="spell_engine"
+mandatory=true
+versionRange="[1.10.5,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_water]]
+modId="spell_power"
+mandatory=true
+versionRange="[1.6,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_water]]
+modId="more_rpg_classes"
+mandatory=true
+versionRange="[2.7.2,)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,582 @@
+act = 5
+# ---------- Main path ----------
+
+[[quest]]
+id = "ender_eyes"
+at = [0, 0]
+needs = ["warden"]
+title = "Twelve eyes"
+icon = "minecraft:ender_eye"
+items = [["minecraft:ender_eye", 12]]
+rewards = [["minecraft:ender_pearl", 8], ["minecraft:experience_bottle", 16]]
+levels = 5
+text = """
+The Warden is silent, and in the silence you can hear what it was listening to. The last king wrote it on his gate: &7what we locked away waits at the End.&r His scholars knew the door.
+
+Craft up to twelve &aEyes of Ender&r from ender pearls and blaze powder. The frame waits in a stronghold, the kind you searched in Act 4. Some of its eyes may already be in place, but bring all twelve to be safe."""
+
+[[quest]]
+id = "enter_end"
+at = [2, 0]
+needs = ["ender_eyes"]
+title = "The other side"
+icon = "minecraft:end_portal_frame"
+advancement = ["minecraft:story/enter_the_end", "Step through the End portal"]
+rewards = [["minecraft:golden_apple", 4], ["minecraft:ender_pearl", 16]]
+levels = 5
+text = """
+Fill the frame and jump. There is no way back until the dragon is dead or you are, so pack for a long fight first: food, healing, blocks, a bow or your spells, and your wings.
+
+Put a sleeping bag somewhere else. Trying to sleep in the End ends badly."""
+
+[[quest]]
+id = "ender_dragon"
+at = [4, 0]
+needs = ["enter_end"]
+title = "The first gate"
+subtitle = "The Ender Dragon"
+icon = "minecraft:dragon_head"
+boss = "minecraft:ender_dragon"
+boss_name = "the Ender Dragon"
+levels = 10
+text = """
+Every other dragon you met wanted food, land or fun. The &dEnder Dragon&r was put here to keep people out. It comes when you walk up to the bell tower in the middle.
+
+The crystals heal it, so break them first, but not with your sword: they explode. A crystal in a cage has a flying guard, and the cage breaks when the guard dies.
+
+Near the end nothing hurts the dragon until it hovers over the middle. Step on the glowing spots, float up and land the last hit."""
+
+[[quest]]
+id = "gateway"
+at = [8, 0]
+needs = ["ender_dragon"]
+title = "A door the size of a pearl"
+icon = "minecraft:ender_pearl"
+advancement = ["minecraft:end/enter_end_gateway", "Go through an End gateway"]
+rewards = [["minecraft:shulker_shell", 2], ["minecraft:chorus_fruit", 16]]
+levels = 5
+text = """
+A small gateway opened when the dragon fell. Throw an ender pearl into it, or fly in, and it takes you to the outer islands.
+
+This is where the old powers live. Carved over their doors you find the same picture again and again: three keepers, one guardian, and below them a man without a face. Under the picture is a word you know. &cAzazel&r."""
+
+[[quest]]
+id = "shulker_mimic"
+at = [12, -2.5]
+needs = ["gateway"]
+title = "Keeper of the tower"
+icon = "legendary_monsters:large_shulker_shell"
+rewards = [["minecraft:shulker_shell", 4], ["minecraft:purpur_block", 64]]
+place = "legendary_monsters:shulker_tower"
+place_name = "a shulker tower"
+dim = "minecraft:the_end"
+boss = "legendary_monsters:shulker_mimic"
+boss_name = "the Shulker Mimic"
+text = """
+A tower where gravity comes and goes. The first keeper hides at the top and looks like part of the furniture, until it does not.
+
+Its bullets make you float. Fight near a wall or under a roof, and keep your wings on for the way down."""
+
+[[quest]]
+id = "endersent"
+at = [12, 0]
+needs = ["gateway"]
+title = "Keeper of the ruins"
+icon = "legendary_monsters:chorus_crystal"
+place = "legendary_monsters:ancient_tower_remains"
+place_name = "the remains of an ancient tower"
+dim = "minecraft:the_end"
+boss = "legendary_monsters:endersent"
+boss_name = "the Chorusent"
+text = """
+Chorus grew through this tower, and then through its keeper. The &dChorusent&r is what was left when the plant was done.
+
+It is tall, it has a long reach and it teleports. Stay close to its legs and be ready to turn around."""
+
+[[quest]]
+id = "annihilation_pursuer"
+at = [12, 2.5]
+needs = ["gateway"]
+title = "Keeper of the station"
+icon = "legendary_monsters:eye_crystal"
+place = "legendary_monsters:space_station"
+place_name = "the space station"
+dim = "minecraft:the_end"
+boss = "legendary_monsters:annihilation_pursuer"
+boss_name = "the Annihilation Pursuer"
+text = """
+Whoever built this did not come from here. The halls hang between the islands, full of green fire and soldiers who are still on duty.
+
+More than one &aAnnihilation Pursuer&r walks these halls. One is enough for the seal.
+
+On your way you may see a heavy trapdoor with a lock. Remember where it is."""
+
+[[quest]]
+id = "ender_guardian"
+at = [16, 0]
+needs = ["shulker_mimic", "endersent", "annihilation_pursuer"]
+title = "The Ender Guardian"
+subtitle = "Gate boss of Act 5"
+icon = "cataclysm:gauntlet_of_guard"
+place = "cataclysm:ruined_citadel"
+place_name = "the ruined citadel"
+dim = "minecraft:the_end"
+boss = "cataclysm:ender_guardian"
+boss_name = "the Ender Guardian"
+gate = true
+levels = 20
+text = """
+Three keepers are gone, and one guardian stands between you and the answer. Go down through the citadel to the altar in its deepest hall. The &dEnder Guardian&r appears when you come close to it, so be ready before you do.
+
+Its fists break shields and its holes in the void pull you in. Keep moving, and strike after each big punch.
+
+When it falls, listen to its last words: &7"We were not keeping you out. We were keeping him in."&r
+
+This opens &6Act 6&r."""
+
+[[quest]]
+id = "ender_golem"
+at = [16, -2.5]
+needs = ["shulker_mimic"]
+title = "Watchman of the citadel"
+icon = "cataclysm:void_stone"
+rewards = [["cataclysm:obsidian_bricks", 64], ["minecraft:end_rod", 16]]
+place = "cataclysm:ruined_citadel"
+place_name = "the ruined citadel"
+dim = "minecraft:the_end"
+boss = "cataclysm:ender_golem"
+boss_name = "an Ender Golem"
+optional = true
+text = """
+The halls of the citadel have their own watchmen. An &dEnder Golem&r looks like a statue until you walk past it.
+
+Take one down before you go looking for its master. It is good practice."""
+
+# ---------- The outer islands ----------
+[[quest]]
+id = "end_city"
+at = [8, -2]
+needs = ["gateway"]
+title = "City at the edge"
+icon = "minecraft:purpur_block"
+rewards = [["minecraft:purpur_block", 64], ["minecraft:end_rod", 16], ["minecraft:shulker_shell", 2]]
+place = "minecraft:end_city"
+place_name = "an End city"
+dim = "minecraft:the_end"
+text = """
+The people of the End are gone, and their cities are still full. Climb to the top of the towers, where the best chests are.
+
+If a ship floats next to the city, do not leave without looking inside."""
+
+[[quest]]
+id = "elytra"
+at = [6, -2]
+needs = ["end_city"]
+title = "Wings of the End"
+icon = "minecraft:elytra"
+items = [["minecraft:elytra", 1]]
+rewards = [["minecraft:firework_rocket", 64], ["minecraft:phantom_membrane", 8]]
+levels = 5
+optional = true
+text = """
+Take the elytra from an End ship. You have had wings since the beginning, but these come with a story to tell.
+
+Fireworks carry them as far as you like."""
+
+[[quest]]
+id = "shulker_box"
+title = "Chests that travel"
+icon = "minecraft:shulker_box"
+items = [["minecraft:shulker_box", 2]]
+rewards = [["minecraft:shulker_shell", 4]]
+levels = 4
+text = """
+Two shulker shells and a chest make a box that keeps its contents when you pick it up. Pack one for boss fights and one for the loot."""
+
+[[quest]]
+id = "levitate"
+title = "Great view from up here"
+icon = "minecraft:shulker_shell"
+advancement = ["minecraft:end/levitate", "Float up 50 blocks from a shulker's attack"]
+rewards = [["minecraft:shulker_shell", 4]]
+levels = 8
+shape = "diamond"
+optional = true
+text = """
+Let a shulker hit you, relax and enjoy the ride. The way up is free. Think about the way down before you start."""
+
+[[quest]]
+id = "dragon_skeleton"
+at = [8, -4]
+needs = ["end_city"]
+title = "Bones of a giant"
+icon = "minecraft:bone_block"
+rewards = [["minecraft:bone_block", 64], ["minecraft:dragon_head", 1]]
+place = "nullscape:dragon_skeleton"
+place_name = "a dragon's skeleton"
+dim = "minecraft:the_end"
+text = """
+In the shadowlands lies a dragon larger than the one you killed. Something ate the rest of it.
+
+There is no treasure here. Just stand next to a rib for a moment and feel small."""
+
+[[quest]]
+id = "aviary"
+at = [10, -4]
+needs = ["dragon_skeleton"]
+title = "The birdcage"
+icon = "minecraft:phantom_membrane"
+rewards = [["minecraft:phantom_membrane", 8], ["minecraft:feather", 32]]
+skill_point = "class"
+place = "dungeons_arise:aviary"
+place_name = "the aviary"
+dim = "minecraft:the_end"
+text = """
+Somebody kept flying things in here: phantoms, and worse. The cages are open now.
+
+It is one of the largest places in the End, and there is treasure on every floor."""
+
+[[quest]]
+id = "nulljaw"
+title = "The gap between stars"
+icon = "saintsdragons:nulljaw_binder"
+advancement = ["saintsdragons:tame_nulljaw", "Tame a Nulljaw"]
+rewards = [["minecraft:golden_apple", 4]]
+levels = 10
+text = """
+Quiet dragons drift in groups through the barren parts of the End. &bNulljaws&r want nothing from anybody, which makes them the best company out here.
+
+Look one up in the Draconic Codex and win it over. Please do not fight it. It did nothing wrong."""
+
+[[quest]]
+id = "draconian_nucleus"
+title = "Darkness has risen"
+icon = "saintsdragons:draconian_nucleus"
+rewards = [["saintsdragons:hearty_dragon_meal", 6], ["minecraft:golden_apple", 6]]
+place = "saintsdragons:draconian_nucleus"
+place_name = "a draconian nucleus"
+dim = "minecraft:the_end"
+advancement = ["saintsdragons:vanquish_draconian_swarm", "Slay the draconian swarm"]
+levels = 12
+text = """
+Now you know what ate the giant. A dark heart floats inside a ring of obsidian, and it wakes when you come near.
+
+The &dswarm&r attacks in three waves. Some latch on to you, some dive from above, and the big ones charge. Fight with your back to something solid. When all three waves are dead, you can break the heart and take it home."""
+
+[[quest]]
+id = "rhyza"
+at = [10, -6]
+needs = ["dragon_skeleton"]
+title = "The dusk hunter"
+icon = "monsterexpansion:rhyza_claw"
+pick = [["relics_rpgs:greater_perk_evasion_attack", 1], ["relics_rpgs:greater_perk_melee_stun", 1], ["relics_rpgs:greater_perk_spell_stun", 1]]
+place = "monsterexpansion:rhyza_structure"
+place_name = "the hunting ground of Rhyza"
+dim = "minecraft:the_end"
+boss = "monsterexpansion:rhyza"
+boss_name = "Rhyza"
+text = """
+You see the light first, then nothing, and then the claws. &dRhyza&r blinds its prey and strikes from the side.
+
+Look away when it glows. Wear it down, make it stumble, and cut the tail if you want the tail. Its hide makes armor that hides you when you are badly hurt."""
+
+# ---------- Old powers at home ----------
+[[quest]]
+id = "ancient_factory"
+at = [0, 2.5]
+needs = ["ender_eyes"]
+title = "The machine that prays"
+icon = "cataclysm:witherite_ingot"
+rewards = [["cataclysm:music_disc_the_harbinger", 1], ["minecraft:redstone_block", 16]]
+place = "cataclysm:ancient_factory"
+underground = true
+place_name = "the ancient factory"
+boss = "cataclysm:the_harbinger"
+boss_name = "the Harbinger"
+text = """
+Not all old powers sleep in the End. Deep under the Overworld stands a factory that built one thing only: a machine with a Wither inside.
+
+&cThe Harbinger&r is switched off. Give it a &fnether star&r and it switches on. Find cover before the lasers start, and hit it hard while it rests between attacks."""
+
+[[quest]]
+id = "netherite_monstrosity"
+at = [0, 5]
+needs = ["ancient_factory"]
+title = "Forged in souls"
+icon = "cataclysm:monstrous_horn"
+place = "cataclysm:soul_black_smith"
+place_name = "the soul forge"
+dim = "minecraft:the_nether"
+boss = "cataclysm:netherite_monstrosity"
+boss_name = "the Netherite Monstrosity"
+rewards = [{ item = "eeeabsmobs:realm_warden_egg", nbt = { display = { Name = '{"text":"Seal of the Realmwarden","color":"aqua","italic":false}' } } }, ["cataclysm:music_disc_netherite_monstrosity", 1]]
+text = """
+The factory had a rival. In a forge in the Nether, smiths hammered souls into metal until the metal stood up.
+
+The &6Netherite Monstrosity&r is slow, but the ground around it is not safe: it slams, and it throws lava. Drink fire resistance and stay behind it.
+
+On the anvil lies one last order that nobody picked up, closed with a seal."""
+
+[[quest]]
+id = "realm_warden"
+at = [0, 7.5]
+needs = ["netherite_monstrosity"]
+title = "The last order"
+icon = "eeeabsmobs:realm_warden_theme_music_disc"
+rewards = [["eeeabsmobs:realm_warden_theme_music_disc", 1], ["minecraft:end_crystal", 2]]
+boss = "eeeabsmobs:realm_warden"
+boss_name = "the Realmwarden"
+optional = true
+text = """
+The smiths built something for the last war and never delivered it. You hold the seal now.
+
+Break the &bSeal of the Realmwarden&r on open, flat ground, far away from anything you love. The machine fires missiles and burns the ground under itself. When it warns you about the center, get out of the center."""
+
+[[quest]]
+id = "prowler"
+at = [2, 2.5]
+needs = ["ancient_factory"]
+title = "Night shift"
+icon = "cataclysm:laser_gatling"
+rewards = [["minecraft:observer", 8], ["minecraft:iron_block", 6]]
+place = "cataclysm:ancient_factory"
+place_name = "the ancient factory"
+boss = "cataclysm:the_prowler"
+boss_name = "a Prowler"
+optional = true
+text = """
+The guards of the factory never went home. A &cProwler&r walks on four legs, sees well in the dark and carries more guns than legs.
+
+Fight it around a corner. It needs a straight line, and you do not."""
+
+[[quest]]
+id = "leivekilth"
+at = [2, 5]
+needs = ["netherite_monstrosity"]
+title = "Winter's bone"
+icon = "monsterexpansion:leivekilth_tusk"
+rewards = [["minecraft:blue_ice", 32], { book = "minecraft:protection", level = 4 }]
+place = "monsterexpansion:leivekilth_structure"
+place_name = "the hunting ground of Leivekilth"
+boss = "monsterexpansion:leivekilth"
+boss_name = "Leivekilth"
+text = """
+On the frozen ocean lives the largest hunt of all. &bLeivekilth&r has more health than anything else in this act and a belly it likes to land on.
+
+When it jumps, run to the side. When it breathes in, get behind it. Its armor freezes the water under your feet, for good."""
+
+[[quest]]
+id = "summon_stone"
+at = [4, 2.5]
+needs = ["ender_dragon"]
+title = "An offering in stone"
+icon = "threateningly_mobs:ultra_summon_stone"
+items = [["threateningly_mobs:ultra_summon_stone", 1]]
+rewards = [["minecraft:netherite_scrap", 2], ["minecraft:experience_bottle", 32]]
+levels = 8
+text = """
+You have walked past those altars with the dark stele. They answer to &dsummon stones&r, and the strongest stone calls the strongest beasts.
+
+Start with a normal stone made of magic dust, then improve it twice. Each step needs trophies from stronger monsters: the great beasts you hunted in the last two acts drop them. Search for each stone in the recipe list to see what fits."""
+
+[[quest]]
+id = "titan_altar"
+at = [4, 5]
+needs = ["summon_stone"]
+title = "Who is out there?"
+icon = "threateningly_mobs:furious_incisors"
+rewards = [["minecraft:rabbit_foot", 4], ["minecraft:golden_carrot", 32], { book = "minecraft:sharpness", level = 5 }]
+place = "threateningly_mobs:titan_summon_altar"
+place_name = "a summoning altar"
+kill = [["threateningly_mobs:titan_rabbit_re", 1, "titan rabbit"]]
+levels = 10
+optional = true
+text = """
+Hold an ultra summon stone and right click the stele. One of three answers: the Inferno, the Terra Dragon, or a rabbit.
+
+You want the rabbit. No, really. The &ctitan rabbit&r is the size of a house and has never been told no. If someone else shows up, beat them, wait until the stele is ready and try another stone."""
+
+[[quest]]
+id = "underwater_altar"
+at = [4, 7.5]
+needs = ["titan_altar"]
+title = "Do not dangle your feet"
+icon = "minecraft:heart_of_the_sea"
+place = "threateningly_mobs:underwater_altar"
+place_name = "an underwater altar"
+boss = "threateningly_mobs:abyss_fang"
+boss_name = "the Abyss Fang"
+optional = true
+text = """
+The same kind of altar also stands on the ocean floor, and an ultra summon stone used under water always calls the same guest.
+
+The &3Abyss Fang&r is almost all armor and teeth. Bring water breathing and good boots for the sea floor."""
+
+[[quest]]
+id = "triple_eyes"
+at = [6, 2.5]
+needs = ["summon_stone"]
+title = "Three trials, three eyes"
+icon = "threateningly_mobs:distortion_dimension"
+items = [["threateningly_mobs:distortion_dimension", 1]]
+rewards = [["minecraft:golden_apple", 4]]
+levels = 6
+text = """
+The palaces of flame, ice and forest each reward their visitors with a proof. You may have all three from Act 4 already. If not, go back and finish what you started.
+
+Put the three proofs together and they open into the &dTriple eyes&r, the key to a place that is not on any map."""
+
+[[quest]]
+id = "distortion"
+at = [6, 5]
+needs = ["triple_eyes"]
+title = "Into the distortion"
+icon = "minecraft:crying_obsidian"
+pick = [["relics_rpgs:greater_perk_roll_damage", 1], ["relics_rpgs:greater_healing_taken", 1], ["relics_rpgs:greater_perk_defense_block", 1]]
+place = "threateningly_mobs:distortion_dungeon"
+place_name = "a distorted dungeon"
+dim = "threateningly_mobs:distortion_dimension"
+text = """
+Right click the stele of a summoning altar with the Triple eyes. A door rises from the ground. Use the eyes on its frame as well, and step through.
+
+This world was destroyed long ago and nobody told the monsters. Search one of its dungeons. The magic crystals in there are worth the trip.
+
+There is also a white palace in here. &7Leave it alone for now.&r"""
+
+# ---------- Home and gear ----------
+[[quest]]
+id = "netherite_set"
+title = "Black as night"
+icon = "minecraft:netherite_chestplate"
+read = "I wear a full netherite level set"
+rewards = [["minecraft:netherite_scrap", 4], ["minecraft:experience_bottle", 32]]
+levels = 5
+text = """
+The End is not kind to diamond. Put on a full set of netherite level armor: plain netherite, the netherite version of your class set, or one of the special sets you found on the way.
+
+Enchant it before you go. With good protection, a clean hit from a boss of this act takes about four to five hearts."""
+
+[[quest]]
+id = "armor_upgrade"
+title = "Beyond netherite"
+icon = "armory_rpgs:epic_armor_upgrade"
+items = [["armory_rpgs:epic_armor_upgrade", 1]]
+rewards = [["minecraft:netherite_scrap", 2]]
+levels = 8
+text = """
+Your class set is not finished. With an &6epic armor upgrade&r and a lost crystal, a smithing table turns it into one of the great sets.
+
+Each class family has its own crystal. If you find the wrong one, put it in a stonecutter and swap it. The bosses of this act start dropping them, and the last boss lets you choose."""
+
+[[quest]]
+id = "netherite_backpack"
+title = "The bag to end all bags"
+icon = "sophisticatedbackpacks:netherite_backpack"
+items = [["sophisticatedbackpacks:netherite_backpack", 1]]
+rewards = [["sophisticatedbackpacks:stack_upgrade_tier_2", 1]]
+levels = 5
+text = """
+Upgrade your diamond backpack with a netherite ingot at a smithing table. It has more room than your first house did."""
+
+[[quest]]
+id = "wireless_terminal"
+title = "Your base in your pocket"
+icon = "toms_storage:ts.adv_wireless_terminal"
+items = [["toms_storage:ts.adv_wireless_terminal", 1]]
+rewards = [["minecraft:ender_chest", 1]]
+levels = 5
+optional = true
+text = """
+Upgrade a wireless terminal with a netherite ingot. It opens your storage from much further away than the simple one."""
+
+[[quest]]
+id = "end_waystone"
+title = "A way home from nowhere"
+icon = "waystones:end_stone_waystone"
+items = [["waystones:end_stone_waystone", 1]]
+rewards = [["waystones:warp_scroll", 3], ["minecraft:end_rod", 16]]
+levels = 4
+text = """
+Build a waystone out of End stone and put it on the outer islands. The next time you come here, you can skip the dragon's island and the long flight."""
+
+# ---------- Challenges ----------
+[[quest]]
+id = "dragon_breath"
+title = "Not a mint"
+icon = "minecraft:dragon_breath"
+items = [["minecraft:dragon_breath", 3]]
+rewards = [["minecraft:glass_bottle", 16]]
+levels = 5
+shape = "diamond"
+optional = true
+text = """
+Hold an empty bottle into the purple cloud that the Ender Dragon leaves behind. It makes potions that linger, and an excellent reason to stand in dragon breath."""
+
+[[quest]]
+id = "dragon_again"
+title = "The End... again"
+icon = "minecraft:end_crystal"
+advancement = ["minecraft:end/respawn_dragon", "Bring the Ender Dragon back"]
+pool = true
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+Four End crystals around the exit portal bring the dragon back. It will not be happy to see you. Missed the breath the first time? Here is your chance."""
+
+[[quest]]
+id = "looter_5"
+title = "Nothing left behind"
+icon = "minecraft:ender_chest"
+stat = ["lootr:looted_stat", 400, "Open 400 dungeon chests"]
+pool = true
+levels = 15
+shape = "diamond"
+optional = true
+text = """
+Open four hundred dungeon chests in total. The End cities and the aviary will help."""
+
+[[quest]]
+id = "long_flight"
+title = "A hundred kilometers of sky"
+icon = "icarus:purple_dragon_wings"
+stat = ["minecraft:aviate_one_cm", 10000000, "Glide 100 kilometers"]
+pool = true
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+Glide one hundred kilometers on your own wings. The outer islands are a good place to fill the last few."""
+
+[[quest]]
+id = "ender_chest"
+title = "One chest, everywhere"
+icon = "minecraft:ender_chest"
+text = """
+Craft an &dender chest&r. What you put in one can be taken out of every other, in any world, and only by you."""
+items = [["minecraft:ender_chest", 1]]
+rewards = [["minecraft:obsidian", 8], ["minecraft:ender_pearl", 4]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "chorus"
+title = "Fruit that moves you"
+icon = "minecraft:chorus_fruit"
+text = """
+Harvest chorus fruit on the outer islands. Eating it throws you a few steps away, which has saved people from long falls."""
+items = [["minecraft:chorus_fruit", 8]]
+rewards = [["minecraft:chorus_flower", 2], ["minecraft:end_stone", 16]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "shulker_shell"
+title = "Hollow shells"
+icon = "minecraft:shulker_shell"
+text = """
+The Shulkers in End cities leave their shells behind. Two of them and a chest make a box that keeps its contents when you break it."""
+items = [["minecraft:shulker_shell", 2]]
+rewards = [["minecraft:chest", 1], ["minecraft:purple_dye", 4]]
+levels = 1
+optional = true

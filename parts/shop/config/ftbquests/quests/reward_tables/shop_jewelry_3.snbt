@@ -1,0 +1,45 @@
+{
+	id: "26FEFCCC182D73F4"
+	order_index: 1010
+	title: "Netherite ring or necklace"
+	icon: "jewelry:netherite_ruby_ring"
+	loot_size: 1
+	rewards: [
+		{
+			item: "jewelry:netherite_jade_ring"
+		}
+		{
+			item: "jewelry:netherite_sapphire_necklace"
+		}
+		{
+			item: "jewelry:netherite_tanzanite_ring"
+		}
+		{
+			item: "jewelry:netherite_jade_necklace"
+		}
+		{
+			item: "jewelry:netherite_citrine_necklace"
+		}
+		{
+			item: "jewelry:netherite_topaz_ring"
+		}
+		{
+			item: "jewelry:netherite_citrine_ring"
+		}
+		{
+			item: "jewelry:netherite_tanzanite_necklace"
+		}
+		{
+			item: "jewelry:netherite_ruby_ring"
+		}
+		{
+			item: "jewelry:netherite_ruby_necklace"
+		}
+		{
+			item: "jewelry:netherite_topaz_necklace"
+		}
+		{
+			item: "jewelry:netherite_sapphire_ring"
+		}
+	]
+}

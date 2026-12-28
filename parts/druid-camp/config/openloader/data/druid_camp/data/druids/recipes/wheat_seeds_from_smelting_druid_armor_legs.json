@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:smelting",
+ "category": "blocks",
+ "cookingtime": 300,
+ "experience": 0.1,
+ "group": "disassemble",
+ "ingredient": {
+  "item": "druids:druid_armor_legs"
+ },
+ "result": "minecraft:wheat_seeds"
+}

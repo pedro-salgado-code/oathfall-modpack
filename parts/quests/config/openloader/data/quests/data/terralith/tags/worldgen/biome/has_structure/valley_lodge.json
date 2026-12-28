@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "terralith:forested_highlands",
+   "required": false
+  },
+  {
+   "id": "terralith:highlands",
+   "required": false
+  }
+ ]
+}

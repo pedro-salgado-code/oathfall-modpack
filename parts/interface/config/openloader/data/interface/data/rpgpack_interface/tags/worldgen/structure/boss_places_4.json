@@ -1,0 +1,48 @@
+{
+ "values": [
+  {
+   "id": "legendary_monsters:collapsed_kingdom",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_stronghold",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:kraken_ship",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:skrythe_structure",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:rakoth_structure",
+   "required": false
+  },
+  {
+   "id": "eeeabsmobs:coreforge_ruins",
+   "required": false
+  },
+  {
+   "id": "minecraft:ancient_city",
+   "required": false
+  },
+  {
+   "id": "deeperdarker:ancient_temple",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:flamepalace",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:icepalace",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:forestpalace",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"attributes": {"attack_range": 4, "pose": "", "two_handed": false, "category": "trident", "attacks": [{"animation": "malfu_combat_animation:trident_rl_stab"}, {"animation": "malfu_combat_animation:trident_lr_stab"}, {"animation": "malfu_combat_animation:trident_rl_stabup"}]}}

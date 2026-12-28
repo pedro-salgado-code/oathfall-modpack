@@ -1,0 +1,14 @@
+##[customization]
+
+B:modpack_mode = 'true';
+B:show_customization_overlay = 'false';
+
+
+##[window]
+
+S:custom_window_title = 'Oathfall';
+
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';

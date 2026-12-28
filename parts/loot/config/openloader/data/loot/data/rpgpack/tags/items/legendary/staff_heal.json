@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "arsenal:unique_staff_heal_1",
+  "arsenal:unique_staff_heal_2",
+  "arsenal:unique_staff_heal_sw"
+ ]
+}

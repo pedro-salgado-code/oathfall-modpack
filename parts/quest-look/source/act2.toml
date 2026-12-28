@@ -1,0 +1,14 @@
+# Map of Act 2. With nudge, labels and big drawings move to the nearest free spot.
+number = "Act II"
+title = "Castles and Crypts"
+chapter = "act_2"
+nudge = true
+area = [-9.6, -14.2, 21.6, 9.8]
+heading = [5.0, -12.5]
+compass = [19.6, 8]
+dragon = [19.4, -2.2, 3.8]
+labels = [["The Frozen Sea", -7, 3.6], ["The Mage Towers", -1.5, -7.5], ["Bandit Country", 6, -4.8], ["The Burning Sands", 14, -8.3], ["The Dark Forest", 8, -8.9], ["The White Waste", 13.4, 3.9], ["Home", 1, 5], ["The Ashen Peak", 18, 1.4]]
+marks = [["ship", -7, 6.5, 2.0], ["castle", 11, 8.4, 2.2], ["tower", -5.5, -6.4, 2.0], ["pyramid", 15.5, -9.6, 2.0], ["volcano", 19.2, 1.2, 1.8]]
+regions = [["ice", -8, 0], ["ice", -7, -2.6], ["ice", -7, 3], ["sea", -4.6, 1], ["sea", -4.6, 5], ["sea", -8, 8], ["snow", 0, -7], ["mage", -1, -3.6], ["mage", -3.6, -6], ["snow", -8, -8], ["snow", -4, -10], ["mine", -8, -5.4],
+  ["forest", 1, 0], ["swamp", 3.4, -2.6], ["swamp", 3, -4.4], ["mushroom", 4.6, -6.4], ["mushroom", 3, -9], ["camp", 6, -3], ["castle", 8, -2], ["mine", 8, -5.4], ["forest", 8.6, -8.4], ["snow", 7, -10.6], ["forest", 11.5, -11], ["jungle", 10.2, -3], ["valley", 10, -6.2],
+  ["desert", 13, -5.4], ["desert", 14, -8], ["jungle", 17.6, -8], ["jungle", 19, -11], ["ash", 16.4, 0], ["ash", 20, -3], ["snow", 12.4, 2.6], ["snow", 13.6, 5.6], ["castle", 8.4, 3], ["castle", 9.6, 7.6], ["home", 1, 4], ["home", 4, 6], ["forest", -2, 4], ["home", -2, 8], ["valley", 17.4, 5], ["valley", 20, 8], ["snow", 14, 9]]

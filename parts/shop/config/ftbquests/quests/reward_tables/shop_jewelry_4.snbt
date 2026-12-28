@@ -1,0 +1,69 @@
+{
+	id: "49F3E71B6818D798"
+	order_index: 1015
+	title: "Legendary ring or necklace"
+	icon: "jewelry:unique_attack_ring"
+	loot_size: 1
+	rewards: [
+		{
+			item: "jewelry:unique_arcane_ring"
+		}
+		{
+			item: "jewelry:unique_healing_ring"
+		}
+		{
+			item: "jewelry:unique_crit_necklace"
+		}
+		{
+			item: "jewelry:unique_attack_necklace"
+		}
+		{
+			item: "jewelry:unique_arcane_necklace"
+		}
+		{
+			item: "jewelry:unique_spell_ring"
+		}
+		{
+			item: "jewelry:unique_tank_necklace"
+		}
+		{
+			item: "jewelry:unique_crit_ring"
+		}
+		{
+			item: "jewelry:unique_archer_ring"
+		}
+		{
+			item: "jewelry:unique_dex_necklace"
+		}
+		{
+			item: "jewelry:unique_fire_necklace"
+		}
+		{
+			item: "jewelry:unique_healing_necklace"
+		}
+		{
+			item: "jewelry:unique_attack_ring"
+		}
+		{
+			item: "jewelry:unique_frost_necklace"
+		}
+		{
+			item: "jewelry:unique_fire_ring"
+		}
+		{
+			item: "jewelry:unique_archer_necklace"
+		}
+		{
+			item: "jewelry:unique_spell_necklace"
+		}
+		{
+			item: "jewelry:unique_frost_ring"
+		}
+		{
+			item: "jewelry:unique_tank_ring"
+		}
+		{
+			item: "jewelry:unique_dex_ring"
+		}
+	]
+}

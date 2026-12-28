@@ -1,0 +1,48 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#rpgpack_monsters:monsters/cave_100",
+ "spawners": [
+  {
+   "type": "threateningly_mobs:flamelarva",
+   "weight": 170,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:nibbler",
+   "weight": 140,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:mega_aphid",
+   "weight": 130,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:elite_zombie_warrior",
+   "weight": 76,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:ore_drill",
+   "weight": 56,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:lich_re",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:moon_priest",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

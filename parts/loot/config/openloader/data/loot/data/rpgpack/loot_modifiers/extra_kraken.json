@@ -1,0 +1,11 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "block_factorys_bosses:entities/kraken"
+  }
+ ],
+ "loot_table": "rpgpack:extra_kraken",
+ "loot_table_to_inject_into": "block_factorys_bosses:entities/kraken"
+}

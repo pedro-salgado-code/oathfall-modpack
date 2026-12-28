@@ -1,0 +1,193 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  is_enabled = true
+  layout_index = 0
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  render_custom_elements_behind_vanilla = true
+  widget_identifier_revision = 2
+}
+
+menu_background {
+  background_type = image
+  instance_identifier = oathfall_back
+  image_path = [source:local]/config/fancymenu/assets/oathfall/background.png
+  show_background = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = oathfall_background
+  source = [source:local]/config/fancymenu/assets/oathfall/background.png
+  custom_element_layer_name = Scene
+  stay_on_screen = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 640
+  height = 360
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"0-(({"placeholder":"guiheight"}+({"placeholder":"guiwidth"}*9/16)+abs({"placeholder":"guiheight"}-({"placeholder":"guiwidth"}*9/16)))/2)*0.04"}}
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"(({"placeholder":"guiwidth"}+({"placeholder":"guiheight"}*16/9)+abs({"placeholder":"guiwidth"}-({"placeholder":"guiheight"}*16/9)))/2)*1.1"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"(({"placeholder":"guiheight"}+({"placeholder":"guiwidth"}*9/16)+abs({"placeholder":"guiheight"}-({"placeholder":"guiwidth"}*9/16)))/2)*1.1"}}
+}
+
+element {
+  element_type = image
+  instance_identifier = oathfall_shade
+  source = [source:local]/config/fancymenu/assets/oathfall/shade.png
+  custom_element_layer_name = Shade
+  stay_on_screen = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 320
+  height = 360
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"((({"placeholder":"guiwidth"}*0.55)+230+abs(({"placeholder":"guiwidth"}*0.55)-230))/2)"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"}"}}
+}
+
+element {
+  element_type = image
+  instance_identifier = oathfall_logo
+  source = [source:local]/config/fancymenu/assets/oathfall/logo.png
+  custom_element_layer_name = Logo
+  stay_on_screen = false
+  anchor_point = top-left
+  x = 8
+  y = 20
+  width = 180
+  height = 63
+  advanced_width = {"placeholder":"calc","values":{"decimal":"false","expression":"((({"placeholder":"guiwidth"}*0.37)+150+abs(({"placeholder":"guiwidth"}*0.37)-150))/2)"}}
+  advanced_height = {"placeholder":"calc","values":{"decimal":"false","expression":"((({"placeholder":"guiwidth"}*0.37)+150+abs(({"placeholder":"guiwidth"}*0.37)-150))/2)*760/2160"}}
+  advanced_posy = {"placeholder":"calc","values":{"decimal":"false","expression":"{"placeholder":"guiheight"}/2-26-((({"placeholder":"guiwidth"}*0.37)+150+abs(({"placeholder":"guiwidth"}*0.37)-150))/2)*760/2160"}}
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = mid-left
+  x = 16
+  y = -14
+  width = 132
+  height = 20
+  is_hidden = false
+  stay_on_screen = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/oathfall/wide_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/oathfall/wide_hover.png
+  label_base_color = #FFF0DCB4
+  label_hover_color = #FFFFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = mid-left
+  x = 16
+  y = 10
+  width = 132
+  height = 20
+  is_hidden = false
+  stay_on_screen = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/oathfall/wide_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/oathfall/wide_hover.png
+  label_base_color = #FFF0DCB4
+  label_hover_color = #FFFFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = mid-left
+  x = 16
+  y = 34
+  width = 64
+  height = 20
+  is_hidden = false
+  stay_on_screen = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/oathfall/half_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/oathfall/half_hover.png
+  label_base_color = #FFF0DCB4
+  label_hover_color = #FFFFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  anchor_point = mid-left
+  x = 84
+  y = 34
+  width = 64
+  height = 20
+  is_hidden = false
+  stay_on_screen = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/oathfall/half_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/oathfall/half_hover.png
+  label_base_color = #FFF0DCB4
+  label_hover_color = #FFFFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = mid-left
+  x = 16
+  y = 58
+  width = 132
+  height = 20
+  is_hidden = false
+  stay_on_screen = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/oathfall/wide_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/oathfall/wide_hover.png
+  label_base_color = #FFF0DCB4
+  label_hover_color = #FFFFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}

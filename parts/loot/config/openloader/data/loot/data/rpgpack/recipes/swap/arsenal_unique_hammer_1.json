@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/hammer"
+ },
+ "result": "arsenal:unique_hammer_1",
+ "count": 1
+}

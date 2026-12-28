@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_questbook"
+version="1.0.0"
+displayName="Oathfall Quest Book"
+description="Makes the list of acts in the quest book smaller and starts it with all acts closed."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_questbook]]
+modId="ftbquests"
+mandatory=true
+versionRange="[2001.4.22,2001.4.23)"
+ordering="AFTER"
+side="CLIENT"

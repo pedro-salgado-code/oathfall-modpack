@@ -1,0 +1,13 @@
+# Map of Act 6.
+number = "Act VI"
+title = "The Last Hunt"
+chapter = "act_6"
+nudge = true
+area = [-5.6, -11.6, 23.0, 8.8]
+heading = [8.7, -9.9]
+compass = [18.6, 6.2]
+labels = [["The Burning Dunes", 6, -6.4], ["The Abyss", 1.6, -1.4], ["The Frozen Crown", 10, -5.4], ["The Storm Coast", 6, 1.4], ["The Fields of Fire", 9, 6.2], ["The Maze", 16, 1.8], ["Home", -2, 7.4]]
+marks = [["pyramid", 6.8, -8, 2.0], ["volcano", 11.8, 7.4, 2.2], ["blackcastle", 13.6, -4, 2.6], ["tentacles", -3.4, -5.4, 1.8]]
+dragon = [18, -6.6, 4.4]
+regions = [["sea", -2, -3], ["sea", 0, -4.4], ["sea", 1.8, -0.6], ["sea", -3, -8], ["desert", 4, -6.4], ["desert", 7, -7], ["desert", 3, -9], ["ice", 5, -2.8], ["snow", 8.6, -3.8], ["snow", 11, -6], ["storm", 5, 2], ["storm", 8, 1], ["lava", 5, 4.6], ["ash", 8, 5], ["ash", 11, 7], ["ash", 4, 7.4], ["castle", 8.4, -0.4], ["soul", 12, 0], ["soul", 12.4, -3],
+  ["crimson", 16, -0.4], ["crimson", 16, -4], ["ash", 14.4, -8], ["ash", 19, -8], ["soul", 14, 4], ["meadow", 20, 0], ["home", 21, 2], ["birch", 21, -4], ["forest", 19, 6], ["home", -1, 3], ["home", -3, 5], ["forest", 0, 8], ["meadow", -4, 1]]

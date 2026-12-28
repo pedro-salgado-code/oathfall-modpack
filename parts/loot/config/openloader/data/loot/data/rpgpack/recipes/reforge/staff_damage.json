@@ -1,0 +1,35 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  [
+   {
+    "item": "wizards:staff_netherite_arcane"
+   },
+   {
+    "item": "wizards:staff_netherite_fire"
+   },
+   {
+    "item": "wizards:staff_netherite_frost"
+   },
+   {
+    "item": "elemental_wizards_rpg:staff_netherite_aqua"
+   },
+   {
+    "item": "elemental_wizards_rpg:staff_netherite_terra"
+   },
+   {
+    "item": "elemental_wizards_rpg:staff_netherite_wind"
+   }
+  ]
+ ],
+ "result": {
+  "item": "arsenal:unique_staff_damage_1"
+ }
+}

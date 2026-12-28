@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "entries": [
+  "oathfall_enchants:act_1_chest_treasure",
+  "oathfall_enchants:act_1_drop_boss",
+  "oathfall_enchants:act_2_chest_treasure",
+  "oathfall_enchants:act_2_drop_boss",
+  "oathfall_enchants:act_3_chest_treasure",
+  "oathfall_enchants:act_3_drop_boss",
+  "oathfall_enchants:act_4_chest_treasure",
+  "oathfall_enchants:act_4_drop_boss",
+  "oathfall_enchants:act_5_chest_treasure",
+  "oathfall_enchants:act_5_drop_boss",
+  "oathfall_enchants:act_5_drop_boss_given",
+  "oathfall_enchants:act_6_chest_treasure",
+  "oathfall_enchants:act_6_drop_boss",
+  "oathfall_enchants:place_act_3_treasure_desert_pyramid",
+  "oathfall_enchants:place_act_4_treasure_woodland_mansion",
+  "oathfall_enchants:place_act_5_treasure_simple_dungeon",
+  "oathfall_enchants:place_act_6_treasure_desert_pyramid",
+  "oathfall_enchants:place_act_6_treasure_end_city_treasure",
+  "oathfall_enchants:place_act_6_treasure_shipwreck_map",
+  "oathfall_enchants:place_act_6_treasure_shipwreck_supply",
+  "oathfall_enchants:place_act_6_treasure_shipwreck_treasure",
+  "oathfall_enchants:place_act_6_treasure_simple_dungeon",
+  "oathfall_enchants:act_1_gate",
+  "oathfall_enchants:act_2_gate",
+  "oathfall_enchants:act_3_gate",
+  "oathfall_enchants:act_4_gate",
+  "oathfall_enchants:act_5_gate",
+  "oathfall_enchants:act_6_gate"
+ ]
+}

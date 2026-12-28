@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  [
+   {
+    "item": "rogues:netherite_glaive"
+   }
+  ]
+ ],
+ "result": {
+  "item": "arsenal:unique_glaive_1"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "jewelry:aquamarine_necklace",
+  "jewelry:peridot_necklace",
+  "jewelry:netherite_aquamarine_necklace",
+  "jewelry:netherite_peridot_necklace",
+  "jewelry:unique_water_necklace",
+  "jewelry:unique_air_necklace",
+  "jewelry:unique_earth_necklace",
+  "jewelry:unique_nature_necklace"
+ ]
+}

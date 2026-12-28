@@ -1,0 +1,39 @@
+{
+	id: "21DACAF22FB01243"
+	order_index: 16
+	title: "Choose one"
+	icon: "elementary_races:triton_relic"
+	loot_size: 1
+	rewards: [
+		{
+			item: "elementary_races:human_relic"
+		}
+		{
+			item: "elementary_races:elf_relic"
+		}
+		{
+			item: "elementary_races:dwarf_relic"
+		}
+		{
+			item: "elementary_races:orc_relic"
+		}
+		{
+			item: "elementary_races:giant_relic"
+		}
+		{
+			item: "elementary_races:tiefling_relic"
+		}
+		{
+			item: "elementary_races:fairy_relic"
+		}
+		{
+			item: "elementary_races:triton_relic"
+		}
+		{
+			item: "elementary_races:lupine_relic"
+		}
+		{
+			item: "elementary_races:faun_relic"
+		}
+	]
+}

@@ -1,0 +1,316 @@
+{
+ "school": "spell_power:water",
+ "range": 5.0,
+ "tier": 4,
+ "group": "aqua_curing",
+ "learn": {},
+ "active": {
+  "cast": {
+   "duration": 1.5,
+   "animation": {
+    "id": "spell_engine:one_handed_sky_charge"
+   },
+   "movement_speed": 0.0,
+   "sound": {
+    "id": "weather.rain.above"
+   },
+   "particles": [
+    {
+     "id": "elemental_wizards_rpg:healing_rain",
+     "appearance": {},
+     "batch": {
+      "count": 10.0,
+      "shape": "PIPE",
+      "anchor": "ENTITY",
+      "min_speed": 0.01,
+      "max_speed": 0.1,
+      "extent": 1.5,
+      "width_factor": 2.0
+     }
+    },
+    {
+     "id": "spell_engine:magic_holy",
+     "appearance": {
+      "color": 1250689023,
+      "motion": "DECELERATE"
+     },
+     "batch": {
+      "count": 5.0,
+      "shape": "SPHERE",
+      "anchor": "ENTITY",
+      "min_speed": 0.2,
+      "max_speed": 0.25,
+      "extent": 1.5
+     }
+    },
+    {
+     "id": "spell_engine:magic_spark",
+     "appearance": {
+      "color": 869072895,
+      "motion": "ASCEND"
+     },
+     "batch": {
+      "count": 2.0,
+      "shape": "PIPE",
+      "anchor": "ENTITY",
+      "min_speed": 0.05,
+      "max_speed": 0.15,
+      "width_factor": 2.5
+     }
+    },
+    {
+     "id": "minecraft:falling_water",
+     "appearance": {},
+     "batch": {
+      "count": 2.0,
+      "shape": "PIPE",
+      "anchor": "ENTITY",
+      "min_speed": 0.05,
+      "max_speed": 0.12,
+      "width_factor": 3.0
+     }
+    }
+   ]
+  }
+ },
+ "release": {
+  "animation": {
+   "id": "spell_engine:two_handed_channeling_release"
+  },
+  "visuals": {
+   "particles": [
+    {
+     "id": "spell_engine:area_effect_658",
+     "appearance": {
+      "color": 3438739455,
+      "scale_with": "RANGE"
+     },
+     "batch": {
+      "count": 1.0,
+      "shape": "NONE",
+      "anchor": "GROUND",
+      "min_speed": 0,
+      "max_speed": 0
+     }
+    },
+    {
+     "id": "spell_engine:magic_spark",
+     "appearance": {
+      "color": 3438739455,
+      "motion": "DECELERATE"
+     },
+     "batch": {
+      "count": 40.0,
+      "shape": "CIRCLE",
+      "anchor": "ENTITY",
+      "min_speed": 0.4,
+      "max_speed": 0.6,
+      "vertical_origin": 0.1
+     }
+    }
+   ],
+   "models": [
+    {
+     "model_id": "oathfall_looks:spell_effect/circle",
+     "light_emission": "RADIATE",
+     "scale": 3.4,
+     "duration": 240,
+     "positioning": {
+      "vertical": 0.05
+     },
+     "initial": [
+      {
+       "operation": "scale",
+       "x": -0.4,
+       "y": -0.4,
+       "z": -0.4
+      }
+     ],
+     "animations": [
+      {
+       "start": 0,
+       "end": 80,
+       "easing": "EASE_OUT_CUBIC",
+       "operation": "scale",
+       "x": 0.4,
+       "y": 0.4,
+       "z": 0.4
+      },
+      {
+       "start": 192,
+       "end": 240,
+       "easing": "EASE_IN_CUBIC",
+       "operation": "scale",
+       "x": -1.0,
+       "y": -1.0,
+       "z": -1.0
+      },
+      {
+       "start": 0,
+       "end": 240,
+       "easing": "LINEAR",
+       "operation": "rotate",
+       "x": 0.0,
+       "y": 720.0,
+       "z": 0.0
+      }
+     ]
+    },
+    {
+     "model_id": "oathfall_looks:spell_effect/circle",
+     "light_emission": "RADIATE",
+     "scale": 2.2,
+     "duration": 240,
+     "positioning": {
+      "vertical": 5.2
+     },
+     "initial": [
+      {
+       "operation": "scale",
+       "x": -1.0,
+       "y": -1.0,
+       "z": -1.0
+      }
+     ],
+     "animations": [
+      {
+       "start": 8,
+       "end": 9,
+       "operation": "scale",
+       "x": 0.2,
+       "y": 0.2,
+       "z": 0.2
+      },
+      {
+       "start": 9,
+       "end": 85,
+       "easing": "EASE_OUT_CUBIC",
+       "operation": "scale",
+       "x": 0.8,
+       "y": 0.8,
+       "z": 0.8
+      },
+      {
+       "start": 192,
+       "end": 240,
+       "easing": "EASE_IN_CUBIC",
+       "operation": "scale",
+       "x": -1.0,
+       "y": -1.0,
+       "z": -1.0
+      },
+      {
+       "start": 0,
+       "end": 240,
+       "easing": "LINEAR",
+       "operation": "rotate",
+       "x": 0.0,
+       "y": -960.0,
+       "z": 0.0
+      }
+     ]
+    },
+    {
+     "model_id": "oathfall_looks:spell_effect/ring",
+     "light_emission": "RADIATE",
+     "scale": 3.6,
+     "duration": 20,
+     "positioning": {
+      "vertical": 0.15
+     },
+     "initial": [
+      {
+       "operation": "scale",
+       "x": -0.44999999999999996,
+       "y": -0.44999999999999996,
+       "z": -0.44999999999999996
+      }
+     ],
+     "animations": [
+      {
+       "start": 0,
+       "end": 6,
+       "easing": "EASE_OUT_CUBIC",
+       "operation": "scale",
+       "x": 0.44999999999999996,
+       "y": 0.44999999999999996,
+       "z": 0.44999999999999996
+      },
+      {
+       "start": 16,
+       "end": 20,
+       "easing": "EASE_IN_CUBIC",
+       "operation": "scale",
+       "x": -1.0,
+       "y": -1.0,
+       "z": -1.0
+      }
+     ]
+    },
+    {
+     "model_id": "oathfall_looks:spell_effect/geysers",
+     "light_emission": "RADIATE",
+     "scale": 2.6,
+     "duration": 22,
+     "positioning": {
+      "vertical": 0.0
+     },
+     "initial": [
+      {
+       "operation": "scale",
+       "x": -0.5,
+       "y": -1.0,
+       "z": -0.5
+      }
+     ],
+     "animations": [
+      {
+       "start": 0,
+       "end": 7,
+       "easing": "EASE_OUT_CUBIC",
+       "operation": "scale",
+       "x": 0.5,
+       "y": 1.0,
+       "z": 0.5
+      },
+      {
+       "start": 18,
+       "end": 22,
+       "easing": "EASE_IN_CUBIC",
+       "operation": "scale",
+       "x": -1.0,
+       "y": -1.0,
+       "z": -1.0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "impacts": [
+  {
+   "action": {
+    "type": "SPAWN",
+    "spawns": [
+     {
+      "entity_type_id": "elemental_wizards_rpg:healing_rain_cloud",
+      "time_to_live_seconds": 12,
+      "placement": {
+       "apply_yaw": true
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cost": {
+  "exhaust": 0.3,
+  "cooldown": {
+   "duration": 40.0,
+   "proportional": true
+  },
+  "item": {
+   "id": "more_rpg_classes:aqua_stone"
+  }
+ }
+}

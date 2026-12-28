@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/heavy_crossbow"
+ },
+ "result": "arsenal:unique_heavy_crossbow_2",
+ "count": 1
+}

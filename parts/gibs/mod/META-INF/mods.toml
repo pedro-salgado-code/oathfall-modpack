@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="LGPL-3.0-or-later"
+[[mods]]
+modId="oathfall_gibs"
+version="1.0.0"
+displayName="Oathfall Gibs"
+credits="Adapted from the Citadel support in Gibbed by fonnymunkey (LGPL-3.0), after Mob Dismemberment by iChun"
+description="Lets Gibbed take apart monsters drawn with Lionfish API, such as those of L_Ender's Cataclysm."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_gibs]]
+modId="gibbed"
+mandatory=true
+versionRange="[2.0.1,2.0.2)"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.oathfall_gibs]]
+modId="lionfishapi"
+mandatory=true
+versionRange="[3.0,)"
+ordering="AFTER"
+side="CLIENT"

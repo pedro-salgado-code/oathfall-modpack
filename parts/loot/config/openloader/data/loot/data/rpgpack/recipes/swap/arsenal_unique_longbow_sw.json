@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/longbow"
+ },
+ "result": "arsenal:unique_longbow_sw",
+ "count": 1
+}

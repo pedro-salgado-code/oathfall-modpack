@@ -1,0 +1,42 @@
+{
+	id: "4F8564B13EFF0359"
+	order_index: 1009
+	title: "Medium relic"
+	icon: "relics_rpgs:medium_proc_attack_damage"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:medium_proc_spell_haste"
+		}
+		{
+			item: "relics_rpgs:medium_proc_spell_power"
+		}
+		{
+			item: "relics_rpgs:medium_proc_defense"
+		}
+		{
+			item: "relics_rpgs:medium_proc_attack_damage"
+		}
+		{
+			item: "relics_rpgs:medium_proc_evasion"
+		}
+		{
+			item: "relics_rpgs:medium_proc_frost_power"
+		}
+		{
+			item: "relics_rpgs:medium_proc_ranged_damage"
+		}
+		{
+			item: "relics_rpgs:medium_proc_healing_power"
+		}
+		{
+			item: "relics_rpgs:medium_proc_arcane_power"
+		}
+		{
+			item: "relics_rpgs:medium_proc_attack_speed"
+		}
+		{
+			item: "relics_rpgs:medium_proc_fire_power"
+		}
+	]
+}

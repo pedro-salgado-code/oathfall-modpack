@@ -1,0 +1,177 @@
+{
+ "name": "incendium:generic",
+ "fallback": "incendium:castle/roof_1x1_ladder",
+ "elements": [
+  {
+   "weight": 2,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_4",
+    "processors": "minecraft:empty",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_8",
+    "processors": "minecraft:empty",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/rooms/1x1/pigstep",
+    "processors": "minecraft:empty",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "location": "incendium:castle/rooms/1x1/brewing",
+    "processors": "incendium:castle/armory",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "location": "incendium:castle/rooms/1x1/brewing_w",
+    "processors": "incendium:castle/armory",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "location": "incendium:castle/rooms/1x1/pig_ben",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:basalt",
+          "probability": 0.03
+         },
+         "output_state": {
+          "Name": "minecraft:basalt",
+          "Properties": {
+           "axis": "z"
+          }
+         }
+        },
+        {
+         "location_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:basalt",
+          "probability": 0.03
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:basalt",
+          "Properties": {
+           "axis": "y"
+          }
+         }
+        },
+        {
+         "location_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:basalt",
+          "probability": 0.03
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:basalt",
+          "Properties": {
+           "axis": "x"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:flamelarva"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:fire_lizard"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  }
+ ]
+}

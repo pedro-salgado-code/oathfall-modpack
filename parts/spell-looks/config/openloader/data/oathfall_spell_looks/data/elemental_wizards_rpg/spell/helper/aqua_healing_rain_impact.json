@@ -1,0 +1,300 @@
+{
+ "school": "spell_power:water",
+ "range": 6.0,
+ "tier": 3,
+ "learn": {},
+ "active": {},
+ "impacts": [
+  {
+   "action": {
+    "type": "HEAL",
+    "heal": {
+     "spell_power_coefficient": 0.5
+    }
+   },
+   "visuals": {
+    "particles": [
+     {
+      "id": "spell_engine:magic_heal",
+      "appearance": {
+       "color": 2063597567,
+       "motion": "FLOAT"
+      },
+      "batch": {
+       "count": 5.0,
+       "shape": "SPHERE",
+       "anchor": "ENTITY",
+       "min_speed": 0.05,
+       "max_speed": 0.1
+      }
+     },
+     {
+      "id": "more_rpg_classes:water_circle",
+      "appearance": {},
+      "batch": {
+       "count": 1.0,
+       "chance": 0.1,
+       "shape": "CIRCLE",
+       "anchor": "ENTITY",
+       "vertical_origin": 0.1,
+       "min_speed": 0.2,
+       "max_speed": 1.0
+      }
+     },
+     {
+      "id": "spell_engine:area_effect_658",
+      "appearance": {
+       "color": 587193855,
+       "scale": 0.8
+      },
+      "batch": {
+       "count": 1.0,
+       "shape": "NONE",
+       "anchor": "GROUND",
+       "min_speed": 0,
+       "max_speed": 0
+      }
+     },
+     {
+      "id": "spell_engine:magic_spark",
+      "appearance": {
+       "color": 587193855,
+       "motion": "DECELERATE"
+      },
+      "batch": {
+       "count": 15.0,
+       "shape": "PILLAR",
+       "anchor": "ENTITY",
+       "min_speed": 0.1,
+       "max_speed": 0.4
+      }
+     },
+     {
+      "id": "minecraft:splash",
+      "appearance": {},
+      "batch": {
+       "count": 4.0,
+       "shape": "SPHERE",
+       "anchor": "ENTITY",
+       "min_speed": 0.05,
+       "max_speed": 0.2
+      }
+     }
+    ],
+    "models": [
+     {
+      "model_id": "oathfall_looks:spell_effect/ring",
+      "light_emission": "RADIATE",
+      "scale": 0.7,
+      "duration": 10,
+      "positioning": {
+       "vertical": 0.1
+      },
+      "initial": [
+       {
+        "operation": "scale",
+        "x": -0.8,
+        "y": -0.8,
+        "z": -0.8
+       }
+      ],
+      "animations": [
+       {
+        "start": 0,
+        "end": 3,
+        "easing": "EASE_OUT_CUBIC",
+        "operation": "scale",
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+       },
+       {
+        "start": 7,
+        "end": 10,
+        "easing": "EASE_IN_CUBIC",
+        "operation": "scale",
+        "x": -1.0,
+        "y": -1.0,
+        "z": -1.0
+       }
+      ]
+     }
+    ]
+   },
+   "sound": {
+    "id": "spell_engine:generic_healing_impact_2",
+    "volume": 1.2
+   }
+  },
+  {
+   "action": {
+    "type": "DAMAGE",
+    "damage": {
+     "spell_power_coefficient": 0.7,
+     "knockback": 0.2
+    }
+   },
+   "visuals": {
+    "particles": [
+     {
+      "id": "more_rpg_classes:big_splash",
+      "appearance": {},
+      "batch": {
+       "count": 25.0,
+       "shape": "PILLAR",
+       "anchor": "ENTITY",
+       "vertical_origin": 0.1,
+       "min_speed": 0.3,
+       "max_speed": 0.7,
+       "extent": 0.75
+      }
+     },
+     {
+      "id": "more_rpg_classes:splash",
+      "appearance": {},
+      "batch": {
+       "count": 5.0,
+       "shape": "CIRCLE",
+       "anchor": "ENTITY",
+       "vertical_origin": 0.1,
+       "min_speed": 0.05,
+       "max_speed": 0.2
+      }
+     },
+     {
+      "id": "more_rpg_classes:water_circle",
+      "appearance": {},
+      "batch": {
+       "count": 1.0,
+       "chance": 0.1,
+       "shape": "CIRCLE",
+       "anchor": "ENTITY",
+       "vertical_origin": 0.1,
+       "min_speed": 0.2,
+       "max_speed": 1.0
+      }
+     },
+     {
+      "id": "spell_engine:area_effect_658",
+      "appearance": {
+       "color": 577175551,
+       "scale": 0.8
+      },
+      "batch": {
+       "count": 1.0,
+       "shape": "NONE",
+       "anchor": "GROUND",
+       "min_speed": 0,
+       "max_speed": 0
+      }
+     },
+     {
+      "id": "spell_engine:magic_spark",
+      "appearance": {
+       "color": 577175551,
+       "motion": "DECELERATE"
+      },
+      "batch": {
+       "count": 15.0,
+       "shape": "PILLAR",
+       "anchor": "ENTITY",
+       "min_speed": 0.1,
+       "max_speed": 0.4
+      }
+     },
+     {
+      "id": "minecraft:splash",
+      "appearance": {},
+      "batch": {
+       "count": 4.0,
+       "shape": "SPHERE",
+       "anchor": "ENTITY",
+       "min_speed": 0.05,
+       "max_speed": 0.2
+      }
+     }
+    ],
+    "models": [
+     {
+      "model_id": "oathfall_looks:spell_effect/ring",
+      "light_emission": "RADIATE",
+      "scale": 0.7,
+      "duration": 10,
+      "positioning": {
+       "vertical": 0.1
+      },
+      "initial": [
+       {
+        "operation": "scale",
+        "x": -0.8,
+        "y": -0.8,
+        "z": -0.8
+       }
+      ],
+      "animations": [
+       {
+        "start": 0,
+        "end": 3,
+        "easing": "EASE_OUT_CUBIC",
+        "operation": "scale",
+        "x": 0.8,
+        "y": 0.8,
+        "z": 0.8
+       },
+       {
+        "start": 7,
+        "end": 10,
+        "easing": "EASE_IN_CUBIC",
+        "operation": "scale",
+        "x": -1.0,
+        "y": -1.0,
+        "z": -1.0
+       }
+      ]
+     },
+     {
+      "model_id": "oathfall_looks:spell_effect/crown",
+      "light_emission": "RADIATE",
+      "scale": 0.9,
+      "duration": 12,
+      "positioning": {
+       "vertical": 0.0
+      },
+      "initial": [
+       {
+        "operation": "scale",
+        "x": -0.4,
+        "y": -1.0,
+        "z": -0.4
+       }
+      ],
+      "animations": [
+       {
+        "start": 0,
+        "end": 4,
+        "easing": "EASE_OUT_CUBIC",
+        "operation": "scale",
+        "x": 0.4,
+        "y": 1.0,
+        "z": 0.4
+       },
+       {
+        "start": 9,
+        "end": 12,
+        "easing": "EASE_IN_CUBIC",
+        "operation": "scale",
+        "x": -1.0,
+        "y": -1.0,
+        "z": -1.0
+       }
+      ]
+     }
+    ]
+   },
+   "sound": {
+    "id": "more_rpg_classes:water_magic_impact1",
+    "volume": 0.4
+   }
+  }
+ ]
+}

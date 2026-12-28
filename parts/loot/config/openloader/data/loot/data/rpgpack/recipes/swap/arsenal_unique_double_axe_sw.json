@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/double_axe"
+ },
+ "result": "arsenal:unique_double_axe_sw",
+ "count": 1
+}

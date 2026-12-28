@@ -1,0 +1,15 @@
+{
+	id: "1B64C630A089301C"
+	order_index: 28
+	title: "Choose one"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "armory_rpgs:epic_armor_upgrade"
+		}
+		{
+			item: "armory_rpgs:champion_upgrade_crystal"
+		}
+	]
+}

@@ -1,0 +1,875 @@
+{
+	id: "23D6B7E3E646986A"
+	group: "62D91F3944B2379A"
+	order_index: 5
+	filename: "act_2_side"
+	title: "Side Quests"
+	icon: "minecraft:diamond_chestplate"
+	subtitle: [
+		"Diamond gear, a dragon to ride and a busier village."
+		"Start with: The bottomless bag"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "6A22995EB21FA17A"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_2_side.png"
+			x: 4.0d
+			y: 4.0d
+			width: 26.6d
+			height: 20.533d
+		}
+	]
+	quests: [
+		{
+			id: "6A22995EB21FA17A"
+			title: "The bottomless bag"
+			icon: "sophisticatedbackpacks:diamond_backpack"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Upgrade your backpack to gold and then to diamond. Room for a whole dungeon."
+				""
+				"A magnet upgrade picks up the loot around you, and a feeding upgrade makes sure that you never forget to eat."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "107072D8E49E4E9C"
+					type: "item"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "67724DDF90CDD984"
+					type: "item"
+					item: "sophisticatedbackpacks:magnet_upgrade"
+				}
+				{
+					id: "1715161993DB6E18"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2B5FE5D8DC425DF5"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "385559BCCD1F84F2"
+			title: "A town of your own"
+			icon: "easy_villagers:breeder"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Two villagers, some bread and a &bbreeder&r block. Raise your own traders and stop running to the next village for every book."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "79971364416ACD52"
+					type: "item"
+					item: "easy_villagers:breeder"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "303CDE271A1B0859"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 24
+				}
+				{
+					id: "67450BB9F7EB55BE"
+					type: "item"
+					item: "minecraft:bread"
+					count: 32
+				}
+				{
+					id: "360C64DE9A157C0E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0FC4BF57083249E0"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "5502CF8A3B2DA275"
+			title: "Iron from thin air"
+			icon: "easy_villagers:iron_farm"
+			x: 5.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"One villager, one frightened zombie, all in one block. The &biron farm&r works while you are out fighting. Put a hopper below it."
+			]
+			dependencies: [
+				"385559BCCD1F84F2"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "4F400371341B2B31"
+					type: "item"
+					item: "easy_villagers:iron_farm"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "43B3DE111978D6B4"
+					type: "item"
+					item: "minecraft:hopper"
+					count: 4
+				}
+				{
+					id: "03E452AB8A89095F"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 16
+				}
+				{
+					id: "009E7AB770D5A2C6"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "5372191FC2B7D366"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "38DA26BA40FA64F2"
+			title: "Dressed for war"
+			icon: "minecraft:diamond_chestplate"
+			x: 0.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Put on a full set of diamond level armor: plain diamond, or the diamond level set of your class. Bosses of this act take about four and a half hearts with a clean hit before armor."
+				""
+				"Compare sets before you craft. The numbers on the tooltip show what each one does for your class."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "7274207F61911CDF"
+					type: "checkmark"
+					title: "I wear a full set"
+				}
+			]
+			rewards: [
+				{
+					id: "019C81E5C8A21C8C"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+				}
+				{
+					id: "31081896B71F8730"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 16
+				}
+				{
+					id: "47D766F060046A4D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6DC9B0D9B1341872"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "657C97BF2DF3F6E2"
+			title: "Dress to impress"
+			icon: "minecraft:armor_stand"
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Those smithing templates from the dungeons are not junk. Put a trim on a piece of armor at a smithing table. You should look good when you beat a dragon."
+			]
+			dependencies: [
+				"38DA26BA40FA64F2"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "065E263D89F4AC4F"
+					type: "advancement"
+					title: "Trim a piece of armor"
+					icon: "minecraft:armor_stand"
+					advancement: "minecraft:adventure/trim_with_any_armor_pattern"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69C30B16B4E157C8"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 16
+				}
+				{
+					id: "6E9535F71F307E89"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 16
+				}
+				{
+					id: "13144AFE9A5E9B83"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "785C150B61C746AD"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "242B6F4167503F2C"
+			title: "Choose your enchantment"
+			icon: "enchantinginfuser:enchanting_infuser"
+			x: 5.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Tired of luck? The &denchanting infuser&r lets you pick the exact enchantment you want and pay for it in levels."
+				""
+				"You need an enchanting table, amethyst, crying obsidian and a book. Crying obsidian comes from ruined portals."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "168C1ADD34C3ED48"
+					type: "item"
+					item: "enchantinginfuser:enchanting_infuser"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "66AC9B84B99BBCF7"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 32
+				}
+				{
+					id: "2DC3D4730380B00A"
+					type: "item"
+					item: "minecraft:bookshelf"
+					count: 6
+				}
+				{
+					id: "13CD17BAB2437FCF"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "4419B5949F7630A1"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "0DB9379603A86A03"
+			title: "The jeweler's trade"
+			icon: "jewelry:jewelers_kit"
+			x: 7.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Build a jeweler's kit and put it near a villager without a job. Jewelers trade rings and necklaces with gems for every class."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "5C2112135C584413"
+					type: "item"
+					item: "jewelry:jewelers_kit"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1BCFEAE67BA32891"
+					type: "item"
+					item: "jewelry:sapphire"
+				}
+				{
+					id: "04BB419FD74CA3B1"
+					type: "item"
+					item: "jewelry:tanzanite"
+				}
+				{
+					id: "3D98C5A103CE0CC1"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 12
+				}
+				{
+					id: "60A5C9E636CFE826"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3B295E2267A9C99B"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "57DE4CF40144BDF7"
+			title: "Know your dragon"
+			icon: "saintsdragons:draconic_codex"
+			x: 0.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Write a &6Draconic Codex&r from a book and four gold ingots. It tells you what every dragon eats, where it lives and how it can be won over."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "5B2ACCE91FF0932C"
+					type: "item"
+					item: "saintsdragons:draconic_codex"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "32D740D8A1B664C5"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 32
+				}
+				{
+					id: "4687FBC6A735C8FF"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 16
+				}
+				{
+					id: "331D1CD5D5FB9E0E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "73128504E0424D35"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3A08DAD18AC84822"
+			title: "How to ride your dragon"
+			icon: "minecraft:saddle"
+			x: 2.5d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Tame a dragon of your choice and put a saddle on it. This is the moment you have been waiting for."
+			]
+			dependencies: [
+				"57DE4CF40144BDF7"
+			]
+			tasks: [
+				{
+					id: "2082F90E887BDC47"
+					type: "advancement"
+					title: "Saddle a dragon"
+					icon: "minecraft:saddle"
+					advancement: "saintsdragons:saddle_up"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "77DDBF2A01B3709A"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+				{
+					id: "18204D62A3B77A90"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "22E7AAA1A2016128"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "27901B5D365493F7"
+			title: "A growing family"
+			icon: "saintsdragons:cindervane_egg"
+			x: 5.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Two happy dragons of the same kind, some food and a little patience. Breed two dragons and take care of the egg."
+			]
+			dependencies: [
+				"3A08DAD18AC84822"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "385DB761D481A55D"
+					type: "advancement"
+					title: "Breed two dragons"
+					icon: "saintsdragons:cindervane_egg"
+					advancement: "saintsdragons:a_growing_family"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "07E47DB7374A1209"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+				{
+					id: "1869332F3B1052A7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4DE9374CC57E28BF"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1F6FE25134DC0E1D"
+			title: "Breath beneath the snow"
+			icon: "saintsdragons:hakuguma_scale"
+			x: 7.5d
+			y: 5.0d
+			description: [
+				"The &bHakuguma&r is a dragon of the deep winter, and its nest is close to where the yeti lived."
+				""
+				"You can fight it, take an egg, or weaken it and win it over with food. Look it up in the Draconic Codex first."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass hakuguma\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass hakuguma next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "3A45411C1CD724FC"
+					type: "structure"
+					title: "Find a Hakuguma nest"
+					icon: "minecraft:filled_map"
+					structure: "saintsdragons:hakuguma_roost"
+				}
+			]
+			rewards: [
+				{
+					id: "17C42066BA81DB30"
+					type: "item"
+					item: "saintsdragons:hearty_dragon_meal"
+					count: 2
+				}
+				{
+					id: "382499F1468FE475"
+					type: "item"
+					item: "minecraft:spruce_sapling"
+					count: 8
+				}
+				{
+					id: "01247D5A77626360"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "495C6FF4A252C7AB"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "7BF644997A203B24"
+			title: "Still waters"
+			icon: "saintsdragons:varasuchus_scale"
+			x: 10.0d
+			y: 5.0d
+			description: [
+				"The &2Varasuchus&r lies in the shallows of beaches and swamps and looks exactly like a log. It is calm until provoked, and very hard to provoke only a little."
+				""
+				"Visit its nest. Taming one is a wild ride, so hold on."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass varasuchus\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass varasuchus next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"1F6FE25134DC0E1D"
+			]
+			tasks: [
+				{
+					id: "450FC82E062DCFC7"
+					type: "structure"
+					title: "Find a Varasuchus nest"
+					icon: "minecraft:filled_map"
+					structure: "saintsdragons:varasuchus_roost"
+				}
+			]
+			rewards: [
+				{
+					id: "6204B0A65D495AC2"
+					type: "item"
+					item: "saintsdragons:hearty_dragon_meal"
+					count: 2
+				}
+				{
+					id: "3F12120D96EFFDB2"
+					type: "item"
+					item: "minecraft:lily_pad"
+					count: 16
+				}
+				{
+					id: "21ED0C9ED47B5C3F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "160A02A1038639EC"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "61630638B66164AD"
+			title: "The one with the banner"
+			icon: "minecraft:crossbow"
+			x: 0.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Some illager patrols follow a captain with a banner on his back. Defeat him."
+				""
+				"Careful: he leaves you with a &cbad omen&r. If you walk into a village with it, a raid begins. Milk takes it away."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "2F6BC57A4D550457"
+					type: "advancement"
+					title: "Defeat a raid captain"
+					icon: "minecraft:crossbow"
+					advancement: "minecraft:adventure/voluntary_exile"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7CF7B38E1AEB770D"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 8
+				}
+				{
+					id: "7B7DD908579A4BA4"
+					type: "item"
+					item: "minecraft:milk_bucket"
+				}
+				{
+					id: "7D6C6492276BFD47"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4945C6BDE6081B48"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "2E6C79D10F1FD410"
+			title: "Hero of the village"
+			icon: "minecraft:emerald"
+			x: 2.5d
+			y: 7.5d
+			shape: "diamond"
+			description: [
+				"Defend a village against a raid. The illagers wanted a war. The villagers will thank you with good prices."
+			]
+			dependencies: [
+				"61630638B66164AD"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "2E1BF48E7A09A095"
+					type: "advancement"
+					title: "Win a raid"
+					icon: "minecraft:emerald"
+					advancement: "minecraft:adventure/hero_of_the_village"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "539ADFCBFA17371D"
+					type: "item"
+					item: "minecraft:emerald_block"
+					count: 4
+				}
+				{
+					id: "0F53136237C40DD8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3988DBB196176CB0"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "7B1B3E9160A43892"
+			title: "Not dead yet"
+			icon: "minecraft:totem_of_undying"
+			x: 5.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Hold a &6Totem of Undying&r when a blow would kill you. Evokers in woodland mansions carry them."
+			]
+			dependencies: [
+				"30DE4F96DCFFA3C0"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "46812F092BB043F4"
+					type: "advancement"
+					title: "Cheat death with a totem"
+					icon: "minecraft:totem_of_undying"
+					advancement: "minecraft:adventure/totem_of_undying"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0DE1AE21A7EC5FC5"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+				}
+				{
+					id: "42C7D6B48F43596E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "25BDA52BB85DD208"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "5D6BD20F0D4C8F52"
+			title: "Grave robber"
+			icon: "minecraft:chest"
+			x: 0.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Open one hundred dungeon chests in total."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "146C41D00203D66E"
+					type: "stat"
+					title: "Open 100 dungeon chests"
+					icon: "minecraft:chest"
+					stat: "lootr:looted_stat"
+					value: 100
+				}
+			]
+			rewards: [
+				{
+					id: "4AA338607144DDC6"
+					type: "random"
+					table_id: 7428213974533820673L
+				}
+				{
+					id: "5598C5F0CA7B7BD6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "6E916A8BF6421090"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "6061913F881D4DCA"
+			title: "Monster hunter"
+			icon: "minecraft:diamond_sword"
+			x: 2.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Defeat five hundred monsters and animals in total. You are probably closer than you think."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0913ABE5176250C5"
+					type: "stat"
+					title: "Defeat 500 creatures"
+					icon: "minecraft:chest"
+					stat: "minecraft:mob_kills"
+					value: 500
+				}
+			]
+			rewards: [
+				{
+					id: "3DED22F6CF25DD28"
+					type: "random"
+					table_id: 7428213974533820673L
+				}
+				{
+					id: "2A057871ABD447F2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2E77D16B914A0C0C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "5480F08F35968440"
+			title: "Whatever floats your goat"
+			icon: "minecraft:goat_horn"
+			x: 5.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Get in a boat with a goat. There is no reason for this mission. You will not regret it."
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3FFE62DA95C12BA6"
+					type: "advancement"
+					title: "Take a goat on a boat trip"
+					icon: "minecraft:goat_horn"
+					advancement: "minecraft:husbandry/ride_a_boat_with_a_goat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "059A6288E300BE1C"
+					type: "item"
+					item: "minecraft:cake"
+				}
+				{
+					id: "2FB0510FB327881B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "78BD5602C7F7B836"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 3
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_totem"
+version="1.0.0"
+displayName="Oathfall Totem"
+description="Adds a Charm slot to the accessories screen. A Totem of Undying worn there works like one in the hand."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_totem]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.oathfall_totem]]
+modId="curios"
+mandatory=true
+versionRange="[5.14,)"
+ordering="AFTER"
+side="BOTH"

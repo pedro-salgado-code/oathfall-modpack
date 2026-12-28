@@ -1,0 +1,83 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "block_factorys_bosses:entities/kraken"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/aptrgangr"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "deeperdarker:entities/stalker"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "eeeabsmobs:entities/immortal"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "eeeabsmobs:entities/nameless_guardian"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "eeeabsmobs:entities/relic_annihilator"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/ancient_guardian"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/beheaded_knight"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/posessed_paladin"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/resurrected_knight"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "minecraft:entities/warden"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "monsterexpansion:entities/rakoth"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "monsterexpansion:entities/skrythe"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:entities/ferox_iceworm"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:entities/terra_dragon_re"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:entities/the_inferno"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "ydtwo:entities/twisted_warden"
+    }
+   ]
+  },
+  {
+   "condition": "minecraft:killed_by_player"
+  }
+ ],
+ "loot_table": "oathfall_enchants:books/act_4_drop_boss",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

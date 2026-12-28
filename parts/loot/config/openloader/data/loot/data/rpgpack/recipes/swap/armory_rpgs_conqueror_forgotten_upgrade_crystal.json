@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:upgrade_crystals"
+ },
+ "result": "armory_rpgs:conqueror_forgotten_upgrade_crystal",
+ "count": 1
+}

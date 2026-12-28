@@ -1,0 +1,36 @@
+{
+	id: "4980445A43165FBA"
+	order_index: 15
+	title: "Choose one"
+	icon: "eeeabsmobs:bloody_altar_eye"
+	loot_size: 1
+	rewards: [
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:strong_strength"
+				}
+			}
+		}
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:strong_healing"
+				}
+			}
+		}
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:strong_swiftness"
+				}
+			}
+		}
+	]
+}

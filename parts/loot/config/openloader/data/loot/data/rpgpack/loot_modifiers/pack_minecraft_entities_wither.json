@@ -1,0 +1,14 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:killed_by_player"
+  },
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "minecraft:entities/wither"
+  }
+ ],
+ "loot_table": "rpgpack:chests/act_3_boss",
+ "loot_table_to_inject_into": "minecraft:entities/wither"
+}

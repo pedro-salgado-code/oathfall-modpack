@@ -1,0 +1,68 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/heavenly_rider/heavenly_rider_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:cvill/butcher"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:cvill/farmer"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:cvill/low"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:cvill/lumberjack"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:lab/basalt"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:lab/junk"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:pipeline/common"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:pipeline/junk"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:quartz_flats/kitchen_junk"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:reactor/junk"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:reactor/office"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:reactor/waste"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "rpgpack:chests/act_3_supply"
+    }
+   ]
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_3_chest_supply",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

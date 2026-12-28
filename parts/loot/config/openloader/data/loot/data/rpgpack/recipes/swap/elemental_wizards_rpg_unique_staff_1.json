@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/staff_damage"
+ },
+ "result": "elemental_wizards_rpg:unique_staff_1",
+ "count": 1
+}

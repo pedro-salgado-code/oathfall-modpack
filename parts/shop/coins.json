@@ -1,0 +1,40 @@
+{
+ "item": "kubejs:oath_coin",
+ "acts": {
+  "0": {
+   "mission": 2,
+   "boss": 6,
+   "gate": 16
+  },
+  "1": {
+   "mission": 2,
+   "boss": 6,
+   "gate": 16
+  },
+  "2": {
+   "mission": 3,
+   "boss": 9,
+   "gate": 24
+  },
+  "3": {
+   "mission": 4,
+   "boss": 12,
+   "gate": 32
+  },
+  "4": {
+   "mission": 5,
+   "boss": 15,
+   "gate": 40
+  },
+  "5": {
+   "mission": 6,
+   "boss": 18,
+   "gate": 48
+  },
+  "6": {
+   "mission": 8,
+   "boss": 24,
+   "gate": 64
+  }
+ }
+}

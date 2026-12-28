@@ -1,0 +1,21 @@
+{
+	id: "235277ADF62C5458"
+	order_index: 8
+	title: "Choose one"
+	icon: "minecraft:amethyst_shard"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:fire_stone"
+			count: 32
+		}
+		{
+			item: "runes:frost_stone"
+			count: 32
+		}
+		{
+			item: "runes:arcane_stone"
+			count: 32
+		}
+	]
+}

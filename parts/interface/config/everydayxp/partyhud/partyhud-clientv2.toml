@@ -1,0 +1,6 @@
+["Party HUD Client"]
+	barScale = 100
+	hudX = 0.01
+	hudY = 0.45
+	showSelf = false
+	showResourceBar = false

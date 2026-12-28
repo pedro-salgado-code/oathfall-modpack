@@ -1,0 +1,1032 @@
+{
+	id: "11CEF83C396EA014"
+	group: "3226E29F72B912FB"
+	order_index: 3
+	filename: "act_1_side"
+	title: "Side Quests"
+	icon: "sophisticatedbackpacks:backpack"
+	subtitle: [
+		"Backpacks, a home, better gear and your first dragon."
+		"Start with: Room for treasure"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "5F00368A6AD231C3"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_1_side.png"
+			x: 4.0d
+			y: 5.25d
+			width: 26.6d
+			height: 23.45d
+		}
+	]
+	quests: [
+		{
+			id: "5F00368A6AD231C3"
+			title: "Room for treasure"
+			icon: "sophisticatedbackpacks:backpack"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Craft a backpack. You can wear it in a back slot together with your wings."
+			]
+			optional: true
+			tasks: [
+				{
+					id: "65AA8C1F669A208E"
+					type: "item"
+					item: "sophisticatedbackpacks:backpack"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "14F37FFB58FA9C1D"
+					type: "item"
+					item: "minecraft:leather"
+					count: 8
+				}
+				{
+					id: "5BADAC777810399E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "01D8CE1596FD8038"
+			title: "A bigger bag"
+			icon: "sophisticatedbackpacks:iron_backpack"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Upgrade your backpack with iron. While you are at it, look up its upgrades: a pickup upgrade saves a lot of clicking in dungeons."
+			]
+			dependencies: [
+				"5F00368A6AD231C3"
+			]
+			tasks: [
+				{
+					id: "4658A030B43D31BA"
+					type: "item"
+					item: "sophisticatedbackpacks:iron_backpack"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "18497B3AA1A1AA7B"
+					type: "item"
+					item: "sophisticatedbackpacks:upgrade_base"
+					count: 2
+				}
+				{
+					id: "0CA7B1AA6DFE2F52"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2D5189E660C0C725"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1D0BCC0338B503B0"
+			title: "Sleep anywhere"
+			icon: "comforts:sleeping_bag_red"
+			x: 0.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"A sleeping bag gets you through the night on the road, and your bed at home stays the place where you wake up after a death. Three wool make one."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "48F5D05DF0AC8D71"
+					type: "stat"
+					title: "Sleep through a night"
+					icon: "minecraft:chest"
+					stat: "minecraft:sleep_in_bed"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "5AB5CD5B303119D3"
+					type: "item"
+					item: "minecraft:cooked_mutton"
+					count: 12
+				}
+				{
+					id: "24E8E593B1B4A1EC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6AFD5F68E1587BEE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "03FB94180AA0FF2C"
+			title: "A proper meal"
+			icon: "minecraft:rabbit_stew"
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Bosses are easier on a full stomach. Bake a cake for the base, and carry golden carrots for the road."
+			]
+			dependencies: [
+				"1D0BCC0338B503B0"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "453DA585BA15919C"
+					type: "item"
+					item: "minecraft:cake"
+					count: 1L
+				}
+				{
+					id: "49EA7CC76DAA2DC0"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4L
+				}
+				{
+					id: "627207D7C95FB13A"
+					type: "item"
+					item: "minecraft:pumpkin_pie"
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1AD0D01B6F38D61F"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 6
+				}
+				{
+					id: "478B6219FFC5DB68"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1D7BC2737593FBE6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "70245AAA5555134F"
+			title: "Carry a villager home"
+			icon: "easy_villagers:trader"
+			x: 5.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Sneak and right click a villager to pick it up. Craft a &btrader&r block, put the villager and its work block inside, and you have a shop that never runs away."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "466AE9F84D410B68"
+					type: "item"
+					item: "easy_villagers:trader"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "25A892D6848281CB"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 16
+				}
+				{
+					id: "2B8E331C4B57760D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "01D60E0F832E9F03"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "61E447E8A8BB63D3"
+			title: "Wayfarer"
+			icon: "waystones:mossy_waystone"
+			x: 7.5d
+			y: 2.5d
+			shape: "diamond"
+			description: [
+				"Build a small network. A waystone near each dungeon region saves you hours later on."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "74115B49DFBEB0EC"
+					type: "stat"
+					title: "Activate 5 waystones"
+					icon: "minecraft:chest"
+					stat: "waystones:waystone_activated"
+					value: 5
+				}
+			]
+			rewards: [
+				{
+					id: "10CE7EB5644B0608"
+					type: "item"
+					item: "waystones:warp_dust"
+					count: 4
+				}
+				{
+					id: "0CE1E858E88B2CD3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "258C4276D05853ED"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "5F193EDAD4F0DD1A"
+			title: "Hot stuff"
+			icon: "minecraft:lava_bucket"
+			x: 0.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Fill a bucket with lava. One bucket melts 100 items in a furnace, and water poured over lava turns it into obsidian."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "579C0DD35554F109"
+					type: "advancement"
+					title: "Fill a bucket with lava"
+					icon: "minecraft:lava_bucket"
+					advancement: "minecraft:story/lava_bucket"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B0CEACC77562BDC"
+					type: "item"
+					item: "minecraft:bucket"
+					count: 2
+				}
+				{
+					id: "2FC4272B09ACB854"
+					type: "item"
+					item: "minecraft:raw_iron"
+					count: 12
+				}
+				{
+					id: "2D3B37B8CC58EC41"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3C21FE9146F359D6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "01C9D6128B5FCD7B"
+			title: "Shine bright"
+			icon: "minecraft:diamond_chestplate"
+			x: 2.5d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Act 2 hits harder. Collect diamonds for your next set. Diamonds also upgrade the armor of most classes, so check your class set before you craft the plain one."
+			]
+			dependencies: [
+				"5F193EDAD4F0DD1A"
+			]
+			tasks: [
+				{
+					id: "71015D9368B2B1AC"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "6CBBD494D26F8538"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 16
+				}
+				{
+					id: "19855EA56DA02AFB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0CE8EB493A11BB71"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4E2295DD929E424A"
+			title: "Fire meets water"
+			icon: "minecraft:obsidian"
+			x: 5.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Pour water over lava and mine the &dobsidian&r with a diamond pickaxe. Four blocks go into an enchanting table. Ten make the frame of a Nether portal, but that journey can wait until Act 3."
+			]
+			dependencies: [
+				"01C9D6128B5FCD7B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "64F297389E8B269C"
+					type: "advancement"
+					title: "Get a block of obsidian"
+					icon: "minecraft:obsidian"
+					advancement: "minecraft:story/form_obsidian"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "595FD71EF1CB33F6"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 4
+				}
+				{
+					id: "73387AA0F4598E4C"
+					type: "item"
+					item: "minecraft:book"
+				}
+				{
+					id: "2C973FBC96F3540E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1BD9E3E058013B56"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4775E91D5CBEE285"
+			title: "First enchantments"
+			icon: "minecraft:enchanting_table"
+			x: 7.5d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Craft an enchanting table and enchant your gear. Your items stay on the table when you close it, so you can come back with more levels."
+				""
+				"&7Protection is only half as strong in this world, so Unbreaking, Mending and weapon enchantments are worth more than you are used to."
+			]
+			dependencies: [
+				"4E2295DD929E424A"
+			]
+			tasks: [
+				{
+					id: "51DCB4B8BC0B2276"
+					type: "item"
+					item: "minecraft:enchanting_table"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "500A24F0C53966F2"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 24
+				}
+				{
+					id: "490EAFFD95D35EF3"
+					type: "item"
+					item: "minecraft:bookshelf"
+					count: 4
+				}
+				{
+					id: "532FD52503081179"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0FA60E7C51498DB5"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "10117D8172CA1AD2"
+			title: "A touch of magic"
+			icon: "minecraft:enchanted_book"
+			x: 10.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Enchant something at your table. Bookshelves around it unlock stronger enchantments."
+			]
+			dependencies: [
+				"4775E91D5CBEE285"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3A4A489489553844"
+					type: "advancement"
+					title: "Enchant an item"
+					icon: "minecraft:enchanted_book"
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1088E281266B17BD"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:unbreaking"
+									lvl: 2
+								}
+							]
+						}
+					}
+				}
+				{
+					id: "36F4EF265532885F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7AD840F1B8D3C40B"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "254AC4523BE56A1A"
+			title: "The dragon keeper"
+			icon: "saintsdragons:ivy_octopus_plushie"
+			x: 0.0d
+			y: 7.5d
+			shape: "circle"
+			description: [
+				"Somewhere in the woods lives Ivy, who knows more about dragons than anyone else alive."
+				""
+				"The druids gave you a map in the mission before this one. Hold it and right click in the Overworld, and it marks her house. See what she trades before you go looking for a dragon of your own."
+			]
+			dependencies: [
+				"44665F5E98851B8D"
+			]
+			tasks: [
+				{
+					id: "0B66F456C695C24B"
+					type: "advancement"
+					title: "Meet Ivy"
+					icon: "saintsdragons:ivy_octopus_plushie"
+					advancement: "saintsdragons:meet_ivy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "69E2ED9DA27A7574"
+					type: "item"
+					item: "saintsdragons:ivy_octopus_plushie"
+				}
+				{
+					id: "021CCE70FEA437CD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "2705C311AEFD6168"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "318C74336D2B27D9"
+			title: "Dragons are real"
+			icon: "saintsdragons:stegonaut_scale"
+			x: 2.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Many kinds of dragons live in these lands, and no two behave alike. Some graze in peace, some hunt over the hills, some only come with the storm."
+				""
+				"Find one and look at it from a safe distance. You will tame your own in Act 2."
+			]
+			dependencies: [
+				"254AC4523BE56A1A"
+			]
+			tasks: [
+				{
+					id: "3191E56EF942B035"
+					type: "advancement"
+					title: "Get close to a dragon"
+					icon: "saintsdragons:stegonaut_scale"
+					advancement: "saintsdragons:encounter_dragon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AAB413D3E873A91"
+					type: "item"
+					item: "minecraft:spyglass"
+				}
+				{
+					id: "7B70B6982EA71186"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 16
+				}
+				{
+					id: "3C420BB703E8AD4B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "578E55086ED05734"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "7CC242DB0FA0570D"
+			title: "Wings between the birches"
+			icon: "minecraft:oak_leaves"
+			x: 5.0d
+			y: 7.5d
+			description: [
+				"The druids know of small green drakes that nest among the birches. There is a chest in the nest, and the drakes would like to keep it."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass forest_drake\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass forest_drake next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "6840919D7BAE5193"
+					type: "structure"
+					title: "Find a forest drake nest"
+					icon: "minecraft:filled_map"
+					structure: "threateningly_mobs:forestdrake_nest"
+				}
+			]
+			rewards: [
+				{
+					id: "54FEEB8AC1D92FFD"
+					type: "item"
+					item: "minecraft:birch_sapling"
+					count: 8
+				}
+				{
+					id: "5D0A4D4DFE931C66"
+					type: "item"
+					item: "saintsdragons:dragon_brush"
+				}
+				{
+					id: "5BE4218A21343989"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "424C522E0CA18022"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "67DA885601476136"
+			title: "A friend made of moss"
+			icon: "legendary_monsters:totem_of_moss"
+			x: 7.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Make a &aTotem of Moss&r from the nature crystal of the Overgrown Colossus, some seeds and cobblestone. Right click the ground and a &aMossy Golem&r comes to fight for you."
+				""
+				"It also makes your crops grow faster. If it falls, you can call it again."
+			]
+			dependencies: [
+				"2103AEF4696FC4F4"
+			]
+			tasks: [
+				{
+					id: "6B36B939262567F2"
+					type: "item"
+					item: "legendary_monsters:totem_of_moss"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "33A0D78BA4D38C16"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 32
+				}
+				{
+					id: "5B92F3A69CC29A03"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "240AA58F8DDB7415"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "01E046D1E4667BDC"
+			title: "A seal of your people"
+			icon: "elementary_races:racial_seal"
+			x: 0.0d
+			y: 10.0d
+			shape: "rsquare"
+			description: [
+				"Chests in ruins and dungeons sometimes hold a &dRacial Seal&r. Use it to gain a racial point, then press &eJ&r to spend it on a talent of your race."
+				""
+				"If you already used your first one, the next seal counts just as well."
+				""
+				"The great bosses of Acts 1 and 2 give a seal too. Put &e7 points into one branch&r and the 8th into its &6final talent&r: that opens the evolution of your race in Act 3."
+			]
+			dependencies: [
+				"129CE50DD90BF244"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6612D8179134011C"
+					type: "item"
+					item: "elementary_races:racial_seal"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "429C964C30DD79D4"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 8
+				}
+				{
+					id: "647FF8D9F34B376E"
+					type: "item"
+					item: "elementary_races:racial_seal"
+				}
+				{
+					id: "77D4FA7EDB52106B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7D0C40078BE907DA"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "22649BAA67772E8A"
+			title: "A loyal friend"
+			icon: "minecraft:bone"
+			x: 2.5d
+			y: 10.0d
+			shape: "rsquare"
+			description: [
+				"Tame an animal: a wolf with bones, a cat with fish, a horse with patience."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "24A166086966F74F"
+					type: "advancement"
+					title: "Tame an animal"
+					icon: "minecraft:bone"
+					advancement: "minecraft:husbandry/tame_an_animal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "43CF3E34BC5E572B"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "7230F6C6E19FB3E2"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+				{
+					id: "169515EAE3DB570F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1845F1E62D742DA3"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "658C53DF787AD0E2"
+			title: "Not today"
+			icon: "minecraft:shield"
+			x: 5.0d
+			y: 10.0d
+			shape: "rsquare"
+			description: [
+				"Raise a shield and stop an arrow with it. Skeletons will be glad to help you practice."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "06DAEFE72123391A"
+					type: "advancement"
+					title: "Block an arrow with a shield"
+					icon: "minecraft:shield"
+					advancement: "minecraft:story/deflect_arrow"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6BDB82988509844D"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+				{
+					id: "25AE427BD60F7D47"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "602875742F6678CF"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "568EBE3C27C836BF"
+			title: "Rings and things"
+			icon: "jewelry:gold_ring"
+			x: 7.5d
+			y: 10.0d
+			shape: "rsquare"
+			description: [
+				"Rings and necklaces go in their own slots and make your class stronger. Start with a simple gold ring. Colored gems from the caves make better ones."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "34B5B938A65B5C7E"
+					type: "item"
+					item: "jewelry:gold_ring"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5795E2FBE3E059BC"
+					type: "item"
+					item: "jewelry:ruby"
+				}
+				{
+					id: "45C64C8BE4427DF3"
+					type: "item"
+					item: "jewelry:topaz"
+				}
+				{
+					id: "5ABCDF76FD1245EF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "68A569C6E1AF5E72"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "34F0A22144CF420C"
+			title: "Runes for your spells"
+			icon: "runes:crafting_altar"
+			x: 10.0d
+			y: 10.0d
+			shape: "rsquare"
+			description: [
+				"Many spells use up runes. The &dRune Crafting Altar&r makes twice as many of them from the same materials."
+			]
+			dependencies: [
+				"0889113E04D3203F"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0E69DEA0726620CB"
+					type: "item"
+					item: "runes:crafting_altar"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4981622C7A5C746A"
+					type: "item"
+					item: "runes:small_rune_pouch"
+				}
+				{
+					id: "56AF1F8D1066367B"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "2CCF73EF7B990B0F"
+			title: "Treasure hunter"
+			icon: "minecraft:chest"
+			x: 0.0d
+			y: 12.5d
+			shape: "diamond"
+			description: [
+				"Each of you gets your own loot from every dungeon chest, so there is no need to share or to race. Open twenty-five of them."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "66EAD606CAB4263B"
+					type: "stat"
+					title: "Open 25 dungeon chests"
+					icon: "minecraft:chest"
+					stat: "lootr:looted_stat"
+					value: 25
+				}
+			]
+			rewards: [
+				{
+					id: "71B57AA690F0F743"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "65CD4468A87F9BC7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26938C2D572CE01A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "44FF30F3C7242B3C"
+			title: "Born to fly"
+			icon: "minecraft:feather"
+			x: 2.5d
+			y: 12.5d
+			shape: "diamond"
+			description: [
+				"You were given wings. Use them until the wind knows your name."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5DE33CF0A6647156"
+					type: "stat"
+					title: "Glide 10,000 blocks"
+					icon: "minecraft:chest"
+					stat: "minecraft:aviate_one_cm"
+					value: 1000000
+				}
+			]
+			rewards: [
+				{
+					id: "64ABA5AAA30963B6"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 32
+				}
+				{
+					id: "216A272F19C6CF86"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "46BF1F530190AB60"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

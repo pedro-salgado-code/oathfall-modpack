@@ -1,0 +1,26 @@
+[
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 150
+ },
+ {
+  "entity": "minecraft:zombie",
+  "weight": 250
+ },
+ {
+  "entity": "threateningly_mobs:forest_drake",
+  "weight": 200
+ },
+ {
+  "entity": "threateningly_mobs:mega_aphid",
+  "weight": 200
+ },
+ {
+  "entity": "variantsandventures:thicket",
+  "weight": 100
+ },
+ {
+  "entity": "variantsandventures:verdant",
+  "weight": 100
+ }
+]

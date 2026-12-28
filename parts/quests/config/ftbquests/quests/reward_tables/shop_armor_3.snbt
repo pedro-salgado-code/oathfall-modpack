@@ -1,0 +1,213 @@
+{
+	id: "0B1A27D26D1EB2FA"
+	order_index: 1008
+	title: "Surprise armor, netherite class"
+	icon: "rogues:netherite_berserker_armor_chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "rogues:netherite_assassin_armor_head"
+		}
+		{
+			item: "rogues:netherite_assassin_armor_chest"
+		}
+		{
+			item: "rogues:netherite_assassin_armor_legs"
+		}
+		{
+			item: "rogues:netherite_assassin_armor_feet"
+		}
+		{
+			item: "rogues:netherite_berserker_armor_head"
+		}
+		{
+			item: "rogues:netherite_berserker_armor_chest"
+		}
+		{
+			item: "rogues:netherite_berserker_armor_legs"
+		}
+		{
+			item: "rogues:netherite_berserker_armor_feet"
+		}
+		{
+			item: "bards_rpg:netherite_troubadour_garb_head"
+		}
+		{
+			item: "bards_rpg:netherite_troubadour_garb_chest"
+		}
+		{
+			item: "bards_rpg:netherite_troubadour_garb_legs"
+		}
+		{
+			item: "bards_rpg:netherite_troubadour_garb_feet"
+		}
+		{
+			item: "berserker_rpg:netherite_northling_head"
+		}
+		{
+			item: "berserker_rpg:netherite_northling_chest"
+		}
+		{
+			item: "berserker_rpg:netherite_northling_legs"
+		}
+		{
+			item: "berserker_rpg:netherite_northling_feet"
+		}
+		{
+			item: "wizards:netherite_arcane_robe_head"
+		}
+		{
+			item: "wizards:netherite_arcane_robe_chest"
+		}
+		{
+			item: "wizards:netherite_arcane_robe_legs"
+		}
+		{
+			item: "wizards:netherite_arcane_robe_feet"
+		}
+		{
+			item: "wizards:netherite_fire_robe_head"
+		}
+		{
+			item: "wizards:netherite_fire_robe_chest"
+		}
+		{
+			item: "wizards:netherite_fire_robe_legs"
+		}
+		{
+			item: "wizards:netherite_fire_robe_feet"
+		}
+		{
+			item: "wizards:netherite_frost_robe_head"
+		}
+		{
+			item: "wizards:netherite_frost_robe_chest"
+		}
+		{
+			item: "wizards:netherite_frost_robe_legs"
+		}
+		{
+			item: "wizards:netherite_frost_robe_feet"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_kelp_head"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_kelp_chest"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_kelp_legs"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_kelp_feet"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_dripstone_head"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_dripstone_chest"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_dripstone_legs"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_dripstone_feet"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_wind_head"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_wind_chest"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_wind_legs"
+		}
+		{
+			item: "elemental_wizards_rpg:netherite_wind_feet"
+		}
+		{
+			item: "paladins:netherite_crusader_armor_head"
+		}
+		{
+			item: "paladins:netherite_crusader_armor_chest"
+		}
+		{
+			item: "paladins:netherite_crusader_armor_legs"
+		}
+		{
+			item: "paladins:netherite_crusader_armor_feet"
+		}
+		{
+			item: "paladins:netherite_prior_robe_head"
+		}
+		{
+			item: "paladins:netherite_prior_robe_chest"
+		}
+		{
+			item: "paladins:netherite_prior_robe_legs"
+		}
+		{
+			item: "paladins:netherite_prior_robe_feet"
+		}
+		{
+			item: "archers:netherite_ranger_armor_head"
+		}
+		{
+			item: "archers:netherite_ranger_armor_chest"
+		}
+		{
+			item: "archers:netherite_ranger_armor_legs"
+		}
+		{
+			item: "archers:netherite_ranger_armor_feet"
+		}
+		{
+			item: "archers_expansion:netherite_tundra_hunter_head"
+		}
+		{
+			item: "archers_expansion:netherite_tundra_hunter_chest"
+		}
+		{
+			item: "archers_expansion:netherite_tundra_hunter_legs"
+		}
+		{
+			item: "archers_expansion:netherite_tundra_hunter_feet"
+		}
+		{
+			item: "archers_expansion:netherite_war_archer_head"
+		}
+		{
+			item: "archers_expansion:netherite_war_archer_chest"
+		}
+		{
+			item: "archers_expansion:netherite_war_archer_legs"
+		}
+		{
+			item: "archers_expansion:netherite_war_archer_feet"
+		}
+		{
+			item: "archers_expansion:netherite_deadeye_head"
+		}
+		{
+			item: "archers_expansion:netherite_deadeye_chest"
+		}
+		{
+			item: "archers_expansion:netherite_deadeye_legs"
+		}
+		{
+			item: "archers_expansion:netherite_deadeye_feet"
+		}
+		{
+			item: "forcemaster_rpg:aken_head"
+		}
+		{
+			item: "forcemaster_rpg:aken_chest"
+		}
+		{
+			item: "forcemaster_rpg:aken_legs"
+		}
+		{
+			item: "forcemaster_rpg:aken_feet"
+		}
+	]
+}

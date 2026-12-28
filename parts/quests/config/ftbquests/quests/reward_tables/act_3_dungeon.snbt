@@ -1,0 +1,68 @@
+{
+	id: "617DE7F756F3F7BC"
+	order_index: 13
+	title: "Act 3 find"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 32
+		}
+		{
+			item: "runes:fire_stone"
+			count: 32
+		}
+		{
+			item: "runes:frost_stone"
+			count: 32
+		}
+		{
+			item: "runes:healing_stone"
+			count: 32
+		}
+		{
+			item: "runes:lightning_stone"
+			count: 32
+		}
+		{
+			item: "runes:soul_stone"
+			count: 32
+		}
+		{
+			item: "jewelry:ruby"
+			count: 2
+		}
+		{
+			item: "jewelry:topaz"
+			count: 2
+		}
+		{
+			item: "jewelry:citrine"
+			count: 2
+		}
+		{
+			item: "jewelry:jade"
+			count: 2
+		}
+		{
+			item: "jewelry:sapphire"
+			count: 2
+		}
+		{
+			item: "jewelry:tanzanite"
+			count: 2
+		}
+		{
+			item: "minecraft:diamond"
+			count: 3
+		}
+		{
+			item: "minecraft:quartz"
+			count: 24
+		}
+		{
+			item: "minecraft:netherite_scrap"
+		}
+	]
+}

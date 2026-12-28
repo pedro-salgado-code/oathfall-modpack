@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_races"
+version="1.0.0"
+displayName="Oathfall Races"
+description="Makes the racial powers of Elementary Races stronger where its settings cannot. The rest of the numbers are in config/elementary_races-common.toml."
+[[dependencies.oathfall_races]]
+modId="elementary_races"
+mandatory=true
+versionRange="[4.0.0]"
+ordering="AFTER"
+side="BOTH"

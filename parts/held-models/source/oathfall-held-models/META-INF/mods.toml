@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_held_models"
+version="1.0.0"
+displayName="Oathfall Held Models"
+description="Shows lutes, lyres and knuckles in the hand instead of a purple cube."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_held_models]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

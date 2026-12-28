@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_typhoon"
+version="1.0.0"
+displayName="Oathfall Typhoon Fix"
+description="Makes the Typhoon and Stonebloom enchantments raise spell power, as their descriptions say."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_typhoon]]
+modId="spell_power"
+mandatory=true
+versionRange="[1.6,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_typhoon]]
+modId="more_rpg_classes"
+mandatory=true
+versionRange="[2.7,)"
+ordering="AFTER"
+side="BOTH"

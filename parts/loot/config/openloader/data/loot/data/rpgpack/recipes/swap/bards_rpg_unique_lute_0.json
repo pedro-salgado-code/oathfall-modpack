@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/lute"
+ },
+ "result": "bards_rpg:unique_lute_0",
+ "count": 1
+}

@@ -1,0 +1,208 @@
+{
+ "criteria": {
+  "human": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_human": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "elf": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_elf": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "dwarf": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_dwarf": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "orc": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_orc": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "giant": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_giant": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "tiefling": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_tiefling": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "fairy": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_fairy": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "triton": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_triton": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "lupine": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_lupine": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  "faun": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type_specific": {
+        "type": "player",
+        "advancements": {
+         "elementary_races:relics/consecrated_faun": true
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "human",
+   "elf",
+   "dwarf",
+   "orc",
+   "giant",
+   "tiefling",
+   "fairy",
+   "triton",
+   "lupine",
+   "faun"
+  ]
+ ]
+}

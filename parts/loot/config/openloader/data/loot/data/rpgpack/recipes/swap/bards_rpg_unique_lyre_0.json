@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/lyre"
+ },
+ "result": "bards_rpg:unique_lyre_0",
+ "count": 1
+}

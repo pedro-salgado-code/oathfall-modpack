@@ -1,0 +1,42 @@
+[
+ {
+  "entity": "illagerinvasion:basher",
+  "weight": 42
+ },
+ {
+  "entity": "illagerinvasion:marauder",
+  "weight": 64
+ },
+ {
+  "entity": "minecraft:pillager",
+  "weight": 64
+ },
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 67
+ },
+ {
+  "entity": "minecraft:zombie",
+  "weight": 111
+ },
+ {
+  "entity": "threateningly_mobs:elite_zombie_warrior",
+  "weight": 175
+ },
+ {
+  "entity": "threateningly_mobs:forest_drake",
+  "weight": 140
+ },
+ {
+  "entity": "threateningly_mobs:mega_aphid",
+  "weight": 140
+ },
+ {
+  "entity": "threateningly_mobs:tall_mouse",
+  "weight": 175
+ },
+ {
+  "entity": "variantsandventures:thicket",
+  "weight": 22
+ }
+]

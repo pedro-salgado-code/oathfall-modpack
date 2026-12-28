@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_aim"
+version="1.0.0"
+displayName="Oathfall Aim"
+description="Staff spells and Better Combat weapons can hit dragons on every part of the body."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_aim]]
+modId="spell_engine"
+mandatory=true
+versionRange="[1.10,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_aim]]
+modId="saintsdragons"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="BOTH"

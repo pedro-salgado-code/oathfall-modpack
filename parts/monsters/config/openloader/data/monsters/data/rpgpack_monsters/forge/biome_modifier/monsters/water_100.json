@@ -1,0 +1,36 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#rpgpack_monsters:monsters/water_100",
+ "spawners": [
+  {
+   "type": "threateningly_mobs:cannon_crab",
+   "weight": 140,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:beast_horsehoe_crab",
+   "weight": 140,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "variantsandventures:murk",
+   "weight": 50,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "threateningly_mobs:elite_zombie_warrior",
+   "weight": 36,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:hydra",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

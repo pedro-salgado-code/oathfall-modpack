@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "A": {
+   "item": "minecraft:emerald"
+  },
+  "G": {
+   "tag": "forge:seeds"
+  },
+  "P": {
+   "tag": "minecraft:saplings"
+  },
+  "S": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "pattern": [
+  " AP",
+  " GA",
+  "S  "
+ ],
+ "result": {
+  "item": "druids:staff_nature",
+  "count": 1
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    {"id": "#icarus:wings", "required": false},
+    "minecraft:elytra",
+    {"id": "deeperdarker:soul_elytra", "required": false},
+    {"id": "cataclysm:ignitium_elytra_chestplate", "required": false},
+    {"id": "epicpaladins:angel_chestplate", "required": false},
+    {"id": "goblins_tyranny:reinforced_prototype_chestplate", "required": false},
+    {"id": "netherman:azazel_chestplate", "required": false}
+  ]
+}

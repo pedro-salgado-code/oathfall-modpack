@@ -1,0 +1,842 @@
+{
+	id: "507543514E269477"
+	group: ""
+	order_index: 0
+	filename: "getting_started"
+	title: "Getting Started"
+	icon: "minecraft:writable_book"
+	subtitle: [
+		"Set up your hero, then open Act 1."
+		"Start with: Welcome, adventurer"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "280D44AB1E9F79B5"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/getting_started.png"
+			x: 6.5d
+			y: 2.75d
+			width: 32.433d
+			height: 17.617d
+		}
+	]
+	quests: [
+		{
+			id: "280D44AB1E9F79B5"
+			title: "Welcome, adventurer"
+			icon: "explorerscompass:explorerscompass"
+			x: 0.0d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Your story runs through six acts. Each act has &6places to explore&r, &cbosses to beat&r and one gate boss that opens the next act."
+				""
+				"In the list on the left, every act has two tabs. &6Main Quests&r is the adventure: places and bosses. &bSide Quests&r has everything else you can do in that act: backpacks, your home, gear, magic, dragons and challenges. In every tab, the &6largest mission&r is where to start."
+				""
+				"Missions about a place have a blue line you can click. It points your &bExplorer's Compass&r straight at that place, so you never have to search for it."
+				""
+				"Anything you do counts right away, even if you do it before the book sends you there."
+				""
+				"Tick the task above, then click the rewards next to it to take your compass."
+				""
+				"You can open this book from the button at the top left of your inventory too."
+			]
+			tasks: [
+				{
+					id: "0ED4F7C0AF5E4866"
+					type: "checkmark"
+					title: "I am ready"
+				}
+			]
+			rewards: [
+				{
+					id: "72E3967E41658F2E"
+					type: "item"
+					item: "explorerscompass:explorerscompass"
+				}
+				{
+					id: "4408F74A94CDDF8F"
+					type: "item"
+					item: "minecraft:bread"
+					count: 16
+				}
+				{
+					id: "74313585CD9110FF"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "129CE50DD90BF244"
+			title: "Who are you?"
+			icon: "minecraft:player_head"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			subtitle: "Your race and its powers"
+			description: [
+				"You chose a race when you first joined. It comes with its own strengths and weaknesses."
+				""
+				"Press &eN&r to use the power of your race. Some races have a subrace with a second power on the &ecomma&r key."
+				""
+				"If a key does nothing, look for it under Options, Controls, Key Binds."
+			]
+			dependencies: [
+				"280D44AB1E9F79B5"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "4630555A629B254D"
+					type: "checkmark"
+					title: "I know my powers"
+				}
+			]
+			rewards: [
+				{
+					id: "53BDB761054ECC88"
+					type: "item"
+					item: "minecraft:name_tag"
+				}
+				{
+					id: "7631606038A82B54"
+					type: "item"
+					item: "minecraft:cake"
+				}
+				{
+					id: "5C6E8FD5DA0BE1AD"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1D0FEA39EC33FF75"
+			title: "Better together"
+			icon: "minecraft:white_banner"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Playing with a friend? Open the teams screen with the button at the top left of your inventory, create a party and invite them."
+				""
+				"A party shares all mission progress. Each of you still gets your own rewards."
+				""
+				"If your friend goes down in a fight, stand next to them and hold right click to bring them back. You have 60 seconds."
+			]
+			dependencies: [
+				"129CE50DD90BF244"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "67EFAAC77D1F5427"
+					type: "checkmark"
+					title: "Got it"
+				}
+			]
+			rewards: [
+				{
+					id: "0E7866F9490D9D0A"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 8
+				}
+				{
+					id: "4197DDD687629D97"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "7CD450C080207021"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "32C1CF49A2FEEE26"
+			title: "Your first skill point"
+			icon: "minecraft:experience_bottle"
+			x: 12.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Press &eK&r to open the skill trees. You earn points as you gain experience. Spend the first one on something you do in every fight."
+			]
+			dependencies: [
+				"3F9FA485EAB0A3C6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "13CAA603E8F191FB"
+					type: "checkmark"
+					title: "I spent a point"
+				}
+			]
+			rewards: [
+				{
+					id: "790801FB1E430BCA"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 8
+				}
+				{
+					id: "3B8F901AEE6C8988"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3153CD9FC1C87E1A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "0889113E04D3203F"
+			title: "Choose your path"
+			icon: "spell_engine:spell_binding"
+			x: 15.0d
+			y: 0.0d
+			shape: "rsquare"
+			subtitle: "Warrior, wizard, archer, healer or something wilder"
+			description: [
+				"Craft a &dSpell Binding Table&r from a book, two amethyst shards, a gold ingot and three polished diorite. It lets you create the spell book of your class. Amethyst grows in glittering caves underground. Your first treasure chest mission gives you some, and gold too."
+				""
+				"Put the book in its slot, hold a weapon of your class, and your spells appear next to your hotbar. Surround the table with bookshelves to learn stronger ones."
+				""
+				"As you gain experience you also earn points for the skill tree."
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "5EA566C7731ACA7B"
+					type: "advancement"
+					title: "Open a Spell Binding Table"
+					icon: "spell_engine:spell_binding"
+					advancement: "rpg_series:classes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "34968727917F67A5"
+					type: "item"
+					item: "runes:arcane_stone"
+					count: 16
+				}
+				{
+					id: "5C8C3B7F0F9512FD"
+					type: "item"
+					item: "runes:healing_stone"
+					count: 16
+				}
+				{
+					id: "72C08A8F337275ED"
+					type: "item"
+					item: "runes:fire_stone"
+					count: 16
+				}
+				{
+					id: "09055B4A220FC176"
+					type: "item"
+					item: "runes:frost_stone"
+					count: 16
+				}
+				{
+					id: "776EF7705DEE5643"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3EC7D0AA718193CE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "19F7855EB789DFEC"
+			title: "The first tree"
+			icon: "minecraft:oak_log"
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Every legend starts by punching a tree. Collect some logs and make a crafting table."
+			]
+			dependencies: [
+				"280D44AB1E9F79B5"
+			]
+			tasks: [
+				{
+					id: "6A9DD2369E934A62"
+					type: "advancement"
+					title: "Collect a log"
+					icon: "minecraft:oak_log"
+					advancement: "minecraft:recipes/misc/charcoal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0475F17C52CACA46"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+				{
+					id: "71DCFC7CF4AB2E6D"
+					type: "item"
+					item: "minecraft:apple"
+					count: 4
+				}
+				{
+					id: "5AE6EEEFA0C23FAD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6B346443BE87B98D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4C8AC2FBBDEAB27D"
+			title: "Better than wood"
+			icon: "minecraft:stone_pickaxe"
+			x: 5.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Dig up some stone and craft a &estone pickaxe&r. Make a stone sword and axe too, because the first night is close."
+			]
+			dependencies: [
+				"19F7855EB789DFEC"
+			]
+			tasks: [
+				{
+					id: "124F4BCC3D1E9E91"
+					type: "advancement"
+					title: "Make a stone pickaxe"
+					icon: "minecraft:stone_pickaxe"
+					advancement: "minecraft:story/upgrade_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1DA50CE0AC277BEF"
+					type: "item"
+					item: "minecraft:coal"
+					count: 12
+				}
+				{
+					id: "7193A433956166EF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "519A4D4EABC3CC6E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1A14EFCA20366749"
+			title: "The first iron"
+			icon: "minecraft:iron_ingot"
+			x: 7.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Look for iron in caves and mountains. Melt it in a furnace."
+			]
+			dependencies: [
+				"4C8AC2FBBDEAB27D"
+			]
+			tasks: [
+				{
+					id: "1DB58727FADC3FCB"
+					type: "advancement"
+					title: "Smelt an iron ingot"
+					icon: "minecraft:iron_ingot"
+					advancement: "minecraft:story/smelt_iron"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6D3E7E8158479BA2"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "6E2783602CE261D5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "61D78E3D04B1158F"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1097A22782C5E7E5"
+			title: "Tools that last"
+			icon: "minecraft:iron_pickaxe"
+			x: 10.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"With an &eiron pickaxe&r you can mine gold, redstone and diamonds. Gold is worth picking up: you need an ingot for your spell table."
+			]
+			dependencies: [
+				"1A14EFCA20366749"
+			]
+			tasks: [
+				{
+					id: "0E0A403678AF637B"
+					type: "advancement"
+					title: "Make an iron pickaxe"
+					icon: "minecraft:iron_pickaxe"
+					advancement: "minecraft:story/iron_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "79649C0C21DE39DA"
+					type: "item"
+					item: "minecraft:bucket"
+				}
+				{
+					id: "164462F1DA756E56"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+				{
+					id: "032D5C51305B739A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0187CDE1EC935F6A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3F9FA485EAB0A3C6"
+			title: "Suit up"
+			icon: "minecraft:iron_boots"
+			x: 12.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Put on your first piece of iron armor. Your class armor counts for the fights ahead too, but any iron will do for now."
+			]
+			dependencies: [
+				"1097A22782C5E7E5"
+			]
+			tasks: [
+				{
+					id: "579568F04755FF85"
+					type: "advancement"
+					title: "Get a piece of iron armor"
+					icon: "minecraft:iron_boots"
+					advancement: "minecraft:story/obtain_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4D8B4CFB99919457"
+					type: "item"
+					item: "minecraft:shield"
+				}
+				{
+					id: "12059173AF674D33"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+				{
+					id: "12B79247AEEFA494"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "44DD56625B740C85"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "04E9C0DB87E7EEBB"
+			title: "Ready for the wild"
+			icon: "minecraft:iron_chestplate"
+			x: 15.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"The monsters of Act 1 expect you to wear iron. Bring a shield or a good roll as well."
+				""
+				"When you are dressed for it, open the &6Main Quests&r of &6Act 1&r in the list on the left."
+			]
+			dependencies: [
+				"3F9FA485EAB0A3C6"
+			]
+			tasks: [
+				{
+					id: "208FFE5F65D269F8"
+					type: "checkmark"
+					title: "Let's go"
+				}
+			]
+			rewards: [
+				{
+					id: "03A6F0F4491691BA"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+				}
+				{
+					id: "564B0FCC5EC01889"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 16
+				}
+				{
+					id: "7EC6D54D211B45A7"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "05CFBE283381AAB8"
+			title: "Smoke over the roofs"
+			icon: "minecraft:bell"
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Find a &6village&r and talk to somebody. Villages have beds, food, traders and often a waystone. Many people settle right next to one."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass village\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass village next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"280D44AB1E9F79B5"
+			]
+			tasks: [
+				{
+					id: "0B069C9E52CEAE12"
+					type: "stat"
+					title: "Talk to a villager"
+					icon: "minecraft:chest"
+					stat: "minecraft:talked_to_villager"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "1D2A40582390D46C"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 6
+				}
+				{
+					id: "1A7064D5859A4E4D"
+					type: "item"
+					item: "minecraft:bread"
+					count: 6
+				}
+				{
+					id: "503CB20464A8BF0D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4F6C9882C573D38C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "2AAB44AB7FBB9D8F"
+			title: "A full stomach"
+			icon: "minecraft:cooked_beef"
+			x: 2.5d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"You heal only while you are well fed. Eat something, and carry more food than you think you need."
+			]
+			dependencies: [
+				"19F7855EB789DFEC"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "47B9828BCDB6BA1A"
+					type: "advancement"
+					title: "Eat something"
+					icon: "minecraft:cooked_beef"
+					advancement: "minecraft:husbandry/root"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "033FF26E058395A1"
+					type: "item"
+					item: "minecraft:cooked_chicken"
+					count: 8
+				}
+				{
+					id: "7083EE4D2B6659D5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5A2B0E6DA7C5470F"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "71D312BB431EDF11"
+			title: "Something in the dark"
+			icon: "minecraft:iron_sword"
+			x: 5.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Defeat your first monster. Block, roll out of the way and strike when it misses. Some monsters out here are not from the world you know."
+			]
+			dependencies: [
+				"4C8AC2FBBDEAB27D"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3ABD07FB220DFB59"
+					type: "advancement"
+					title: "Defeat a monster"
+					icon: "minecraft:iron_sword"
+					advancement: "minecraft:adventure/kill_a_mob"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "21EB550C8284970B"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 24
+				}
+				{
+					id: "42B3E70B420077B1"
+					type: "item"
+					item: "minecraft:bow"
+				}
+				{
+					id: "07037D17787C0824"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "32523E3FC7B88B1C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "34F62330DAB32980"
+			title: "The way home"
+			icon: "waystones:waystone"
+			x: 0.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Build a &bwaystone&r at your base from six stone bricks and one iron ingot, then right click it."
+				""
+				"Every waystone you have touched can take you to all the others. Villages often have one too."
+			]
+			dependencies: [
+				"05CFBE283381AAB8"
+			]
+			tasks: [
+				{
+					id: "457D1075F7E3B423"
+					type: "stat"
+					title: "Activate a waystone"
+					icon: "minecraft:chest"
+					stat: "waystones:waystone_activated"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "51F950816F7C98B0"
+					type: "item"
+					item: "waystones:return_scroll"
+					count: 3
+				}
+				{
+					id: "28C01702A2BA5EC6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "40D2856B74D0DF05"
+			title: "A field of your own"
+			icon: "minecraft:wheat"
+			x: 2.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Make a hoe, work some soil next to water and plant seeds. A small field feeds you through the first act."
+			]
+			dependencies: [
+				"2AAB44AB7FBB9D8F"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "21737CEC69973D05"
+					type: "advancement"
+					title: "Plant a seed"
+					icon: "minecraft:wheat"
+					advancement: "minecraft:husbandry/plant_seed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "795BE9C3AFC1758F"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 16
+				}
+				{
+					id: "1A8731F4D38E8C8F"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 4
+				}
+				{
+					id: "4C63699D7DE11891"
+					type: "item"
+					item: "minecraft:potato"
+					count: 4
+				}
+				{
+					id: "51A6044AFDDD05AE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "019C34A0D71FF325"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3DD671BAB0D0A2AA"
+			title: "Finders keepers"
+			icon: "minecraft:chest"
+			x: 5.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Open a treasure chest in a dungeon, a ruin or a village. Every player gets their own loot from the same chest, so nobody has to share."
+			]
+			dependencies: [
+				"71D312BB431EDF11"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "00289EAE67CD2ECF"
+					type: "stat"
+					title: "Open a treasure chest"
+					icon: "minecraft:chest"
+					stat: "lootr:looted_stat"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "084565BCD6E312E8"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 2
+				}
+				{
+					id: "4158ED25CCEBB1BC"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 2
+				}
+				{
+					id: "6A0B7B8B90B3A95E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "71B1F23C9A4BAEDD"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

@@ -1,0 +1,68 @@
+{
+	id: "67165140E3AE5101"
+	order_index: 6
+	title: "Act 2 find"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 24
+		}
+		{
+			item: "runes:fire_stone"
+			count: 24
+		}
+		{
+			item: "runes:frost_stone"
+			count: 24
+		}
+		{
+			item: "runes:healing_stone"
+			count: 24
+		}
+		{
+			item: "runes:lightning_stone"
+			count: 24
+		}
+		{
+			item: "runes:soul_stone"
+			count: 24
+		}
+		{
+			item: "jewelry:ruby"
+			count: 2
+		}
+		{
+			item: "jewelry:topaz"
+			count: 2
+		}
+		{
+			item: "jewelry:citrine"
+			count: 2
+		}
+		{
+			item: "jewelry:jade"
+			count: 2
+		}
+		{
+			item: "jewelry:sapphire"
+			count: 2
+		}
+		{
+			item: "jewelry:tanzanite"
+			count: 2
+		}
+		{
+			item: "minecraft:diamond"
+		}
+		{
+			item: "minecraft:lapis_lazuli"
+			count: 24
+		}
+		{
+			item: "minecraft:gold_ingot"
+			count: 10
+		}
+	]
+}

@@ -1,0 +1,234 @@
+{
+ "name": "dungeons_arise:fortified/illager_fort/illager_fort_top",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:illager_fort/illager_fort_part_4",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 5,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:spider"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:illager_fort/illager_fort_part_5",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 5,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:spider"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:illager_fort/illager_fort_part_6",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 5,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:spider"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "dungeons_arise:illager_fort/illager_fort_part_7",
+    "processors": "minecraft:empty",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  }
+ ]
+}

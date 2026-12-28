@@ -1,0 +1,1614 @@
+{
+ "cataclysm:entities/amethyst_crab": {
+  "act": 1,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/mossy_golem": {
+  "act": 1,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/overgrown_colossus": {
+  "act": 1,
+  "kind": "boss"
+ },
+ "mowziesmobs:entities/umvuthi": {
+  "act": 1,
+  "kind": "boss"
+ },
+ "aquamirae:chests/camp_barrel": {
+  "act": 1,
+  "kind": "common"
+ },
+ "betterdungeons:small_dungeon/chests/loot_piles": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/bathhouse/bathhouse_normal": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/giant_mushroom/red_giant_mushroom": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/giant_mushroom/twin_giant_mushroom": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/greenwood_pub/greenwood_pub_normal": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/illager_campsite/illager_campsite_tent": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/jungle_tree_house/jungle_tree_house_normal": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/merchant_campsite/merchant_campsite_tent": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/mushroom_house/mushroom_house_normal": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/small_blimp/small_blimp_redstone_chamber": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/small_prairie_house/small_prairie_house_normal": {
+  "act": 1,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/small_prairie_house/small_prairie_house_ruined": {
+  "act": 1,
+  "kind": "common"
+ },
+ "illagerinvasion:chests/sorcerer_hut": {
+  "act": 1,
+  "kind": "common"
+ },
+ "minecraft:chests/abandoned_mineshaft": {
+  "act": 1,
+  "kind": "common"
+ },
+ "minecraft:chests/igloo_chest": {
+  "act": 1,
+  "kind": "common"
+ },
+ "minecraft:chests/ruined_portal": {
+  "act": 1,
+  "kind": "common"
+ },
+ "minecraft:chests/shipwreck_supply": {
+  "act": 1,
+  "kind": "common"
+ },
+ "minecraft:chests/spawn_bonus_chest": {
+  "act": 1,
+  "kind": "common"
+ },
+ "minecraft:chests/underwater_ruin_small": {
+  "act": 1,
+  "kind": "common"
+ },
+ "netherman:chests/believer_loot": {
+  "act": 1,
+  "kind": "common"
+ },
+ "rpgpack:chests/act_1_common": {
+  "act": 1,
+  "kind": "common"
+ },
+ "saintsdragons:chests/ivy_house_barrel": {
+  "act": 1,
+  "kind": "common"
+ },
+ "terralith:desert_outpost": {
+  "act": 1,
+  "kind": "common"
+ },
+ "terralith:ruin/glacial/junk": {
+  "act": 1,
+  "kind": "common"
+ },
+ "terralith:underground/chest": {
+  "act": 1,
+  "kind": "common"
+ },
+ "terralith:witch_hut": {
+  "act": 1,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/drake_nest_loot": {
+  "act": 1,
+  "kind": "common"
+ },
+ "mowziesmobs:entities/frostmaw": {
+  "act": 1,
+  "kind": "gate"
+ },
+ "dungeons_arise:chests/bathhouse/bathhouse_barrels": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/fishing_hut/fishing_hut_barrels": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/greenwood_pub/greenwood_pub_barrels_hallways": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/greenwood_pub/greenwood_pub_barrels_normal": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_campsite/illager_campsite_map": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_campsite/illager_campsite_supply": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_windmill/illager_windmill_barrels": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/jungle_tree_house/jungle_tree_house_barrels": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/merchant_campsite/merchant_campsite_map": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/merchant_campsite/merchant_campsite_supply": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mushroom_house/mushroom_house_barrels": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/small_blimp/small_blimp_coal_storage": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/small_prairie_house/small_prairie_house_barrels": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "rpgpack:chests/act_1_supply": {
+  "act": 1,
+  "kind": "supply"
+ },
+ "betterdungeons:spider_dungeon/chests/egg_room": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "cataclysm:chests/amethyst_nest_chest": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/illager_windmill/illager_windmill_treasure": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/jungle_tree_house/jungle_tree_house_treasure": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/lighthouse/lighthouse_top": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/mushroom_house/mushroom_house_treasure": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/small_blimp/small_blimp_treasure": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "minecraft:chests/buried_treasure": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "minecraft:chests/pillager_outpost": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "minecraft:chests/simple_dungeon": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "minecraft:chests/underwater_ruin_big": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "mowziesmobs:chests/umvuthana_grove_chest": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "rpgpack:chests/act_1_treasure": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "saintsdragons:chests/ivy_house_chest": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "terralith:ruin/glacial/main_cs": {
+  "act": 1,
+  "kind": "treasure"
+ },
+ "block_factorys_bosses:entities/sandworm": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "block_factorys_bosses:entities/yeti": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "cataclysm:entities/coralssus": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/cloud_golem": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/dune_sentinel": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/frostbitten_golem": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "monsterexpansion:entities/ignathos": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "mowziesmobs:entities/ferrous_wroughtnaut": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "mowziesmobs:entities/sculptor": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/ferox_death_worm": {
+  "act": 2,
+  "kind": "boss"
+ },
+ "aquamirae:chests/ship_1": {
+  "act": 2,
+  "kind": "common"
+ },
+ "aquamirae:chests/ship_2": {
+  "act": 2,
+  "kind": "common"
+ },
+ "betterdungeons:skeleton_dungeon/chests/common": {
+  "act": 2,
+  "kind": "common"
+ },
+ "betterdungeons:zombie_dungeon/chests/common": {
+  "act": 2,
+  "kind": "common"
+ },
+ "block_factorys_bosses:chests/dragon_tower_common": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/abandoned_temple/abandoned_temple_entrance": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/bandit_towers/bandit_towers_gardens": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/bandit_towers/bandit_towers_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/bandit_towers/bandit_towers_rooms": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/bandit_village/bandit_village_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/bandit_village/bandit_village_tents": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/foundry/foundry_lava_pit": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/foundry/foundry_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/foundry/foundry_passage_exterior": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/foundry/foundry_passage_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/illager_fort/illager_fort_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_room_forge": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_room_garden": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_room_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_room_table": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/monastery/monastery_bridges": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/plague_asylum/plague_asylum_cells": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/plague_asylum/plague_asylum_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/scorched_mines/scorched_mines_housing": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/scorched_mines/scorched_mines_hub": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/scorched_mines/scorched_mines_normal": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/thornborn_towers/thornborn_towers_rooms": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_rooms": {
+  "act": 2,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_enchants": {
+  "act": 2,
+  "kind": "common"
+ },
+ "illagerinvasion:chests/illager_fort_ground": {
+  "act": 2,
+  "kind": "common"
+ },
+ "illagerinvasion:chests/illager_fort_tower": {
+  "act": 2,
+  "kind": "common"
+ },
+ "illagerinvasion:chests/illusioner_tower_entrance": {
+  "act": 2,
+  "kind": "common"
+ },
+ "illagerinvasion:chests/illusioner_tower_stairs": {
+  "act": 2,
+  "kind": "common"
+ },
+ "netherman:chests/hospital_loot": {
+  "act": 2,
+  "kind": "common"
+ },
+ "rpgpack:chests/act_2_common": {
+  "act": 2,
+  "kind": "common"
+ },
+ "terralith:mage/barracks": {
+  "act": 2,
+  "kind": "common"
+ },
+ "terralith:mage/extras": {
+  "act": 2,
+  "kind": "common"
+ },
+ "terralith:spire/common": {
+  "act": 2,
+  "kind": "common"
+ },
+ "terralith:spire/junk": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/sand_dungeon_loot": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/zombiewarrior_outpost_loot": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:entities/hydra": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:entities/lich_re": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:entities/solscarab_maximus": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:entities/the_earthloong": {
+  "act": 2,
+  "kind": "common"
+ },
+ "threateningly_mobs:entities/the_regalhart": {
+  "act": 2,
+  "kind": "common"
+ },
+ "block_factorys_bosses:entities/infernal_dragon": {
+  "act": 2,
+  "kind": "gate"
+ },
+ "dungeons_arise:chests/abandoned_temple/abandoned_temple_map": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/bandit_towers/bandit_towers_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/bandit_towers/bandit_towers_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/bandit_village/bandit_village_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/bandit_village/bandit_village_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/foundry/foundry_chains": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_corsair/illager_corsair_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_corsair/illager_corsair_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_fort/illager_fort_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_galley/illager_galley_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/illager_galley/illager_galley_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_room_bookshelf": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_room_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mining_system/mining_system_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/monastery/monastery_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/monastery/monastery_map": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mushroom_mines/mushroom_mines_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mushroom_mines/mushroom_mines_ores": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mushroom_mines/mushroom_mines_tools": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mushroom_village/mushroom_village_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/plague_asylum/plague_asylum_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/plague_asylum/plague_asylum_potions": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/plague_asylum/plague_asylum_storage": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/scorched_mines/scorched_mines_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/thornborn_towers/thornborn_towers_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_barrels": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "rpgpack:chests/act_2_supply": {
+  "act": 2,
+  "kind": "supply"
+ },
+ "aquamirae:chests/frozen_chest": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "aquamirae:chests/maze_camp_chest": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "betterdungeons:skeleton_dungeon/chests/middle": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "betterdungeons:zombie_dungeon/chests/special": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "betterdungeons:zombie_dungeon/chests/tombstone": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "block_factorys_bosses:chests/dragon_tower": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/abandoned_temple/abandoned_temple_top": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/bandit_towers/bandit_towers_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/ceryneian_hind/ceryneian_hind_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/foundry/foundry_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/illager_corsair/illager_corsair_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/illager_fort/illager_fort_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/illager_galley/illager_galley_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/infested_temple/infested_temple_top_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/mining_system/mining_system_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/mushroom_village/mushroom_village_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/plague_asylum/plague_asylum_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/scorched_mines/scorched_mines_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/typhon/typhon_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "legendary_monsters:chests/cloudy_temple_loot_table": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "minecraft:chests/desert_pyramid": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "minecraft:chests/jungle_temple": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "minecraft:chests/shipwreck_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "minecraft:chests/woodland_mansion": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "mowziesmobs:chests/monastery_chest": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "rpgpack:chests/act_2_treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "terralith:mage/treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "terralith:spire/rare": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "terralith:spire/treasure": {
+  "act": 2,
+  "kind": "treasure"
+ },
+ "aether:chests/dungeon/gold/gold_dungeon_reward": {
+  "act": 3,
+  "kind": "aether_gold"
+ },
+ "aether:chests/dungeon/silver/silver_dungeon_reward": {
+  "act": 3,
+  "kind": "aether_silver"
+ },
+ "aether:entities/slider": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "aether:entities/sun_spirit": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "aether:entities/valkyrie_queen": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "cataclysm:entities/wadjet": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/lava_eater": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/skeletosaurus": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/warped_fungussus": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/withered_abomination": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "minecraft:entities/wither": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "netherman:entities/gilded_golem": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "rpgpack:chests/act_3_boss": {
+  "act": 3,
+  "kind": "boss"
+ },
+ "aether:chests/dungeon/bronze/bronze_dungeon": {
+  "act": 3,
+  "kind": "common"
+ },
+ "aether:chests/dungeon/silver/silver_dungeon": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterdungeons:small_nether_dungeon/chests/common": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterfortresses:chests/beacon": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterfortresses:chests/extra": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterfortresses:chests/hall": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterfortresses:chests/quarters": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterfortresses:chests/storage": {
+  "act": 3,
+  "kind": "common"
+ },
+ "betterfortresses:chests/worship": {
+  "act": 3,
+  "kind": "common"
+ },
+ "block_factorys_bosses:chests/underworld_arena_common": {
+  "act": 3,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/heavenly_rider/heavenly_rider_normal": {
+  "act": 3,
+  "kind": "common"
+ },
+ "incendium:cvill/blacksmith": {
+  "act": 3,
+  "kind": "common"
+ },
+ "incendium:cvill/medium": {
+  "act": 3,
+  "kind": "common"
+ },
+ "incendium:lab/piglin_loot": {
+  "act": 3,
+  "kind": "common"
+ },
+ "incendium:pipeline/uncommon": {
+  "act": 3,
+  "kind": "common"
+ },
+ "incendium:quartz_flats/kitchen_basic": {
+  "act": 3,
+  "kind": "common"
+ },
+ "incendium:quartz_flats/kitchen_treasure": {
+  "act": 3,
+  "kind": "common"
+ },
+ "minecraft:chests/bastion_bridge": {
+  "act": 3,
+  "kind": "common"
+ },
+ "minecraft:chests/bastion_hoglin_stable": {
+  "act": 3,
+  "kind": "common"
+ },
+ "minecraft:chests/bastion_other": {
+  "act": 3,
+  "kind": "common"
+ },
+ "minecraft:chests/nether_bridge": {
+  "act": 3,
+  "kind": "common"
+ },
+ "netherman:chests/blacksmith_loot": {
+  "act": 3,
+  "kind": "common"
+ },
+ "netherman:chests/mansion_ordinary_loot": {
+  "act": 3,
+  "kind": "common"
+ },
+ "rpgpack:chests/act_3_common": {
+  "act": 3,
+  "kind": "common"
+ },
+ "block_factorys_bosses:entities/underworld_knight": {
+  "act": 3,
+  "kind": "gate"
+ },
+ "dungeons_arise:chests/heavenly_rider/heavenly_rider_barrels": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:cvill/butcher": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:cvill/farmer": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:cvill/low": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:cvill/lumberjack": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:lab/basalt": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:lab/junk": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:pipeline/common": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:pipeline/junk": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:quartz_flats/kitchen_junk": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:reactor/junk": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:reactor/office": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "incendium:reactor/waste": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "rpgpack:chests/act_3_supply": {
+  "act": 3,
+  "kind": "supply"
+ },
+ "aether:chests/dungeon/bronze/bronze_dungeon_reward": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "betterfortresses:chests/keep": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "betterfortresses:chests/obsidian": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "betterfortresses:chests/puzzle": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "betteroceanmonuments:chests/upper_side_chamber": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "block_factorys_bosses:chests/underworld_arena_rare": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "block_factorys_bosses:chests/underworld_arena_vault": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "cataclysm:chests/desert_treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "grand_bastions:chests/royal_vault": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:lab/rare": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:lab/treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:pipeline/rare": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:pipeline/treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:quartz_flats/kitchen_extra_treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:reactor/office_treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "incendium:reactor/treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "minecraft:chests/bastion_treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "netherman:chests/mansion_rare_loot": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "rpgpack:chests/act_3_treasure": {
+  "act": 3,
+  "kind": "treasure"
+ },
+ "block_factorys_bosses:entities/kraken": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "cataclysm:entities/aptrgangr": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "deeperdarker:entities/stalker": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "eeeabsmobs:entities/immortal": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "eeeabsmobs:entities/nameless_guardian": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "eeeabsmobs:entities/relic_annihilator": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/ancient_guardian": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/beheaded_knight": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/posessed_paladin": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/resurrected_knight": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "monsterexpansion:entities/rakoth": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "monsterexpansion:entities/skrythe": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/ferox_iceworm": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/terra_dragon_re": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/the_inferno": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "ydtwo:entities/twisted_warden": {
+  "act": 4,
+  "kind": "boss"
+ },
+ "betterstrongholds:chests/common": {
+  "act": 4,
+  "kind": "common"
+ },
+ "betterstrongholds:chests/mess": {
+  "act": 4,
+  "kind": "common"
+ },
+ "betterstrongholds:chests/prison_lg": {
+  "act": 4,
+  "kind": "common"
+ },
+ "betterstrongholds:chests/trap": {
+  "act": 4,
+  "kind": "common"
+ },
+ "cataclysm:chests/abandoned": {
+  "act": 4,
+  "kind": "common"
+ },
+ "deeperdarker:chests/ancient_temple_basement": {
+  "act": 4,
+  "kind": "common"
+ },
+ "deeperdarker:chests/ancient_temple_storage": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_theater": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/keep_kayra/keep_kayra_library_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/keep_kayra/keep_kayra_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/mechanical_nest/mechanical_nest_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_gardens": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_library": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_rooms": {
+  "act": 4,
+  "kind": "common"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_towers": {
+  "act": 4,
+  "kind": "common"
+ },
+ "eeeabsmobs:chests/coreforge_ruins_factory": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/barracks": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/blacksmith": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/generic_big": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/greenhouse_secret": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/ice": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/library": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/barrel/monument": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:castle/treasure/quartz": {
+  "act": 4,
+  "kind": "common"
+ },
+ "incendium:sanctum/lower_loot": {
+  "act": 4,
+  "kind": "common"
+ },
+ "legendary_monsters:chests/ancient_stronghold_loot_table": {
+  "act": 4,
+  "kind": "common"
+ },
+ "legendary_monsters:chests/collapsed_kingdom_basic_loot_table": {
+  "act": 4,
+  "kind": "common"
+ },
+ "minecraft:chests/ancient_city": {
+  "act": 4,
+  "kind": "common"
+ },
+ "minecraft:chests/ancient_city_ice_box": {
+  "act": 4,
+  "kind": "common"
+ },
+ "minecraft:chests/stronghold_corridor": {
+  "act": 4,
+  "kind": "common"
+ },
+ "minecraft:chests/stronghold_crossing": {
+  "act": 4,
+  "kind": "common"
+ },
+ "rpgpack:chests/act_4_common": {
+  "act": 4,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/flame_dungeon_rare_loot": {
+  "act": 4,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/forest_dungeon_great_loot": {
+  "act": 4,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/forest_dungeon_rare_loot": {
+  "act": 4,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/ice_dungeon_rare_loot": {
+  "act": 4,
+  "kind": "common"
+ },
+ "minecraft:entities/warden": {
+  "act": 4,
+  "kind": "gate"
+ },
+ "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_supply": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_barrels": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_supply": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "illagerinvasion:chests/labyrinth_map": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/alchemist": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/food": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/food_low": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/generic": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/library_low": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/lumber": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/barrel/random": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:castle/tower_barrel": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:sanctum/brewery": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "incendium:sanctum/common_loot": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "rpgpack:chests/act_4_supply": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "threateningly_mobs:chests/flame_dungeon_normal_loot": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "threateningly_mobs:chests/forest_dungeon_normal_loot": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "threateningly_mobs:chests/ice_dungeon_normal_loot": {
+  "act": 4,
+  "kind": "supply"
+ },
+ "betterstrongholds:chests/armoury": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "betterstrongholds:chests/cmd_yung": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "betterstrongholds:chests/crypt": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "betterstrongholds:chests/grand_library": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "betterstrongholds:chests/treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "cataclysm:chests/abandoned_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "deeperdarker:chests/ancient_temple_apex": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "deeperdarker:chests/ancient_temple_fountain": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "deeperdarker:chests/ancient_temple_secret": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/keep_kayra/keep_kayra_library_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/keep_kayra/keep_kayra_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "eeeabsmobs:chests/coreforge_ruins_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "illagerinvasion:chests/labyrinth": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "illagerinvasion:entities/invoker": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "incendium:castle/king_statue": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "incendium:sanctum/coffin": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "incendium:sanctum/tax_collector": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "legendary_monsters:chests/abandoned_crypt_loot_table": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "legendary_monsters:chests/ancient_stronghold_luxury_loot_table": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "legendary_monsters:chests/collapsed_kingdom_luxury_loot_table": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "minecraft:chests/ancient_city_center": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "minecraft:chests/illager_mansion/ancient_city_raid_chest": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "minecraft:chests/stronghold_library": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "rpgpack:chests/act_4_treasure": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "threateningly_mobs:chests/flame_dungeon_boss_loot": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "threateningly_mobs:chests/forest_dungeon_boss_loot": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "threateningly_mobs:chests/ice_dungeon_boss_loot": {
+  "act": 4,
+  "kind": "treasure"
+ },
+ "cataclysm:entities/ender_golem": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "cataclysm:entities/netherite_monstrosity": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "cataclysm:entities/the_harbinger": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "eeeabsmobs:entities/realm_warden": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/annihilation_pursuer": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/endersent": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/shulker_mimic": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "monsterexpansion:entities/leivekilth": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "monsterexpansion:entities/rhyza": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "rpgpack:bosses/ender_dragon": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/abyss_fang": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/titan_rabbit_re": {
+  "act": 5,
+  "kind": "boss"
+ },
+ "dungeons_arise:chests/aviary/aviary_normal": {
+  "act": 5,
+  "kind": "common"
+ },
+ "legendary_monsters:chests/space_station_loot_table_basic": {
+  "act": 5,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/distortion_loot": {
+  "act": 5,
+  "kind": "common"
+ },
+ "threateningly_mobs:chests/distortion_tower_loot": {
+  "act": 5,
+  "kind": "common"
+ },
+ "cataclysm:entities/ender_guardian": {
+  "act": 5,
+  "kind": "gate"
+ },
+ "dungeons_arise:chests/aviary/aviary_barrels": {
+  "act": 5,
+  "kind": "supply"
+ },
+ "cataclysm:entities/the_prowler": {
+  "act": 5,
+  "kind": "treasure"
+ },
+ "dungeons_arise:chests/aviary/aviary_treasure": {
+  "act": 5,
+  "kind": "treasure"
+ },
+ "legendary_monsters:chests/space_station_loot_table_luxury": {
+  "act": 5,
+  "kind": "treasure"
+ },
+ "minecraft:chests/end_city_treasure": {
+  "act": 5,
+  "kind": "treasure"
+ },
+ "rpgpack:chests/act_5_treasure": {
+  "act": 5,
+  "kind": "treasure"
+ },
+ "threateningly_mobs:chests/distortion_tower_boss_loot": {
+  "act": 5,
+  "kind": "treasure"
+ },
+ "cataclysm:entities/ancient_remnant": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "cataclysm:entities/ignis": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "cataclysm:entities/maledictus": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "cataclysm:entities/scylla": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "cataclysm:entities/the_leviathan": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "legendary_monsters:entities/the_obliterator": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "netherman:entities/azazel": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "threateningly_mobs:entities/corrupted_heroicsoul": {
+  "act": 6,
+  "kind": "boss"
+ },
+ "cataclysm:entities/clawdian": {
+  "act": 6,
+  "kind": "common"
+ },
+ "netherman:chests/azazel_barrel": {
+  "act": 6,
+  "kind": "common"
+ },
+ "netherman:chests/azazel_human_barrel": {
+  "act": 6,
+  "kind": "common"
+ },
+ "netherman:entities/bell_guardian": {
+  "act": 6,
+  "kind": "common"
+ },
+ "netherman:entities/azazel_human": {
+  "act": 6,
+  "kind": "gate"
+ },
+ "cataclysm:chests/acropolis_treasure": {
+  "act": 6,
+  "kind": "treasure"
+ },
+ "cataclysm:chests/frosted_prison_treasure": {
+  "act": 6,
+  "kind": "treasure"
+ },
+ "cataclysm:entities/kobolediator": {
+  "act": 6,
+  "kind": "treasure"
+ },
+ "netherman:chests/maze_loot": {
+  "act": 6,
+  "kind": "treasure"
+ },
+ "rpgpack:chests/act_6_treasure": {
+  "act": 6,
+  "kind": "treasure"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "terralith:highlands",
+   "required": false
+  },
+  {
+   "id": "terralith:steppe",
+   "required": false
+  },
+  {
+   "id": "terralith:brushland",
+   "required": false
+  }
+ ]
+}

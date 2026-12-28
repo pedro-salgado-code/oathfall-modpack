@@ -1,0 +1,280 @@
+{
+ "name": "incendium:generic",
+ "fallback": "incendium:castle/roof_1x1",
+ "elements": [
+  {
+   "weight": 12,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_1",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 12,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_2",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_3",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_4",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_8",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/rooms/1x1/archery_tower",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "location": "incendium:castle/rooms/1x1/pig_ben",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:axis_aligned_linear_pos",
+          "axis": "y",
+          "min_dist": 65,
+          "max_dist": 68,
+          "min_chance": 0,
+          "max_chance": 1
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:basalt"
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:air"
+         },
+         "output_state": {
+          "Name": "minecraft:basalt",
+          "Properties": {
+           "axis": "y"
+          }
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:axis_aligned_linear_pos",
+          "axis": "y",
+          "min_dist": 65,
+          "max_dist": 68,
+          "min_chance": 0,
+          "max_chance": 1
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:netherrack"
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:air"
+         },
+         "output_state": {
+          "Name": "minecraft:netherrack"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:axis_aligned_linear_pos",
+          "axis": "y",
+          "min_dist": 65,
+          "max_dist": 68,
+          "min_chance": 0,
+          "max_chance": 1
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:blackstone"
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:air"
+         },
+         "output_state": {
+          "Name": "minecraft:blackstone"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:axis_aligned_linear_pos",
+          "axis": "y",
+          "min_dist": 65,
+          "max_dist": 68,
+          "min_chance": 0,
+          "max_chance": 1
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:soul_sand"
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:air"
+         },
+         "output_state": {
+          "Name": "minecraft:soul_sand"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:axis_aligned_linear_pos",
+          "axis": "y",
+          "min_dist": 65,
+          "max_dist": 68,
+          "min_chance": 0,
+          "max_chance": 1
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:soul_soil"
+         },
+         "input_predicate": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:air"
+         },
+         "output_state": {
+          "Name": "minecraft:soul_soil"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:lava",
+          "probability": 0.99,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:flamelarva"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:fire_lizard"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_6",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "location": "incendium:castle/roofs/roof_1x1_short1",
+    "processors": "incendium:nuclear_option",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  }
+ ]
+}

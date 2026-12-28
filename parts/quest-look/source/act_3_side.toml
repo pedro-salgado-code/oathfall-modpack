@@ -1,0 +1,11 @@
+# Written by side_tabs.py. Change it there.
+number = "Act III"
+title = "Side Quests"
+chapter = "act_3_side"
+nudge = true
+area = [-7.4, -4.8, 15.4, 12.8]
+heading = [4.0, -3.0999999999999996]
+compass = [13.2, 10.8]
+labels = [["The Burning Shore", 11.8, 5.5]]
+marks = [["island", 12.6, 1.0, 2.0], ["volcano", 12.6, 4.5, 2.2]]
+regions = [["home", -3, -3.6], ["home", 4, -3.4], ["cloud", 11.8, -3.4], ["home", -4.6, 0.0], ["home", 1.0, 0.2], ["home", 5.4, -0.1], ["cloud", 10.4, 0.0], ["cloud", 14.2, 0.3], ["basalt", -4.6, 2.5], ["basalt", 1.8, 2.7], ["basalt", 4.6000000000000005, 2.4], ["cloud", 11.3, 2.5], ["cloud", 14.2, 2.8], ["crimson", -4.6, 5.0], ["crimson", 1.0, 5.2], ["crimson", 5.4, 4.9], ["lava", 10.4, 5.0], ["lava", 14.2, 5.3], ["golden", -4.6, 7.5], ["golden", 1.8, 7.7], ["golden", 4.6000000000000005, 7.4], ["crimson", 11.3, 7.5], ["crimson", 14.2, 7.8], ["warped", -4.6, 10.0], ["warped", 1.0, 10.2], ["warped", 5.4, 9.9], ["soul", 10.4, 10.0], ["soul", 14.2, 10.3]]

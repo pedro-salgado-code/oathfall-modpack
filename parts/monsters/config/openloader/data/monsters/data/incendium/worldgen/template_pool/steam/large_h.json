@@ -1,0 +1,251 @@
+{
+ "name": "incendium:pipes/pipe_start",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 2,
+   "element": {
+    "location": "incendium:pipeline/large_h",
+    "processors": "incendium:pipe_large",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "location": "incendium:pipeline/large_hv",
+    "processors": "incendium:pipe_large",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "location": "incendium:pipeline/large_vh",
+    "processors": "incendium:pipe_large",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:pipeline/starter1",
+    "processors": {
+     "processors": [
+      {
+       "rules": [
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:cave_air"
+         },
+         "input_predicate": {
+          "block": "minecraft:cobweb",
+          "probability": 0.5,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:gilded_blackstone"
+         },
+         "input_predicate": {
+          "block": "minecraft:blackstone",
+          "probability": 0.3,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:red_nether_bricks",
+          "probability": 0.1,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:red_nether_brick_stairs",
+          "probability": 0.1,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:cave_air"
+         },
+         "input_predicate": {
+          "block": "minecraft:cyan_terracotta",
+          "probability": 0.01,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:gray_concrete"
+         },
+         "input_predicate": {
+          "block": "minecraft:cyan_terracotta",
+          "probability": 0.1,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Properties": {
+           "level": "0"
+          },
+          "Name": "minecraft:lava"
+         },
+         "input_predicate": {
+          "block": "minecraft:air",
+          "predicate_type": "minecraft:block_match"
+         },
+         "location_predicate": {
+          "block": "minecraft:lava",
+          "predicate_type": "minecraft:block_match"
+         }
+        },
+        {
+         "position_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:cobweb"
+         },
+         "input_predicate": {
+          "block": "minecraft:air",
+          "probability": 0.005,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        }
+       ],
+       "processor_type": "minecraft:rule"
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:flamelarva"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:fire_lizard"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:pipeline/starter2",
+    "processors": "incendium:pipe_large",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  }
+ ]
+}

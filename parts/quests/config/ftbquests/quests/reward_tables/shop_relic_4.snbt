@@ -1,0 +1,21 @@
+{
+	id: "4B30DBAAE18D4330"
+	order_index: 1016
+	title: "Superior relic"
+	icon: "relics_rpgs:superior_use_area_attack_damage"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:superior_use_zone_healing_taken"
+		}
+		{
+			item: "relics_rpgs:superior_use_area_attack_damage"
+		}
+		{
+			item: "relics_rpgs:superior_use_area_defense_health"
+		}
+		{
+			item: "relics_rpgs:superior_use_zone_spell_power"
+		}
+	]
+}

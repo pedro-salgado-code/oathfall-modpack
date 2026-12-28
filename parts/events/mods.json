@@ -1,0 +1,9 @@
+[
+ {"file": "Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar", "project": 1621796, "id": 9464220, "side": "both"},
+ {"file": "Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar", "project": 1621820, "id": 9464223, "side": "both"},
+ {"file": "Enhanced-Celestials-2-Shaders-Forge-1.20.1-1.0.0.5.jar", "project": 1621851, "id": 9464276, "side": "client"},
+ {"file": "Corgilib-Forge-1.20.1-4.0.3.6.jar", "project": 693313, "id": 9113598, "side": "both"},
+ {"file": "Data_Anchor-forge-1.20.1-1.0.0.24.jar", "project": 1203668, "id": 9372695, "side": "both"},
+ {"file": "The-Hordes-1.20.1-1.6.3j-all.jar", "project": 485779, "id": 10217307, "side": "both"},
+ {"file": "Atlas Lib-1.20.1-1.1.12.jar", "project": 463826, "id": 5254550, "side": "both"}
+]

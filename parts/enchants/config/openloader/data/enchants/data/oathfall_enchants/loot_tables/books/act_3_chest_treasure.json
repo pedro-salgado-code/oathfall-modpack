@@ -1,0 +1,94 @@
+{
+ "type": "minecraft:generic",
+ "pools": [
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "minecraft:random_chance",
+     "chance": 0.06
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_enchantments",
+       "enchantments": {
+        "oathfall_enchants:chain_lightning": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_enchantments",
+       "enchantments": {
+        "oathfall_enchants:ember_step": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_enchantments",
+       "enchantments": {
+        "oathfall_enchants:frostbite": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_enchantments",
+       "enchantments": {
+        "oathfall_enchants:battle_rhythm": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_enchantments",
+       "enchantments": {
+        "oathfall_enchants:maelstrom": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_enchantments",
+       "enchantments": {
+        "oathfall_enchants:restless_souls": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

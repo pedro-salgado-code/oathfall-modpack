@@ -1,0 +1,821 @@
+{
+	id: "03D10C86ACFC4916"
+	group: "3A6715043A51EB5F"
+	order_index: 9
+	filename: "act_4_side"
+	title: "Side Quests"
+	icon: "minecraft:netherite_sword"
+	subtitle: [
+		"Netherite weapons, armor from monsters and guards for your village."
+		"Start with: The shop that never closes"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "01960BA5EE1F98DC"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_4_side.png"
+			x: 4.0d
+			y: 4.0d
+			width: 26.6d
+			height: 20.533d
+		}
+	]
+	quests: [
+		{
+			id: "01960BA5EE1F98DC"
+			title: "The shop that never closes"
+			icon: "easy_villagers:auto_trader"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Put a villager into an &bauto trader&r, pick one trade, and it goes on trading while you are at sea with a kraken. Hoppers bring the goods in and take the emeralds out."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "30EE083E45C1F20D"
+					type: "item"
+					item: "easy_villagers:auto_trader"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "148094113328BEEF"
+					type: "item"
+					item: "minecraft:emerald_block"
+					count: 4
+				}
+				{
+					id: "7F088F8D88A98D17"
+					type: "item"
+					item: "minecraft:hopper"
+					count: 4
+				}
+				{
+					id: "43D158FD7AB3F5DB"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "71CEE64E1AB46C20"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3FFDD26448C8C113"
+			title: "The town watch"
+			icon: "minecraft:iron_sword"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Not every kingdom has to fall. Sneak and right click a villager without a job with a sword or a crossbow in your hand, and they join the guard. Give them better gear when you can."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "62334061EE0AD861"
+					type: "stat"
+					title: "Turn 3 villagers into guards"
+					icon: "minecraft:chest"
+					stat: "guardvillagers:guards_made"
+					value: 3
+				}
+			]
+			rewards: [
+				{
+					id: "6541C6B285D5A4EC"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 32
+				}
+				{
+					id: "1F978FD6B2AA465A"
+					type: "item"
+					item: "minecraft:crossbow"
+					count: 2
+				}
+				{
+					id: "1618D85274AD53BB"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "41933CE2BC294670"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "5FD69E0C7138502A"
+			title: "Black and gold"
+			icon: "minecraft:netherite_sword"
+			x: 0.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"You have saved netherite scrap since the Nether. Spend the first ingot on the weapon of your class, because these knights have thick armor."
+				""
+				"The first &6unique swords&r with powers of their own also hide in the chests of this act."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "33A35885924639DD"
+					type: "checkmark"
+					title: "My weapon is netherite level"
+				}
+			]
+			rewards: [
+				{
+					id: "51E39228583E07DC"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 4
+				}
+				{
+					id: "03EC2A6964FD1E54"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 32
+				}
+				{
+					id: "559371451CE537A0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "14EDE6481B0C4D9D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "2F45AB9C3CB72F5F"
+			title: "Crown jewels"
+			icon: "jewelry:netherite_ruby_ring"
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Rings and necklaces go up to netherite as well. Match the gem to your class. The tooltip tells you what it makes stronger."
+			]
+			dependencies: [
+				"5FD69E0C7138502A"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "4DE64692F9C01CD5"
+					type: "checkmark"
+					title: "I wear netherite jewelry"
+				}
+			]
+			rewards: [
+				{
+					id: "53FD5A1AA90FD564"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 24
+				}
+				{
+					id: "13C66B8CBB65176C"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 2
+				}
+				{
+					id: "4E4826DDB5F31C13"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "065EFD24DB8FA3B5"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "4536AA81FB716AE8"
+			title: "Enchantments without regret"
+			icon: "enchantinginfuser:advanced_enchanting_infuser"
+			x: 5.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Two netherite ingots turn your infuser into an advanced one. It changes and removes enchantments that are already on an item, so nothing you find is wasted."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "3BC083D53832815E"
+					type: "item"
+					item: "enchantinginfuser:advanced_enchanting_infuser"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "342E7542CE9B013B"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 64
+				}
+				{
+					id: "3223413C4A2D8C7B"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 32
+				}
+				{
+					id: "07173719F600A97F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "74616133C8B189E1"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "16CA39CFCDCDDB34"
+			title: "Wear what you hunt"
+			icon: "monsterexpansion:skrythe_chestplate"
+			x: 7.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Fangs, plates and horns are no use in a chest. Make a piece of armor from one of your great hunts. Every set has its own power."
+			]
+			dependencies: [
+				"151CF86433130AB1"
+			]
+			tasks: [
+				{
+					id: "2DD31555898994BE"
+					type: "advancement"
+					title: "Craft a piece of monster armor"
+					icon: "monsterexpansion:skrythe_chestplate"
+					advancement: "monsterexpansion:craft_monster_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "59487B8A3A52052F"
+					type: "item"
+					item: "monsterexpansion:monster_hardbone"
+					count: 8
+				}
+				{
+					id: "55EAA72385F8861F"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "6E19D3B84DF4445F"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "6C0AD2C6A90D295B"
+			title: "Dressed in darkness"
+			icon: "deeperdarker:warden_chestplate"
+			x: 10.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Four plates of Warden carapace, an echo shard and some phantom membrane make a &breinforced echo shard&r. With the template from the temple it upgrades a piece of netherite gear."
+			]
+			dependencies: [
+				"5B80F6E99BD65CCE"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "527E16CD9201378D"
+					type: "item"
+					item: "deeperdarker:reinforced_echo_shard"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3BEEE255E83252FF"
+					type: "item"
+					item: "minecraft:echo_shard"
+					count: 4
+				}
+				{
+					id: "2414DD1D64FDFAE5"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 4
+				}
+				{
+					id: "77036481AC41BD4D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "290DBDACFEFC0C30"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "6FE4A7E5E755CEA6"
+			title: "A small friend with a big hammer"
+			icon: "monsterexpansion:kobeko_locator"
+			x: 0.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"&eKobekos&r are little hunters who roam the wild. Give one a &6golden apple&r and it fights at your side. You can dress it in armor made from the monsters you beat together."
+			]
+			dependencies: [
+				"151CF86433130AB1"
+			]
+			tasks: [
+				{
+					id: "73FE4A3D7BD33E75"
+					type: "checkmark"
+					title: "We are friends now"
+				}
+			]
+			rewards: [
+				{
+					id: "25C51FBEB96E4B03"
+					type: "item"
+					item: "monsterexpansion:kobeko_iron_helmet"
+				}
+				{
+					id: "0D8AF7A172A6F0FF"
+					type: "item"
+					item: "monsterexpansion:kobeko_iron_chestplate"
+				}
+				{
+					id: "3C8FFFA516962D3B"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "076B998BBCEDE1B2"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "105BCC0AB421C4BA"
+			title: "At your service"
+			icon: "legendary_monsters:knight_summoner"
+			x: 2.5d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"The paladin left a &dcorrupted soul&r behind, and it wants to do some good. With iron and a Knight's Sword it becomes a &7Knight Summoner&r."
+				""
+				"Your own knight blocks, fights and follows you. If he falls, a few ingots bring him back. A golden halberd in place of the sword gives you a guard with a wider swing."
+			]
+			dependencies: [
+				"2D92523466E09D99"
+			]
+			tasks: [
+				{
+					id: "3C34B6E71E1E1283"
+					type: "item"
+					item: "legendary_monsters:knight_summoner"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "60D51DCCA06F80AF"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 32
+				}
+				{
+					id: "5FC773FFA7E9F02E"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "73F693E28AAF96B3"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3DEE78E631F40DA2"
+			title: "Quiet steps"
+			icon: "minecraft:sculk_sensor"
+			x: 0.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Sneak near a sculk sensor so that it does not hear you. In the deep dark this is the difference between a visit and a funeral."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "431147635FA03641"
+					type: "advancement"
+					title: "Sneak past a sculk sensor"
+					icon: "minecraft:sculk_sensor"
+					advancement: "minecraft:adventure/avoid_vibration"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61C8652409145043"
+					type: "item"
+					item: "minecraft:white_wool"
+					count: 16
+				}
+				{
+					id: "26B009A2CEC12717"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:long_night_vision"
+						}
+					}
+				}
+				{
+					id: "59CE9A08B9487D78"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "75468AEBE1F1B12A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3B993EBA5D2D66DC"
+			title: "It spreads"
+			icon: "minecraft:sculk_catalyst"
+			x: 2.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Defeat a monster next to a sculk catalyst and watch what it does to the ground."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "17B5E0AA8D76A08D"
+					type: "advancement"
+					title: "Defeat a monster near a sculk catalyst"
+					icon: "minecraft:sculk_catalyst"
+					advancement: "minecraft:adventure/kill_mob_near_sculk_catalyst"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5671E4C0EA34CE93"
+					type: "item"
+					item: "minecraft:echo_shard"
+				}
+				{
+					id: "2920772A4ACF6B1F"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 8
+				}
+				{
+					id: "2AB67909600E21FD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5A152E9C9352D80A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "618328DF55C767EA"
+			title: "A friend in blue"
+			icon: "minecraft:allay_spawn_egg"
+			x: 5.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Illagers keep &bAllays&r in cages at their outposts and mansions. Free one and hand it an item. It will bring you more of the same."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0E8C6465B5D30ED7"
+					type: "advancement"
+					title: "Let an Allay bring you an item"
+					icon: "minecraft:allay_spawn_egg"
+					advancement: "minecraft:husbandry/allay_deliver_item_to_player"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5781F0B3DC670398"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 8
+				}
+				{
+					id: "26955A9E633F0869"
+					type: "item"
+					item: "minecraft:note_block"
+				}
+				{
+					id: "4658A0303B7C76E6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "5AA5E0769F23B4DF"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "0F1537CF822CED8F"
+			title: "Dragon's hoard"
+			icon: "minecraft:ender_chest"
+			x: 0.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Open three hundred and fifty dungeon chests in total. Dragons sleep on smaller piles than yours."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6B3BAF56428D3AAC"
+					type: "stat"
+					title: "Open 350 dungeon chests"
+					icon: "minecraft:chest"
+					stat: "lootr:looted_stat"
+					value: 350
+				}
+			]
+			rewards: [
+				{
+					id: "01306473DFE13BBA"
+					type: "random"
+					table_id: 6930184015548432761L
+				}
+				{
+					id: "0054603EE388FC21"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "2A0F8FFF090A6F6F"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "4C98DA7B18E9C47F"
+			title: "One against two thousand"
+			icon: "minecraft:netherite_sword"
+			x: 2.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Defeat two thousand creatures in total. The zombies have started to tell each other stories about you."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "060D4448E0D92DC0"
+					type: "stat"
+					title: "Defeat 2,000 creatures"
+					icon: "minecraft:chest"
+					stat: "minecraft:mob_kills"
+					value: 2000
+				}
+			]
+			rewards: [
+				{
+					id: "58750F7E4D146FCF"
+					type: "random"
+					table_id: 6930184015548432761L
+				}
+				{
+					id: "526F76A7A29F0D66"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "009FF837DF2348B7"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "32F9FD138251BDE7"
+			title: "Master of the sky"
+			icon: "icarus:black_dragon_wings"
+			x: 5.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Glide one hundred thousand blocks in total. By now the birds move out of your way."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5EC12F92C3D5ED40"
+					type: "stat"
+					title: "Glide 100,000 blocks"
+					icon: "minecraft:chest"
+					stat: "minecraft:aviate_one_cm"
+					value: 10000000
+				}
+			]
+			rewards: [
+				{
+					id: "75003FC9D569F746"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 64
+				}
+				{
+					id: "13806EFCA07E40FA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "21647B30053458EB"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "4C42B7EFC2C7E9BC"
+			title: "Two birds, one arrow"
+			icon: "minecraft:crossbow"
+			x: 7.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Stay up for three nights, wait for the phantoms, and take down two of them with a single piercing arrow. Then please go to bed."
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "759F1E3B62F80DAA"
+					type: "advancement"
+					title: "Hit two phantoms with one arrow"
+					icon: "minecraft:crossbow"
+					advancement: "minecraft:adventure/two_birds_one_arrow"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7461AF98B6011E45"
+					type: "item"
+					item: "minecraft:spectral_arrow"
+					count: 32
+				}
+				{
+					id: "6AD61F8F7948368F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "235DD11C8C9F7A83"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "7DA9C015243CC6CB"
+			title: "Shush"
+			icon: "minecraft:sculk_sensor"
+			x: 10.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"When the Warden takes a deep breath for its scream, hit it hard enough to make it swallow it again."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3620AF4EC3982060"
+					type: "advancement"
+					title: "Stun a Warden during its sonic boom"
+					icon: "minecraft:sculk_sensor"
+					advancement: "ydtwo:shut_down"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "38CE4511D0864A5C"
+					type: "random"
+					table_id: 6930184015548432761L
+				}
+				{
+					id: "547100083214E055"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "43015C7CBD3B2C6C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 5
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

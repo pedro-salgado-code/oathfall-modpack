@@ -1,0 +1,60 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#rpgpack_monsters:monsters/plains_100",
+ "spawners": [
+  {
+   "type": "threateningly_mobs:mega_aphid",
+   "weight": 160,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:forest_drake",
+   "weight": 150,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:flamelarva",
+   "weight": 90,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "threateningly_mobs:elite_zombie_warrior",
+   "weight": 54,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:tall_mouse",
+   "weight": 51,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:ore_drill",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:the_earthloong",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:lich_re",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "threateningly_mobs:moon_priest",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

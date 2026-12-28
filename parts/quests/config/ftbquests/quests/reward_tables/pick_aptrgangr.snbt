@@ -1,0 +1,41 @@
+{
+	id: "101EA7733E99589D"
+	order_index: 26
+	title: "Choose one"
+	icon: "cataclysm:black_steel_ingot"
+	loot_size: 1
+	rewards: [
+		{
+			item: {
+				id: "minecraft:enchanted_book"
+				Count: 1
+				tag: {
+					StoredEnchantments: [
+						{
+							id: "minecraft:sharpness"
+							lvl: 4
+						}
+					]
+				}
+			}
+		}
+		{
+			item: {
+				id: "minecraft:enchanted_book"
+				Count: 1
+				tag: {
+					StoredEnchantments: [
+						{
+							id: "minecraft:power"
+							lvl: 4
+						}
+					]
+				}
+			}
+		}
+		{
+			item: "runes:frost_stone"
+			count: 64
+		}
+	]
+}

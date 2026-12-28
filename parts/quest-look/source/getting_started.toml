@@ -1,0 +1,11 @@
+# Written by side_tabs.py. Change it there.
+number = "The road begins"
+title = "Getting Started"
+chapter = "getting_started"
+nudge = true
+area = [-7.4, -4.8, 20.4, 10.3]
+heading = [6.5, -3.0999999999999996]
+compass = [18.2, 8.3]
+labels = [["The First Village", 9.4, 6.0]]
+marks = [["castle", 12.6, 6.75, 2.2], ["tower", 17.6, 5.5, 1.6]]
+regions = [["home", -3, -3.6], ["home", 4, -3.4], ["forest", 16.799999999999997, -3.4], ["home", -4.6, 0.0], ["home", 1.0, 0.2], ["home", 5.4, -0.1], ["forest", 15.4, 0.0], ["forest", 19.2, 0.3], ["home", 10.5, 0.0], ["meadow", -4.6, 2.5], ["meadow", 1.8, 2.7], ["meadow", 4.6000000000000005, 2.4], ["meadow", 16.3, 2.5], ["meadow", 19.2, 2.8], ["meadow", 10.5, 2.5], ["home", -4.6, 5.0], ["home", 1.0, 5.2], ["home", 5.4, 4.9], ["forest", 15.4, 5.0], ["forest", 19.2, 5.3], ["home", 10.5, 5.0], ["birch", -4.6, 7.5], ["birch", 1.8, 7.7], ["birch", 4.6000000000000005, 7.4], ["home", 16.3, 7.5], ["home", 19.2, 7.8], ["birch", 10.5, 7.5]]

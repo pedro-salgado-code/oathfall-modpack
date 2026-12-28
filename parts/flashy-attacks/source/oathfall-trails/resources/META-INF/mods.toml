@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_trails"
+version="1.0.0"
+displayName="Oathfall Trails"
+description="Weapons leave a glowing trail when you attack. Looks only, no change to damage. Settings are in config/oathfall_trails-client.toml."
+[[dependencies.oathfall_trails]]
+modId="bettercombat"
+mandatory=true
+versionRange="[1.9.0,)"
+ordering="AFTER"
+side="CLIENT"

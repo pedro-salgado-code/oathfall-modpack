@@ -1,0 +1,10 @@
+import time, re
+exec(open("h.py").read())
+s.do("reload"); time.sleep(20)
+time.sleep(5)
+json.dump(it("expect"), open("expect.json", "w"), indent=1)
+json.dump(it("count"), open("before.json", "w"), indent=1)
+e = json.load(open("expect.json")); b = json.load(open("before.json"))
+print(e["types"], "unclaimed", e["unclaimed"], "items", sum(e["all"].values()), "excluded", sum(e["excluded"].values()))
+print(b["inv"], b["ground"])
+c.picture("a")

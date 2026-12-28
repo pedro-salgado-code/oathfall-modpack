@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:upgrade_crystals"
+ },
+ "result": "armory_rpgs:champion_upgrade_crystal",
+ "count": 1
+}

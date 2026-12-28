@@ -1,0 +1,7 @@
+{
+  "placement": {"type": "minecraft:random_spread", "salt": 9191766080, "spacing": 10, "separation": 3},
+  "structures": [
+    {"structure": "aquamirae:surface/arch", "weight": 66},
+    {"structure": "aquamirae:surface/spiral", "weight": 33}
+  ]
+}

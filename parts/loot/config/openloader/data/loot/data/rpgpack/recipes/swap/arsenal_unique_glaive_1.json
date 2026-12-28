@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/glaive"
+ },
+ "result": "arsenal:unique_glaive_1",
+ "count": 1
+}

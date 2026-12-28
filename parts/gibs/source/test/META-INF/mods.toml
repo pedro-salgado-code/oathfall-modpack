@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="test"
+[[mods]]
+modId="gibtest"
+version="1"
+displayName="gibtest"
+displayTest="IGNORE_ALL_VERSION"

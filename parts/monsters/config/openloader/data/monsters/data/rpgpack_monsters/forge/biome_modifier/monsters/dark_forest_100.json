@@ -1,0 +1,12 @@
+{
+ "type": "forge:add_spawns",
+ "biomes": "#rpgpack_monsters:monsters/dark_forest_100",
+ "spawners": [
+  {
+   "type": "threateningly_mobs:executioner",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

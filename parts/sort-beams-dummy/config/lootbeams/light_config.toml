@@ -1,0 +1,167 @@
+version = 0
+
+[beam]
+enable_beam = true
+beam_fade_in_time = 10
+beam_fade_in_distance = 15.0
+beam_radius = 0.55
+beam_height = 1.5
+beam_y_offset = 0.5
+beam_alpha = 0.75
+common_shorter_beam = true
+solid_beam = true
+require_on_ground = true
+allow_use_name_color_as_beam_color = true
+
+[glow]
+enable_glow = true
+glow_effect_radius = 0.5
+
+[customColorSetting]
+enable_custom_color = true
+color_override_by_name = { "armory_rpgs:epic_armor_upgrade" = { r = 255, g = 180, b = 40, a = 255 }, "cataclysm:ignitium_ingot" = { r = 255, g = 180, b = 40, a = 255 }, "cataclysm:cursium_ingot" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:arcanethyst" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:awakened_lichblade" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:bloodwake" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:bramblethorn" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:brimstone_claymore" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:caelestis" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:chompolotl" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:dawnquiver" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:dreadtide" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:dreadwhisper" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:emberblade" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:emberlash" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:enigma" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:flamewind" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:frostfall" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:gloampiercer" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:harbinger" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:hearthflame" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:hiveheart" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:icewhisper" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:ionbound_stormscale" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:livyatan" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:magiblade" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:magiscythe" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:magispear" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:mjolnir" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:molten_edge" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:ribboncleaver" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:riftmane" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:shadowsting" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:slumbering_lichblade" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:soulkeeper" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:soulpyre" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:soulrender" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:soulstalker" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:soulstealer" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:stars_edge" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:stormbringer" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:storms_edge" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:stormscale" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:sunfire" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:tempest" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:the_devourer" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:thunderbrand" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:toxic_longsword" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:twisted_blade" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:waking_lichblade" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:watcher_claymore" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:watching_warglaive" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:waxweaver" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:whisperwind" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:wickpiercer" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:wraithfang" = { r = 255, g = 180, b = 40, a = 255 }, "simplyswords:wraithmaw" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:champion_forgotten_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:champion_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:conqueror_forgotten_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:conqueror_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:redeemer_forgotten_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:redeemer_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:vanquisher_forgotten_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "armory_rpgs:vanquisher_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_claymore_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_claymore_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_claymore_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_dagger_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_dagger_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_dagger_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_double_axe_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_double_axe_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_double_axe_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_glaive_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_glaive_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_glaive_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_hammer_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_hammer_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_hammer_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_heavy_crossbow_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_heavy_crossbow_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_heavy_crossbow_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_longbow_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_longbow_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_longbow_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_longsword_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_mace_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_mace_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_mace_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_shield_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_shield_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_shield_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_sickle_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_sickle_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_sickle_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_spear_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_spear_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_spear_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_3" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_4" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_5" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_6" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_damage_sw" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_heal_1" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_heal_2" = { r = 255, g = 180, b = 40, a = 255 }, "arsenal:unique_staff_heal_sw" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:elder_guardian_harp_crossbow" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_harp_crossbow_0" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_harp_crossbow_1" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_lute_0" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_lute_1" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_lyre_0" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_lyre_1" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_rapier_0" = { r = 255, g = 180, b = 40, a = 255 }, "bards_rpg:unique_rapier_1" = { r = 255, g = 180, b = 40, a = 255 }, "berserker_rpg:unique_berserker_axe_1" = { r = 255, g = 180, b = 40, a = 255 }, "berserker_rpg:unique_berserker_axe_2" = { r = 255, g = 180, b = 40, a = 255 }, "berserker_rpg:unique_sword_1" = { r = 255, g = 180, b = 40, a = 255 }, "elemental_wizards_rpg:unique_staff_1" = { r = 255, g = 180, b = 40, a = 255 }, "forcemaster_rpg:unique_knuckle_0" = { r = 255, g = 180, b = 40, a = 255 }, "forcemaster_rpg:unique_knuckle_1" = { r = 255, g = 180, b = 40, a = 255 }, "more_rpg_classes:ascetic_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "more_rpg_classes:general_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "more_rpg_classes:ravager_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "more_rpg_classes:virtuoso_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 }, "more_rpg_classes:warden_upgrade_crystal" = { r = 255, g = 180, b = 40, a = 255 } }
+color_override_by_tag = {  }
+color_override_by_modid = {  }
+
+[lightEffectFilter]
+all_item = false
+only_rare = true
+only_equipment = false
+whitelist_by_name = [
+    "minecraft:totem_of_undying",
+    "minecraft:nether_star",
+    "armory_rpgs:epic_armor_upgrade",
+    "cataclysm:ignitium_ingot",
+    "cataclysm:cursium_ingot",
+    "simplyswords:arcanethyst",
+    "simplyswords:awakened_lichblade",
+    "simplyswords:bloodwake",
+    "simplyswords:bramblethorn",
+    "simplyswords:brimstone_claymore",
+    "simplyswords:caelestis",
+    "simplyswords:chompolotl",
+    "simplyswords:dawnquiver",
+    "simplyswords:dreadtide",
+    "simplyswords:dreadwhisper",
+    "simplyswords:emberblade",
+    "simplyswords:emberlash",
+    "simplyswords:enigma",
+    "simplyswords:flamewind",
+    "simplyswords:frostfall",
+    "simplyswords:gloampiercer",
+    "simplyswords:harbinger",
+    "simplyswords:hearthflame",
+    "simplyswords:hiveheart",
+    "simplyswords:icewhisper",
+    "simplyswords:ionbound_stormscale",
+    "simplyswords:livyatan",
+    "simplyswords:magiblade",
+    "simplyswords:magiscythe",
+    "simplyswords:magispear",
+    "simplyswords:mjolnir",
+    "simplyswords:molten_edge",
+    "simplyswords:ribboncleaver",
+    "simplyswords:riftmane",
+    "simplyswords:shadowsting",
+    "simplyswords:slumbering_lichblade",
+    "simplyswords:soulkeeper",
+    "simplyswords:soulpyre",
+    "simplyswords:soulrender",
+    "simplyswords:soulstalker",
+    "simplyswords:soulstealer",
+    "simplyswords:stars_edge",
+    "simplyswords:stormbringer",
+    "simplyswords:storms_edge",
+    "simplyswords:stormscale",
+    "simplyswords:sunfire",
+    "simplyswords:tempest",
+    "simplyswords:the_devourer",
+    "simplyswords:thunderbrand",
+    "simplyswords:toxic_longsword",
+    "simplyswords:twisted_blade",
+    "simplyswords:waking_lichblade",
+    "simplyswords:watcher_claymore",
+    "simplyswords:watching_warglaive",
+    "simplyswords:waxweaver",
+    "simplyswords:whisperwind",
+    "simplyswords:wickpiercer",
+    "simplyswords:wraithfang",
+    "simplyswords:wraithmaw",
+    "armory_rpgs:champion_forgotten_upgrade_crystal",
+    "armory_rpgs:champion_upgrade_crystal",
+    "armory_rpgs:conqueror_forgotten_upgrade_crystal",
+    "armory_rpgs:conqueror_upgrade_crystal",
+    "armory_rpgs:redeemer_forgotten_upgrade_crystal",
+    "armory_rpgs:redeemer_upgrade_crystal",
+    "armory_rpgs:vanquisher_forgotten_upgrade_crystal",
+    "armory_rpgs:vanquisher_upgrade_crystal",
+    "arsenal:unique_claymore_1",
+    "arsenal:unique_claymore_2",
+    "arsenal:unique_claymore_sw",
+    "arsenal:unique_dagger_1",
+    "arsenal:unique_dagger_2",
+    "arsenal:unique_dagger_sw",
+    "arsenal:unique_double_axe_1",
+    "arsenal:unique_double_axe_2",
+    "arsenal:unique_double_axe_sw",
+    "arsenal:unique_glaive_1",
+    "arsenal:unique_glaive_2",
+    "arsenal:unique_glaive_sw",
+    "arsenal:unique_hammer_1",
+    "arsenal:unique_hammer_2",
+    "arsenal:unique_hammer_sw",
+    "arsenal:unique_heavy_crossbow_1",
+    "arsenal:unique_heavy_crossbow_2",
+    "arsenal:unique_heavy_crossbow_sw",
+    "arsenal:unique_longbow_1",
+    "arsenal:unique_longbow_2",
+    "arsenal:unique_longbow_sw",
+    "arsenal:unique_longsword_sw",
+    "arsenal:unique_mace_1",
+    "arsenal:unique_mace_2",
+    "arsenal:unique_mace_sw",
+    "arsenal:unique_shield_1",
+    "arsenal:unique_shield_2",
+    "arsenal:unique_shield_sw",
+    "arsenal:unique_sickle_1",
+    "arsenal:unique_sickle_2",
+    "arsenal:unique_sickle_sw",
+    "arsenal:unique_spear_1",
+    "arsenal:unique_spear_2",
+    "arsenal:unique_spear_sw",
+    "arsenal:unique_staff_damage_1",
+    "arsenal:unique_staff_damage_2",
+    "arsenal:unique_staff_damage_3",
+    "arsenal:unique_staff_damage_4",
+    "arsenal:unique_staff_damage_5",
+    "arsenal:unique_staff_damage_6",
+    "arsenal:unique_staff_damage_sw",
+    "arsenal:unique_staff_heal_1",
+    "arsenal:unique_staff_heal_2",
+    "arsenal:unique_staff_heal_sw",
+    "bards_rpg:elder_guardian_harp_crossbow",
+    "bards_rpg:unique_harp_crossbow_0",
+    "bards_rpg:unique_harp_crossbow_1",
+    "bards_rpg:unique_lute_0",
+    "bards_rpg:unique_lute_1",
+    "bards_rpg:unique_lyre_0",
+    "bards_rpg:unique_lyre_1",
+    "bards_rpg:unique_rapier_0",
+    "bards_rpg:unique_rapier_1",
+    "berserker_rpg:unique_berserker_axe_1",
+    "berserker_rpg:unique_berserker_axe_2",
+    "berserker_rpg:unique_sword_1",
+    "elemental_wizards_rpg:unique_staff_1",
+    "forcemaster_rpg:unique_knuckle_0",
+    "forcemaster_rpg:unique_knuckle_1",
+    "more_rpg_classes:ascetic_upgrade_crystal",
+    "more_rpg_classes:general_upgrade_crystal",
+    "more_rpg_classes:ravager_upgrade_crystal",
+    "more_rpg_classes:virtuoso_upgrade_crystal",
+    "more_rpg_classes:warden_upgrade_crystal"
+]
+whitelist_by_tag = [  ]
+whitelist_by_modid = [  ]
+blacklist_by_name = [  ]
+blacklist_by_tag = [  ]
+blacklist_by_modid = [  ]

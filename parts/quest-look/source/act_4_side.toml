@@ -1,0 +1,11 @@
+# Written by side_tabs.py. Change it there.
+number = "Act IV"
+title = "Side Quests"
+chapter = "act_4_side"
+nudge = true
+area = [-7.4, -4.8, 15.4, 12.8]
+heading = [4.0, -3.0999999999999996]
+compass = [13.2, 10.8]
+labels = [["The Quiet Deep", 13.4, 5.25]]
+marks = [["tentacles", 12.4, 0.5, 1.9], ["castle", 7.2, 6.0, 2.0]]
+regions = [["home", -3, -3.6], ["home", 4, -3.4], ["sea", 11.8, -3.4], ["home", -4.6, 0.0], ["home", 1.0, 0.2], ["home", 5.4, -0.1], ["sea", 10.4, 0.0], ["sea", 14.2, 0.3], ["castle", -4.6, 2.5], ["castle", 1.8, 2.7], ["castle", 4.6000000000000005, 2.4], ["sea", 11.3, 2.5], ["sea", 14.2, 2.8], ["snow", -4.6, 5.0], ["snow", 1.0, 5.2], ["snow", 5.4, 4.9], ["deep", 10.4, 5.0], ["deep", 14.2, 5.3], ["meadow", -4.6, 7.5], ["meadow", 1.8, 7.7], ["meadow", 4.6000000000000005, 7.4], ["sculk", 11.3, 7.5], ["sculk", 14.2, 7.8], ["storm", -4.6, 10.0], ["storm", 1.0, 10.2], ["storm", 5.4, 9.9], ["sculk", 10.4, 10.0], ["sculk", 14.2, 10.3]]

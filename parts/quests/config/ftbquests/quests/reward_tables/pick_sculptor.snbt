@@ -1,0 +1,21 @@
+{
+	id: "261573851E50101B"
+	order_index: 10
+	title: "Choose one"
+	icon: "mowziesmobs:earthrend_gauntlet"
+	loot_size: 1
+	rewards: [
+		{
+			item: "minecraft:chiseled_stone_bricks"
+			count: 64
+		}
+		{
+			item: "minecraft:quartz_block"
+			count: 32
+		}
+		{
+			item: "minecraft:polished_andesite"
+			count: 64
+		}
+	]
+}

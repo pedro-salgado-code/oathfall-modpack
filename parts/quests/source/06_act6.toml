@@ -1,0 +1,521 @@
+act = 6
+# ---------- Main path ----------
+
+[[quest]]
+id = "five_oaths"
+at = [0, 0]
+needs = ["ender_guardian"]
+title = "Five oaths"
+icon = "netherman:locker_quest3"
+read = "Let the hunt begin"
+rewards = [["minecraft:enchanted_golden_apple", 1], ["minecraft:totem_of_undying", 1]]
+levels = 5
+text = """
+Think back. A lonely preacher and a name he would not stop saying. Altars in the pines. A cult in the Nether, looking for a lock. A dying paladin who saw a shadow cover the stars.
+
+They were all waiting for the same day, and you have just made it happen. The seal is open and &cAzazel&r is awake.
+
+Long ago five lords swore an oath to him: one of sand, one of ice, one of the abyss, one of the storm and one of fire. &7As long as they stand, he cannot fall.&r
+
+You know what to do. This is the last hunt."""
+
+[[quest]]
+id = "ancient_remnant"
+at = [4, -5]
+needs = ["five_oaths"]
+title = "The lord of sand"
+icon = "cataclysm:remnant_skull"
+rewards = [["cataclysm:music_disc_ancient_remnant", 1], ["minecraft:chiseled_sandstone", 64]]
+place = "cataclysm:cursed_pyramid"
+place_name = "the cursed pyramid"
+boss = "cataclysm:ancient_remnant"
+boss_name = "the Ancient Remnant"
+text = """
+Under a pyramid in the desert lie the bones of a king of beasts. Nobody told them to stay dead.
+
+Brush the suspicious sand in the pyramid until you find the &eNecklace of the desert&r. Hold it, right click the skeleton, and step back. The &eAncient Remnant&r bites, charges and calls up sandstorms. Hug its side and stay away from its mouth."""
+
+[[quest]]
+id = "maledictus"
+at = [4, -2.5]
+needs = ["five_oaths"]
+title = "The lord of ice"
+icon = "cataclysm:cursed_eye"
+rewards = [["cataclysm:music_disc_maledictus", 1], ["minecraft:blue_ice", 64]]
+place = "cataclysm:frosted_prison"
+place_name = "the frosted prison"
+boss = "cataclysm:maledictus"
+boss_name = "Maledictus"
+text = """
+The frozen spire kept watch over this place: a prison in the snow, with every prisoner still inside. The draugr who guard it were locked in too. One of the bigger ones, the Aptrgangr, carries a &7strange key&r for the sealed door.
+
+Behind that door stands a tombstone. If it says that its power is still weak, wait close by for a minute and touch it again.
+
+&3Maledictus&r flies, shoots and swings a halberd as tall as you are. Dodge, do not block."""
+
+[[quest]]
+id = "leviathan"
+at = [4, 0]
+needs = ["five_oaths"]
+title = "The lord of the abyss"
+icon = "cataclysm:tidal_claws"
+rewards = [["cataclysm:music_disc_the_leviathan", 1], ["minecraft:sea_lantern", 32]]
+place = "cataclysm:sunken_city"
+place_name = "the sunken city"
+boss = "cataclysm:the_leviathan"
+boss_name = "the Leviathan"
+text = """
+A whole city went down with its people, and the people adapted. Deep below the streets is the altar where they fed their god.
+
+Put an &dAbyssal Sacrifice&r on it. The mission "Food for a god" shows how to make one.
+
+Bring water breathing, night vision and a weapon that works under water. When the &dLeviathan&r opens its mouth and the light turns purple, do not be in front of it."""
+
+[[quest]]
+id = "scylla"
+at = [4, 2.5]
+needs = ["five_oaths"]
+title = "The lord of the storm"
+icon = "cataclysm:essence_of_the_storm"
+rewards = [["cataclysm:music_disc_scylla", 1], ["cataclysm:azure_seastone_bricks", 64]]
+place = "cataclysm:acropolis"
+place_name = "the acropolis"
+boss = "cataclysm:scylla"
+boss_name = "Scylla"
+text = """
+Marble temples stand over a warm sea, and the weather above them never changes. This lord needs no key and no offering. The empress is at home, and she knows you are coming.
+
+&bScylla&r throws her anchor, her snakes and the sky at you. When lightning gathers on the floor, that floor is no longer yours."""
+
+[[quest]]
+id = "ignis"
+at = [4, 5]
+needs = ["five_oaths"]
+title = "The lord of fire"
+icon = "cataclysm:ignitium_ingot"
+rewards = [["cataclysm:music_disc_ignis", 1], ["minecraft:shroomlight", 32]]
+place = "cataclysm:burning_arena"
+place_name = "the burning arena"
+dim = "minecraft:the_nether"
+boss = "cataclysm:ignis"
+boss_name = "Ignis"
+text = """
+An arena in the Nether, built for one fighter who never lost. On its altar goes &6burning ash&r, and the mission "Four embers" tells you where to get some.
+
+&6Ignis&r fights like a player: he blocks, he counters and he waits for your mistake. Each hit makes you burn for longer, and his fire heals him. Take your time. When his shield breaks, he gets faster, not weaker."""
+
+[[quest]]
+id = "chariot"
+at = [8, 0]
+needs = ["ancient_remnant", "maledictus", "leviathan", "scylla", "ignis"]
+title = "The divine chariot"
+icon = "netherman:nether_spawner"
+rewards = [["netherman:music_disc_boss", 1], ["minecraft:gold_block", 8]]
+place = "netherman:mansion_nether"
+place_name = "the mansion of Azazel"
+dim = "minecraft:the_nether"
+boss = "netherman:azazel"
+boss_name = "the Divine Chariot Azazel"
+levels = 15
+text = """
+Five oaths are broken. Go back to the mansion in the Nether, to the lair at its heart, and call him.
+
+Build the ritual on a flat floor. In the middle goes a &7Blackstone Socle&r, the block that burns in every hall of the mansion. Put a &6gold block&r on each of its four sides and &cancient debris&r on its four corners. The last block you place wakes him.
+
+If he asks for your weapon, do not hand it over. He leaves, and he takes your ending with him.
+
+When he falls, he leaves a barrel. In it is his &cmask&r. Take it. You will need it to look him in the eyes."""
+
+[[quest]]
+id = "the_name"
+at = [12, 0]
+needs = ["chariot"]
+title = "Spell his name"
+icon = "netherman:a_puzzle"
+rewards = [["minecraft:netherite_ingot", 1], ["minecraft:candle", 16]]
+place = "netherman:head_altar"
+place_name = "an altar in the pines"
+items = [["netherman:azazel_trophy", 1]]
+text = """
+That was only his chariot. The one who drove it sits at the end of a maze, and the door has been in front of you since Act 2.
+
+Return to an altar in the cold forest with the mask. Six stone altars stand in a row. Light each one with flint and steel, then click it until its letter is right. From left to right they spell &cA Z A Z E L&r.
+
+Each letter that fits shows you a carved stone somewhere in the temple. Break it, bring it back, and put it on its altar. With all six in place, stand on the gate behind them.
+
+&7Pack for the last fight before you step on it.&r"""
+
+[[quest]]
+id = "true_azazel"
+at = [16, 0]
+needs = ["the_name"]
+title = "The True Azazel"
+subtitle = "The end of the hunt"
+icon = "netherman:azazel_spear"
+rewards = [["netherman:azazel_trophy", 1]]
+place = "netherman:maze"
+underground = true
+place_name = "the maze of Azazel"
+visit = "Enter the maze of Azazel"
+boss = "netherman:azazel_human"
+boss_name = "the True Azazel"
+gate = true
+levels = 30
+text = """
+Walls of samsonite, doors with riddles, and a bell somewhere in the dark. Locked doors open with a Samson Key, and each riddle room gives you one: turn the statues to face each other, or put the pieces where they belong. Always look for the way up.
+
+At the end someone sits and waits. Give him his mask and let him talk. He has waited longer than you have.
+
+Then he stands up.
+
+&cThe True Azazel&r fights harder each time he cracks, and later he steps aside from one hit in four. There is no trick left to tell you. Use everything you have learned."""
+
+[[quest]]
+id = "the_last_page"
+at = [20, 0]
+needs = ["true_azazel"]
+title = "The last page"
+icon = "minecraft:writable_book"
+read = "Close the book"
+rewards = [["minecraft:firework_rocket", 64], ["minecraft:cake", 2], ["minecraft:enchanted_golden_apple", 2], ["cataclysm:music_disc_the_cataclysmfarer", 1]]
+levels = 30
+text = """
+The bell in the maze has stopped. In the pines the altars are only stones now, and under the pipes nothing breathes.
+
+You came to these lands with a compass and some bread. You crossed the snow, climbed the black tower, walked through fire and sky and the deep, and stood at the end of the world. Then you came back and finished it.
+
+The book ends here. The world does not. There are eggs to hatch, a base that is never quite done, and a place or two on the map you have not seen yet.
+
+&6Thank you for playing.&r Light the fireworks."""
+
+[[quest]]
+id = "preacher_again"
+at = [20, -2]
+needs = ["the_last_page"]
+title = "An empty house"
+icon = "minecraft:candle"
+rewards = [["minecraft:wither_rose", 4], { book = "minecraft:soul_speed", level = 3 }]
+place = "netherman:believer_house"
+place_name = "the preacher's house"
+optional = true
+text = """
+Go back to where you first heard the name. Tell the preacher that it is over, if he is still there.
+
+He may not believe you. Leave the light on for him anyway."""
+
+[[quest]]
+id = "pub_again"
+at = [20, 2]
+needs = ["the_last_page"]
+title = "One more for the road"
+icon = "minecraft:honey_bottle"
+place = "dungeons_arise:greenwood_pub"
+place_name = "the Greenwood pub"
+rewards = [["minecraft:honey_bottle", 8], ["minecraft:cooked_beef", 32], ["minecraft:jukebox", 1], ["minecraft:music_disc_pigstep", 1]]
+optional = true
+text = """
+Every good hunt ends in a pub. Bring your friends, take the table by the fire, and argue about who did the most damage."""
+
+# ---------- Preparations for the five ----------
+[[quest]]
+id = "abyssal_sacrifice"
+at = [0, -5]
+needs = ["coralssus"]
+title = "Food for a god"
+icon = "cataclysm:abyssal_sacrifice"
+items = [["cataclysm:abyssal_sacrifice", 1]]
+rewards = [["minecraft:prismarine_crystals", 16]]
+levels = 8
+text = """
+The altar in the sunken city takes only one gift. An &dAbyssal Sacrifice&r needs a heart of the sea, a nautilus shell, five blocks of treasure, and two things from the city itself.
+
+The priests and warlocks of the Deeplings carry the &3Athame&r. The &6coral chunk&r comes from a Coralssus. Look up the recipe for the rest."""
+
+[[quest]]
+id = "coralssus"
+at = [0, -2.5]
+needs = ["five_oaths"]
+title = "The reef that walks"
+icon = "cataclysm:coral_chunk"
+rewards = [["minecraft:tube_coral_block", 16], ["minecraft:brain_coral_block", 16], ["minecraft:conduit", 1]]
+place = "cataclysm:sunken_city"
+place_name = "the sunken city"
+kill = [["cataclysm:coralssus", 1, "Coralssus"], ["cataclysm:deepling", 10, "Deeplings"]]
+levels = 6
+text = """
+Before the god, its city. Swim through the streets, fight the Deeplings, and bring down a &6Coralssus&r, a golem that grew instead of being built.
+
+It drops the coral chunk you need for the offering."""
+
+[[quest]]
+id = "burning_ashes"
+at = [2, 5]
+needs = ["five_oaths"]
+title = "Four embers"
+icon = "cataclysm:burning_ashes"
+items = [["cataclysm:burning_ashes", 1]]
+rewards = [["minecraft:blaze_rod", 8]]
+levels = 8
+text = """
+&6Burning ashes&r wake the champion of the arena. An Ignited Revenant drops them whole. Ignited Berserkers drop dying embers, and four of those make one pile of ash.
+
+Berserkers walk the Nether fortresses. The revenants guard the arena itself."""
+
+[[quest]]
+id = "clawdian"
+at = [-2, -2.5]
+needs = ["coralssus"]
+title = "Claws of the empress"
+icon = "cataclysm:chitin_claw"
+rewards = [["cataclysm:azure_seastone_tiles", 64], ["minecraft:nautilus_shell", 8]]
+place = "cataclysm:acropolis"
+place_name = "the acropolis"
+boss = "cataclysm:clawdian"
+boss_name = "a Clawdian"
+optional = true
+text = """
+The storm palace has a guard at the door, and the guard is a crab. &3Clawdians&r are as strong as they look and faster than they look.
+
+Beat one on your way in, before you talk to the empress."""
+
+[[quest]]
+id = "kobolediator"
+at = [4, -7.5]
+needs = ["ancient_remnant"]
+title = "Guard of the tomb"
+icon = "cataclysm:kobolediator_skull"
+rewards = [["minecraft:gold_block", 4], ["minecraft:chiseled_sandstone", 64]]
+place = "cataclysm:cursed_pyramid"
+place_name = "the cursed pyramid"
+boss = "cataclysm:kobolediator"
+boss_name = "a Kobolediator"
+optional = true
+text = """
+The king of beasts did not lie alone in his pyramid. &eKobolediators&r stand in its halls like statues, each with a sword too large to steal.
+
+They wake when you come close. Bring down one of them and the skull may be yours."""
+
+[[quest]]
+id = "bell_guardian"
+at = [16, -2.5]
+needs = ["the_name"]
+title = "For whom the bell tolls"
+icon = "netherman:samsonit_bell"
+rewards = [["minecraft:bell", 2], ["netherman:samsonit_bricks", 64]]
+place = "netherman:maze"
+underground = true
+place_name = "the maze of Azazel"
+boss = "netherman:bell_guardian"
+boss_name = "the Bell Guardian"
+optional = true
+text = """
+Some floor tiles in the maze have an eye carved in them. Step on one and a bell answers, and the &6Bell Guardian&r walks out of the wall where it hung.
+
+Pick one eye on purpose, with your back free and your food ready. After that, watch your feet."""
+
+# ---------- Two more legends ----------
+[[quest]]
+id = "somber_key"
+at = [8, -4]
+needs = ["maledictus"]
+title = "Two halves of a key"
+icon = "legendary_monsters:somber_key"
+items = [["legendary_monsters:somber_key", 1]]
+rewards = [["minecraft:netherite_scrap", 4]]
+levels = 5
+text = """
+The knights of the fallen kingdom each carried half a key. The &7Beheaded Knight&r had the blade, and the &7Resurrected Knight&r had the ring. The key you made in Act 4 is gone, because the door kept it. Visit another ruin of the kingdom and make a second one.
+
+You have seen the lock it fits. It was in the space station."""
+
+[[quest]]
+id = "obliterator"
+at = [10, -4]
+needs = ["somber_key"]
+title = "Your doom approaches"
+icon = "legendary_monsters:portal_shard"
+rewards = [["legendary_monsters:music_disc_obliterator", 1], ["minecraft:end_rod", 32]]
+place = "legendary_monsters:space_station"
+place_name = "the space station"
+dim = "minecraft:the_end"
+boss = "legendary_monsters:the_obliterator"
+boss_name = "the Obliterator"
+levels = 15
+text = """
+The heavy trapdoor in the space station opens for the somber key. Behind it stands a machine that brought the builders here. Use it, and something answers from the other side.
+
+&aThe Obliterator&r has nothing to do with Azazel. It is simply the worst thing that has ever come through that door. It fights in several phases and saves its best for last."""
+
+[[quest]]
+id = "saint_rune"
+at = [8, 5]
+needs = ["ignis"]
+title = "A rune for the white palace"
+icon = "threateningly_mobs:saint_summon_rune"
+items = [["threateningly_mobs:saint_summon_rune", 1]]
+rewards = [["minecraft:netherite_scrap", 4]]
+levels = 8
+optional = true
+text = """
+You left the white palace in the distortion alone. It is time to go back.
+
+Its altar needs a &fsaint summon rune&r, made from an ultra summon stone, magic crystals and blocks of magic crystal. The dungeons in the distortion are full of them."""
+
+[[quest]]
+id = "saint"
+at = [10, 5]
+needs = ["saint_rune"]
+title = "The Hypocritical Saint"
+icon = "threateningly_mobs:saintpalace_golden_pillar"
+pick = [["minecraft:enchanted_golden_apple", 2], ["minecraft:totem_of_undying", 2], ["minecraft:netherite_ingot", 2]]
+place = "threateningly_mobs:saintpalace"
+place_name = "the saint's palace"
+dim = "threateningly_mobs:distortion_dimension"
+advancement = ["threateningly_mobs:saint_defeat", "Free the soul of the saint"]
+levels = 20
+optional = true
+text = """
+He promised to save this world and then he ended it. Use the rune on the altar in his palace and he comes down to explain himself.
+
+When the &fsaint&r falls, the fight is only half over. What is left inside him gets up. Free it."""
+
+[[quest]]
+id = "cataclysmfarer"
+title = "The summit"
+icon = "cataclysm:the_incinerator"
+advancement = ["cataclysm:kill_all_bosses", "Defeat every great boss of the Cataclysm"]
+pool = true
+levels = 20
+shape = "diamond"
+optional = true
+text = """
+Each of the great beasts and lords has its own page in the advancement screen, under Cataclysm. Fill every page.
+
+You have done most of it already. Look there to see who is missing."""
+
+# ---------- Gear of legends ----------
+[[quest]]
+id = "great_set"
+title = "Dressed for the end"
+icon = "armory_rpgs:destroyer_armor_chest"
+read = "I wear a full upgraded set"
+rewards = [["armory_rpgs:epic_armor_upgrade", 1]]
+levels = 10
+text = """
+Finish the upgrade of your class set, all four pieces. The five lords drop the crystals and upgrades you still need.
+
+There are several great sets for each class. Read what the full set does before you choose. Some change how you play."""
+
+[[quest]]
+id = "legendary_weapon"
+title = "A weapon with a name"
+icon = "arsenal:unique_longsword_sw"
+read = "I carry a legendary weapon"
+rewards = [["minecraft:netherite_ingot", 2]]
+levels = 10
+text = """
+Legendary weapons drop from the bosses of this act, about one from each. Most of them have a power of their own.
+
+Got one for the wrong class? Two legendaries you do not want and a netherite weapon of your class make a legendary of your weapon type. A stonecutter swaps it for another one of the same type, but that takes the enchantments off, so enchant it last."""
+
+[[quest]]
+id = "ignitium"
+title = "Still warm"
+icon = "cataclysm:ignitium_chestplate"
+items = [["cataclysm:ignitium_ingot", 1]]
+rewards = [["minecraft:magma_cream", 16]]
+levels = 6
+optional = true
+text = """
+The champion of the arena leaves metal that never cools. With &6ignitium&r you can turn netherite armor into a set that answers every hit with fire.
+
+It is one of the toughest sets in the world, and it goes well with your last fight."""
+
+[[quest]]
+id = "beacon"
+title = "A light you can see from anywhere"
+icon = "minecraft:beacon"
+advancement = ["minecraft:nether/create_full_beacon", "Bring a beacon to full power"]
+rewards = [["minecraft:nether_star", 1]]
+levels = 10
+optional = true
+text = """
+Build a beacon on the full pyramid of 164 blocks at your base. Iron is fine. Nobody has to know.
+
+If you ever get lost out there, you will find the light."""
+
+# ---------- Challenges ----------
+[[quest]]
+id = "slayer_6"
+title = "Legend of the hunt"
+icon = "minecraft:netherite_sword"
+stat = ["minecraft:mob_kills", 3000, "Defeat 3,000 creatures"]
+pool = true
+levels = 20
+shape = "diamond"
+optional = true
+text = """
+Three thousand monsters and animals since the first night. They tell stories about you now, too."""
+
+[[quest]]
+id = "sky_dive"
+title = "Caves and cliffs"
+icon = "minecraft:water_bucket"
+advancement = ["minecraft:adventure/fall_from_world_height", "Fall from the top of the world to the bottom and live"]
+rewards = [["minecraft:slime_block", 8]]
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+Fall from the build limit to the bottom of the world and survive. Wings are for people with less confidence and no water bucket."""
+
+[[quest]]
+id = "netherite_hoe"
+title = "Serious dedication"
+icon = "minecraft:netherite_hoe"
+advancement = ["minecraft:husbandry/obtain_netherite_hoe", "Upgrade a hoe to netherite"]
+rewards = [["minecraft:wheat_seeds", 64], ["minecraft:netherite_ingot", 1]]
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+You could have upgraded a weapon. You could have upgraded armor. Upgrade a hoe instead and think about your life.
+
+We pay you back the netherite. Nobody should suffer for a joke."""
+
+[[quest]]
+id = "adventuring_time"
+title = "Been everywhere"
+icon = "minecraft:diamond_boots"
+stat = ["minecraft:walk_one_cm", 20000000, "Walk 200 kilometers"]
+rewards = [["minecraft:golden_carrot", 64]]
+pool = true
+levels = 15
+shape = "diamond"
+optional = true
+text = """
+Walk two hundred kilometers in total. On foot, not on wings. Somebody has to see the flowers."""
+
+[[quest]]
+id = "bullseye"
+title = "Dead center"
+icon = "minecraft:target"
+text = """
+Hit the middle of a target block with an arrow from at least 30 blocks away."""
+advancement = ["minecraft:adventure/bullseye", "Hit a bullseye from 30 blocks"]
+rewards = [["minecraft:spectral_arrow", 32]]
+levels = 1
+optional = true
+shape = "diamond"
+
+[[quest]]
+id = "portrait"
+title = "One for the wall"
+icon = "minecraft:painting"
+text = """
+Put on your best armor, get everyone together somewhere beautiful and take a picture. F2 saves it."""
+read = "We look great"
+rewards = [["minecraft:painting", 4], ["minecraft:firework_rocket", 16]]
+levels = 1
+optional = true
+shape = "diamond"

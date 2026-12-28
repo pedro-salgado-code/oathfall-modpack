@@ -1,0 +1,49 @@
+{
+	id: "0F15A711B86B1AD8"
+	order_index: 1000
+	title: "32 runes of your choice"
+	icon: "runes:arcane_stone"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 32
+		}
+		{
+			item: "runes:fire_stone"
+			count: 32
+		}
+		{
+			item: "runes:frost_stone"
+			count: 32
+		}
+		{
+			item: "runes:healing_stone"
+			count: 32
+		}
+		{
+			item: "runes:lightning_stone"
+			count: 32
+		}
+		{
+			item: "runes:soul_stone"
+			count: 32
+		}
+		{
+			item: "more_rpg_classes:aqua_stone"
+			count: 32
+		}
+		{
+			item: "more_rpg_classes:nature_stone"
+			count: 32
+		}
+		{
+			item: "more_rpg_classes:storm_stone"
+			count: 32
+		}
+		{
+			item: "more_rpg_classes:terra_stone"
+			count: 32
+		}
+	]
+}

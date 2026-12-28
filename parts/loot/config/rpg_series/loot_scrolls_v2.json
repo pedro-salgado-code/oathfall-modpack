@@ -1,0 +1,5171 @@
+{
+ "injectors": {
+  "illagerinvasion:chests/illusioner_tower_stairs": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/amethyst_crab": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/mossy_golem": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/overgrown_colossus": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "mowziesmobs:entities/umvuthi": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aquamirae:chests/camp_barrel": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:small_dungeon/chests/loot_piles": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bathhouse/bathhouse_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/giant_mushroom/red_giant_mushroom": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/giant_mushroom/twin_giant_mushroom": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/greenwood_pub/greenwood_pub_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/illager_campsite/illager_campsite_tent": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/jungle_tree_house/jungle_tree_house_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/merchant_campsite/merchant_campsite_tent": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mushroom_house/mushroom_house_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/small_blimp/small_blimp_redstone_chamber": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/small_prairie_house/small_prairie_house_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/small_prairie_house/small_prairie_house_ruined": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "illagerinvasion:chests/sorcerer_hut": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/abandoned_mineshaft": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/igloo_chest": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/ruined_portal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/shipwreck_supply": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/spawn_bonus_chest": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/underwater_ruin_small": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/believer_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_1_common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "saintsdragons:chests/ivy_house_barrel": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:desert_outpost": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:ruin/glacial/junk": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:underground/chest": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:witch_hut": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/drake_nest_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "mowziesmobs:entities/frostmaw": {
+   "rolls": 1,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:spider_dungeon/chests/egg_room": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:chests/amethyst_nest_chest": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/illager_windmill/illager_windmill_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/jungle_tree_house/jungle_tree_house_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/lighthouse/lighthouse_top": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mushroom_house/mushroom_house_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/small_blimp/small_blimp_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/buried_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/pillager_outpost": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/simple_dungeon": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/underwater_ruin_big": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "mowziesmobs:chests/umvuthana_grove_chest": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_1_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "saintsdragons:chests/ivy_house_chest": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:ruin/glacial/main_cs": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:entities/sandworm": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:entities/yeti": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/coralssus": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/cloud_golem": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/dune_sentinel": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/frostbitten_golem": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "monsterexpansion:entities/ignathos": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "mowziesmobs:entities/ferrous_wroughtnaut": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "mowziesmobs:entities/sculptor": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/ferox_death_worm": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aquamirae:chests/ship_1": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aquamirae:chests/ship_2": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:skeleton_dungeon/chests/common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:zombie_dungeon/chests/common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:chests/dragon_tower_common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/abandoned_temple/abandoned_temple_entrance": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bandit_towers/bandit_towers_gardens": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bandit_towers/bandit_towers_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bandit_towers/bandit_towers_rooms": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bandit_village/bandit_village_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bandit_village/bandit_village_tents": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/foundry/foundry_lava_pit": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/foundry/foundry_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/foundry/foundry_passage_exterior": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/foundry/foundry_passage_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/illager_fort/illager_fort_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/infested_temple/infested_temple_room_forge": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/infested_temple/infested_temple_room_garden": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/infested_temple/infested_temple_room_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/infested_temple/infested_temple_room_table": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/monastery/monastery_bridges": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/plague_asylum/plague_asylum_cells": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/plague_asylum/plague_asylum_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/scorched_mines/scorched_mines_housing": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/scorched_mines/scorched_mines_hub": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/scorched_mines/scorched_mines_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/thornborn_towers/thornborn_towers_rooms": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_rooms": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_enchants": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "illagerinvasion:chests/illager_fort_ground": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "illagerinvasion:chests/illager_fort_tower": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "illagerinvasion:chests/illusioner_tower_entrance": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/hospital_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_2_common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:mage/barracks": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:mage/extras": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:spire/common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:spire/junk": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/sand_dungeon_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/zombiewarrior_outpost_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/hydra": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/lich_re": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/solscarab_maximus": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/the_earthloong": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/the_regalhart": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:entities/infernal_dragon": {
+   "rolls": 1,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aquamirae:chests/frozen_chest": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aquamirae:chests/maze_camp_chest": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:skeleton_dungeon/chests/middle": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:zombie_dungeon/chests/special": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:zombie_dungeon/chests/tombstone": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:chests/dragon_tower": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/abandoned_temple/abandoned_temple_top": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/bandit_towers/bandit_towers_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/ceryneian_hind/ceryneian_hind_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/foundry/foundry_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/illager_corsair/illager_corsair_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/illager_fort/illager_fort_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/illager_galley/illager_galley_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/infested_temple/infested_temple_top_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mining_system/mining_system_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mushroom_village/mushroom_village_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/plague_asylum/plague_asylum_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/scorched_mines/scorched_mines_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/typhon/typhon_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/cloudy_temple_loot_table": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/desert_pyramid": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/jungle_temple": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/shipwreck_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/woodland_mansion": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "mowziesmobs:chests/monastery_chest": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_2_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:mage/treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:spire/rare": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "terralith:spire/treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 1,
+      "tier_max": 2,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:chests/dungeon/gold/gold_dungeon_reward": {
+   "rolls": 0.6,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:chests/dungeon/silver/silver_dungeon_reward": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:entities/slider": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:entities/sun_spirit": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:entities/valkyrie_queen": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/wadjet": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/lava_eater": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/skeletosaurus": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/warped_fungussus": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/withered_abomination": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:entities/gilded_golem": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_3_boss": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:chests/dungeon/silver/silver_dungeon": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterdungeons:small_nether_dungeon/chests/common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/beacon": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/extra": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/hall": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/quarters": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/storage": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/worship": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:chests/underworld_arena_common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_rider/heavenly_rider_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/bastion_bridge": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/bastion_hoglin_stable": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/bastion_other": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/nether_bridge": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/blacksmith_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/mansion_ordinary_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_3_common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:entities/underworld_knight": {
+   "rolls": 1,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "aether:chests/dungeon/bronze/bronze_dungeon_reward": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/keep": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/obsidian": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterfortresses:chests/puzzle": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betteroceanmonuments:chests/upper_side_chamber": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:chests/underworld_arena_rare": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:chests/underworld_arena_vault": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:chests/desert_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "grand_bastions:chests/royal_vault": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/bastion_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/mansion_rare_loot": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_3_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 2,
+      "tier_max": 3,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "block_factorys_bosses:entities/kraken": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/aptrgangr": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "deeperdarker:entities/stalker": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "eeeabsmobs:entities/immortal": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "eeeabsmobs:entities/nameless_guardian": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "eeeabsmobs:entities/relic_annihilator": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/ancient_guardian": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/beheaded_knight": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/posessed_paladin": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/resurrected_knight": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "monsterexpansion:entities/rakoth": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "monsterexpansion:entities/skrythe": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/ferox_iceworm": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/terra_dragon_re": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/the_inferno": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "ydtwo:entities/twisted_warden": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/mess": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/prison_lg": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/trap": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:chests/abandoned": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "deeperdarker:chests/ancient_temple_basement": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "deeperdarker:chests/ancient_temple_storage": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_theater": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/keep_kayra/keep_kayra_library_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/keep_kayra/keep_kayra_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mechanical_nest/mechanical_nest_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_gardens": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_library": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_rooms": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_towers": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "eeeabsmobs:chests/coreforge_ruins_factory": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/ancient_stronghold_loot_table": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/collapsed_kingdom_basic_loot_table": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/stronghold_corridor": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/stronghold_crossing": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_4_common": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/flame_dungeon_rare_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/forest_dungeon_great_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/forest_dungeon_rare_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/ice_dungeon_rare_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:entities/warden": {
+   "rolls": 1,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/armoury": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/cmd_yung": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/crypt": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/grand_library": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "betterstrongholds:chests/treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:chests/abandoned_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "deeperdarker:chests/ancient_temple_apex": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "deeperdarker:chests/ancient_temple_fountain": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "deeperdarker:chests/ancient_temple_secret": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/keep_kayra/keep_kayra_library_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/keep_kayra/keep_kayra_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "eeeabsmobs:chests/coreforge_ruins_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "illagerinvasion:chests/labyrinth": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "illagerinvasion:entities/invoker": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/abandoned_crypt_loot_table": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/ancient_stronghold_luxury_loot_table": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/collapsed_kingdom_luxury_loot_table": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/stronghold_library": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_4_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/flame_dungeon_boss_loot": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/forest_dungeon_boss_loot": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/ice_dungeon_boss_loot": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/ender_golem": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/netherite_monstrosity": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/the_harbinger": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "eeeabsmobs:entities/realm_warden": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/annihilation_pursuer": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/endersent": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/shulker_mimic": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "monsterexpansion:entities/leivekilth": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "monsterexpansion:entities/rhyza": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:bosses/ender_dragon": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/abyss_fang": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/titan_rabbit_re": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/aviary/aviary_normal": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/space_station_loot_table_basic": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/distortion_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/distortion_tower_loot": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/ender_guardian": {
+   "rolls": 1,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/the_prowler": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "dungeons_arise:chests/aviary/aviary_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:chests/space_station_loot_table_luxury": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "minecraft:chests/end_city_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_5_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:chests/distortion_tower_boss_loot": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 3,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/ancient_remnant": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/ignis": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/maledictus": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/scylla": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/the_leviathan": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "legendary_monsters:entities/the_obliterator": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:entities/azazel": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "threateningly_mobs:entities/corrupted_heroicsoul": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/clawdian": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/azazel_barrel": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/azazel_human_barrel": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:entities/bell_guardian": {
+   "rolls": 0.12,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:entities/azazel_human": {
+   "rolls": 1,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:chests/acropolis_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:chests/frosted_prison_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "cataclysm:entities/kobolediator": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "netherman:chests/maze_loot": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  },
+  "rpgpack:chests/act_6_treasure": {
+   "rolls": 0.35,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "id": "spell_engine:spell_scroll",
+     "weight": 1,
+     "spell_bind": {
+      "pool": "spell_engine:treasure",
+      "tier_min": 4,
+      "tier_max": 4,
+      "count_min": 1,
+      "count_max": 1
+     }
+    }
+   ]
+  }
+ },
+ "regex_injectors": {},
+ "fallback": {
+  "rolls_multiplier": 0.5,
+  "max_rolls": 0.35,
+  "tables": "~:chests/",
+  "blacklist": [],
+  "skip_tables_with_rpg_loot": true,
+  "entries": [
+   {
+    "reference": "#rpg_series:loot_reference/tier_1_weapons",
+    "rolls": 0.25,
+    "bonus_rolls": 0.2,
+    "items": [
+     {
+      "id": "spell_engine:spell_scroll",
+      "weight": 1,
+      "spell_bind": {
+       "pool": "spell_engine:treasure",
+       "tier_min": 1,
+       "tier_max": 2,
+       "count_min": 1,
+       "count_max": 1
+      }
+     }
+    ]
+   },
+   {
+    "reference": "#rpg_series:loot_reference/tier_1_armors",
+    "rolls": 0.25,
+    "bonus_rolls": 0.2,
+    "items": [
+     {
+      "id": "spell_engine:spell_scroll",
+      "weight": 1,
+      "spell_bind": {
+       "pool": "spell_engine:treasure",
+       "tier_min": 1,
+       "tier_max": 2,
+       "count_min": 1,
+       "count_max": 1
+      }
+     }
+    ]
+   },
+   {
+    "reference": "#rpg_series:loot_reference/tier_2_weapons",
+    "rolls": 0.25,
+    "bonus_rolls": 0.2,
+    "items": [
+     {
+      "id": "spell_engine:spell_scroll",
+      "weight": 1,
+      "spell_bind": {
+       "pool": "spell_engine:treasure",
+       "tier_min": 2,
+       "tier_max": 3,
+       "count_min": 1,
+       "count_max": 1
+      }
+     }
+    ]
+   },
+   {
+    "reference": "#rpg_series:loot_reference/tier_2_armors",
+    "rolls": 0.25,
+    "bonus_rolls": 0.2,
+    "items": [
+     {
+      "id": "spell_engine:spell_scroll",
+      "weight": 1,
+      "spell_bind": {
+       "pool": "spell_engine:treasure",
+       "tier_min": 2,
+       "tier_max": 3,
+       "count_min": 1,
+       "count_max": 1
+      }
+     }
+    ]
+   },
+   {
+    "reference": "#rpg_series:loot_reference/tier_3_weapons",
+    "rolls": 0.25,
+    "bonus_rolls": 0.2,
+    "items": [
+     {
+      "id": "spell_engine:spell_scroll",
+      "weight": 1,
+      "spell_bind": {
+       "pool": "spell_engine:treasure",
+       "tier_min": 3,
+       "tier_max": 4,
+       "count_min": 1,
+       "count_max": 1
+      }
+     }
+    ]
+   },
+   {
+    "reference": "#rpg_series:loot_reference/tier_3_armors",
+    "rolls": 0.25,
+    "bonus_rolls": 0.2,
+    "items": [
+     {
+      "id": "spell_engine:spell_scroll",
+      "weight": 1,
+      "spell_bind": {
+       "pool": "spell_engine:treasure",
+       "tier_min": 3,
+       "tier_max": 4,
+       "count_min": 1,
+       "count_max": 1
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

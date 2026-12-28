@@ -1,0 +1,14 @@
+_version = 6
+
+[server]
+	savedLodsOnly = true
+
+[common.worldGenerator]
+	chunkGeneratorMode = "PRE_EXISTING_ONLY"
+	generatorPlan = "CHUNKS_ONLY"
+
+[common.multiThreading]
+	numberOfThreads = 1
+
+[common.logging.warning]
+	showGarbageCollectorWarning = false

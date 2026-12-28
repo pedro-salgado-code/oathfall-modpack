@@ -1,0 +1,22 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "minecraft:location_check",
+     "predicate": {
+      "structure": "illagerinvasion:labyrinth"
+     }
+    }
+   ]
+  },
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "minecraft:chests/woodland_mansion"
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_4_chest_treasure",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

@@ -1,0 +1,34 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "minecraft:location_check",
+     "predicate": {
+      "structure": "cataclysm:cursed_pyramid"
+     }
+    },
+    {
+     "condition": "minecraft:location_check",
+     "predicate": {
+      "structure": "cataclysm:frosted_prison"
+     }
+    },
+    {
+     "condition": "minecraft:location_check",
+     "predicate": {
+      "structure": "cataclysm:sunken_city"
+     }
+    }
+   ]
+  },
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "minecraft:chests/shipwreck_treasure"
+  }
+ ],
+ "loot_table": "rpgpack:chests/act_6_treasure",
+ "loot_table_to_inject_into": "minecraft:chests/shipwreck_treasure"
+}

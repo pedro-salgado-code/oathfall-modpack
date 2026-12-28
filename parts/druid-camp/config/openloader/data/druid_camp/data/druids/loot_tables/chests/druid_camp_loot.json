@@ -1,0 +1,107 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "spell_engine:spell_scroll",
+     "functions": [
+      {
+       "function": "spell_engine:spell_bind_randomly",
+       "pool": "#druids:spell_scroll/nature",
+       "tier": {
+        "min": 1,
+        "max": 2
+       },
+       "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "druids:wand_nature",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "druids:staff_nature",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 5
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "more_rpg_classes:nature_stone",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 20
+       },
+       "add": false
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:copper_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 8
+       },
+       "add": false
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "druids:druid_armor_head",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "druids:druid_armor_chest",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "druids:druid_armor_legs",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "druids:druid_armor_feet",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "druids:fatal_poison_potion",
+     "weight": 4
+    }
+   ],
+   "conditions": []
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/knuckle"
+ },
+ "result": "forcemaster_rpg:unique_knuckle_1",
+ "count": 1
+}

@@ -1,0 +1,135 @@
+{
+ "name": "incendium:generic",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 3,
+   "element": {
+    "location": "incendium:castle/rooms/2x2/crimson_greenhouse",
+    "processors": "incendium:castle_floor",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "location": "incendium:castle/rooms/2x2/warped_greenhouse",
+    "processors": "incendium:castle_floor",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/rooms/2x2/throne_room",
+    "processors": "incendium:castle_floor",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/rooms/2x2/magma_room",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "minecraft:block_ignore",
+       "blocks": []
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:flamelarva"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:fire_lizard"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/rooms/2x2/round_table",
+    "processors": "incendium:castle_floor",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "location": "incendium:castle/rooms/2x2/sentry_lab",
+    "processors": "incendium:castle_floor",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 9,
+   "element": {
+    "element_type": "minecraft:empty_pool_element",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

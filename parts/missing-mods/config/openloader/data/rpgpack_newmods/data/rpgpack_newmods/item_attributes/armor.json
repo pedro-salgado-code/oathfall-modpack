@@ -1,0 +1,962 @@
+{
+ "epicpaladins:assassin_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    },
+    {
+     "attribute": "minecraft:generic.attack_speed",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    }
+   ]
+  }
+ },
+ "epicpaladins:assassin_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    },
+    {
+     "attribute": "minecraft:generic.attack_speed",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    }
+   ]
+  }
+ },
+ "epicpaladins:assassin_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    },
+    {
+     "attribute": "minecraft:generic.attack_speed",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    }
+   ]
+  }
+ },
+ "epicpaladins:assassin_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    },
+    {
+     "attribute": "minecraft:generic.attack_speed",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.015
+    }
+   ]
+  }
+ },
+ "epicpaladins:knight_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0175
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0875
+    }
+   ]
+  }
+ },
+ "epicpaladins:knight_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0175
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0875
+    }
+   ]
+  }
+ },
+ "epicpaladins:knight_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0175
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0875
+    }
+   ]
+  }
+ },
+ "epicpaladins:knight_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0175
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0875
+    }
+   ]
+  }
+ },
+ "gears_of_valor:woodland_spirit_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1125
+    }
+   ]
+  }
+ },
+ "gears_of_valor:woodland_spirit_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1125
+    }
+   ]
+  }
+ },
+ "gears_of_valor:woodland_spirit_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1125
+    }
+   ]
+  }
+ },
+ "gears_of_valor:woodland_spirit_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1125
+    }
+   ]
+  }
+ },
+ "gears_of_valor:paladin_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1625
+    }
+   ]
+  }
+ },
+ "gears_of_valor:paladin_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1625
+    }
+   ]
+  }
+ },
+ "gears_of_valor:paladin_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1625
+    }
+   ]
+  }
+ },
+ "gears_of_valor:paladin_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1625
+    }
+   ]
+  }
+ },
+ "gears_of_valor:arismas_awakening_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.02
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.175
+    }
+   ]
+  }
+ },
+ "gears_of_valor:arismas_awakening_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.02
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.175
+    }
+   ]
+  }
+ },
+ "gears_of_valor:arismas_awakening_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.02
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.175
+    }
+   ]
+  }
+ },
+ "gears_of_valor:arismas_awakening_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.02
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.175
+    }
+   ]
+  }
+ },
+ "epicpaladins:arclight_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0275
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:arclight_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0275
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:arclight_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0275
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:arclight_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.0275
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:bloodstone_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:fire",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1375
+    }
+   ]
+  }
+ },
+ "epicpaladins:bloodstone_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:fire",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1375
+    }
+   ]
+  }
+ },
+ "epicpaladins:bloodstone_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:fire",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1375
+    }
+   ]
+  }
+ },
+ "epicpaladins:bloodstone_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:fire",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1375
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:frost",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:frost",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:frost",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:cryorium_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.025
+    },
+    {
+     "attribute": "spell_power:frost",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:moonlight_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.055
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:moonlight_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.055
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:moonlight_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.055
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:moonlight_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "ranged_weapon:damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.055
+    },
+    {
+     "attribute": "spell_power:arcane",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.1875
+    }
+   ]
+  }
+ },
+ "epicpaladins:jade_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "spell_power:earth",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:jade_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "spell_power:earth",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:jade_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "spell_power:earth",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:jade_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "spell_power:earth",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    },
+    {
+     "attribute": "spell_power:nature",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:sculk_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.03
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:sculk_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.03
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:sculk_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.03
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:sculk_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.03
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "gears_of_valor:reapers_embrace_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "gears_of_valor:reapers_embrace_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "gears_of_valor:reapers_embrace_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "gears_of_valor:reapers_embrace_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.035
+    },
+    {
+     "attribute": "spell_power:soul",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.04
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.04
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.04
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ },
+ "epicpaladins:angel_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.04
+    },
+    {
+     "attribute": "spell_power:healing",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2375
+    },
+    {
+     "attribute": "spell_power:lightning",
+     "operation": "multiply_base",
+     "action": "add",
+     "amount": 0.2
+    }
+   ]
+  }
+ }
+}

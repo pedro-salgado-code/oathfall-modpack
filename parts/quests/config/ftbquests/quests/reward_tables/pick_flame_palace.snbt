@@ -1,0 +1,30 @@
+{
+	id: "10598DC0365327EC"
+	order_index: 22
+	title: "Choose one"
+	icon: "minecraft:red_sandstone"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:fire_stone"
+			count: 64
+		}
+		{
+			item: "relics_rpgs:medium_proc_fire_power"
+		}
+		{
+			item: {
+				id: "minecraft:enchanted_book"
+				Count: 1
+				tag: {
+					StoredEnchantments: [
+						{
+							id: "minecraft:flame"
+							lvl: 1
+						}
+					]
+				}
+			}
+		}
+	]
+}

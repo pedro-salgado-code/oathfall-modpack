@@ -1,0 +1,11 @@
+#Maximum number of bandit camps reserved in the Overworld. 0 disables new camps.
+#Range: 0 ~ 64
+banditCampCount = 3
+#Minutes of world time before a defeated bandit can return, with no players nearby.
+#Range: 1 ~ 1440
+banditRespawnMinutes = 20
+#Reserve and generate one dwarven capital in the Overworld. Existing reservations are kept.
+dwarfCapitalEnabled = false
+#Reserve and generate one giant mountain settlement in the Overworld. Existing reservations are kept.
+giantSettlementEnabled = true
+

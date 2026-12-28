@@ -1,0 +1,11 @@
+# Written by side_tabs.py. Change it there.
+number = "Act I"
+title = "Side Quests"
+chapter = "act_1_side"
+nudge = true
+area = [-7.4, -4.8, 15.4, 15.3]
+heading = [4.0, -3.0999999999999996]
+compass = [13.2, 13.3]
+labels = [["The Greenwood", 11.4, 8.5]]
+marks = [["ship", 11.6, -1.5, 1.9], ["castle", 12, 5.0, 2.2]]
+regions = [["home", -3, -3.6], ["home", 4, -3.4], ["sea", 11.8, -3.4], ["home", -4.6, 0.0], ["home", 1.0, 0.2], ["home", 5.4, -0.1], ["sea", 10.4, 0.0], ["sea", 14.2, 0.3], ["home", -4.6, 2.5], ["home", 1.8, 2.7], ["home", 4.6000000000000005, 2.4], ["sea", 11.3, 2.5], ["sea", 14.2, 2.8], ["mine", -4.6, 5.0], ["mine", 1.0, 5.2], ["mine", 5.4, 4.9], ["meadow", 10.4, 5.0], ["meadow", 14.2, 5.3], ["forest", -4.6, 7.5], ["forest", 1.8, 7.7], ["forest", 4.6000000000000005, 7.4], ["forest", 11.3, 7.5], ["forest", 14.2, 7.8], ["birch", -4.6, 10.0], ["birch", 1.0, 10.2], ["birch", 5.4, 9.9], ["valley", 10.4, 10.0], ["valley", 14.2, 10.3], ["savanna", -4.6, 12.5], ["savanna", 1.8, 12.7], ["savanna", 4.6000000000000005, 12.4], ["snow", 11.3, 12.5], ["snow", 14.2, 12.8]]

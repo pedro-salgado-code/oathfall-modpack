@@ -1,0 +1,213 @@
+{
+	id: "22BBD1FC5BFFABB0"
+	order_index: 1003
+	title: "Surprise armor, diamond class"
+	icon: "rogues:berserker_armor_chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "rogues:assassin_armor_head"
+		}
+		{
+			item: "rogues:assassin_armor_chest"
+		}
+		{
+			item: "rogues:assassin_armor_legs"
+		}
+		{
+			item: "rogues:assassin_armor_feet"
+		}
+		{
+			item: "rogues:berserker_armor_head"
+		}
+		{
+			item: "rogues:berserker_armor_chest"
+		}
+		{
+			item: "rogues:berserker_armor_legs"
+		}
+		{
+			item: "rogues:berserker_armor_feet"
+		}
+		{
+			item: "bards_rpg:troubadour_garb_head"
+		}
+		{
+			item: "bards_rpg:troubadour_garb_chest"
+		}
+		{
+			item: "bards_rpg:troubadour_garb_legs"
+		}
+		{
+			item: "bards_rpg:troubadour_garb_feet"
+		}
+		{
+			item: "berserker_rpg:northling_head"
+		}
+		{
+			item: "berserker_rpg:northling_chest"
+		}
+		{
+			item: "berserker_rpg:northling_legs"
+		}
+		{
+			item: "berserker_rpg:northling_feet"
+		}
+		{
+			item: "wizards:arcane_robe_head"
+		}
+		{
+			item: "wizards:arcane_robe_chest"
+		}
+		{
+			item: "wizards:arcane_robe_legs"
+		}
+		{
+			item: "wizards:arcane_robe_feet"
+		}
+		{
+			item: "wizards:fire_robe_head"
+		}
+		{
+			item: "wizards:fire_robe_chest"
+		}
+		{
+			item: "wizards:fire_robe_legs"
+		}
+		{
+			item: "wizards:fire_robe_feet"
+		}
+		{
+			item: "wizards:frost_robe_head"
+		}
+		{
+			item: "wizards:frost_robe_chest"
+		}
+		{
+			item: "wizards:frost_robe_legs"
+		}
+		{
+			item: "wizards:frost_robe_feet"
+		}
+		{
+			item: "elemental_wizards_rpg:kelp_head"
+		}
+		{
+			item: "elemental_wizards_rpg:kelp_chest"
+		}
+		{
+			item: "elemental_wizards_rpg:kelp_legs"
+		}
+		{
+			item: "elemental_wizards_rpg:kelp_feet"
+		}
+		{
+			item: "elemental_wizards_rpg:dripstone_head"
+		}
+		{
+			item: "elemental_wizards_rpg:dripstone_chest"
+		}
+		{
+			item: "elemental_wizards_rpg:dripstone_legs"
+		}
+		{
+			item: "elemental_wizards_rpg:dripstone_feet"
+		}
+		{
+			item: "elemental_wizards_rpg:wind_head"
+		}
+		{
+			item: "elemental_wizards_rpg:wind_chest"
+		}
+		{
+			item: "elemental_wizards_rpg:wind_legs"
+		}
+		{
+			item: "elemental_wizards_rpg:wind_feet"
+		}
+		{
+			item: "paladins:crusader_armor_head"
+		}
+		{
+			item: "paladins:crusader_armor_chest"
+		}
+		{
+			item: "paladins:crusader_armor_legs"
+		}
+		{
+			item: "paladins:crusader_armor_feet"
+		}
+		{
+			item: "paladins:prior_robe_head"
+		}
+		{
+			item: "paladins:prior_robe_chest"
+		}
+		{
+			item: "paladins:prior_robe_legs"
+		}
+		{
+			item: "paladins:prior_robe_feet"
+		}
+		{
+			item: "archers:ranger_armor_head"
+		}
+		{
+			item: "archers:ranger_armor_chest"
+		}
+		{
+			item: "archers:ranger_armor_legs"
+		}
+		{
+			item: "archers:ranger_armor_feet"
+		}
+		{
+			item: "archers_expansion:tundra_hunter_head"
+		}
+		{
+			item: "archers_expansion:tundra_hunter_chest"
+		}
+		{
+			item: "archers_expansion:tundra_hunter_legs"
+		}
+		{
+			item: "archers_expansion:tundra_hunter_feet"
+		}
+		{
+			item: "archers_expansion:war_archer_head"
+		}
+		{
+			item: "archers_expansion:war_archer_chest"
+		}
+		{
+			item: "archers_expansion:war_archer_legs"
+		}
+		{
+			item: "archers_expansion:war_archer_feet"
+		}
+		{
+			item: "archers_expansion:deadeye_head"
+		}
+		{
+			item: "archers_expansion:deadeye_chest"
+		}
+		{
+			item: "archers_expansion:deadeye_legs"
+		}
+		{
+			item: "archers_expansion:deadeye_feet"
+		}
+		{
+			item: "forcemaster_rpg:phasleb_head"
+		}
+		{
+			item: "forcemaster_rpg:phasleb_chest"
+		}
+		{
+			item: "forcemaster_rpg:phasleb_legs"
+		}
+		{
+			item: "forcemaster_rpg:phasleb_feet"
+		}
+	]
+}

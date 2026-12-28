@@ -1,0 +1,570 @@
+{
+ "tiers": {
+  "1": {
+   "act": "The Wild Lands",
+   "tier": "easy",
+   "hit": 12,
+   "health": 250
+  },
+  "2": {
+   "act": "Castles and Crypts",
+   "tier": "easy",
+   "hit": 18,
+   "health": 350
+  },
+  "3": {
+   "act": "Fire and Sky",
+   "tier": "mid",
+   "hit": 24,
+   "health": 450
+  },
+  "4": {
+   "act": "The Deep and the Fallen Kingdom",
+   "tier": "mid",
+   "hit": 26,
+   "health": 600
+  },
+  "5": {
+   "act": "The End and the Old Powers",
+   "tier": "endgame",
+   "hit": 28,
+   "health": 750
+  },
+  "6": {
+   "act": "The Last Hunt",
+   "tier": "ultra endgame",
+   "hit": 32,
+   "health": 1000
+  }
+ },
+ "bosses": {
+  "1": {
+   "mowziesmobs:umvuthi": [
+    150,
+    2
+   ],
+   "mowziesmobs:frostmaw": [
+    250,
+    10
+   ],
+   "cataclysm:amethyst_crab": [
+    200,
+    13
+   ],
+   "legendary_monsters:mossy_golem": [
+    60,
+    16
+   ],
+   "legendary_monsters:overgrown_colossus": [
+    170,
+    14
+   ]
+  },
+  "2": {
+   "mowziesmobs:ferrous_wroughtnaut": [
+    40,
+    30
+   ],
+   "mowziesmobs:sculptor": [
+    140,
+    10
+   ],
+   "legendary_monsters:dune_sentinel": [
+    170,
+    16
+   ],
+   "legendary_monsters:frostbitten_golem": [
+    220,
+    16
+   ],
+   "legendary_monsters:cloud_golem": [
+    350,
+    0
+   ],
+   "block_factorys_bosses:yeti": [
+    250,
+    18
+   ],
+   "block_factorys_bosses:sandworm": [
+    150,
+    10
+   ],
+   "monsterexpansion:ignathos": [
+    500,
+    6
+   ],
+   "cataclysm:coralssus": [
+    160,
+    10
+   ],
+   "block_factorys_bosses:infernal_dragon": [
+    250,
+    14
+   ],
+   "threateningly_mobs:ferox_death_worm": [
+    395,
+    21
+   ]
+  },
+  "3": {
+   "legendary_monsters:lava_eater": [
+    170,
+    11
+   ],
+   "legendary_monsters:skeletosaurus": [
+    150,
+    13
+   ],
+   "legendary_monsters:warped_fungussus": [
+    100,
+    7
+   ],
+   "legendary_monsters:withered_abomination": [
+    190,
+    15
+   ],
+   "netherman:gilded_golem": [
+    100,
+    15
+   ],
+   "aether:slider": [
+    400,
+    0
+   ],
+   "aether:valkyrie_queen": [
+    500,
+    13.5
+   ],
+   "aether:sun_spirit": [
+    500,
+    0
+   ],
+   "minecraft:wither": [
+    300,
+    2
+   ],
+   "cataclysm:wadjet": [
+    150,
+    11
+   ],
+   "block_factorys_bosses:underworld_knight": [
+    250,
+    15
+   ]
+  },
+  "4": {
+   "legendary_monsters:beheaded_knight": [
+    195,
+    10
+   ],
+   "legendary_monsters:resurrected_knight": [
+    190,
+    10
+   ],
+   "legendary_monsters:posessed_paladin": [
+    400,
+    15
+   ],
+   "legendary_monsters:ancient_guardian": [
+    170,
+    20
+   ],
+   "block_factorys_bosses:kraken": [
+    500,
+    10
+   ],
+   "monsterexpansion:skrythe": [
+    750,
+    15
+   ],
+   "monsterexpansion:rakoth": [
+    750,
+    15
+   ],
+   "eeeabsmobs:nameless_guardian": [
+    350,
+    15
+   ],
+   "eeeabsmobs:relic_annihilator": [
+    300,
+    12
+   ],
+   "eeeabsmobs:immortal": [
+    400,
+    12
+   ],
+   "cataclysm:aptrgangr": [
+    160,
+    18
+   ],
+   "deeperdarker:stalker": [
+    200,
+    22
+   ],
+   "minecraft:warden": [
+    500,
+    30
+   ],
+   "ydtwo:twisted_warden": [
+    500,
+    20
+   ],
+   "threateningly_mobs:terra_dragon_re": [
+    475,
+    18
+   ],
+   "threateningly_mobs:the_inferno": [
+    560,
+    30
+   ],
+   "threateningly_mobs:ferox_iceworm": [
+    375,
+    19
+   ]
+  },
+  "5": {
+   "minecraft:ender_dragon": [
+    200,
+    0
+   ],
+   "legendary_monsters:shulker_mimic": [
+    200,
+    12
+   ],
+   "legendary_monsters:endersent": [
+    200,
+    16
+   ],
+   "legendary_monsters:annihilation_pursuer": [
+    210,
+    10
+   ],
+   "monsterexpansion:rhyza": [
+    500,
+    10
+   ],
+   "monsterexpansion:leivekilth": [
+    1000,
+    20
+   ],
+   "cataclysm:ender_golem": [
+    150,
+    10
+   ],
+   "cataclysm:the_harbinger": [
+    390,
+    9
+   ],
+   "cataclysm:netherite_monstrosity": [
+    600,
+    25
+   ],
+   "eeeabsmobs:realm_warden": [
+    400,
+    15
+   ],
+   "cataclysm:ender_guardian": [
+    333,
+    16
+   ],
+   "threateningly_mobs:titan_rabbit_re": [
+    450,
+    15
+   ],
+   "threateningly_mobs:abyss_fang": [
+    640,
+    56
+   ],
+   "cataclysm:the_prowler": [
+    160,
+    14
+   ],
+   "cataclysm:kobolediator": [
+    180,
+    14
+   ],
+   "cataclysm:clawdian": [
+    225,
+    16
+   ],
+   "netherman:bell_guardian": [
+    200,
+    20
+   ]
+  },
+  "6": {
+   "cataclysm:ancient_remnant": [
+    450,
+    25
+   ],
+   "cataclysm:maledictus": [
+    420,
+    13
+   ],
+   "cataclysm:the_leviathan": [
+    400,
+    15
+   ],
+   "cataclysm:scylla": [
+    390,
+    18
+   ],
+   "legendary_monsters:the_obliterator": [
+    550,
+    6
+   ],
+   "netherman:azazel": [
+    800,
+    2
+   ],
+   "netherman:azazel_human": [
+    1000,
+    2
+   ],
+   "cataclysm:ignis": [
+    450,
+    14
+   ],
+   "threateningly_mobs:corrupted_heroicsoul": [
+    975,
+    72
+   ],
+   "threateningly_mobs:hypocritical_saint": [
+    550,
+    30
+   ]
+  }
+ },
+ "structures": {
+  "1": [
+   "druids:druid_camp",
+   "saintsdragons:ivy_house",
+   "mowziesmobs:umvuthana_grove",
+   "mowziesmobs:frostmaw_spawn",
+   "cataclysm:amethyst_nest",
+   "legendary_monsters:mossy_temple",
+   "netherman:believer_house",
+   "dungeons_arise:fishing_hut",
+   "dungeons_arise:lighthouse",
+   "dungeons_arise:bathhouse",
+   "dungeons_arise:wishing_well",
+   "dungeons_arise:jungle_tree_house",
+   "dungeons_arise:illager_campsite",
+   "dungeons_arise:illager_windmill",
+   "dungeons_arise:merchant_campsite",
+   "dungeons_arise:mushroom_house",
+   "dungeons_arise:greenwood_pub",
+   "dungeons_arise:small_prairie_house",
+   "dungeons_arise:giant_mushroom",
+   "dungeons_arise:small_blimp",
+   "terralith:underground/oak_cabin",
+   "terralith:underground_cabin",
+   "terralith:underground/mining_outpost",
+   "terralith:glacial_hut",
+   "terralith:valley_lodge",
+   "terralith:desert_outpost",
+   "terralith:witch_hut",
+   "terralith:underground/witch_hut",
+   "netherman:nether_geyser",
+   "betterdungeons:small_dungeon",
+   "betterdungeons:spider_dungeon",
+   "bettermineshafts:mineshaft_acacia",
+   "bettermineshafts:mineshaft_desert",
+   "bettermineshafts:mineshaft_dripstone",
+   "bettermineshafts:mineshaft_ice",
+   "bettermineshafts:mineshaft_jungle",
+   "bettermineshafts:mineshaft_lush",
+   "bettermineshafts:mineshaft_mesa",
+   "bettermineshafts:mineshaft_mushroom",
+   "bettermineshafts:mineshaft_oak",
+   "bettermineshafts:mineshaft_overgrown",
+   "bettermineshafts:mineshaft_red_desert",
+   "bettermineshafts:mineshaft_spruce",
+   "bettermineshafts:mineshaft_spruce_snowy",
+   "threateningly_mobs:forestdrake_nest",
+   "threateningly_mobs:sea_cucumber_nest",
+   "illagerinvasion:sorcerer_hut",
+   "kobolds:kobold_den_pirate",
+   "goblins_tyranny:goblins_spot",
+   "goblins_tyranny:goblins_caravan",
+   "goblins_tyranny:goblinscamp"
+  ],
+  "2": [
+   "mowziesmobs:wrought_chamber",
+   "mowziesmobs:monastery",
+   "legendary_monsters:ruined_pyramid",
+   "legendary_monsters:frostbitten_temple",
+   "legendary_monsters:cloudy_temple",
+   "block_factorys_bosses:yeti_hideout",
+   "block_factorys_bosses:sandworm_nest",
+   "block_factorys_bosses:dragon_tower",
+   "monsterexpansion:ignathos_structure",
+   "aquamirae:pirate_ship",
+   "aquamirae:pirate_outpost",
+   "aquamirae:pirate_shelter",
+   "aquamirae:shipwreck",
+   "dungeons_arise:abandoned_temple",
+   "dungeons_arise:bandit_towers",
+   "dungeons_arise:bandit_village",
+   "dungeons_arise:ceryneian_hind",
+   "dungeons_arise:coliseum",
+   "dungeons_arise:foundry",
+   "dungeons_arise:illager_corsair",
+   "dungeons_arise:illager_fort",
+   "dungeons_arise:illager_galley",
+   "dungeons_arise:infested_temple",
+   "dungeons_arise:mining_system",
+   "dungeons_arise:monastery",
+   "dungeons_arise:mushroom_mines",
+   "dungeons_arise:mushroom_village",
+   "dungeons_arise:plague_asylum",
+   "dungeons_arise:scorched_mines",
+   "dungeons_arise:thornborn_towers",
+   "dungeons_arise:typhon",
+   "dungeons_arise:undead_pirate_ship",
+   "terralith:mage_complex",
+   "terralith:mage_tower",
+   "terralith:mage_tower_spring",
+   "terralith:mage_tower_summer",
+   "terralith:mage_tower_autumn",
+   "terralith:mage_tower_winter",
+   "terralith:spire",
+   "terralith:underground/frosted_dungeon",
+   "terralith:underground/sunken_tower",
+   "terralith:underground/old_refinery",
+   "saintsdragons:hakuguma_roost",
+   "saintsdragons:varasuchus_roost",
+   "netherman:head_altar",
+   "netherman:pipes",
+   "betterdungeons:skeleton_dungeon",
+   "betterdungeons:zombie_dungeon",
+   "threateningly_mobs:worm_nest",
+   "threateningly_mobs:dracoscorpius_nest",
+   "threateningly_mobs:castylosaurus_nest",
+   "threateningly_mobs:zombiewarrior_outpost",
+   "illagerinvasion:firecaller_hut",
+   "illagerinvasion:illusioner_tower",
+   "illagerinvasion:illager_fort",
+   "dwarfs_tyranny:abandoned_village"
+  ],
+  "3": [
+   "minecraft:fortress",
+   "minecraft:bastion_remnant",
+   "betterfortresses:fortress",
+   "legendary_monsters:lava_eater_spawn",
+   "legendary_monsters:skeletosaurus_nest",
+   "legendary_monsters:warped_fungussus_nest",
+   "legendary_monsters:soul_fortress_remains",
+   "block_factorys_bosses:underworld_arena",
+   "netherman:mansion_nether",
+   "netherman:gast_chamber",
+   "netherman:gehen_statue",
+   "eeeabsmobs:bloody_altar",
+   "saintsdragons:ignivorus_roost",
+   "aether:bronze_dungeon",
+   "aether:silver_dungeon",
+   "aether:gold_dungeon",
+   "cataclysm:desert_site",
+   "cataclysm:desert_occupied_village",
+   "dungeons_arise:heavenly_rider",
+   "netherman:eye_columns",
+   "netherman:monument",
+   "netherman:trap",
+   "betterdungeons:small_nether_dungeon",
+   "incendium:quartz_kitchen",
+   "incendium:nether_reactor",
+   "incendium:piglin_village",
+   "incendium:abandoned_tower",
+   "incendium:infernal_altar",
+   "incendium:pipeline",
+   "incendium:ruined_lab",
+   "betteroceanmonuments:ocean_monument"
+  ],
+  "4": [
+   "minecraft:ancient_city",
+   "deeperdarker:ancient_temple",
+   "legendary_monsters:collapsed_kingdom",
+   "legendary_monsters:ancient_stronghold",
+   "block_factorys_bosses:kraken_ship",
+   "monsterexpansion:skrythe_structure",
+   "monsterexpansion:rakoth_structure",
+   "eeeabsmobs:coreforge_ruins",
+   "cataclysm:abandoned_village",
+   "cataclysm:abandoned_temple",
+   "cataclysm:abandoned_spire",
+   "dungeons_arise:shiraz_palace",
+   "dungeons_arise:keep_kayra",
+   "dungeons_arise:mechanical_nest",
+   "dungeons_arise:heavenly_challenger",
+   "dungeons_arise:heavenly_conqueror",
+   "betterstrongholds:stronghold",
+   "incendium:forbidden_castle",
+   "incendium:sanctum",
+   "illagerinvasion:labyrinth",
+   "threateningly_mobs:flamepalace",
+   "threateningly_mobs:icepalace",
+   "threateningly_mobs:forestpalace"
+  ],
+  "5": [
+   "minecraft:end_city", "phantasm:shattered_tower", "phantasm:acidburnt_ruin",
+   "legendary_monsters:shulker_tower",
+   "legendary_monsters:ancient_tower_remains",
+   "legendary_monsters:space_station",
+   "dungeons_arise:aviary",
+   "saintsdragons:draconian_nucleus",
+   "monsterexpansion:rhyza_structure",
+   "monsterexpansion:leivekilth_structure",
+   "cataclysm:ruined_citadel",
+   "cataclysm:ancient_factory",
+   "cataclysm:soul_black_smith",
+   "nullscape:dragon_skeleton",
+   "threateningly_mobs:titan_summon_altar",
+   "threateningly_mobs:underwater_altar",
+   "threateningly_mobs:distortion_dungeon"
+  ],
+  "6": [
+   "cataclysm:cursed_pyramid",
+   "cataclysm:frosted_prison",
+   "cataclysm:sunken_city",
+   "cataclysm:acropolis",
+   "cataclysm:burning_arena",
+   "netherman:maze",
+   "threateningly_mobs:saintpalace"
+  ]
+ },
+ "damage_scale": {
+  "mowziesmobs:umvuthi": 2,
+  "legendary_monsters:mossy_golem": 1.5,
+  "legendary_monsters:overgrown_colossus": 0.7,
+  "legendary_monsters:dune_sentinel": 1.8,
+  "legendary_monsters:frostbitten_golem": 1.4,
+  "block_factorys_bosses:infernal_dragon": 3,
+  "aether:slider": 3,
+  "aether:sun_spirit": 2.2,
+  "minecraft:wither": 2.5,
+  "legendary_monsters:warped_fungussus": 1.5,
+  "legendary_monsters:skeletosaurus": 1.4,
+  "legendary_monsters:beheaded_knight": 1.5,
+  "legendary_monsters:resurrected_knight": 1.7,
+  "legendary_monsters:ancient_guardian": 1.5,
+  "minecraft:ender_dragon": 2.5,
+  "legendary_monsters:endersent": 1.8,
+  "legendary_monsters:shulker_mimic": 1.6,
+  "legendary_monsters:annihilation_pursuer": 1.6,
+  "cataclysm:netherite_monstrosity": 1.4,
+  "cataclysm:the_harbinger": 1.4,
+  "cataclysm:the_leviathan": 1.8,
+  "cataclysm:ignis": 1,
+  "legendary_monsters:the_obliterator": 1.5,
+  "netherman:azazel": 6,
+  "netherman:azazel_human": 3.5
+ },
+ "damage_max": {
+  "monsterexpansion:ignathos": 18,
+  "cataclysm:maledictus": 32,
+  "cataclysm:ignis": 26
+ },
+ "health": {
+  "netherman:azazel_human": 1500
+ }
+}

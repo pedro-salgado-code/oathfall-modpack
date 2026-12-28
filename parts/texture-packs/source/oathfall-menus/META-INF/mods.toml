@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_menus"
+version="1.0.0"
+displayName="Oathfall Menus"
+description="Light menu titles while the Alacrity texture pack is on, because its menus are dark."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_menus]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"

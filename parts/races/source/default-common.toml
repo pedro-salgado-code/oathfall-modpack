@@ -1,0 +1,929 @@
+#Abrir el selector al entrar por primera vez.
+openOnFirstJoin = true
+#Permitir cambios libres sin poción. Desactivado para survival.
+allowReselect = false
+#Require the mod racial appearance for all players. Saved appearances are preserved.
+requireRacialAppearance = false
+
+[talents]
+	#Enable racial talents. Disabling preserves progress but suspends talent bonuses.
+	enabled = true
+	#Maximum usable and newly obtainable racial points per player, shared by base and subrace talents. Existing earned history is preserved when lowering this cap.
+	#Range: 0 ~ 10000
+	maximumPoints = 20
+	#Chance (0 to 1) of one non-craftable racial seal in a newly generated structure chest loot. Independent of Fortunate Find.
+	#Range: 0.0 ~ 1.0
+	racialSealChestChance = 0.05
+
+[subraces]
+	#Enable subrace choices, talents, secondary abilities and evolved appearances. Disabling suspends them without deleting ancestry, talent investments, cooldowns or completed rituals.
+	enabled = true
+	#Automatically open subrace selection after a ritual or when revisiting its altar. When false, rituals still record consecration; use the privileged subraza elegir command or the server API to open selection later.
+	openSelectionAfterRitual = true
+
+[elfTalents]
+	#Range: 0.0 ~ 100.0
+	light_drawRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	light_drawRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	light_drawRank3 = 12.0
+	#Range: 0.0 ~ 100.0
+	distant_eyeRank1 = 3.0
+	#Range: 0.0 ~ 100.0
+	distant_eyeRank2 = 6.0
+	#Range: 0.0 ~ 100.0
+	distant_eyeRank3 = 10.0
+	#Range: 0.0 ~ 100.0
+	prey_markRank1 = 3.0
+	#Range: 0.0 ~ 100.0
+	prey_markRank2 = 6.0
+	#Range: 0.0 ~ 100.0
+	prey_markRank3 = 12.0
+	#Range: 0.0 ~ 100.0
+	silent_stepRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	silent_stepRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	silent_stepRank3 = 30.0
+	#Range: 0.0 ~ 100.0
+	elven_lightnessRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	elven_lightnessRank2 = 15.0
+	#Range: 0.0 ~ 100.0
+	elven_lightnessRank3 = 30.0
+	#Range: 0.0 ~ 10.0
+	sylvan_jumpRank1 = 0.4
+	#Range: 0.0 ~ 10.0
+	sylvan_jumpRank2 = 0.8
+	#Range: 0.0 ~ 10.0
+	sylvan_jumpRank3 = 1.2
+	#Range: 0.0 ~ 100.0
+	healing_sapRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	healing_sapRank2 = 25.0
+	#Range: 0.0 ~ 100.0
+	healing_sapRank3 = 40.0
+	#Range: 0.0 ~ 100.0
+	firm_rootsRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	firm_rootsRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	firm_rootsRank3 = 30.0
+	#Range: 0.0 ~ 100.0
+	vital_sapRank1 = 1.0
+	#Range: 0.0 ~ 100.0
+	vital_sapRank2 = 2.0
+	#Range: 0.0 ~ 100.0
+	vital_sapRank3 = 4.0
+	#Range: 1 ~ 3600
+	eyeCooldown = 90
+	#Range: 1 ~ 30
+	eyeSpeedSeconds = 4
+	#Range: 1 ~ 30
+	eyeWindowSeconds = 15
+	#Range: 0.0 ~ 100.0
+	eyeDrawPercent = 20.0
+	#Range: 0.0 ~ 100.0
+	eyeDamagePercent = 15.0
+	#Range: 1 ~ 30
+	eyeShots = 3
+	#Range: 1 ~ 3600
+	veilCooldown = 90
+	#Range: 1 ~ 30
+	veilSpeedSeconds = 6
+	#Range: 1 ~ 30
+	veilJumpSeconds = 6
+	#Range: 1 ~ 30
+	veilCamouflageSeconds = 10
+	#Forest Veil opacity: 20 means 20% visible / 80% transparent. Lower values make the elf harder to see.
+	#Range: 1 ~ 100
+	veilOpacityPercent = 20
+	#Range: 1 ~ 3600
+	shelterCooldown = 90
+	#Range: 1 ~ 30
+	shelterSpeedSeconds = 4
+	#Range: 1 ~ 30
+	shelterResistanceSeconds = 10
+	#Range: 1 ~ 30
+	shelterAbsorptionSeconds = 15
+
+[orcTalents]
+	#Range: 0.0 ~ 100.0
+	brute_forceRank1 = 4.0
+	#Range: 0.0 ~ 100.0
+	brute_forceRank2 = 7.0
+	#Range: 0.0 ~ 100.0
+	brute_forceRank3 = 10.0
+	#Range: 0.0 ~ 100.0
+	wild_momentumRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	wild_momentumRank2 = 4.0
+	#Range: 0.0 ~ 100.0
+	wild_momentumRank3 = 8.0
+	#Range: 0.0 ~ 100.0
+	fierce_finishRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	fierce_finishRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	fierce_finishRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	hardened_skinRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	hardened_skinRank2 = 3.0
+	#Range: 0.0 ~ 100.0
+	hardened_skinRank3 = 4.0
+	#Range: 0.0 ~ 100.0
+	immovableRank1 = 15.0
+	#Range: 0.0 ~ 100.0
+	immovableRank2 = 30.0
+	#Range: 0.0 ~ 100.0
+	immovableRank3 = 45.0
+	#Range: 0.0 ~ 100.0
+	colossal_vitalityRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	colossal_vitalityRank2 = 4.0
+	#Range: 0.0 ~ 100.0
+	colossal_vitalityRank3 = 6.0
+	#Range: 0.0 ~ 4.0
+	dominant_presenceRank1 = 0.2
+	#Range: 0.0 ~ 4.0
+	dominant_presenceRank2 = 0.4
+	#Range: 0.0 ~ 4.0
+	dominant_presenceRank3 = 0.6
+	#Range: 0.0 ~ 30.0
+	intimidating_blowRank1 = 2.0
+	#Range: 0.0 ~ 30.0
+	intimidating_blowRank2 = 3.0
+	#Range: 0.0 ~ 30.0
+	intimidating_blowRank3 = 4.0
+	#Range: 0.0 ~ 30.0
+	conquest_spiritRank1 = 5.0
+	#Range: 0.0 ~ 30.0
+	conquest_spiritRank2 = 7.0
+	#Range: 0.0 ~ 30.0
+	conquest_spiritRank3 = 10.0
+	#Range: 1 ~ 3600
+	intimidationCooldownSeconds = 15
+	#Range: 0 ~ 100
+	conquestChancePercent = 30
+	#Range: 1 ~ 3600
+	furyCooldown = 120
+	#Range: 1 ~ 30
+	furyStrengthSeconds = 6
+	#Range: 1 ~ 30
+	furySpeedSeconds = 6
+	#Range: 1 ~ 30
+	furyGrowthSeconds = 6
+	#Range: 0 ~ 30
+	furyGrowthPercent = 15
+	#Range: 1 ~ 3600
+	roarCooldown = 120
+	#Range: 1 ~ 30
+	roarStrengthSeconds = 4
+	#Range: 1 ~ 30
+	roarResistanceSeconds = 10
+	#Range: 1 ~ 30
+	roarGrowthSeconds = 10
+	#Range: 0 ~ 30
+	roarGrowthPercent = 20
+	#Range: 1 ~ 3600
+	hordeCooldown = 120
+	#Range: 1 ~ 30
+	hordeStrengthSeconds = 6
+	#Range: 1 ~ 30
+	hordeAllySeconds = 8
+	#Range: 1 ~ 30
+	hordeGrowthSeconds = 6
+	#Range: 0 ~ 30
+	hordeGrowthPercent = 15
+	#Range: 0.0 ~ 32.0
+	hordeRadius = 8.0
+
+[dwarfTalents]
+	#Range: 0.0 ~ 100.0
+	expert_minerRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	expert_minerRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	expert_minerRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	careful_handsRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	careful_handsRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	careful_handsRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	vein_wisdomRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	vein_wisdomRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	vein_wisdomRank3 = 15.0
+	#Range: 0.0 ~ 4.0
+	heavy_impactRank1 = 0.2
+	#Range: 0.0 ~ 4.0
+	heavy_impactRank2 = 0.4
+	#Range: 0.0 ~ 4.0
+	heavy_impactRank3 = 0.6
+	#Range: 0.0 ~ 100.0
+	armor_breakerRank1 = 6.0
+	#Range: 0.0 ~ 100.0
+	armor_breakerRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	armor_breakerRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	opening_blowRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	opening_blowRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	opening_blowRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	granite_temperRank1 = 1.0
+	#Range: 0.0 ~ 100.0
+	granite_temperRank2 = 2.0
+	#Range: 0.0 ~ 100.0
+	granite_temperRank3 = 3.0
+	#Range: 0.0 ~ 100.0
+	veteran_shieldRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	veteran_shieldRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	veteran_shieldRank3 = 30.0
+	#Range: 0.0 ~ 100.0
+	seismic_resistanceRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	seismic_resistanceRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	seismic_resistanceRank3 = 30.0
+	#Expert Miner defaults to appropriate pickaxes. False allows every appropriate mining tool; other talents remain pickaxe-specific.
+	miningPickaxesOnly = true
+	#Block tag eligible for Vein Wisdom; default includes c:ores and can be extended by datapacks.
+	oreExperienceTag = "elementary_races:dwarf_xp_ores"
+	#Range: 0.0 ~ 1000.0
+	armoredThreshold = 6.0
+	#Range: 0.0 ~ 100.0
+	openingThresholdPercent = 75.0
+	#Range: 1 ~ 3600
+	heartCooldown = 90
+	#Range: 1 ~ 30
+	heartResistanceSeconds = 5
+	#Range: 1 ~ 30
+	heartHasteSeconds = 15
+	#Range: 1 ~ 30
+	heartStoneSeconds = 5
+	#Range: 1 ~ 3600
+	shatterCooldown = 90
+	#Range: 1 ~ 30
+	shatterResistanceSeconds = 5
+	#Range: 1 ~ 30
+	shatterStoneSeconds = 5
+	#Range: 0.0 ~ 100.0
+	shatterDamage = 4.0
+	#Range: 0.0 ~ 16.0
+	shatterRadius = 3.0
+	#Range: 0.0 ~ 4.0
+	shatterKnockback = 0.6
+	#Range: 1 ~ 3600
+	fortressCooldown = 110
+	#Range: 1 ~ 30
+	fortressResistanceSeconds = 8
+	#Range: 1 ~ 30
+	fortressSlownessSeconds = 8
+	#Range: 1 ~ 30
+	fortressStoneSeconds = 8
+
+[giantTalents]
+	#Range: 0.0 ~ 100.0
+	colossal_forceRank1 = 4.0
+	#Range: 0.0 ~ 100.0
+	colossal_forceRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	colossal_forceRank3 = 12.0
+	#Range: 0.0 ~ 4.0
+	heavy_blowRank1 = 0.2
+	#Range: 0.0 ~ 4.0
+	heavy_blowRank2 = 0.4
+	#Range: 0.0 ~ 4.0
+	heavy_blowRank3 = 0.6
+	#Range: 0.0 ~ 100.0
+	crushingRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	crushingRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	crushingRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	granite_carapaceRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	granite_carapaceRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	granite_carapaceRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	monumental_massRank1 = 15.0
+	#Range: 0.0 ~ 100.0
+	monumental_massRank2 = 30.0
+	#Range: 0.0 ~ 100.0
+	monumental_massRank3 = 45.0
+	#Range: 0.0 ~ 100.0
+	last_bastionRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	last_bastionRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	last_bastionRank3 = 20.0
+	#Range: 0.0 ~ 4.0
+	titanic_strideRank1 = 0.4
+	#Range: 0.0 ~ 4.0
+	titanic_strideRank2 = 0.8
+	#Range: 0.0 ~ 4.0
+	titanic_strideRank3 = 1.1
+	#Range: 0.0 ~ 100.0
+	tireless_marchRank1 = 3.0
+	#Range: 0.0 ~ 100.0
+	tireless_marchRank2 = 6.0
+	#Range: 0.0 ~ 100.0
+	tireless_marchRank3 = 10.0
+	#Range: 0.0 ~ 32.0
+	mountain_stepRank1 = 1.0
+	#Range: 0.0 ~ 32.0
+	mountain_stepRank2 = 2.0
+	#Range: 0.0 ~ 32.0
+	mountain_stepRank3 = 3.0
+	#Range: 0.0 ~ 100.0
+	lastBastionThresholdPercent = 40.0
+	#Range: 1 ~ 30
+	crushingSeconds = 2
+	#Range: 1 ~ 3600
+	devastatingCooldown = 100
+	#Range: 1.0 ~ 16.0
+	devastatingRadius = 5.0
+	#Range: 0.0 ~ 4.0
+	devastatingKnockback = 0.9
+	#Range: 0.0 ~ 100.0
+	devastatingDamage = 4.0
+	#Range: 1 ~ 30
+	devastatingSlowSeconds = 3
+	#Range: 1 ~ 3600
+	monolithCooldown = 100
+	#Range: 1 ~ 30
+	monolithSeconds = 12
+	#Range: 1.0 ~ 3.0
+	monolithScale = 1.8
+	#Range: 1 ~ 3600
+	marchCooldown = 100
+	#Range: 1 ~ 30
+	marchSeconds = 10
+
+[tieflingTalents]
+	#Range: 0.0 ~ 100.0
+	fiery_furyRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	fiery_furyRank2 = 3.0
+	#Range: 0.0 ~ 100.0
+	fiery_furyRank3 = 5.0
+	#Range: 0.0 ~ 100.0
+	infernal_sparkRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	infernal_sparkRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	infernal_sparkRank3 = 12.0
+	#Range: 0.0 ~ 30.0
+	persistent_embersRank1 = 1.0
+	#Range: 0.0 ~ 30.0
+	persistent_embersRank2 = 2.0
+	#Range: 0.0 ~ 30.0
+	persistent_embersRank3 = 3.0
+	#Range: 0.0 ~ 100.0
+	cursed_touchRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	cursed_touchRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	cursed_touchRank3 = 12.0
+	#Range: 0.0 ~ 100.0
+	profane_opportunistRank1 = 6.0
+	#Range: 0.0 ~ 100.0
+	profane_opportunistRank2 = 9.0
+	#Range: 0.0 ~ 100.0
+	profane_opportunistRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	shadow_pactRank1 = 6.0
+	#Range: 0.0 ~ 100.0
+	shadow_pactRank2 = 9.0
+	#Range: 0.0 ~ 100.0
+	shadow_pactRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	sulphur_bloodRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	sulphur_bloodRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	sulphur_bloodRank3 = 40.0
+	#Range: 0.0 ~ 100.0
+	abyssal_heartRank1 = 1.0
+	#Range: 0.0 ~ 100.0
+	abyssal_heartRank2 = 2.0
+	#Range: 0.0 ~ 100.0
+	abyssal_heartRank3 = 4.0
+	#Range: 0.0 ~ 30.0
+	last_emberRank1 = 4.0
+	#Range: 0.0 ~ 30.0
+	last_emberRank2 = 6.0
+	#Range: 0.0 ~ 30.0
+	last_emberRank3 = 8.0
+	#Range: 1 ~ 30
+	sparkSeconds = 3
+	#Range: 1 ~ 30
+	curseSeconds = 4
+	#Range: 1.0 ~ 100.0
+	emberThresholdPercent = 35.0
+	#Range: 1 ~ 3600
+	emberCooldownSeconds = 90
+	#Range: 1 ~ 3600
+	infernoCooldown = 90
+	#Range: 1.0 ~ 8.0
+	infernoRange = 5.0
+	#Range: 0.0 ~ 100.0
+	infernoDamage = 6.0
+	#Range: 1 ~ 30
+	infernoBurnSeconds = 6
+	#Range: 1 ~ 3600
+	doomCooldown = 90
+	#Range: 1 ~ 30
+	doomDebuffSeconds = 6
+	#Range: 1 ~ 3600
+	awakeningCooldown = 90
+	#Range: 1 ~ 30
+	awakeningSeconds = 10
+
+[fairyTalents]
+	#Range: 0.0 ~ 100.0
+	breeze_stepRank1 = 3.0
+	#Range: 0.0 ~ 100.0
+	breeze_stepRank2 = 6.0
+	#Range: 0.0 ~ 100.0
+	breeze_stepRank3 = 10.0
+	#Range: 0.0 ~ 32.0
+	light_featherRank1 = 1.0
+	#Range: 0.0 ~ 32.0
+	light_featherRank2 = 2.0
+	#Range: 0.0 ~ 32.0
+	light_featherRank3 = 3.0
+	#Range: 0.0 ~ 4.0
+	fairy_impulseRank1 = 0.3
+	#Range: 0.0 ~ 4.0
+	fairy_impulseRank2 = 0.6
+	#Range: 0.0 ~ 4.0
+	fairy_impulseRank3 = 0.9
+	#Range: 0.0 ~ 100.0
+	life_dewRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	life_dewRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	life_dewRank3 = 30.0
+	#Range: 0.0 ~ 100.0
+	fairy_purityRank1 = 15.0
+	#Range: 0.0 ~ 100.0
+	fairy_purityRank2 = 25.0
+	#Range: 0.0 ~ 100.0
+	fairy_purityRank3 = 40.0
+	#Range: 0.0 ~ 30.0
+	life_blossomRank1 = 4.0
+	#Range: 0.0 ~ 30.0
+	life_blossomRank2 = 6.0
+	#Range: 0.0 ~ 30.0
+	life_blossomRank3 = 8.0
+	#Range: 0.0 ~ 100.0
+	mischievous_dustRank1 = 6.0
+	#Range: 0.0 ~ 100.0
+	mischievous_dustRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	mischievous_dustRank3 = 15.0
+	#Range: 0.0 ~ 4.0
+	fairy_reboundRank1 = 0.25
+	#Range: 0.0 ~ 4.0
+	fairy_reboundRank2 = 0.4
+	#Range: 0.0 ~ 4.0
+	fairy_reboundRank3 = 0.6
+	#Range: 0.0 ~ 100.0
+	fairy_mirageRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	fairy_mirageRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	fairy_mirageRank3 = 12.0
+	#Range: 1 ~ 30
+	dustSeconds = 4
+	#Range: 1.0 ~ 100.0
+	flowerThresholdPercent = 40.0
+	#Range: 1 ~ 3600
+	flowerCooldownSeconds = 90
+	#Range: 1 ~ 3600
+	reboundCooldownSeconds = 30
+	#Range: 1 ~ 3600
+	mirageCooldownSeconds = 20
+	#Range: 1 ~ 30
+	galeSeconds = 10
+	#Range: 1 ~ 3600
+	galeCooldown = 200
+	#Range: 0.0 ~ 100.0
+	galeFlightBonusPercent = 20.0
+	#Range: 1 ~ 30
+	groveSeconds = 6
+	#Range: 1 ~ 3600
+	groveCooldown = 180
+	#Range: 1 ~ 30
+	groveRegenSeconds = 10
+	#Range: 1.0 ~ 16.0
+	groveRadius = 6.0
+	#Range: 1 ~ 30
+	formSeconds = 8
+	#Range: 1 ~ 3600
+	formCooldown = 180
+	#Range: 0.3 ~ 1.0
+	formScale = 0.7
+	#Range: 0.0 ~ 4.0
+	formLiftBlocks = 2.0
+
+[tritonTalents]
+	#Range: 0.0 ~ 100.0
+	fluid_swimRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	fluid_swimRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	fluid_swimRank3 = 30.0
+	#Range: 0.0 ~ 100.0
+	tidal_handsRank1 = 20.0
+	#Range: 0.0 ~ 100.0
+	tidal_handsRank2 = 40.0
+	#Range: 0.0 ~ 100.0
+	tidal_handsRank3 = 60.0
+	#Range: 0.0 ~ 100.0
+	crystal_sightRank1 = 20.0
+	#Range: 0.0 ~ 100.0
+	crystal_sightRank2 = 40.0
+	#Range: 0.0 ~ 100.0
+	crystal_sightRank3 = 60.0
+	#Range: 0.0 ~ 100.0
+	coral_armorRank1 = 1.0
+	#Range: 0.0 ~ 100.0
+	coral_armorRank2 = 2.0
+	#Range: 0.0 ~ 100.0
+	coral_armorRank3 = 3.0
+	#Range: 0.0 ~ 100.0
+	marine_anchorRank1 = 15.0
+	#Range: 0.0 ~ 100.0
+	marine_anchorRank2 = 30.0
+	#Range: 0.0 ~ 100.0
+	marine_anchorRank3 = 45.0
+	#Range: 0.0 ~ 30.0
+	protective_pearlRank1 = 4.0
+	#Range: 0.0 ~ 30.0
+	protective_pearlRank2 = 6.0
+	#Range: 0.0 ~ 30.0
+	protective_pearlRank3 = 8.0
+	#Range: 0.0 ~ 100.0
+	abyssal_fangRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	abyssal_fangRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	abyssal_fangRank3 = 25.0
+	#Range: 0.0 ~ 100.0
+	abyssal_pressureRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	abyssal_pressureRank2 = 15.0
+	#Range: 0.0 ~ 100.0
+	abyssal_pressureRank3 = 20.0
+	#Range: 0.0 ~ 100.0
+	blood_in_waterRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	blood_in_waterRank2 = 15.0
+	#Range: 0.0 ~ 100.0
+	blood_in_waterRank3 = 20.0
+	#Range: 1 ~ 3600
+	pearlCooldownSeconds = 90
+	#Range: 1 ~ 30
+	pressureSeconds = 2
+	#Range: 1 ~ 3600
+	wakeCooldown = 40
+	#Range: 0.1 ~ 3.0
+	wakePower = 1.5
+	#Range: 0.0 ~ 100.0
+	wakeSwimPercent = 20.0
+	#Range: 1 ~ 30
+	wakeSeconds = 5
+	#Range: 1 ~ 3600
+	carapaceCooldown = 45
+	#Range: 1 ~ 30
+	carapaceSeconds = 8
+	#Range: 1 ~ 3600
+	chargeCooldown = 45
+	#Range: 1 ~ 20
+	chargeTicks = 10
+	#Range: 0.0 ~ 100.0
+	chargeDamage = 4.0
+	#Range: 1 ~ 30
+	chargeSlowSeconds = 3
+
+[lupineTalents]
+	#Range: 0.0 ~ 100.0
+	lupine_silent_stepRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	lupine_silent_stepRank2 = 25.0
+	#Range: 0.0 ~ 100.0
+	lupine_silent_stepRank3 = 40.0
+	#Range: 0.0 ~ 100.0
+	lupine_strideRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	lupine_strideRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	lupine_strideRank3 = 12.0
+	#Range: 0.0 ~ 100.0
+	survival_instinctRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	survival_instinctRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	survival_instinctRank3 = 20.0
+	#Range: 0.0 ~ 100.0
+	feral_clawsRank1 = 4.0
+	#Range: 0.0 ~ 100.0
+	feral_clawsRank2 = 7.0
+	#Range: 0.0 ~ 100.0
+	feral_clawsRank3 = 10.0
+	#Range: 0.0 ~ 30.0
+	relentless_pursuitRank1 = 2.0
+	#Range: 0.0 ~ 30.0
+	relentless_pursuitRank2 = 3.0
+	#Range: 0.0 ~ 30.0
+	relentless_pursuitRank3 = 4.0
+	#Range: 0.0 ~ 30.0
+	persistent_rendRank1 = 2.0
+	#Range: 0.0 ~ 30.0
+	persistent_rendRank2 = 3.0
+	#Range: 0.0 ~ 30.0
+	persistent_rendRank3 = 4.0
+	#Range: 0.0 ~ 100.0
+	coordinated_huntRank1 = 6.0
+	#Range: 0.0 ~ 100.0
+	coordinated_huntRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	coordinated_huntRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	covered_backRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	covered_backRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	covered_backRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	hunt_signalRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	hunt_signalRank2 = 8.0
+	#Range: 0.0 ~ 100.0
+	hunt_signalRank3 = 15.0
+	#Range: 0 ~ 100
+	pursuitChancePercent = 50
+	#Range: 1 ~ 100
+	pursuitThresholdPercent = 50
+	#Range: 1 ~ 3600
+	pursuitCooldownSeconds = 15
+	#Range: 1 ~ 30
+	rendWindowSeconds = 6
+	#Range: 1 ~ 3600
+	rendCooldownSeconds = 12
+	#Range: 1 ~ 30
+	huntWindowSeconds = 5
+	#Range: 1 ~ 24
+	packRadius = 8
+	#Range: 4 ~ 32
+	instinctRadius = 24
+	#Range: 1 ~ 30
+	instinctSeconds = 10
+	#Range: 1 ~ 3600
+	instinctCooldown = 70
+	#Range: 4 ~ 32
+	furyRadius = 16
+	#Range: 1 ~ 30
+	furySeconds = 8
+	#Range: 0.0 ~ 100.0
+	furyDamagePercent = 15.0
+	#Range: 1 ~ 30
+	furySpeedSeconds = 6
+	#Range: 1 ~ 3600
+	furyCooldown = 75
+	#Range: 4 ~ 32
+	packHowlRadius = 16
+	#Range: 1 ~ 30
+	packOutlineSeconds = 5
+	#Range: 1 ~ 30
+	packSpeedSeconds = 6
+	#Range: 1 ~ 30
+	packAbsorptionSeconds = 10
+	#Range: 1 ~ 3600
+	packCooldown = 90
+
+[faunTalents]
+	#Range: 0.6 ~ 2.5
+	cliff_hoovesRank1 = 0.9
+	#Range: 0.6 ~ 2.5
+	cliff_hoovesRank2 = 1.3
+	#Range: 0.6 ~ 2.5
+	cliff_hoovesRank3 = 1.6
+	#Range: 0.0 ~ 100.0
+	goat_balanceRank1 = 10.0
+	#Range: 0.0 ~ 100.0
+	goat_balanceRank2 = 20.0
+	#Range: 0.0 ~ 100.0
+	goat_balanceRank3 = 30.0
+	#Range: 0.0 ~ 16.0
+	caprine_fallRank1 = 1.0
+	#Range: 0.0 ~ 16.0
+	caprine_fallRank2 = 2.0
+	#Range: 0.0 ~ 16.0
+	caprine_fallRank3 = 3.0
+	#Range: 0.0 ~ 100.0
+	horn_forceRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	horn_forceRank2 = 4.0
+	#Range: 0.0 ~ 100.0
+	horn_forceRank3 = 6.0
+	#Range: 0.0 ~ 100.0
+	charging_hoofRank1 = 5.0
+	#Range: 0.0 ~ 100.0
+	charging_hoofRank2 = 10.0
+	#Range: 0.0 ~ 100.0
+	charging_hoofRank3 = 15.0
+	#Range: 0.0 ~ 100.0
+	ram_strideRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	ram_strideRank2 = 6.0
+	#Range: 0.0 ~ 100.0
+	ram_strideRank3 = 10.0
+	#Range: 0.0 ~ 100.0
+	wild_feastRank1 = 1.0
+	#Range: 0.0 ~ 100.0
+	wild_feastRank2 = 2.0
+	#Range: 0.0 ~ 100.0
+	wild_feastRank3 = 3.0
+	#Range: 0.0 ~ 100.0
+	natural_harmonyRank1 = 15.0
+	#Range: 0.0 ~ 100.0
+	natural_harmonyRank2 = 25.0
+	#Range: 0.0 ~ 100.0
+	natural_harmonyRank3 = 40.0
+	#Range: 0.0 ~ 100.0
+	wild_vitalityRank1 = 2.0
+	#Range: 0.0 ~ 100.0
+	wild_vitalityRank2 = 4.0
+	#Range: 0.0 ~ 100.0
+	wild_vitalityRank3 = 6.0
+	#Range: 1.0 ~ 3.0
+	adventurerDistanceMultiplier = 1.9
+	#Range: 1.0 ~ 3.0
+	adventurerApexMultiplier = 1.5
+	#Range: 1 ~ 3600
+	adventurerCooldown = 40
+	#Range: 20 ~ 600
+	adventurerMaxTicks = 120
+	#Range: 0.0 ~ 100.0
+	chargeDamage = 6.0
+	#Range: 0.0 ~ 3.0
+	chargeKnockback = 0.8
+	#Range: 1 ~ 40
+	chargeTicks = 10
+	#Range: 1 ~ 3600
+	chargeCooldown = 45
+	#Range: 1 ~ 24
+	danceRadius = 8
+	#Range: 1 ~ 20
+	danceAllySeconds = 5
+	#Range: 1 ~ 15
+	danceSelfSeconds = 5
+	#Range: 1 ~ 3600
+	danceCooldown = 60
+
+[abilities]
+	#Experiencia adicional del humano, en porcentaje. Las fracciones se acumulan.
+	#Range: 0 ~ 100
+	humanXpBonusPercent = 10
+	#Recarga de Último aliento, en segundos.
+	#Range: 1 ~ 3600
+	humanRecoveryCooldownSeconds = 120
+	#Corazones totales recuperados por Último aliento; un corazón equivale a dos de vida.
+	#Range: 0.5 ~ 10.0
+	humanRecoveryHearts = 2.0
+	#Duración de Último aliento, con una curación gradual cada segundo.
+	#Range: 1 ~ 30
+	humanRecoveryDurationSeconds = 4
+	#Reducción de agotamiento de comida del elfo al desplazarse a pie, en porcentaje.
+	#Range: 0 ~ 50
+	elfMovementExhaustionReductionPercent = 15
+	#Recarga de Paso del bosque, en segundos.
+	#Range: 1 ~ 3600
+	elfForestStepCooldownSeconds = 45
+	#Duración de Velocidad I de Paso del bosque, en segundos.
+	#Range: 1 ~ 30
+	elfForestStepDurationSeconds = 4
+	#Velocidad adicional del enano al minar piedra y minerales con la herramienta correcta, en porcentaje.
+	#Range: 0 ~ 100
+	dwarfMiningBonusPercent = 15
+	#Recarga de Piel de piedra, en segundos.
+	#Range: 1 ~ 3600
+	dwarfStoneSkinCooldownSeconds = 60
+	#Duración de Resistencia I y apariencia de piedra, en segundos.
+	#Range: 1 ~ 30
+	dwarfStoneSkinDurationSeconds = 5
+	#Daño cuerpo a cuerpo adicional de Furia contenida, en porcentaje.
+	#Range: 0 ~ 50
+	orcFuryDamageBonusPercent = 10
+	#Furia contenida funciona con esta cantidad de corazones o menos, sin contar absorción.
+	#Range: 0.5 ~ 10.0
+	orcFuryThresholdHearts = 5.0
+	#Recarga de Grito de guerra, en segundos.
+	#Range: 1 ~ 3600
+	orcWarCryCooldownSeconds = 80
+	#Duración de Fuerza I, aura y crecimiento visual, en segundos.
+	#Range: 1 ~ 30
+	orcWarCryDurationSeconds = 4
+	#Crecimiento solo visual durante Grito de guerra. No cambia hitbox, alcance, cámara ni salto.
+	#Range: 0 ~ 30
+	orcWarCryVisualGrowthPercent = 10
+	#Reducción multiplicativa de velocidad de movimiento del gigante, en porcentaje. Conserva salto y tamaño.
+	#Range: 0 ~ 50
+	giantMovementSpeedReductionPercent = 10
+	#Recarga de Pisotón, en segundos.
+	#Range: 1 ~ 3600
+	giantStompCooldownSeconds = 70
+	#Radio de Pisotón, en bloques. Requiere línea de visión y un desnivel máximo de 1.5 bloques.
+	#Range: 1 ~ 8
+	giantStompRadius = 4
+	#Duración de Lentitud I aplicada por Pisotón, en segundos.
+	#Range: 1 ~ 10
+	giantStompSlownessDurationSeconds = 2
+	#Fuerza de empuje de Pisotón, usando el cálculo normal de resistencia al empuje.
+	#Range: 0.1 ~ 1.0
+	giantStompKnockbackStrength = 0.6
+	#Reducción del daño etiquetado como fuego (incluye lava), sin otorgar Resistencia al fuego ni inmunidad.
+	#Range: 0 ~ 75
+	tieflingFireDamageReductionPercent = 30
+	#Recarga de Llamarada, en segundos.
+	#Range: 1 ~ 3600
+	tieflingFlameCooldownSeconds = 60
+	#Alcance del cono frontal de Llamarada, en bloques. No atraviesa bloques sólidos.
+	#Range: 1 ~ 8
+	tieflingFlameRange = 4
+	#Apertura total del cono de Llamarada, en grados. Se orienta con la mirada, incluida la inclinación.
+	#Range: 10 ~ 120
+	tieflingFlameConeDegrees = 60
+	#Daño inicial de fuego de Llamarada, en corazones, antes de defensas. No depende del arma.
+	#Range: 0.5 ~ 10.0
+	tieflingFlameDamageHearts = 2.0
+	#Duración de la quemadura nativa tras un impacto válido, en segundos. Conserva fuegos más largos de otras fuentes.
+	#Range: 1 ~ 30
+	tieflingFlameBurnSeconds = 3
+	#Reducción de daño por caída del hada, en porcentaje. No reduce otros daños.
+	#Range: 0 ~ 90
+	fairyFallDamageReductionPercent = 50
+	#Recarga de Aleteo feérico, contada desde la activación, en segundos.
+	#Range: 1 ~ 3600
+	fairyFlightCooldownSeconds = 120
+	#Ventana de vuelo libre temporal del hada, en segundos.
+	#Range: 1 ~ 30
+	fairyFlightDurationSeconds = 6
+	#Duración de Caída lenta al terminar el vuelo en el aire, en segundos. No garantiza aterrizar desde cualquier altura.
+	#Range: 1 ~ 30
+	fairyLandingSlowFallDurationSeconds = 5
+	#Velocidad adicional de nado de Adaptación acuática, en porcentaje. No cambia el movimiento terrestre; conserva encantamientos y otros modificadores.
+	#Range: 0 ~ 100
+	tritonSwimSpeedBonusPercent = 20
+	#Recarga del impulso marino, en segundos.
+	#Range: 1 ~ 3600
+	tritonDashCooldownSeconds = 25
+	#Impulso acuático en bloques por tick; solo se aplica en el agua.
+	#Range: 0.1 ~ 1.5
+	tritonDashStrength = 0.8
+	#Detectar jugadores enemigos con PvP permitido. Respeta aliados, invisibilidad y protecciones normales de combate.
+	lupineHowlDetectPlayers = true
+	#Recarga del aullido, en segundos.
+	#Range: 1 ~ 3600
+	lupineHowlCooldownSeconds = 45
+	#Duración del contorno luminoso de criaturas hostiles y jugadores enemigos, en segundos.
+	#Range: 1 ~ 30
+	lupineHowlDurationSeconds = 5
+	#Radio esférico del aullido, en bloques. Detecta a través de paredes, sin marcar animales pacíficos ni objetivos invisibles.
+	#Range: 4 ~ 32
+	lupineHowlRadius = 16
+	#Recarga del salto largo del fauno, en segundos.
+	#Range: 1 ~ 3600
+	faunLeapCooldownSeconds = 25
+	#Impulso horizontal del salto largo; no cambia el movimiento normal.
+	#Range: 0.2 ~ 1.5
+	faunLeapHorizontalStrength = 0.85
+	#Impulso vertical del salto largo; no cambia el salto normal.
+	#Range: 0.3 ~ 0.85
+	faunLeapVerticalStrength = 0.52
+	#Reducción multiplicativa del empuje recibido por golpes y explosiones, en porcentaje. Conserva defensas externas y no reduce daño ni el salto propio.
+	#Range: 0 ~ 80
+	faunKnockbackReductionPercent = 20
+
+[items]
+	#Habilitar la Poción de Renacimiento.
+	rebirthPotionEnabled = true
+	#Segundos sin recibir ni causar daño antes de beber y confirmar un renacimiento.
+	#Range: 0 ~ 300
+	rebirthCombatDelaySeconds = 15
+

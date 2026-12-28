@@ -1,0 +1,17 @@
+
+
+# The cages of YUNG's Better End Island are wider, so the whole cage around the crystal breaks.
+execute at @e[type=marker,tag=trueEnding_endspike_caged,sort=nearest,limit=1] run fill ~-4 ~-2 ~-4 ~4 ~5 ~4 air replace iron_bars
+
+
+particle block iron_bars ~ ~ ~ .5 1 .5 0 150 force @a[distance=..128]
+
+playsound block.chain.break block @a[distance=..128] ~ ~ ~ 4 .6
+playsound block.chain.break block @a[distance=..128] ~ ~ ~ 4 2
+playsound entity.generic.explode block @a[distance=..128] ~ ~ ~ 4 1.2
+particle explosion ~ ~ ~ 1 1 1 0 5 force @a[distance=..128]
+particle dragon_breath ~ ~ ~ 0 0 0 .2 50 force @a[distance=..128]
+particle large_smoke ~ ~ ~ 0 0 0 .2 10 force @a[distance=..128]
+particle flash ~ ~ ~ 0 0 0 .2 5 force @a[distance=..128]
+
+kill @s

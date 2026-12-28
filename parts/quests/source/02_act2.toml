@@ -1,0 +1,939 @@
+act = 2
+# ---------- Main path ----------
+
+[[quest]]
+id = "zombie_dungeon"
+at = [0, 0]
+needs = ["frostmaw"]
+title = "The restless crypt"
+icon = "minecraft:zombie_head"
+rewards = [{ book = "minecraft:smite", level = 3 }, ["minecraft:golden_carrot", 8]]
+place = "betterdungeons:zombie_dungeon"
+underground = "Often an old staircase leads down from the surface. If you find none, dig down in steps."
+place_name = "a zombie crypt"
+kill = [["minecraft:zombie", 25, "zombies"]]
+text = """
+Beyond the snow lies the old kingdom. Its castles still stand, but the crypts below them have opened, and the dead are walking out.
+
+Start where they come from. A &2zombie crypt&r is a maze of rooms with the best chests at the bottom."""
+
+[[quest]]
+id = "skeleton_dungeon"
+at = [4, 0]
+needs = ["zombie_dungeon"]
+title = "Hall of bones"
+icon = "minecraft:skeleton_skull"
+rewards = [["minecraft:bone_block", 16], { book = "minecraft:power", level = 3 }, ["minecraft:arrow", 32]]
+place = "betterdungeons:skeleton_dungeon"
+underground = true
+place_name = "a skeleton crypt"
+kill = [["minecraft:skeleton", 25, "skeletons"]]
+text = """
+The king's archers were buried with their bows. They have not forgotten how to aim.
+
+Shields up in the long halls. Break the spawners before you open the chests."""
+
+[[quest]]
+id = "illager_fort"
+at = [8, 0]
+needs = ["skeleton_dungeon"]
+title = "The fort in the pines"
+icon = "minecraft:crossbow"
+rewards = [["minecraft:emerald", 16], ["minecraft:crossbow", 1], ["minecraft:dark_oak_log", 32]]
+place = "dungeons_arise:illager_fort"
+place_name = "an illager fort"
+kill = [["minecraft:evoker", 1, "evoker"]]
+text = """
+Someone woke the dead on purpose. The trail of the evokers leads to a fort in the cold woods.
+
+In the commander's room you find the reason: the illagers serve a dragon, and three stone guardians keep the way to it closed."""
+
+[[quest]]
+id = "dune_sentinel"
+at = [12, -2.5]
+needs = ["illager_fort"]
+title = "Guardian of the sand"
+racial_points = 1
+icon = "legendary_monsters:crystal_of_sandstorm"
+place = "legendary_monsters:ruined_pyramid"
+place_name = "a ruined pyramid"
+boss = "legendary_monsters:dune_sentinel"
+boss_name = "the Dune Sentinel"
+text = """
+A ruined pyramid in the desert, and inside it a war machine that never got the order to stop.
+
+Brush the sand on the way in, there are old things buried in it."""
+
+[[quest]]
+id = "cloud_golem"
+at = [12, 0]
+needs = ["illager_fort"]
+title = "Guardian of the sky"
+racial_points = 1
+icon = "legendary_monsters:air_rune"
+rewards = [["legendary_monsters:cloud_block", 32], { potion = "minecraft:long_slow_falling" }]
+place = "legendary_monsters:cloudy_temple"
+place_name = "a cloudy temple"
+boss = "legendary_monsters:cloud_golem"
+boss_name = "the Cloud Golem"
+text = """
+High on the peaks stands a temple of clouds. &fCumulonimbus&r, the Cloud Golem, sleeps in its arena.
+
+Clear the smaller temples around it first, and keep your wings on. It is a long way down."""
+
+[[quest]]
+id = "frostbitten_golem"
+at = [12, 2.5]
+needs = ["illager_fort"]
+title = "Guardian of the frost"
+racial_points = 1
+icon = "legendary_monsters:frozen_rune"
+place = "legendary_monsters:frostbitten_temple"
+place_name = "a frostbitten temple"
+boss = "legendary_monsters:frostbitten_golem"
+boss_name = "the Frostbitten Golem"
+text = """
+The snow plains hide a temple that is colder inside than out. Its golem has been frozen in place for a thousand years. It will thaw for you."""
+
+[[quest]]
+id = "infernal_dragon"
+at = [16, 0]
+needs = ["dune_sentinel", "cloud_golem", "frostbitten_golem"]
+title = "Ashlord, the Infernal Dragon"
+racial_points = 1
+icon = "block_factorys_bosses:dragon_skull"
+place = "block_factorys_bosses:dragon_tower"
+place_name = "the dragon tower"
+boss = "block_factorys_bosses:infernal_dragon"
+boss_name = "Ashlord"
+gate = true
+levels = 15
+subtitle = "Gate boss of Act 2"
+text = """
+The three guardians have fallen and the black tower is open. &cAshlord&r waits at the top.
+
+The tower is full of its guards and more than a hundred chests. Fight your way up floor by floor, and drink a fire resistance potion before the last stairs. The dragon appears when you step onto the roof.
+
+Defeat it to open &6Act 3&r and follow its fire down into the Nether."""
+
+# ---------- Old magic ----------
+[[quest]]
+id = "mage_tower"
+at = [0, -2]
+needs = ["zombie_dungeon"]
+title = "A tower of colors"
+icon = "minecraft:amethyst_shard"
+pick = [["runes:fire_stone", 32], ["runes:frost_stone", 32], ["runes:arcane_stone", 32]]
+place = ["terralith:mage_tower", "terralith:mage_tower_spring", "terralith:mage_tower_summer", "terralith:mage_tower_autumn", "terralith:mage_tower_winter"]
+place_name = "a mage tower"
+text = """
+The mages built in the strangest places: violet valleys and islands in the sky, one for every season. Find any of their towers."""
+
+[[quest]]
+id = "mage_complex"
+at = [0, -4]
+needs = ["mage_tower"]
+title = "School of the arcane"
+icon = "minecraft:enchanted_book"
+rewards = [["minecraft:bookshelf", 8], ["minecraft:chiseled_bookshelf", 4]]
+skill_point = "class"
+place = "terralith:mage_complex"
+place_name = "the mage complex"
+text = """
+This is where the mages taught. The new teachers carry axes. Take back the books."""
+
+[[quest]]
+id = "spire"
+at = [0, -6]
+needs = ["mage_complex"]
+title = "The spire in the ice"
+icon = "minecraft:blue_ice"
+rewards = [["minecraft:blue_ice", 16], { potion = "minecraft:long_slow_falling" }, { book = "minecraft:frost_walker", level = 2 }]
+place = "terralith:spire"
+place_name = "the frozen spire"
+optional = true
+text = """
+A needle of stone on a frozen river, full of spawners from top to bottom. One of the hardest climbs of this act."""
+
+[[quest]]
+id = "frosted_dungeon"
+at = [-2, -2]
+needs = ["mage_tower"]
+title = "Blue fire"
+icon = "minecraft:soul_lantern"
+rewards = [["minecraft:soul_lantern", 8], ["minecraft:soul_torch", 32], ["minecraft:packed_ice", 16]]
+place = "terralith:underground/frosted_dungeon"
+underground = true
+place_name = "a frosted dungeon"
+optional = true
+text = """
+In the frostfire caves the flames are cold. Somebody kept prisoners there."""
+
+[[quest]]
+id = "sunken_tower"
+at = [-2, -4]
+needs = ["frosted_dungeon"]
+title = "The tower that sank"
+icon = "minecraft:mossy_stone_bricks"
+rewards = [{ potion = "minecraft:long_water_breathing" }, { book = "minecraft:respiration", level = 2 }]
+place = "terralith:underground/sunken_tower"
+underground = true
+place_name = "a sunken tower"
+optional = true
+text = """
+It used to stand in the sun. Now moss and vines hold it up, deep in the lush caves."""
+
+[[quest]]
+id = "old_refinery"
+at = [-2, -6]
+needs = ["sunken_tower"]
+title = "The old refinery"
+icon = "minecraft:blast_furnace"
+rewards = [["minecraft:copper_block", 8], ["minecraft:redstone", 32], ["minecraft:blast_furnace", 2]]
+place = "terralith:underground/old_refinery"
+underground = true
+place_name = "an old refinery"
+optional = true
+text = """
+The miners of the deep melted their ore right where they dug it. The fires are out, but something is still at work."""
+
+# ---------- The haunted woods ----------
+[[quest]]
+id = "thornborn"
+at = [4, -2]
+needs = ["skeleton_dungeon"]
+title = "Towers of thorn"
+icon = "minecraft:sweet_berries"
+rewards = [["minecraft:moss_block", 32], ["minecraft:vine", 16], ["minecraft:golden_apple", 2]]
+place = "dungeons_arise:thornborn_towers"
+place_name = "the thornborn towers"
+text = """
+Two towers in the forest, tied together by thorns. Witches on one side, archers on the other."""
+
+[[quest]]
+id = "asylum"
+at = [4, -4]
+needs = ["thornborn"]
+title = "The plague asylum"
+icon = "minecraft:poisonous_potato"
+rewards = [{ potion = "minecraft:strong_healing" }, ["minecraft:milk_bucket", 1], ["minecraft:golden_apple", 2]]
+place = "dungeons_arise:plague_asylum"
+underground = true
+place_name = "the plague asylum"
+text = """
+They locked the sick in and threw the key away. The doctors stayed. Do not let them treat you."""
+
+[[quest]]
+id = "mushroom_village"
+at = [4, -6]
+needs = ["asylum"]
+title = "Little red roofs"
+icon = "minecraft:brown_mushroom_block"
+rewards = [["minecraft:mooshroom_spawn_egg", 1], ["minecraft:red_mushroom", 16]]
+place = "dungeons_arise:mushroom_village"
+place_name = "a mushroom village"
+optional = true
+text = """
+A village of mushrooms. The people here are small, angry and well armed."""
+
+[[quest]]
+id = "mushroom_mines"
+at = [6, -6]
+needs = ["mushroom_village"]
+title = "Below the red roofs"
+icon = "minecraft:shroomlight"
+rewards = [["minecraft:glow_lichen", 16], ["minecraft:shroomlight", 8], ["minecraft:brown_mushroom_block", 16]]
+place = "dungeons_arise:mushroom_mines"
+place_name = "the mushroom mines"
+optional = true
+text = """
+What do mushroom people dig for? Go down and find out."""
+
+[[quest]]
+id = "bandit_village"
+at = [6, -2]
+needs = ["thornborn"]
+title = "Wanted: dead or alive"
+icon = "minecraft:target"
+rewards = [["minecraft:emerald", 20], { book = "minecraft:sharpness", level = 3 }]
+place = "dungeons_arise:bandit_village"
+place_name = "a bandit village"
+text = """
+The bandits of the badlands rob every caravan that comes through. Return the favor."""
+
+[[quest]]
+id = "bandit_towers"
+at = [6, -4]
+needs = ["bandit_village"]
+title = "The bandit king's towers"
+icon = "minecraft:gold_block"
+pick = [["minecraft:diamond", 2], ["minecraft:gold_ingot", 24], ["minecraft:emerald", 32]]
+place = "dungeons_arise:bandit_towers"
+place_name = "the bandit towers"
+text = """
+All that stolen gold has to be somewhere. There are close to a hundred chests in these towers, and a bandit behind each of them."""
+
+# ---------- Halls of stone ----------
+[[quest]]
+id = "coliseum"
+at = [8, -2]
+needs = ["illager_fort"]
+title = "Are you not entertained?"
+icon = "minecraft:iron_sword"
+rewards = [["minecraft:shield", 1], ["minecraft:white_banner", 4]]
+skill_point = "weapon"
+place = "dungeons_arise:coliseum"
+place_name = "the coliseum"
+text = """
+The crowd is long gone. The fighters never got the message. Step into the arena and win."""
+
+[[quest]]
+id = "foundry"
+at = [8, -4]
+needs = ["coliseum"]
+title = "The burning foundry"
+icon = "minecraft:lava_bucket"
+rewards = [["minecraft:anvil", 1], ["minecraft:iron_block", 3], { book = "minecraft:unbreaking", level = 3 }]
+place = "dungeons_arise:foundry"
+underground = true
+place_name = "the foundry"
+text = """
+The weapons of the old kingdom were made here. Blazes keep the furnaces hot now, so bring fire resistance if you have it."""
+
+[[quest]]
+id = "mining_system"
+at = [8, -6]
+needs = ["foundry"]
+title = "The endless dig"
+icon = "minecraft:iron_pickaxe"
+rewards = [{ book = "minecraft:fortune", level = 2 }, ["minecraft:tnt", 16], ["minecraft:diamond", 2]]
+place = "dungeons_arise:mining_system"
+place_name = "the great mining system"
+text = """
+A mine so large that people were born, lived and died in it. They are all still there."""
+
+[[quest]]
+id = "mansion"
+at = [8, -8]
+needs = ["mining_system"]
+title = "The dark mansion"
+icon = "minecraft:totem_of_undying"
+rewards = [["minecraft:painting", 6], ["minecraft:red_carpet", 32], { book = "minecraft:looting", level = 2 }]
+place = "minecraft:mansion"
+place_name = "a woodland mansion"
+items = [["minecraft:totem_of_undying", 1]]
+optional = true
+text = """
+Every illager answers to this house. Take a totem of undying from the evokers inside."""
+
+[[quest]]
+id = "outpost"
+at = [10, -8]
+needs = ["mansion"]
+title = "Down with the banner"
+icon = "minecraft:white_banner"
+rewards = [["minecraft:bell", 1], { book = "minecraft:quick_charge", level = 2 }]
+place = "minecraft:pillager_outpost"
+place_name = "a pillager outpost"
+optional = true
+text = """
+Tear down a pillager outpost. Check the cages: there may be an allay or an iron golem waiting for someone to open the door."""
+
+[[quest]]
+id = "abandoned_temple"
+at = [10, -2]
+needs = ["coliseum"]
+title = "The empty temple"
+icon = "minecraft:chiseled_stone_bricks"
+rewards = [["minecraft:gold_block", 1], ["minecraft:chiseled_sandstone", 32]]
+place = "dungeons_arise:abandoned_temple"
+place_name = "an abandoned temple"
+text = """
+Nobody prays on this mountain any more. The illusionist who lives there now would like to keep it quiet."""
+
+[[quest]]
+id = "infested_temple"
+at = [10, -4]
+needs = ["abandoned_temple"]
+title = "The crawling temple"
+icon = "minecraft:fermented_spider_eye"
+rewards = [{ book = "minecraft:bane_of_arthropods", level = 4 }, ["minecraft:mossy_stone_bricks", 32], ["minecraft:golden_apple", 1]]
+place = "dungeons_arise:infested_temple"
+place_name = "the infested temple"
+text = """
+You can hear this temple before you see it. Bring milk."""
+
+[[quest]]
+id = "wda_monastery"
+at = [10, -6]
+needs = ["infested_temple"]
+title = "Silence on the mountain"
+icon = "minecraft:bell"
+rewards = [["minecraft:bell", 1], ["minecraft:cherry_sapling", 8]]
+skill_point = "class"
+place = "dungeons_arise:monastery"
+place_name = "a mountain monastery"
+optional = true
+text = """
+At last a friendly door. The monks let travellers rest here. Be polite to their golem."""
+
+# ---------- The deep desert ----------
+[[quest]]
+id = "scorched_mines"
+at = [12, -5]
+needs = ["dune_sentinel"]
+title = "Mines of ash"
+icon = "minecraft:coal_block"
+rewards = [{ potion = "minecraft:long_fire_resistance" }, ["minecraft:basalt", 32], ["minecraft:diamond", 1]]
+place = "dungeons_arise:scorched_mines"
+place_name = "the scorched mines"
+text = """
+The desert burned from below, and the miners burned with it. They have been on fire ever since."""
+
+[[quest]]
+id = "sandworm"
+at = [14.5, -5]
+needs = ["scorched_mines"]
+title = "Sirok, the Sandworm"
+icon = "block_factorys_bosses:sandworm_gauntlet"
+place = "block_factorys_bosses:sandworm_nest"
+place_name = "a sandworm nest"
+boss = "block_factorys_bosses:sandworm"
+boss_name = "Sirok"
+text = """
+The desert outpost warned you about moving sand. This is what moves it.
+
+&eSirok&r hunts from below. Watch the ground and strike when it comes up. It leaves you a gauntlet that spits poison."""
+
+[[quest]]
+id = "desert_pyramid"
+at = [12, -7]
+needs = ["scorched_mines"]
+title = "Do not press the plate"
+icon = "minecraft:tnt"
+rewards = [["minecraft:tnt", 9], ["minecraft:brush", 1], ["minecraft:decorated_pot", 2]]
+place = "minecraft:desert_pyramid"
+place_name = "a desert pyramid"
+optional = true
+text = """
+The classic. Four chests, one pressure plate, and a story about somebody who was in a hurry."""
+
+[[quest]]
+id = "hind"
+at = [14, -7]
+needs = ["desert_pyramid"]
+title = "The golden hind"
+icon = "minecraft:gold_ingot"
+rewards = [["minecraft:golden_carrot", 16], ["minecraft:saddle", 1], ["minecraft:golden_horse_armor", 1]]
+place = "dungeons_arise:ceryneian_hind"
+place_name = "the Ceryneian hind"
+optional = true
+text = """
+A statue so large that caravans use it to find their way."""
+
+[[quest]]
+id = "jungle_pyramid"
+at = [16, -7]
+needs = ["hind"]
+title = "Levers in the leaves"
+icon = "minecraft:lever"
+rewards = [["minecraft:dispenser", 2], ["minecraft:lever", 8], ["minecraft:sticky_piston", 4], ["minecraft:tripwire_hook", 4]]
+place = "minecraft:jungle_pyramid"
+place_name = "a jungle temple"
+optional = true
+text = """
+A small temple with three levers and two traps. The right order opens a door."""
+
+# ---------- The high cold ----------
+[[quest]]
+id = "yeti"
+at = [12, 5.5]
+needs = ["frostbitten_golem"]
+title = "Skor, the Yeti"
+icon = "block_factorys_bosses:ice_gauntlet"
+rewards = [["minecraft:blue_ice", 16], ["minecraft:white_wool", 32], ["minecraft:cooked_mutton", 16]]
+place = "block_factorys_bosses:yeti_hideout"
+place_name = "the yeti's hideout"
+boss = "block_factorys_bosses:yeti"
+boss_name = "Skor"
+text = """
+Frozen skeletons sit around an arena in the snow. They are what is left of the last visitors.
+
+&bSkor&r is big, fast and in a bad mood. Its fist can be yours."""
+
+[[quest]]
+id = "hakuguma"
+title = "Breath beneath the snow"
+icon = "saintsdragons:hakuguma_scale"
+rewards = [["saintsdragons:hearty_dragon_meal", 2], ["minecraft:spruce_sapling", 8]]
+place = "saintsdragons:hakuguma_roost"
+place_name = "a Hakuguma nest"
+text = """
+The &bHakuguma&r is a dragon of the deep winter, and its nest is close to where the yeti lived.
+
+You can fight it, take an egg, or weaken it and win it over with food. Look it up in the Draconic Codex first."""
+
+# ---------- Legends of iron and stone ----------
+[[quest]]
+id = "wroughtnaut"
+at = [8, 2.5]
+needs = ["illager_fort"]
+title = "The iron giant"
+icon = "mowziesmobs:wrought_axe"
+place = "mowziesmobs:wrought_chamber"
+underground = true
+place_name = "a wrought chamber"
+boss = "mowziesmobs:ferrous_wroughtnaut"
+boss_name = "the Ferrous Wroughtnaut"
+text = """
+In a chamber under the earth stands an empty suit of armor with a very large axe. Hit it once and it is no longer empty.
+
+Nothing gets through the front of the &7Ferrous Wroughtnaut&r. Dodge the swing, and while the axe is stuck in the floor, hit it in the &cback&r."""
+
+[[quest]]
+id = "sculptor"
+at = [8, 5]
+needs = ["wroughtnaut"]
+title = "The sculptor's test"
+icon = "mowziesmobs:earthrend_gauntlet"
+pick = [["minecraft:chiseled_stone_bricks", 64], ["minecraft:quartz_block", 32], ["minecraft:polished_andesite", 64]]
+place = "mowziesmobs:monastery"
+place_name = "the Sculptor's monastery"
+advancement = ["mowziesmobs:sculptor_challenge", "Pass the Sculptor's test"]
+levels = 5
+text = """
+On a mountain lives &6Tongbi&r, who shapes stone with bare hands. This is not a fight. It is a climb.
+
+Defeat the Bluffs around the monastery until one drops a Bluff Rod, and give it to the Sculptor. Then jump from stone to stone to the top of the pillar. No flying!"""
+
+[[quest]]
+id = "ignathos"
+at = [8, 7.5]
+needs = ["sculptor"]
+title = "The walking furnace"
+icon = "monsterexpansion:ignathos_beak"
+pick = [["runes:fire_stone", 32], { potion = "minecraft:long_fire_resistance" }, { book = "minecraft:flame", level = 1 }]
+place = "monsterexpansion:ignathos_structure"
+place_name = "the hunting ground of Ignathos"
+boss = "monsterexpansion:ignathos"
+boss_name = "Ignathos"
+text = """
+A giant bird with a furnace in its throat rules the hills. Hunting &6Ignathos&r is a sport of its own: wear it down, make it stumble, and aim for the tail if you want the tail.
+
+Its hide makes armor that hits from further away."""
+
+# ---------- Salt water ----------
+[[quest]]
+id = "corsair"
+at = [-4, 0]
+needs = ["zombie_dungeon"]
+title = "The corsair"
+icon = "minecraft:spruce_boat"
+rewards = [["block_factorys_bosses:ship_lantern", 4], ["block_factorys_bosses:coin_pile", 2]]
+place = "dungeons_arise:illager_corsair"
+place_name = "an illager corsair"
+text = """
+The illagers have a navy now. Board one of their corsairs, and keep an eye on the captain's hands: he casts."""
+
+[[quest]]
+id = "galley"
+at = [-4, -2]
+needs = ["corsair"]
+title = "Row, row, row"
+icon = "minecraft:oak_boat"
+rewards = [["minecraft:dark_oak_boat", 1], ["minecraft:barrel", 8], ["block_factorys_bosses:rope_roll", 2]]
+place = "dungeons_arise:illager_galley"
+place_name = "an illager galley"
+optional = true
+text = """
+Where there is a corsair, there is a galley with the cargo."""
+
+[[quest]]
+id = "typhon"
+at = [-6, -2]
+needs = ["galley"]
+title = "The sleeper of the sea"
+icon = "minecraft:nautilus_shell"
+rewards = [["minecraft:heart_of_the_sea", 1], ["minecraft:nautilus_shell", 4]]
+place = "dungeons_arise:typhon"
+place_name = "the Typhon"
+optional = true
+text = """
+A titan of stone stands in the ocean. No one remembers who built it, or if anyone did."""
+
+[[quest]]
+id = "ghost_ship"
+at = [-4, 2]
+needs = ["corsair"]
+title = "The ship of the dead"
+icon = "minecraft:skeleton_skull"
+pick = [["relics_rpgs:lesser_use_health", 1], ["relics_rpgs:lesser_use_damage", 1], ["relics_rpgs:lesser_use_spell_power", 1]]
+place = "dungeons_arise:undead_pirate_ship"
+place_name = "the undead pirate ship"
+text = """
+No crew, no wind, and still it sails. Bring back what they took to their grave."""
+
+[[quest]]
+id = "varasuchus"
+title = "Still waters"
+icon = "saintsdragons:varasuchus_scale"
+rewards = [["saintsdragons:hearty_dragon_meal", 2], ["minecraft:lily_pad", 16]]
+place = "saintsdragons:varasuchus_roost"
+place_name = "a Varasuchus nest"
+text = """
+The &2Varasuchus&r lies in the shallows of beaches and swamps and looks exactly like a log. It is calm until provoked, and very hard to provoke only a little.
+
+Visit its nest. Taming one is a wild ride, so hold on."""
+
+[[quest]]
+id = "ice_shipwreck"
+at = [-6, 0]
+needs = ["corsair"]
+title = "Graveyard of ships"
+icon = "aquamirae:ship_graveyard_echo"
+rewards = [["aquamirae:luminescent_lamp", 2], ["aquamirae:sea_stew", 2]]
+place = "aquamirae:shipwreck"
+place_name = "a wreck in the ice maze"
+text = """
+In the frozen deep ocean the ice eats ships. Search a wreck, and dress warmly. The water there is not empty."""
+
+[[quest]]
+id = "ice_outpost"
+at = [-8, 0]
+needs = ["ice_shipwreck"]
+title = "Pirates on ice"
+icon = "aquamirae:frozen_key"
+rewards = [["aquamirae:pirate_pouch", 1], ["aquamirae:sea_casserole", 2]]
+place = "aquamirae:pirate_outpost"
+place_name = "a frozen pirate outpost"
+text = """
+The pirates who survived the ice built a camp on it. They keep their treasure in frozen chests, so look for frozen keys."""
+
+[[quest]]
+id = "ice_shelter"
+at = [-8, 2]
+needs = ["ice_outpost"]
+title = "The last shelter"
+icon = "minecraft:campfire"
+rewards = [["comforts:sleeping_bag_blue", 1], ["minecraft:campfire", 2], ["minecraft:rabbit_stew", 1]]
+place = "aquamirae:pirate_shelter"
+place_name = "a pirate shelter"
+optional = true
+text = """
+A few of them hid here from the storm. The log book tells you how that went."""
+
+[[quest]]
+id = "ice_ship"
+at = [-8, -2]
+needs = ["ice_outpost"]
+title = "Frozen under sail"
+icon = "aquamirae:shell_horn"
+rewards = [["aquamirae:treasure_pouch", 1]]
+place = "aquamirae:pirate_ship"
+place_name = "a frozen pirate ship"
+text = """
+A whole pirate ship, caught in the ice. Something in these waters answers to the sound of a horn. Do not call it yet."""
+
+# ---------- Signs of Azazel ----------
+[[quest]]
+id = "head_altar"
+at = [-2, 2]
+needs = ["zombie_dungeon"]
+title = "The altar in the pines"
+icon = "netherman:altar"
+rewards = [["minecraft:jack_o_lantern", 8], ["minecraft:candle", 8], ["minecraft:skeleton_skull", 1]]
+place = "netherman:head_altar"
+place_name = "an altar of Azazel"
+text = """
+The preacher's friends have been busy. In the cold forest they raised an altar to &4Azazel&r. Search it and take what they hid."""
+
+[[quest]]
+id = "pipes"
+at = [-2, 4]
+needs = ["head_altar"]
+title = "Something below is breathing"
+icon = "minecraft:copper_block"
+rewards = [["minecraft:iron_bars", 32], ["minecraft:cauldron", 1], ["minecraft:slime_ball", 16]]
+place = "netherman:pipes"
+place_name = "the strange pipes"
+optional = true
+text = """
+Pipes come out of the ground in the middle of nowhere. Put your ear against one. Or better, do not."""
+
+# ---------- Home and gear ----------
+[[quest]]
+id = "diamond_set"
+title = "Dressed for war"
+icon = "minecraft:diamond_chestplate"
+read = "I wear a full set"
+rewards = [["minecraft:diamond", 4], ["minecraft:experience_bottle", 16]]
+levels = 5
+text = """
+Put on a full set of diamond level armor: plain diamond, or the diamond level set of your class. Bosses of this act take about four and a half hearts with a clean hit before armor.
+
+Compare sets before you craft. The numbers on the tooltip show what each one does for your class."""
+
+[[quest]]
+id = "infuser"
+title = "Choose your enchantment"
+icon = "enchantinginfuser:enchanting_infuser"
+items = [["enchantinginfuser:enchanting_infuser", 1]]
+rewards = [["minecraft:lapis_lazuli", 32], ["minecraft:bookshelf", 6]]
+levels = 8
+text = """
+Tired of luck? The &denchanting infuser&r lets you pick the exact enchantment you want and pay for it in levels.
+
+You need an enchanting table, amethyst, crying obsidian and a book. Crying obsidian comes from ruined portals."""
+
+[[quest]]
+id = "villager_breeder"
+title = "A town of your own"
+icon = "easy_villagers:breeder"
+items = [["easy_villagers:breeder", 1]]
+rewards = [["minecraft:emerald", 24], ["minecraft:bread", 32]]
+levels = 4
+optional = true
+text = """
+Two villagers, some bread and a &bbreeder&r block. Raise your own traders and stop running to the next village for every book."""
+
+[[quest]]
+id = "diamond_backpack"
+title = "The bottomless bag"
+icon = "sophisticatedbackpacks:diamond_backpack"
+items = [["sophisticatedbackpacks:diamond_backpack", 1]]
+rewards = [["sophisticatedbackpacks:magnet_upgrade", 1]]
+levels = 5
+text = """
+Upgrade your backpack to gold and then to diamond. Room for a whole dungeon.
+
+A magnet upgrade picks up the loot around you, and a feeding upgrade makes sure that you never forget to eat."""
+
+[[quest]]
+id = "jeweler"
+title = "The jeweler's trade"
+icon = "jewelry:jewelers_kit"
+items = [["jewelry:jewelers_kit", 1]]
+rewards = [["jewelry:sapphire", 1], ["jewelry:tanzanite", 1], ["minecraft:emerald", 12]]
+levels = 4
+text = """
+Build a jeweler's kit and put it near a villager without a job. Jewelers trade rings and necklaces with gems for every class."""
+
+[[quest]]
+id = "trim"
+title = "Dress to impress"
+icon = "minecraft:armor_stand"
+advancement = ["minecraft:adventure/trim_with_any_armor_pattern", "Trim a piece of armor"]
+rewards = [["minecraft:amethyst_shard", 16], ["minecraft:gold_ingot", 16]]
+levels = 4
+optional = true
+text = """
+Those smithing templates from the dungeons are not junk. Put a trim on a piece of armor at a smithing table. You should look good when you beat a dragon."""
+
+# ---------- Dragons ----------
+[[quest]]
+id = "codex"
+title = "Know your dragon"
+icon = "saintsdragons:draconic_codex"
+items = [["saintsdragons:draconic_codex", 1]]
+rewards = [["minecraft:cooked_beef", 32], ["minecraft:cooked_salmon", 16]]
+levels = 3
+text = """
+Write a &6Draconic Codex&r from a book and four gold ingots. It tells you what every dragon eats, where it lives and how it can be won over."""
+
+[[quest]]
+id = "saddle"
+title = "How to ride your dragon"
+icon = "minecraft:saddle"
+advancement = ["saintsdragons:saddle_up", "Saddle a dragon"]
+rewards = [["minecraft:golden_apple", 4]]
+levels = 10
+text = """
+Tame a dragon of your choice and put a saddle on it. This is the moment you have been waiting for."""
+
+[[quest]]
+id = "dragon_family"
+title = "A growing family"
+icon = "saintsdragons:cindervane_egg"
+advancement = ["saintsdragons:a_growing_family", "Breed two dragons"]
+rewards = [["minecraft:golden_apple", 4]]
+levels = 10
+optional = true
+text = """
+Two happy dragons of the same kind, some food and a little patience. Breed two dragons and take care of the egg."""
+
+# ---------- Challenges ----------
+[[quest]]
+id = "hero"
+title = "Hero of the village"
+icon = "minecraft:emerald"
+advancement = ["minecraft:adventure/hero_of_the_village", "Win a raid"]
+rewards = [["minecraft:emerald_block", 4]]
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+Defend a village against a raid. The illagers wanted a war. The villagers will thank you with good prices."""
+
+[[quest]]
+id = "looter_2"
+title = "Grave robber"
+icon = "minecraft:chest"
+stat = ["lootr:looted_stat", 100, "Open 100 dungeon chests"]
+pool = true
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+Open one hundred dungeon chests in total."""
+
+[[quest]]
+id = "slayer"
+title = "Monster hunter"
+icon = "minecraft:diamond_sword"
+stat = ["minecraft:mob_kills", 500, "Defeat 500 creatures"]
+pool = true
+levels = 10
+shape = "diamond"
+optional = true
+text = """
+Defeat five hundred monsters and animals in total. You are probably closer than you think."""
+
+[[quest]]
+id = "goat"
+title = "Whatever floats your goat"
+icon = "minecraft:goat_horn"
+advancement = ["minecraft:husbandry/ride_a_boat_with_a_goat", "Take a goat on a boat trip"]
+rewards = [["minecraft:cake", 1]]
+levels = 5
+shape = "diamond"
+optional = true
+text = """
+Get in a boat with a goat. There is no reason for this mission. You will not regret it."""
+
+# ---------- Places from the monster mods ----------
+[[quest]]
+id = "worm_nest"
+at = [17, -5]
+needs = ["sandworm"]
+title = "The hills that hiss"
+icon = "minecraft:sandstone"
+rewards = [["minecraft:glowstone", 16], ["minecraft:sandstone", 64], ["minecraft:diamond", 1]]
+place = "threateningly_mobs:worm_nest"
+place_name = "a worm nest"
+text = """
+Sirok was not alone. Whole families of smaller worms live in hollow hills in the desert, and they keep what they swallow."""
+
+[[quest]]
+id = "dracoscorpius"
+at = [18, -7]
+needs = ["jungle_pyramid"]
+title = "Half dragon, half scorpion"
+icon = "minecraft:spider_eye"
+rewards = [{ potion = "minecraft:strong_poison" }, ["minecraft:cactus", 16], { book = "minecraft:protection", level = 3 }]
+place = "threateningly_mobs:dracoscorpius_nest"
+place_name = "a Dracoscorpius nest"
+optional = true
+text = """
+Somebody looked at a scorpion and thought it was not scary enough. Watch the tail."""
+
+[[quest]]
+id = "castylosaurus"
+at = [6, -8]
+needs = ["mushroom_mines"]
+title = "Something big in the dark"
+icon = "minecraft:pointed_dripstone"
+rewards = [["minecraft:glow_berries", 16], ["minecraft:pointed_dripstone", 16], { book = "minecraft:efficiency", level = 3 }]
+place = "threateningly_mobs:castylosaurus_nest"
+underground = true
+place_name = "a Castylosaurus nest"
+optional = true
+text = """
+The miners stopped digging when the wall started to breathe. The nest lies deep in the caves, so bring torches."""
+
+[[quest]]
+id = "zombie_warriors"
+at = [10, -10]
+needs = ["outpost"]
+title = "The dead still stand guard"
+icon = "minecraft:chainmail_helmet"
+rewards = [["minecraft:iron_block", 2], { book = "minecraft:smite", level = 4 }]
+place = "threateningly_mobs:zombiewarrior_outpost"
+place_name = "a zombie warrior outpost"
+kill = [["threateningly_mobs:elite_zombie_warrior", 1, "elite zombie warrior"]]
+text = """
+An old outpost on the plains never surrendered. Its soldiers died years ago and did not notice."""
+
+[[quest]]
+id = "firecaller"
+at = [8, -10]
+needs = ["mansion"]
+title = "Playing with fire"
+icon = "minecraft:fire_charge"
+rewards = [{ potion = "minecraft:long_fire_resistance" }, ["minecraft:lava_bucket", 1], { book = "minecraft:fire_aspect", level = 1 }]
+place = "illagerinvasion:firecaller_hut"
+place_name = "a firecaller's hut"
+kill = [["illagerinvasion:firecaller", 1, "firecaller"]]
+optional = true
+text = """
+A firecaller has settled in the badlands with a garden, a well and a very short temper. A fire resistance potion helps."""
+
+[[quest]]
+id = "illusioner"
+at = [2, -4]
+needs = ["mage_complex"]
+title = "Which one is real?"
+icon = "minecraft:ender_eye"
+rewards = [{ potion = "minecraft:long_invisibility" }, ["minecraft:bow", 1], { book = "minecraft:power", level = 4 }]
+place = "illagerinvasion:illusioner_tower"
+place_name = "an illusioner's tower"
+kill = [["minecraft:illusioner", 1, "illusioner"]]
+text = """
+The mages expelled one student for cheating. Now that student lives in a tower and fights with copies of themselves. Hit them all until one bleeds."""
+
+[[quest]]
+id = "snow_fort"
+at = [6, -10]
+needs = ["firecaller"]
+title = "The bigger fort"
+icon = "minecraft:spruce_log"
+rewards = [["minecraft:spruce_log", 64], { book = "minecraft:piercing", level = 3 }, ["minecraft:emerald", 16]]
+place = "illagerinvasion:illager_fort"
+place_name = "a great illager fort"
+optional = true
+text = """
+You have seen one illager fort. This one stands in the cold forests of the north and is much better guarded. Bring your friend."""
+
+[[quest]]
+id = "raid_captain"
+title = "The one with the banner"
+icon = "minecraft:crossbow"
+text = """
+Some illager patrols follow a captain with a banner on his back. Defeat him.
+
+Careful: he leaves you with a &cbad omen&r. If you walk into a village with it, a raid begins. Milk takes it away."""
+advancement = ["minecraft:adventure/voluntary_exile", "Defeat a raid captain"]
+rewards = [["minecraft:emerald", 8], ["minecraft:milk_bucket", 1]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "totem"
+title = "Not dead yet"
+icon = "minecraft:totem_of_undying"
+text = """
+Hold a &6Totem of Undying&r when a blow would kill you. Evokers in woodland mansions carry them."""
+advancement = ["minecraft:adventure/totem_of_undying", "Cheat death with a totem"]
+rewards = [["minecraft:golden_apple", 2]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "iron_farm"
+title = "Iron from thin air"
+icon = "easy_villagers:iron_farm"
+items = [["easy_villagers:iron_farm", 1]]
+rewards = [["minecraft:hopper", 4], ["minecraft:emerald", 16]]
+levels = 4
+optional = true
+text = """
+One villager, one frightened zombie, all in one block. The &biron farm&r works while you are out fighting. Put a hopper below it."""

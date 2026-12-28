@@ -1,0 +1,6 @@
+# Built files stay out of git
+*.jar
+*.zip
+*.mp4
+*.class
+__pycache__/

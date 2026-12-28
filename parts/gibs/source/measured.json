@@ -1,0 +1,1464 @@
+{
+"aether:blue_swet": {
+"pieces": 4,
+"body_ticks": 19
+},
+"aether:cockatrice": {
+"pieces": 7,
+"body_ticks": 19
+},
+"aether:fire_minion": {
+"pieces": 4,
+"body_ticks": 19
+},
+"aether:golden_swet": {
+"pieces": 4,
+"body_ticks": 19
+},
+"aether:mimic": {
+"pieces": 4,
+"body_ticks": 19
+},
+"aether:sentry": {
+"pieces": 1,
+"body_ticks": 19
+},
+"aether:slider": {
+"pieces": 0,
+"body_ticks": 19
+},
+"aether:sun_spirit": {
+"pieces": 4,
+"body_ticks": 19
+},
+"aether:valkyrie": {
+"pieces": 12,
+"body_ticks": 19
+},
+"aether:valkyrie_queen": {
+"pieces": 12,
+"body_ticks": 19
+},
+"aether:zephyr": {
+"pieces": 10,
+"body_ticks": 19
+},
+"aquamirae:anglerfish": {
+"pieces": 5,
+"body_ticks": 19
+},
+"aquamirae:captain_cornelia": {
+"pieces": 11,
+"body_ticks": 59
+},
+"aquamirae:eel": {
+"pieces": 15,
+"body_ticks": 59
+},
+"aquamirae:maw": {
+"pieces": 5,
+"body_ticks": 39
+},
+"aquamirae:maze_mother": {
+"pieces": 9,
+"body_ticks": 19
+},
+"aquamirae:tortured_soul": {
+"pieces": 7,
+"body_ticks": 19
+},
+"block_factorys_bosses:crossbow_pirate": {
+"pieces": 6,
+"body_ticks": 21
+},
+"block_factorys_bosses:dragon_guard_sword": {
+"pieces": 7,
+"body_ticks": 19
+},
+"block_factorys_bosses:flaming_skeleton_guard_fireball": {
+"pieces": 7,
+"body_ticks": 19
+},
+"block_factorys_bosses:flaming_skeleton_guard_sword": {
+"pieces": 6,
+"body_ticks": 19
+},
+"block_factorys_bosses:ghost_tentacle": {
+"pieces": 3,
+"body_ticks": 29
+},
+"block_factorys_bosses:infernal_dragon": {
+"pieces": 16,
+"body_ticks": 19
+},
+"block_factorys_bosses:kraken": {
+"pieces": 2,
+"body_ticks": 19
+},
+"block_factorys_bosses:kraken_tentacle": {
+"pieces": 9,
+"body_ticks": 114
+},
+"block_factorys_bosses:pile_of_bones": {
+"pieces": 0,
+"body_ticks": 0
+},
+"block_factorys_bosses:pirate_captain": {
+"pieces": 6,
+"body_ticks": 21
+},
+"block_factorys_bosses:pirate_rook": {
+"pieces": 6,
+"body_ticks": 21
+},
+"block_factorys_bosses:sandworm": {
+"pieces": 26,
+"body_ticks": 19
+},
+"block_factorys_bosses:soul_knight_wither_skeleton": {
+"pieces": 8,
+"body_ticks": 19
+},
+"block_factorys_bosses:soul_skeleton": {
+"pieces": 9,
+"body_ticks": 19
+},
+"block_factorys_bosses:underworld_knight": {
+"pieces": 17,
+"body_ticks": 19
+},
+"block_factorys_bosses:yeti": {
+"pieces": 9,
+"body_ticks": 19
+},
+"cataclysm:amethyst_crab": {
+"pieces": 19,
+"body_ticks": 93
+},
+"cataclysm:ancient_remnant": {
+"pieces": 11,
+"body_ticks": 69
+},
+"cataclysm:aptrgangr": {
+"pieces": 11,
+"body_ticks": 59
+},
+"cataclysm:cindaria": {
+"pieces": 21,
+"body_ticks": 39
+},
+"cataclysm:clawdian": {
+"pieces": 8,
+"body_ticks": 44
+},
+"cataclysm:coral_golem": {
+"pieces": 8,
+"body_ticks": 19
+},
+"cataclysm:coralssus": {
+"pieces": 10,
+"body_ticks": 29
+},
+"cataclysm:deepling": {
+"pieces": 6,
+"body_ticks": 19
+},
+"cataclysm:deepling_angler": {
+"pieces": 10,
+"body_ticks": 19
+},
+"cataclysm:deepling_brute": {
+"pieces": 6,
+"body_ticks": 19
+},
+"cataclysm:deepling_priest": {
+"pieces": 8,
+"body_ticks": 19
+},
+"cataclysm:deepling_warlock": {
+"pieces": 15,
+"body_ticks": 19
+},
+"cataclysm:draugr": {
+"pieces": 7,
+"body_ticks": 19
+},
+"cataclysm:drowned_host": {
+"pieces": 7,
+"body_ticks": 19
+},
+"cataclysm:elite_draugr": {
+"pieces": 12,
+"body_ticks": 19
+},
+"cataclysm:ender_golem": {
+"pieces": 8,
+"body_ticks": 74
+},
+"cataclysm:ender_guardian": {
+"pieces": 9,
+"body_ticks": 175
+},
+"cataclysm:endermaptera": {
+"pieces": 9,
+"body_ticks": 19
+},
+"cataclysm:hippocamtus": {
+"pieces": 8,
+"body_ticks": 59
+},
+"cataclysm:ignis": {
+"pieces": 10,
+"body_ticks": 103
+},
+"cataclysm:ignited_berserker": {
+"pieces": 9,
+"body_ticks": 19
+},
+"cataclysm:ignited_revenant": {
+"pieces": 22,
+"body_ticks": 19
+},
+"cataclysm:kobolediator": {
+"pieces": 8,
+"body_ticks": 59
+},
+"cataclysm:koboleton": {
+"pieces": 4,
+"body_ticks": 19
+},
+"cataclysm:lionfish": {
+"pieces": 7,
+"body_ticks": 19
+},
+"cataclysm:maledictus": {
+"pieces": 9,
+"body_ticks": 59
+},
+"cataclysm:netherite_monstrosity": {
+"pieces": 9,
+"body_ticks": 59
+},
+"cataclysm:royal_draugr": {
+"pieces": 7,
+"body_ticks": 19
+},
+"cataclysm:scylla": {
+"pieces": 15,
+"body_ticks": 159
+},
+"cataclysm:symbiocto": {
+"pieces": 17,
+"body_ticks": 19
+},
+"cataclysm:the_harbinger": {
+"pieces": 6,
+"body_ticks": 123
+},
+"cataclysm:the_leviathan": {
+"pieces": 15,
+"body_ticks": 189
+},
+"cataclysm:the_prowler": {
+"pieces": 6,
+"body_ticks": 39
+},
+"cataclysm:the_watcher": {
+"pieces": 7,
+"body_ticks": 19
+},
+"cataclysm:urchinkin": {
+"pieces": 7,
+"body_ticks": 19
+},
+"cataclysm:wadjet": {
+"pieces": 6,
+"body_ticks": 59
+},
+"creeperoverhaul:badlands_creeper": {
+"pieces": 5,
+"body_ticks": 19
+},
+"creeperoverhaul:bamboo_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:beach_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:cave_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:dark_oak_creeper": {
+"pieces": 5,
+"body_ticks": 19
+},
+"creeperoverhaul:desert_creeper": {
+"pieces": 5,
+"body_ticks": 19
+},
+"creeperoverhaul:dripstone_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:hills_creeper": {
+"pieces": 5,
+"body_ticks": 19
+},
+"creeperoverhaul:jungle_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:mushroom_creeper": {
+"pieces": 7,
+"body_ticks": 19
+},
+"creeperoverhaul:ocean_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:savannah_creeper": {
+"pieces": 8,
+"body_ticks": 19
+},
+"creeperoverhaul:snowy_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:spruce_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"creeperoverhaul:swamp_creeper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"deeperdarker:sculk_centipede": {
+"pieces": 11,
+"body_ticks": 19
+},
+"deeperdarker:sculk_leech": {
+"pieces": 9,
+"body_ticks": 19
+},
+"deeperdarker:sculk_snapper": {
+"pieces": 6,
+"body_ticks": 19
+},
+"deeperdarker:shattered": {
+"pieces": 4,
+"body_ticks": 19
+},
+"deeperdarker:shriek_worm": {
+"pieces": 12,
+"body_ticks": 19
+},
+"deeperdarker:sludge": {
+"pieces": 1,
+"body_ticks": 19
+},
+"deeperdarker:stalker": {
+"pieces": 10,
+"body_ticks": 19
+},
+"dwarfs_tyranny:dwarf_villager": {
+"pieces": 11,
+"body_ticks": 19
+},
+"dwarfs_tyranny:golem_mole": {
+"pieces": 9,
+"body_ticks": 19
+},
+"dwarfs_tyranny:skeleton_dwarf_guard": {
+"pieces": 6,
+"body_ticks": 19
+},
+"dwarfs_tyranny:skeleton_dwarf_king": {
+"pieces": 6,
+"body_ticks": 19
+},
+"eeeabsmobs:corpse": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:corpse_villager": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:corpse_warlock": {
+"pieces": 0,
+"body_ticks": 0
+},
+"eeeabsmobs:immortal": {
+"pieces": 0,
+"body_ticks": 0,
+"would_not_die": true
+},
+"eeeabsmobs:immortal_archer": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:immortal_executioner": {
+"pieces": 14,
+"body_ticks": 34
+},
+"eeeabsmobs:immortal_golem": {
+"pieces": 3,
+"body_ticks": 19
+},
+"eeeabsmobs:immortal_knight": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:immortal_mage": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:immortal_shaman": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:immortal_skeleton": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:immortal_warrior": {
+"pieces": 5,
+"body_ticks": 19
+},
+"eeeabsmobs:nameless_guardian": {
+"pieces": 7,
+"body_ticks": 50
+},
+"eeeabsmobs:realm_warden": {
+"pieces": 14,
+"body_ticks": 79
+},
+"eeeabsmobs:relic_annihilator": {
+"pieces": 9,
+"body_ticks": 59
+},
+"eeeabsmobs:relic_earthshaker": {
+"pieces": 8,
+"body_ticks": 59
+},
+"eeeabsmobs:relic_observer": {
+"pieces": 9,
+"body_ticks": 19
+},
+"eeeabsmobs:relic_ripper": {
+"pieces": 4,
+"body_ticks": 24
+},
+"elementary_races:dwarf_bandit": {
+"pieces": 0,
+"body_ticks": 19
+},
+"elementary_races:human_bandit": {
+"pieces": 0,
+"body_ticks": 19
+},
+"endermanoverhaul:badlands_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:cave_enderman": {
+"pieces": 8,
+"body_ticks": 19
+},
+"endermanoverhaul:coral_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:crimson_forest_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:dark_oak_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:desert_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:end_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:end_islands_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:flower_fields_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:ice_spikes_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:mushroom_fields_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:nether_wastes_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:savanna_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:scarab": {
+"pieces": 7,
+"body_ticks": 19
+},
+"endermanoverhaul:snowy_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:soulsand_valley_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:spirit": {
+"pieces": 2,
+"body_ticks": 19
+},
+"endermanoverhaul:swamp_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:warped_forest_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"endermanoverhaul:windswept_hills_enderman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"goblins_tyranny:bard": {
+"pieces": 12,
+"body_ticks": 19
+},
+"goblins_tyranny:bartender_goblin": {
+"pieces": 14,
+"body_ticks": 19
+},
+"goblins_tyranny:blacksmith_goblin": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:cave_goblin": {
+"pieces": 5,
+"body_ticks": 19
+},
+"goblins_tyranny:champion_goblin": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:chubby_glitteron": {
+"pieces": 10,
+"body_ticks": 19
+},
+"goblins_tyranny:decoy_entity": {
+"pieces": 0,
+"body_ticks": 0
+},
+"goblins_tyranny:droblin": {
+"pieces": 7,
+"body_ticks": 19
+},
+"goblins_tyranny:drunk_gobs": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:engineer_goblin": {
+"pieces": 14,
+"body_ticks": 19
+},
+"goblins_tyranny:engineeress_goblin": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:goblin_hunter": {
+"pieces": 6,
+"body_ticks": 19
+},
+"goblins_tyranny:goblin_huntsman": {
+"pieces": 6,
+"body_ticks": 19
+},
+"goblins_tyranny:gobs": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:grobot": {
+"pieces": 7,
+"body_ticks": 39
+},
+"goblins_tyranny:knight_goblin": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:leader_goblin": {
+"pieces": 8,
+"body_ticks": 19
+},
+"goblins_tyranny:merchant": {
+"pieces": 8,
+"body_ticks": 24
+},
+"goblins_tyranny:shaman_goblin": {
+"pieces": 9,
+"body_ticks": 19
+},
+"hordes:drowned_player": {
+"pieces": 14,
+"body_ticks": 19
+},
+"hordes:husk_player": {
+"pieces": 14,
+"body_ticks": 19
+},
+"hordes:zombie_player": {
+"pieces": 14,
+"body_ticks": 19
+},
+"illagerinvasion:alchemist": {
+"pieces": 8,
+"body_ticks": 19
+},
+"illagerinvasion:archivist": {
+"pieces": 5,
+"body_ticks": 19
+},
+"illagerinvasion:basher": {
+"pieces": 5,
+"body_ticks": 19
+},
+"illagerinvasion:firecaller": {
+"pieces": 6,
+"body_ticks": 19
+},
+"illagerinvasion:inquisitor": {
+"pieces": 8,
+"body_ticks": 19
+},
+"illagerinvasion:invoker": {
+"pieces": 5,
+"body_ticks": 19
+},
+"illagerinvasion:marauder": {
+"pieces": 6,
+"body_ticks": 19
+},
+"illagerinvasion:necromancer": {
+"pieces": 5,
+"body_ticks": 19
+},
+"illagerinvasion:provoker": {
+"pieces": 5,
+"body_ticks": 19
+},
+"illagerinvasion:sorcerer": {
+"pieces": 10,
+"body_ticks": 19
+},
+"illagerinvasion:surrendered": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_captain": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_enchanter": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_engineer": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_pirate": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_skeleton": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_warrior": {
+"pieces": 7,
+"body_ticks": 19
+},
+"kobolds:kobold_zombie": {
+"pieces": 7,
+"body_ticks": 19
+},
+"legendary_monsters:ambusher": {
+"pieces": 9,
+"body_ticks": 262,
+"would_not_die": true
+},
+"legendary_monsters:ancient_guardian": {
+"pieces": 8,
+"body_ticks": 59
+},
+"legendary_monsters:annihilation_pursuer": {
+"pieces": 9,
+"body_ticks": 84
+},
+"legendary_monsters:beheaded_knight": {
+"pieces": 9,
+"body_ticks": 59
+},
+"legendary_monsters:bomber": {
+"pieces": 4,
+"body_ticks": 19
+},
+"legendary_monsters:chorusling": {
+"pieces": 8,
+"body_ticks": 59
+},
+"legendary_monsters:cloud_golem": {
+"pieces": 0,
+"body_ticks": 0,
+"would_not_die": true
+},
+"legendary_monsters:dune_sentinel": {
+"pieces": 12,
+"body_ticks": 199
+},
+"legendary_monsters:endersent": {
+"pieces": 12,
+"body_ticks": 59
+},
+"legendary_monsters:flame_drifter": {
+"pieces": 3,
+"body_ticks": 44
+},
+"legendary_monsters:flameborn_guard": {
+"pieces": 6,
+"body_ticks": 59
+},
+"legendary_monsters:flameborn_warrior": {
+"pieces": 7,
+"body_ticks": 59
+},
+"legendary_monsters:fractured": {
+"pieces": 0,
+"body_ticks": 6
+},
+"legendary_monsters:fractured_apostle": {
+"pieces": 5,
+"body_ticks": 59
+},
+"legendary_monsters:frostbitten_golem": {
+"pieces": 9,
+"body_ticks": 59
+},
+"legendary_monsters:guard": {
+"pieces": 5,
+"body_ticks": 59
+},
+"legendary_monsters:haunted_guard": {
+"pieces": 5,
+"body_ticks": 59
+},
+"legendary_monsters:haunted_knight": {
+"pieces": 5,
+"body_ticks": 59
+},
+"legendary_monsters:hovering_hurricane": {
+"pieces": 7,
+"body_ticks": 19
+},
+"legendary_monsters:knights_armor": {
+"pieces": 5,
+"body_ticks": 59
+},
+"legendary_monsters:lava_eater": {
+"pieces": 9,
+"body_ticks": 59
+},
+"legendary_monsters:mossy_golem": {
+"pieces": 6,
+"body_ticks": 19
+},
+"legendary_monsters:overgrown_colossus": {
+"pieces": 19,
+"body_ticks": 59
+},
+"legendary_monsters:posessed_paladin": {
+"pieces": 0,
+"body_ticks": 0,
+"would_not_die": true
+},
+"legendary_monsters:resurrected_knight": {
+"pieces": 4,
+"body_ticks": 99
+},
+"legendary_monsters:shulker_mimic": {
+"pieces": 2,
+"body_ticks": 59
+},
+"legendary_monsters:skeletosaurus": {
+"pieces": 8,
+"body_ticks": 59
+},
+"legendary_monsters:skeloraptor": {
+"pieces": 7,
+"body_ticks": 19
+},
+"legendary_monsters:spiky_bug": {
+"pieces": 4,
+"body_ticks": 19
+},
+"legendary_monsters:stratling": {
+"pieces": 6,
+"body_ticks": 19
+},
+"legendary_monsters:the_obliterator": {
+"pieces": 0,
+"body_ticks": 0,
+"would_not_die": true
+},
+"legendary_monsters:wandering_eye": {
+"pieces": 3,
+"body_ticks": 59
+},
+"legendary_monsters:warped_fungussus": {
+"pieces": 5,
+"body_ticks": 59
+},
+"legendary_monsters:withered_abomination": {
+"pieces": 9,
+"body_ticks": 49
+},
+"minecraft:blaze": {
+"pieces": 13,
+"body_ticks": 19
+},
+"minecraft:cave_spider": {
+"pieces": 11,
+"body_ticks": 19
+},
+"minecraft:creeper": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:drowned": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:elder_guardian": {
+"pieces": 15,
+"body_ticks": 19
+},
+"minecraft:enderman": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:endermite": {
+"pieces": 4,
+"body_ticks": 19
+},
+"minecraft:evoker": {
+"pieces": 5,
+"body_ticks": 19
+},
+"minecraft:ghast": {
+"pieces": 10,
+"body_ticks": 19
+},
+"minecraft:giant": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:guardian": {
+"pieces": 15,
+"body_ticks": 19
+},
+"minecraft:hoglin": {
+"pieces": 6,
+"body_ticks": 19
+},
+"minecraft:husk": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:illusioner": {
+"pieces": 5,
+"body_ticks": 19
+},
+"minecraft:magma_cube": {
+"pieces": 0,
+"body_ticks": 19
+},
+"minecraft:phantom": {
+"pieces": 5,
+"body_ticks": 19
+},
+"minecraft:piglin": {
+"pieces": 13,
+"body_ticks": 19
+},
+"minecraft:piglin_brute": {
+"pieces": 13,
+"body_ticks": 19
+},
+"minecraft:pillager": {
+"pieces": 6,
+"body_ticks": 19
+},
+"minecraft:ravager": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:shulker": {
+"pieces": 3,
+"body_ticks": 19
+},
+"minecraft:silverfish": {
+"pieces": 10,
+"body_ticks": 19
+},
+"minecraft:skeleton": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:slime": {
+"pieces": 0,
+"body_ticks": 19
+},
+"minecraft:spider": {
+"pieces": 11,
+"body_ticks": 19
+},
+"minecraft:stray": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:vex": {
+"pieces": 6,
+"body_ticks": 19
+},
+"minecraft:vindicator": {
+"pieces": 5,
+"body_ticks": 19
+},
+"minecraft:warden": {
+"pieces": 10,
+"body_ticks": 79
+},
+"minecraft:witch": {
+"pieces": 9,
+"body_ticks": 19
+},
+"minecraft:wither": {
+"pieces": 6,
+"body_ticks": 19
+},
+"minecraft:wither_skeleton": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:zoglin": {
+"pieces": 6,
+"body_ticks": 19
+},
+"minecraft:zombie": {
+"pieces": 7,
+"body_ticks": 19
+},
+"minecraft:zombie_villager": {
+"pieces": 8,
+"body_ticks": 19
+},
+"minecraft:zombified_piglin": {
+"pieces": 13,
+"body_ticks": 19
+},
+"monsterexpansion:ignathos": {
+"pieces": 5,
+"body_ticks": 19
+},
+"monsterexpansion:leivekilth": {
+"pieces": 16,
+"body_ticks": 99
+},
+"monsterexpansion:rakoth": {
+"pieces": 23,
+"body_ticks": 19
+},
+"monsterexpansion:rhyza": {
+"pieces": 8,
+"body_ticks": 19
+},
+"monsterexpansion:skrythe": {
+"pieces": 10,
+"body_ticks": 99
+},
+"mowziesmobs:baby_foliaath": {
+"pieces": 0,
+"body_ticks": 0
+},
+"mowziesmobs:bluff": {
+"pieces": 5,
+"body_ticks": 49
+},
+"mowziesmobs:elokosa_follower_howler": {
+"pieces": 7,
+"body_ticks": 59
+},
+"mowziesmobs:elokosa_howler": {
+"pieces": 7,
+"body_ticks": 59
+},
+"mowziesmobs:ferrous_wroughtnaut": {
+"pieces": 0,
+"body_ticks": 109
+},
+"mowziesmobs:foliaath": {
+"pieces": 0,
+"body_ticks": 29
+},
+"mowziesmobs:frostmaw": {
+"pieces": 0,
+"body_ticks": 73
+},
+"mowziesmobs:grottol": {
+"pieces": 0,
+"body_ticks": 52
+},
+"mowziesmobs:naga": {
+"pieces": 0,
+"body_ticks": 49
+},
+"mowziesmobs:sculptor": {
+"pieces": 14,
+"body_ticks": 93
+},
+"mowziesmobs:umvuthana": {
+"pieces": 7,
+"body_ticks": 70
+},
+"mowziesmobs:umvuthana_crane": {
+"pieces": 7,
+"body_ticks": 70
+},
+"mowziesmobs:umvuthana_follower_raptor": {
+"pieces": 7,
+"body_ticks": 19
+},
+"mowziesmobs:umvuthana_raptor": {
+"pieces": 7,
+"body_ticks": 70
+},
+"mowziesmobs:umvuthi": {
+"pieces": 24,
+"body_ticks": 114
+},
+"netherman:azazel": {
+"pieces": 12,
+"body_ticks": 19
+},
+"netherman:azazel_human": {
+"pieces": 1,
+"body_ticks": 0,
+"would_not_die": true
+},
+"netherman:bell_guardian": {
+"pieces": 8,
+"body_ticks": 19
+},
+"netherman:gilded_golem": {
+"pieces": 8,
+"body_ticks": 19
+},
+"netherman:guardian": {
+"pieces": 7,
+"body_ticks": 19
+},
+"netherman:manipulator": {
+"pieces": 13,
+"body_ticks": 19
+},
+"netherman:statue_bossunit": {
+"pieces": 5,
+"body_ticks": 19
+},
+"netherman:statue_entity": {
+"pieces": 6,
+"body_ticks": 19
+},
+"netherman:totemus_puzzle": {
+"pieces": 1,
+"body_ticks": 19
+},
+"netherman:welcomer": {
+"pieces": 10,
+"body_ticks": 19
+},
+"phantasm:behemoth": {
+"pieces": 6,
+"body_ticks": 19
+},
+"phantasm:crystie": {
+"pieces": 2,
+"body_ticks": 19
+},
+"phantasm:sour_sludge": {
+"pieces": 4,
+"body_ticks": 19
+},
+"saintsdragons:latcher": {
+"pieces": 3,
+"body_ticks": 19
+},
+"saintsdragons:nulljaw": {
+"pieces": 5,
+"body_ticks": 43
+},
+"saintsdragons:whettled": {
+"pieces": 8,
+"body_ticks": 19
+},
+"saintsdragons:winged": {
+"pieces": 5,
+"body_ticks": 19
+},
+"simplyswords:caelestis_dreadglare": {
+"pieces": 2,
+"body_ticks": 19
+},
+"simplyswords:caelestis_hollow": {
+"pieces": 7,
+"body_ticks": 19
+},
+"simplyswords:caelestis_riftling": {
+"pieces": 11,
+"body_ticks": 19
+},
+"threateningly_mobs:abyss_fang": {
+"pieces": 6,
+"body_ticks": 19
+},
+"threateningly_mobs:armor_desert": {
+"pieces": 7,
+"body_ticks": 19
+},
+"threateningly_mobs:baby_horsehoe_crab": {
+"pieces": 14,
+"body_ticks": 19
+},
+"threateningly_mobs:basalt_wyvern": {
+"pieces": 7,
+"body_ticks": 19
+},
+"threateningly_mobs:beast_horsehoe_crab": {
+"pieces": 14,
+"body_ticks": 19
+},
+"threateningly_mobs:blastrock": {
+"pieces": 4,
+"body_ticks": 19
+},
+"threateningly_mobs:cannon_crab": {
+"pieces": 14,
+"body_ticks": 19
+},
+"threateningly_mobs:castylosaurus": {
+"pieces": 20,
+"body_ticks": 19
+},
+"threateningly_mobs:cave_hunter": {
+"pieces": 11,
+"body_ticks": 19
+},
+"threateningly_mobs:confinement_trap": {
+"pieces": 0,
+"body_ticks": 0
+},
+"threateningly_mobs:corrupted_heroicsoul": {
+"pieces": 38,
+"body_ticks": 19
+},
+"threateningly_mobs:devourer": {
+"pieces": 11,
+"body_ticks": 19
+},
+"threateningly_mobs:dracoscorpius": {
+"pieces": 28,
+"body_ticks": 19
+},
+"threateningly_mobs:dungeon_guardian": {
+"pieces": 4,
+"body_ticks": 19
+},
+"threateningly_mobs:elite_zombie_warrior": {
+"pieces": 9,
+"body_ticks": 19
+},
+"threateningly_mobs:executioner": {
+"pieces": 13,
+"body_ticks": 19
+},
+"threateningly_mobs:ferox_death_worm": {
+"pieces": 32,
+"body_ticks": 49
+},
+"threateningly_mobs:ferox_iceworm": {
+"pieces": 32,
+"body_ticks": 49
+},
+"threateningly_mobs:fire_lizard": {
+"pieces": 11,
+"body_ticks": 19
+},
+"threateningly_mobs:flamelarva": {
+"pieces": 17,
+"body_ticks": 19
+},
+"threateningly_mobs:flamestorm": {
+"pieces": 5,
+"body_ticks": 19
+},
+"threateningly_mobs:flower_of_dragon": {
+"pieces": 10,
+"body_ticks": 19
+},
+"threateningly_mobs:forest_drake": {
+"pieces": 10,
+"body_ticks": 19
+},
+"threateningly_mobs:frostbite": {
+"pieces": 12,
+"body_ticks": 19
+},
+"threateningly_mobs:guardian_statue": {
+"pieces": 14,
+"body_ticks": 19
+},
+"threateningly_mobs:healing_fairy": {
+"pieces": 12,
+"body_ticks": 19
+},
+"threateningly_mobs:holy_coffin": {
+"pieces": 2,
+"body_ticks": 19
+},
+"threateningly_mobs:horsehoe_egg": {
+"pieces": 1,
+"body_ticks": 19
+},
+"threateningly_mobs:hydra": {
+"pieces": 6,
+"body_ticks": 19
+},
+"threateningly_mobs:hydra_cub": {
+"pieces": 5,
+"body_ticks": 19
+},
+"threateningly_mobs:hypocritical_saint": {
+"pieces": 38,
+"body_ticks": 19
+},
+"threateningly_mobs:ice_brood_mother": {
+"pieces": 24,
+"body_ticks": 19
+},
+"threateningly_mobs:ice_fairy_guardian": {
+"pieces": 10,
+"body_ticks": 19
+},
+"threateningly_mobs:ice_weaver": {
+"pieces": 19,
+"body_ticks": 19
+},
+"threateningly_mobs:knowledge_fairy": {
+"pieces": 4,
+"body_ticks": 19
+},
+"threateningly_mobs:lich_re": {
+"pieces": 9,
+"body_ticks": 19
+},
+"threateningly_mobs:lindworm": {
+"pieces": 7,
+"body_ticks": 19
+},
+"threateningly_mobs:mega_aphid": {
+"pieces": 9,
+"body_ticks": 19
+},
+"threateningly_mobs:mega_blastrock": {
+"pieces": 4,
+"body_ticks": 19
+},
+"threateningly_mobs:moon_priest": {
+"pieces": 16,
+"body_ticks": 19
+},
+"threateningly_mobs:mtr_1": {
+"pieces": 6,
+"body_ticks": 19
+},
+"threateningly_mobs:nature_hamony": {
+"pieces": 6,
+"body_ticks": 19
+},
+"threateningly_mobs:nibbler": {
+"pieces": 9,
+"body_ticks": 19
+},
+"threateningly_mobs:ore_drill": {
+"pieces": 3,
+"body_ticks": 19
+},
+"threateningly_mobs:plague_bird": {
+"pieces": 7,
+"body_ticks": 19
+},
+"threateningly_mobs:re_rock_snail": {
+"pieces": 26,
+"body_ticks": 19
+},
+"threateningly_mobs:riptooth": {
+"pieces": 9,
+"body_ticks": 19
+},
+"threateningly_mobs:rock_cannon": {
+"pieces": 0,
+"body_ticks": 0
+},
+"threateningly_mobs:saint_summon_magic": {
+"pieces": 5,
+"body_ticks": 19
+},
+"threateningly_mobs:sandworm": {
+"pieces": 11,
+"body_ticks": 19
+},
+"threateningly_mobs:scorch_golem": {
+"pieces": 10,
+"body_ticks": 19
+},
+"threateningly_mobs:shadow_spider": {
+"pieces": 14,
+"body_ticks": 19
+},
+"threateningly_mobs:skeleton_minion": {
+"pieces": 6,
+"body_ticks": 19
+},
+"threateningly_mobs:skeleton_predator": {
+"pieces": 7,
+"body_ticks": 19
+},
+"threateningly_mobs:snow_servent": {
+"pieces": 13,
+"body_ticks": 19
+},
+"threateningly_mobs:solscarab_maximus": {
+"pieces": 12,
+"body_ticks": 19
+},
+"threateningly_mobs:steelboar": {
+"pieces": 8,
+"body_ticks": 19
+},
+"threateningly_mobs:summon_magic": {
+"pieces": 3,
+"body_ticks": 19
+},
+"threateningly_mobs:summon_magic_large": {
+"pieces": 3,
+"body_ticks": 19
+},
+"threateningly_mobs:summon_magic_medium": {
+"pieces": 3,
+"body_ticks": 19
+},
+"threateningly_mobs:tall_mouse": {
+"pieces": 6,
+"body_ticks": 19
+},
+"threateningly_mobs:terra_dragon_re": {
+"pieces": 14,
+"body_ticks": 49
+},
+"threateningly_mobs:the_earthloong": {
+"pieces": 19,
+"body_ticks": 19
+},
+"threateningly_mobs:the_inferno": {
+"pieces": 12,
+"body_ticks": 49
+},
+"threateningly_mobs:the_regalhart": {
+"pieces": 14,
+"body_ticks": 19
+},
+"threateningly_mobs:tide_specter": {
+"pieces": 5,
+"body_ticks": 19
+},
+"threateningly_mobs:titan_rabbit_re": {
+"pieces": 16,
+"body_ticks": 59
+},
+"threateningly_mobs:tracking_ammo": {
+"pieces": 0,
+"body_ticks": 0
+},
+"threateningly_mobs:undead_paladin": {
+"pieces": 13,
+"body_ticks": 19
+},
+"threateningly_mobs:vine": {
+"pieces": 8,
+"body_ticks": 19
+},
+"threateningly_mobs:windcannon": {
+"pieces": 4,
+"body_ticks": 19
+},
+"variantsandventures:gelid": {
+"pieces": 7,
+"body_ticks": 19
+},
+"variantsandventures:murk": {
+"pieces": 8,
+"body_ticks": 19
+},
+"variantsandventures:thicket": {
+"pieces": 7,
+"body_ticks": 19
+},
+"variantsandventures:verdant": {
+"pieces": 7,
+"body_ticks": 19
+},
+"ydtwo:excavator": {
+"pieces": 7,
+"body_ticks": 19
+},
+"ydtwo:flame_construct": {
+"pieces": 12,
+"body_ticks": 19
+},
+"ydtwo:twisted_warden": {
+"pieces": 13,
+"body_ticks": 160
+}
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  {
+   "tag": "rpg_series:loot_tier/tier_5_weapons"
+  },
+  [
+   {
+    "item": "archers:netherite_spear"
+   }
+  ]
+ ],
+ "result": {
+  "item": "arsenal:unique_spear_1"
+ }
+}

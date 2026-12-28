@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_days"
+version="1.0.0"
+displayName="Oathfall Days"
+description="Sets how many real minutes a day and a night last. Only the server needs it. Change it in config/oathfall_days.properties."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_days]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

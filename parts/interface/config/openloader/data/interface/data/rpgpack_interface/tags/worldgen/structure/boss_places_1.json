@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "mowziesmobs:umvuthana_grove",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:frostmaw_spawn",
+   "required": false
+  },
+  {
+   "id": "cataclysm:amethyst_nest",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:mossy_temple",
+   "required": false
+  }
+ ]
+}

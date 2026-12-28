@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_hud"
+version="1.4.0"
+displayName="Oathfall HUD"
+description="Draws a background behind hearts, food, experience and hotbar."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_hud]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"

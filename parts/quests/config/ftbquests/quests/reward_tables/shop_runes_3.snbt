@@ -1,0 +1,49 @@
+{
+	id: "66DFBDF774EA2C74"
+	order_index: 1005
+	title: "64 runes of your choice"
+	icon: "runes:fire_stone"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:arcane_stone"
+			count: 64
+		}
+		{
+			item: "runes:fire_stone"
+			count: 64
+		}
+		{
+			item: "runes:frost_stone"
+			count: 64
+		}
+		{
+			item: "runes:healing_stone"
+			count: 64
+		}
+		{
+			item: "runes:lightning_stone"
+			count: 64
+		}
+		{
+			item: "runes:soul_stone"
+			count: 64
+		}
+		{
+			item: "more_rpg_classes:aqua_stone"
+			count: 64
+		}
+		{
+			item: "more_rpg_classes:nature_stone"
+			count: 64
+		}
+		{
+			item: "more_rpg_classes:storm_stone"
+			count: 64
+		}
+		{
+			item: "more_rpg_classes:terra_stone"
+			count: 64
+		}
+	]
+}

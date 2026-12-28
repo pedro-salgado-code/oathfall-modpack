@@ -1,0 +1,814 @@
+{
+ "weapons": {
+  "aquamirae:dagger_of_greed": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:jawbreaker": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:maze_rose": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:terrible_blade": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:terrible_chakram": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:terrible_cleaver": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:terrible_fang": [
+   "FF5548",
+   "C00020"
+  ],
+  "aquamirae:tidepiercer": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "archers:aether_heavy_crossbow": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "archers:aether_longbow": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "archers:aether_spear": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "archers:ruby_heavy_crossbow": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "archers:ruby_spear": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "arsenal:unique_staff_damage_1": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_damage_2": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_damage_3": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_damage_4": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_damage_5": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_damage_6": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_damage_sw": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "arsenal:unique_staff_heal_1": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "arsenal:unique_staff_heal_2": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "arsenal:unique_staff_heal_sw": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "bards_rpg:aether_lute": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "bards_rpg:aether_lyre": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "bards_rpg:aether_rapier": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "bards_rpg:elder_guardian_lyre": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "bards_rpg:elder_guardian_rapier": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "bards_rpg:ender_dragon_lute": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "bards_rpg:ender_dragon_rapier": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "bards_rpg:glacial_rapier": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "bards_rpg:ruby_lute": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "bards_rpg:ruby_rapier": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "bards_rpg:wither_rapier": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "berserker_rpg:aether_berserker_axe": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "berserker_rpg:elder_guardian_berserker_axe": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "berserker_rpg:ender_dragon_berserker_axe": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "berserker_rpg:glacial_berserker_axe": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "berserker_rpg:ruby_berserker_axe": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "berserker_rpg:wither_berserker_axe": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "cataclysm:astrape": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "cataclysm:athame": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "cataclysm:bulwark_of_the_flame": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "cataclysm:ceraunus": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "cataclysm:coral_bardiche": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "cataclysm:coral_spear": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "cataclysm:infernal_forge": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "cataclysm:the_incinerator": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "cataclysm:tidal_claws": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "cataclysm:void_forge": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "druids:staff_nature": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "druids:staff_netherite_nature": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "druids:wand_nature": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "druids:wand_netherite_nature": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "elemental_wizards_rpg:staff_aeternium_wind": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elemental_wizards_rpg:staff_aether": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elemental_wizards_rpg:staff_aqua": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "elemental_wizards_rpg:staff_crystal_aqua": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "elemental_wizards_rpg:staff_netherite_aqua": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "elemental_wizards_rpg:staff_netherite_terra": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "elemental_wizards_rpg:staff_netherite_wind": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elemental_wizards_rpg:staff_ruby_terra": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "elemental_wizards_rpg:staff_terra": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "elemental_wizards_rpg:staff_wind": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elemental_wizards_rpg:wand_aqua": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "elemental_wizards_rpg:wand_clay": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "elemental_wizards_rpg:wand_feather": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elemental_wizards_rpg:wand_kelp": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "elemental_wizards_rpg:wand_netherite_aqua": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "elemental_wizards_rpg:wand_netherite_terra": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "elemental_wizards_rpg:wand_netherite_wind": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elemental_wizards_rpg:wand_terra": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "elemental_wizards_rpg:wand_wind": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "elementary_races:cathedral_maul": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:consecrated_sword": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:dawnwatch_sword": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:oathkeeper_maul": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:paladin_lance": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:sentinel_lance": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:solar_judgement_sword": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "elementary_races:sunsovereign_maul": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "forcemaster_rpg:aether_knuckle": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "forcemaster_rpg:elder_guardian_knuckle": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "forcemaster_rpg:ender_dragon_knuckle": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "forcemaster_rpg:glacial_knuckle": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "forcemaster_rpg:ruby_knuckle": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "forcemaster_rpg:wither_knuckle": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "gears_of_valor:heavens_fall": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "gears_of_valor:shadow_stalker": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "legendary_monsters:anchor_handle": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "legendary_monsters:axe_of_lightning": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "legendary_monsters:fiery_jaw": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "legendary_monsters:golden_halbert": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "legendary_monsters:monstrous_anchor": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "legendary_monsters:mossy_hammer": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "legendary_monsters:soul_great_sword": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "legendary_monsters:the_chorus_blade": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "legendary_monsters:the_great_frost": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "legendary_monsters:the_tesseract": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "legendary_monsters:wand_of_clouds": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "legendary_monsters:withered_scythe": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "monsterexpansion:duskrend": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "monsterexpansion:rimescourge": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "monsterexpansion:spire_shell_bulwark": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "monsterexpansion:stone_mace": [
+   "FFDFA8",
+   "B87A33"
+  ],
+  "paladins:acolyte_wand": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:aether_claymore": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "paladins:aether_great_hammer": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "paladins:aether_holy_staff": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "paladins:aether_mace": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "paladins:diamond_holy_staff": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:diamond_holy_wand": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:holy_staff": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:holy_wand": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:netherite_holy_staff": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:netherite_holy_wand": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:ruby_claymore": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "paladins:ruby_great_hammer": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "paladins:ruby_holy_staff": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "paladins:ruby_mace": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "rogues:aether_dagger": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "rogues:aether_double_axe": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "rogues:aether_glaive": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "rogues:aether_sickle": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "rogues:ruby_dagger": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "rogues:ruby_double_axe": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "rogues:ruby_glaive": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "rogues:ruby_sickle": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:arcanethyst": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:awakened_lichblade": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:bloodwake": [
+   "FF5548",
+   "C00020"
+  ],
+  "simplyswords:bramblethorn": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "simplyswords:brimstone_claymore": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:caelestis": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:dawnquiver": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "simplyswords:dreadtide": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "simplyswords:dreadwhisper": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "simplyswords:electric_claymore": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:emberblade": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:emberlash": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:enigma": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "simplyswords:flamewind": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:frostfall": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "simplyswords:gloampiercer": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:hearthflame": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:hiveheart": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "simplyswords:icewhisper": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "simplyswords:ionbound_stormscale": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:livyatan": [
+   "BDF0FF",
+   "1E8FD6"
+  ],
+  "simplyswords:magiblade": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:magic_estoc": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:magiscythe": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:magispear": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:mjolnir": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:molten_edge": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:ribboncleaver": [
+   "FF5548",
+   "C00020"
+  ],
+  "simplyswords:righteous_relic": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "simplyswords:slumbering_lichblade": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:soulkeeper": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:soulpyre": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:soulrender": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:soulstalker": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:soulstealer": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:stars_edge": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "simplyswords:stormbringer": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:storms_edge": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:stormscale": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:sunfire": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:tempest": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:the_devourer": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "simplyswords:thunderbrand": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "simplyswords:toxic_longsword": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "simplyswords:twilight": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "simplyswords:waking_lichblade": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:waxweaver": [
+   "D8FF9A",
+   "4FB82A"
+  ],
+  "simplyswords:whisperwind": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "simplyswords:wickpiercer": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "simplyswords:wraithfang": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "simplyswords:wraithmaw": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "wizards:aether_wizard_staff": [
+   "F4FFFB",
+   "A8E8D8"
+  ],
+  "wizards:staff_arcane": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "wizards:staff_crystal_arcane": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "wizards:staff_fire": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "wizards:staff_frost": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "wizards:staff_netherite_arcane": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "wizards:staff_netherite_fire": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "wizards:staff_netherite_frost": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "wizards:staff_ruby_fire": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "wizards:staff_smaragdant_frost": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "wizards:wand_arcane": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "wizards:wand_fire": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "wizards:wand_frost": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "wizards:wand_netherite_arcane": [
+   "FFB8FF",
+   "C23BFF"
+  ],
+  "wizards:wand_netherite_fire": [
+   "FFC24A",
+   "FF5A00"
+  ],
+  "wizards:wand_netherite_frost": [
+   "C8F4FF",
+   "35B4FF"
+  ]
+ },
+ "enchantments": {
+  "oathfall_enchants:chain_lightning": [
+   "A8DCFF",
+   "2E7BFF"
+  ],
+  "oathfall_enchants:frostbite": [
+   "C8F4FF",
+   "35B4FF"
+  ],
+  "oathfall_enchants:battle_rhythm": [
+   "FFF6C8",
+   "FFC93C"
+  ],
+  "oathfall_enchants:maelstrom": [
+   "C58BFF",
+   "6A22D0"
+  ],
+  "oathfall_enchants:restless_souls": [
+   "B8FFF4",
+   "19B8A6"
+  ],
+  "oathfall_enchants:lifesteal": [
+   "FF5548",
+   "C00020"
+  ],
+  "minecraft:fire_aspect": [
+   "FFC24A",
+   "FF5A00"
+  ]
+ }
+}

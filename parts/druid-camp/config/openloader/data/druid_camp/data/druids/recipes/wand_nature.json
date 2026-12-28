@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "C": {
+   "item": "minecraft:emerald"
+  },
+  "S": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "pattern": [
+  " C",
+  "S "
+ ],
+ "result": {
+  "item": "druids:wand_nature",
+  "count": 1
+ }
+}

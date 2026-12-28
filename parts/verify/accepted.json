@@ -1,0 +1,171 @@
+{
+ "removed": {
+  "0.7.0": {
+   "mod Neat-1.20.1-41-FORGE.jar": "replaced by our edited copy, Neat-1.20.1-41-FORGE-oathfall.jar"
+  },
+  "example: 0.7.0": {
+   "example: mod Some-Mod.jar": "why it was taken out"
+  },
+  "0.9.3": {
+   "mod trade-cycling-forge-1.20.1-1.0.18.jar": "its button covered the one of Easy Villagers and did nothing in the trader block; Easy Villagers does the same job",
+   "file config/openloader/resources/shop/assets/rpgpack_shop/textures/market.png": "new prices, new picture name market_2.png",
+   "file config/openloader/resources/shop/assets/rpgpack_shop/textures/market.png.mcmeta": "new prices, new picture name market_2.png"
+  }
+ },
+ "client_only": {
+  "AmbientSounds": "sounds",
+  "CreativeCore": "library of AmbientSounds",
+  "oathfall-held-models": "held lutes, lyres and knuckles",
+  "MouseTweaks": "inventory mouse",
+  "Neat": "health bars",
+  "defaultoptions": "first key settings",
+  "fancymenu": "main menu",
+  "konkrete": "library of FancyMenu",
+  "melody": "library of FancyMenu",
+  "entityculling": "graphics speed",
+  "ImmediatelyFast": "graphics speed",
+  "oathfall-hud": "in-game HUD pictures",
+  "embeddium": "graphics speed",
+  "oculus": "shaders",
+  "particlerain": "weather look",
+  "zume": "zoom",
+  "Enhanced-Celestials-2-Shaders": "blood moon look with shaders",
+  "oathfall-questbook": "smaller list of acts in the quest book",
+  "lootbeams": "light on legendary items on the ground",
+  "Nirvana Lib": "library of Loot Beams",
+  "gibbed": "bodies fall apart, only a picture effect",
+  "oathfall-gibs": "our settings and fixes for Gibbed",
+  "reactivemusic": "soundtrack",
+  "oathfall-music": "our song list",
+  "notenoughanimations": "player animations",
+  "oathfall-trails": "draws the blade trails",
+  "oathfall-tidy": "one accessories menu, enchantment descriptions"
+ },
+ "extra_needs": {
+  "elementary_races": [
+   "elementaryapi"
+  ]
+ },
+ "shared_keys": {
+  "key.keyboard.apostrophe": [
+   "key.deeperdarker.boost",
+   "key.goblins_tyranny.jump_boost"
+  ],
+  "key.keyboard.u": [
+   "gui.xaero_waypoints_key",
+   "key.jei.showUses"
+  ],
+  "key.mouse.left": [
+   "key.attack",
+   "key.jei.cheatOneItem",
+   "key.jei.showRecipe2",
+   "key.monsterexpansion.weapon_action"
+  ],
+  "key.mouse.right": [
+   "key.jei.cheatOneItem2",
+   "key.jei.clearSearchBar",
+   "key.jei.showUses2",
+   "key.use"
+  ],
+  "key.keyboard.a": [
+   "key.jei.bookmark",
+   "key.left"
+  ],
+  "key.keyboard.space": [
+   "key.aether.gravitite_jump_ability.desc",
+   "key.jump"
+  ],
+  "key.keyboard.left.shift": [
+   "key.jade.show_details",
+   "key.jei.pauseRecipeCycling",
+   "key.sneak"
+  ],
+  "key.mouse.middle": [
+   "key.jei.cheatItemStack2",
+   "key.pickItem",
+   "key.sophisticatedcore.sort",
+   "key.clientsort.op.sort"
+  ],
+  "key.keyboard.c": [
+   "key.cataclysm.helmet_ability",
+   "key.easy_villagers.cycle_trades",
+   "key.legendary_monsters.helmet_ability",
+   "key.monsterexpansion.arborix_call_key",
+   "key.saveToolbarActivator",
+   "key.sophisticatedbackpacks.inventory_interaction",
+   "key.threateningly_mobs.lindworm_attack_control",
+   "key.trade_cycling.cycle_trades"
+  ],
+  "key.keyboard.x": [
+   "key.cataclysm.ability",
+   "key.legendary_monsters.fiery_boots_ability",
+   "key.loadToolbarActivator",
+   "key.monsterexpansion.arborix_jump",
+   "key.monsterexpansion.roll",
+   "key.saintsdragons.toggle_melee"
+  ],
+  "key.keyboard.4": [
+   "key.hotbar.4",
+   "key.saintsdragons.flex"
+  ],
+  "key.keyboard.v": [
+   "key.aether.invisibility_toggle.desc",
+   "key.cataclysm.boots_ability",
+   "key.deeperdarker.transmit",
+   "key.easy_villagers.pick_up"
+  ],
+  "key.keyboard.right.bracket": [
+   "gui.xaero_open_settings",
+   "key.sophisticatedcore.transfer_to_inventory"
+  ],
+  "key.keyboard.y": [
+   "gui.xaero_minimap_settings",
+   "key.cataclysm.chestplate_ability"
+  ],
+  "key.keyboard.g": [
+   "key.curios.open.desc",
+   "key.saintsdragons.ability_tertiary",
+   "key.simplytooltips.cycle_tab"
+  ],
+  "key.keyboard.left.alt": [
+   "key.saintsdragons.descend",
+   "keybindings.spell_engine.bypass_spell_hotbar"
+  ],
+  "key.keyboard.r": [
+   "key.jei.showRecipe",
+   "key.legendary_monsters.mossy_chestplate_ability",
+   "key.legendary_monsters.roar_ability",
+   "key.saintsdragons.ability_primary",
+   "keybinds.combatroll.roll"
+  ],
+  "key.keyboard.h": [
+   "key.saintsdragons.ability_secondary",
+   "key.simplytooltips.capture_gif"
+  ],
+  "key.mouse.left+SHIFT": [
+   "key.jei.cheatItemStack",
+   "key.jei.quickMove",
+   "key.jei.transferRecipeBookmark"
+  ],
+  "key.mouse.right+CONTROL": [
+   "key.jei.toggleHideIngredientsWhenNotSearching",
+   "key.jei.toggleWildcardHideIngredient"
+  ],
+  "key.mouse.left+CONTROL": [
+   "key.jei.maxTransferRecipeBookmark",
+   "key.jei.toggleCheatModeConfigButton",
+   "key.jei.toggleHideIngredient"
+  ]
+ },
+ "notes": {
+  "shared_keys": "Reviewed on 0.6.1: these actions work in different screens, need special armor or a dragon to ride, or belong together. U: the waypoint list works in the world, item uses only over an item in a menu. B is left out because it really clashes: it opens the backpack and the wireless storage terminal."
+ },
+ "server_only": {
+    "oathfall-visits": "Server rules only (where a visit and a danger title count); tested that a player without it joins.",
+  "Chunky": "creates land ahead of time, players never need it"
+ },
+ "server_settings": {
+  "config/DistantHorizons.toml": "the server only sends land that exists",
+  "kubejs/server_scripts/far_land.js": "repeats the far land greeting"
+ }
+}

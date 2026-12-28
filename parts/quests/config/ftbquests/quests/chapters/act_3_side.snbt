@@ -1,0 +1,1128 @@
+{
+	id: "1B709C344EED8D4D"
+	group: "5BA9196E871116E7"
+	order_index: 7
+	filename: "act_3_side"
+	title: "Side Quests"
+	icon: "minecraft:brewing_stand"
+	subtitle: [
+		"Netherite, potions, a beacon and a dragon of fire."
+		"Start with: Everything in one place"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "49A25F9FEEFAFFEC"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_3_side.png"
+			x: 4.0d
+			y: 4.0d
+			width: 26.6d
+			height: 20.533d
+		}
+	]
+	quests: [
+		{
+			id: "49A25F9FEEFAFFEC"
+			title: "Everything in one place"
+			icon: "toms_storage:ts.storage_terminal"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Tired of twenty chests? Put an &binventory connector&r next to your chests and a &bstorage terminal&r on it. Now you can search all of them in one screen."
+				""
+				"The crafting terminal is the next step up."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			tasks: [
+				{
+					id: "33BB322B55897761"
+					type: "item"
+					item: "toms_storage:ts.inventory_connector"
+					count: 1L
+				}
+				{
+					id: "6F61FB0A8B9B6972"
+					type: "item"
+					item: "toms_storage:ts.storage_terminal"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1966232114282C67"
+					type: "item"
+					item: "minecraft:chest"
+					count: 16
+				}
+				{
+					id: "4394765272A229FC"
+					type: "item"
+					item: "minecraft:item_frame"
+					count: 4
+				}
+				{
+					id: "69C7670554ECD954"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "33438D364597A844"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "22055022E78BF88D"
+			title: "Craft from every chest"
+			icon: "toms_storage:ts.crafting_terminal"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Upgrade your storage terminal. The crafting terminal uses items straight out of all your connected chests."
+			]
+			dependencies: [
+				"49A25F9FEEFAFFEC"
+			]
+			tasks: [
+				{
+					id: "15928D1328004B74"
+					type: "item"
+					item: "toms_storage:ts.crafting_terminal"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5F83C66E49820F83"
+					type: "item"
+					item: "minecraft:chest"
+					count: 16
+				}
+				{
+					id: "351FC3B871BE64D9"
+					type: "item"
+					item: "toms_storage:ts.inventory_cable"
+					count: 16
+				}
+				{
+					id: "6464658334F54F0D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "023B149759D770D8"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7636B15CBD86BF89"
+			title: "Storage in your pocket"
+			icon: "toms_storage:ts.wireless_terminal"
+			x: 5.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"The &bwireless terminal&r opens your storage from across the room. Aim it at a storage terminal and right click."
+			]
+			dependencies: [
+				"22055022E78BF88D"
+			]
+			tasks: [
+				{
+					id: "7E0006DFC54A237E"
+					type: "item"
+					item: "toms_storage:ts.wireless_terminal"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7436982B1FCCF09A"
+					type: "item"
+					item: "toms_storage:ts.inventory_cable"
+					count: 16
+				}
+				{
+					id: "4287871308078C4F"
+					type: "item"
+					item: "toms_storage:ts.inventory_connector"
+				}
+				{
+					id: "6AC0BF472AA7BD8C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "255E50CF79875ADA"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "32B79FD5B0661882"
+			title: "The bag that ate a mountain"
+			icon: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			x: 7.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"A stack upgrade lets every slot of your backpack hold twice as much. All that quartz has to go somewhere."
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3BD1CC8687687752"
+					type: "item"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "741FEA284B002435"
+					type: "item"
+					item: "sophisticatedbackpacks:upgrade_base"
+					count: 2
+				}
+				{
+					id: "3C7535D0C201DD76"
+					type: "item"
+					item: "minecraft:iron_block"
+					count: 2
+				}
+				{
+					id: "0CA8739A75BC0407"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "56598BF8124DF273"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3921955011445CF0"
+			title: "A foothold below"
+			icon: "waystones:blackstone_waystone"
+			x: 10.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Craft a &dwarp stone&r. It takes you to any waystone you know, from wherever you stand, again and again."
+				""
+				"Put the waystone from the reward next to your portal in the Nether and you never have to walk back."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			tasks: [
+				{
+					id: "48BF123FCE7F82D6"
+					type: "item"
+					item: "waystones:warp_stone"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5879EBBFFE30D7A1"
+					type: "item"
+					item: "waystones:blackstone_waystone"
+				}
+				{
+					id: "6E81F40B7C7010F2"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "2B415E2E413A263E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7D2698FE3C31E147"
+			title: "Hidden in the depths"
+			icon: "minecraft:ancient_debris"
+			x: 0.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"&6Ancient debris&r hides deep in the Nether, around height 15, and never lies open to the air. Beds explode down there, and some miners do that on purpose."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1A878CF73215A50D"
+					type: "advancement"
+					title: "Get ancient debris"
+					icon: "minecraft:ancient_debris"
+					advancement: "minecraft:nether/obtain_ancient_debris"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "178DA4703EE1E0A9"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 8
+				}
+				{
+					id: "5F056AFD8E0126A2"
+					type: "item"
+					item: "minecraft:tnt"
+					count: 8
+				}
+				{
+					id: "49D5C302E15D4C1B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7FF11A6DDBADE8BA"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3DCE0F92B30CC9B3"
+			title: "Worth its weight"
+			icon: "minecraft:netherite_ingot"
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Every boss of this act leaves netherite scrap, and more lies deep in the Nether. Four scrap and four gold make one ingot."
+				""
+				"Do not spend it yet. In Act 4 it turns your class weapon into something special."
+			]
+			dependencies: [
+				"7D2698FE3C31E147"
+			]
+			tasks: [
+				{
+					id: "0B7C184BA7704E7A"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "21194D1FD1993A31"
+					type: "item"
+					item: "minecraft:netherite_upgrade_smithing_template"
+				}
+				{
+					id: "36E3F175EFA75A30"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "16B7F7C5DA6FD0E0"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1990965210BB7DFA"
+			title: "Into the fire"
+			icon: "minecraft:blaze_rod"
+			x: 5.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Take a rod from a &6Blaze&r in a Nether fortress. Snowballs hurt them. You need the rods for potions, and later to find the End."
+			]
+			dependencies: [
+				"7657B54BF1DBCF76"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0540093AB5BBCC9F"
+					type: "advancement"
+					title: "Get a blaze rod"
+					icon: "minecraft:blaze_rod"
+					advancement: "minecraft:nether/obtain_blaze_rod"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2737EF777433414A"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:fire_resistance"
+						}
+					}
+				}
+				{
+					id: "017A7F431223396C"
+					type: "item"
+					item: "minecraft:nether_wart"
+					count: 8
+				}
+				{
+					id: "55F737C8DB5CE49B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "48D1AB7F973B40DC"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "14B221E9C21A45D8"
+			title: "The witch's trade"
+			icon: "minecraft:brewing_stand"
+			x: 7.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Blaze rods and nether wart give you a brewing stand. Awkward potion plus magma cream makes &6fire resistance&r, and that is the best friend you can have in this act."
+			]
+			dependencies: [
+				"1990965210BB7DFA"
+			]
+			tasks: [
+				{
+					id: "19BAB9245599813A"
+					type: "advancement"
+					title: "Brew a potion"
+					icon: "minecraft:brewing_stand"
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "136104346D8A2C82"
+					type: "item"
+					item: "minecraft:nether_wart"
+					count: 16
+				}
+				{
+					id: "0D95C6BB9982D9E4"
+					type: "item"
+					item: "minecraft:magma_cream"
+					count: 4
+				}
+				{
+					id: "178B317E1C1DC7ED"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 12
+				}
+				{
+					id: "60A03DEF26395446"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "0617D6D3229B8449"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "469B02DE629AD940"
+			title: "A light for your home"
+			icon: "minecraft:beacon"
+			x: 10.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Turn the Nether Star into a &bbeacon&r. Put it on a pyramid of metal blocks, and everyone at your base gets faster or stronger."
+			]
+			dependencies: [
+				"487800095298A066"
+			]
+			tasks: [
+				{
+					id: "40F37B7947E020B9"
+					type: "item"
+					item: "minecraft:beacon"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "66513B412AC940AE"
+					type: "item"
+					item: "minecraft:iron_block"
+					count: 9
+				}
+				{
+					id: "4154FCFD77E67329"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1E2C67404724EA89"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "54E808E98D0A593F"
+			title: "Herald of the black dawn"
+			icon: "saintsdragons:ignivorus_scale"
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Where the land is burnt and the mountains smoke, the &cIgnivorus&r makes its nest. The Draconic Codex calls it a living calamity."
+				""
+				"Visit the nest and get out again. Brave riders weaken it first and then offer raw beef or a hearty dragon meal. It takes many tries."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ignivorus\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ignivorus next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "42660710FBCF4EC8"
+					type: "structure"
+					title: "Find an Ignivorus nest"
+					icon: "minecraft:filled_map"
+					structure: "saintsdragons:ignivorus_roost"
+				}
+			]
+			rewards: [
+				{
+					id: "4E8790F8D3C370D4"
+					type: "item"
+					item: "saintsdragons:hearty_dragon_meal"
+					count: 2
+				}
+				{
+					id: "21FA5ACA4DF35DA7"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:long_fire_resistance"
+						}
+					}
+				}
+				{
+					id: "2BE3B0A1A11E174E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "293369AE221436F8"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "13BAA278C1E952BE"
+			title: "Friend of the calamity"
+			icon: "saintsdragons:hearty_dragon_meal"
+			x: 2.5d
+			y: 5.0d
+			shape: "diamond"
+			description: [
+				"Earn the trust of an Ignivorus. Very few people can say that they did, and most of those are lying."
+			]
+			dependencies: [
+				"54E808E98D0A593F"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6852B163957919FA"
+					type: "advancement"
+					title: "Tame an Ignivorus"
+					icon: "saintsdragons:hearty_dragon_meal"
+					advancement: "saintsdragons:tame_ignivorus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6F8A952F18981D3C"
+					type: "item"
+					item: "saintsdragons:hearty_dragon_meal"
+					count: 4
+				}
+				{
+					id: "16DFC7012C0C6747"
+					type: "item"
+					item: "minecraft:enchanted_golden_apple"
+				}
+				{
+					id: "1919DC7D88ED2E8B"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "616500BB99B61417"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "15BA926011347479"
+			title: "Raise your own dinosaur"
+			icon: "legendary_monsters:skeletosaurus_egg"
+			x: 5.0d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Build a &eSkeletosaurus Egg&r from dinosaur bones, bone blocks and basalt. Place it, best on soul sand, and wait."
+				""
+				"Tame the grown &eSkeloraptor&r with raw meat and ride it. Press &eR&r to roar."
+			]
+			dependencies: [
+				"246BD08D1D9BD955"
+			]
+			tasks: [
+				{
+					id: "51022641468C0484"
+					type: "item"
+					item: "legendary_monsters:skeletosaurus_egg"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "265EA59D9D3AACF9"
+					type: "item"
+					item: "minecraft:beef"
+					count: 32
+				}
+				{
+					id: "488DDCF5843ACE90"
+					type: "item"
+					item: "minecraft:soul_sand"
+					count: 16
+				}
+				{
+					id: "7934EBA897047A3B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3719CF516F3533AC"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3D95C6380B60EB3F"
+			title: "Spooky scary skeleton"
+			icon: "minecraft:wither_skeleton_skull"
+			x: 0.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Wither skeletons in the fortress sometimes drop their skull. Three of them call something you should be ready for."
+			]
+			dependencies: [
+				"7657B54BF1DBCF76"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "068F31E5353CC5B1"
+					type: "advancement"
+					title: "Get a wither skeleton skull"
+					icon: "minecraft:wither_skeleton_skull"
+					advancement: "minecraft:nether/get_wither_skull"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3DEB69AB12BEC57A"
+					type: "item"
+					item: "minecraft:soul_sand"
+					count: 4
+				}
+				{
+					id: "24268CBADA4AE29A"
+					type: "item"
+					item: "minecraft:milk_bucket"
+				}
+				{
+					id: "0A5EBC78E6913F91"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "39277939E0A956D4"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "35B4FFB5A63A85BF"
+			title: "Return to sender"
+			icon: "minecraft:fire_charge"
+			x: 2.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Hit the fireball of a Ghast back at it. Timing is everything."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "34191AA5DDEEC579"
+					type: "advancement"
+					title: "Defeat a Ghast with its own fireball"
+					icon: "minecraft:fire_charge"
+					advancement: "minecraft:nether/return_to_sender"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0CB2FF20D5884030"
+					type: "item"
+					item: "minecraft:ghast_tear"
+					count: 2
+				}
+				{
+					id: "04B9DFF21CBE1046"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7C99B210A9E91938"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "48D185D07FB037DF"
+			title: "Another nine lives"
+			icon: "minecraft:respawn_anchor"
+			x: 5.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Build a &drespawn anchor&r from crying obsidian and glowstone and charge it fully. Then you wake up in the Nether instead of at home. Never use it in the Overworld."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "784B9148078C535C"
+					type: "advancement"
+					title: "Charge a respawn anchor fully"
+					icon: "minecraft:respawn_anchor"
+					advancement: "minecraft:nether/charge_respawn_anchor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3CE1FE11C6A0DB8F"
+					type: "item"
+					item: "minecraft:glowstone"
+					count: 8
+				}
+				{
+					id: "0BE0D80C70415BEE"
+					type: "item"
+					item: "minecraft:crying_obsidian"
+					count: 3
+				}
+				{
+					id: "67235013A1DB69F9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "28282BED1F48D893"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7661109494675D1B"
+			title: "The blood remembers"
+			icon: "elementary_races:triton_relic"
+			x: 7.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"With Ashlord gone, something old wakes up in your blood. Every race has one &drelic&r. Choose the one of &eyour own race&r:"
+				""
+				"Human: Seal of the Founders. Elf: Leaf of the Eternal Forest. Dwarf: Rune of the Depths. Orc: Fang of the First Warrior. Giant: Heart of the Mountain."
+				"Tiefling: Ember of the Abyss. Fairy: Tear of Light. Triton: Abyssal Pearl. Lupine: Moon Fragment. Faun: Horn of Spring."
+				""
+				"&cDo not right-click with it in the air&r, and do not make a compass from it. Both use it up. If you lose it, look it up in the recipe list: a new one is made with bones of the Infernal Dragon."
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "18E2880CCB4ACA38"
+					type: "checkmark"
+					title: "I know which race I am"
+				}
+			]
+			rewards: [
+				{
+					id: "494630CFFD64A40D"
+					type: "choice"
+					title: "Choose one"
+					table_id: 2439485289705509443L
+				}
+				{
+					id: "2E4F53666105ADD0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "60E3B1D07BBFB879"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "515FA77BFFB7CD9E"
+			title: "An altar for your people"
+			icon: "elementary_races:triton_ritual_altar"
+			x: 10.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Before you evolve, press &eJ&r and look at your talents. You need &e7 points in one branch and its final talent&r, 8 points in all. After you evolve, talents and race can &cnever be reset&r, so change them now if you want to."
+				""
+				"Then choose the &daltar of your own race&r. It needs a flat, empty place of &e7 by 7 blocks, 5 blocks high&r, with nothing in the way. &cIt can't be broken or moved&r, so pick a spot you like. Players of the same race can share one."
+			]
+			dependencies: [
+				"7661109494675D1B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "75D5042B2300A48F"
+					type: "checkmark"
+					title: "I have a final talent and a good place"
+				}
+			]
+			rewards: [
+				{
+					id: "62F182BF6A78809B"
+					type: "choice"
+					title: "Choose one"
+					table_id: 2549346548131109514L
+				}
+				{
+					id: "3230DD17DA85E68B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0246F5B473E6978A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "132228079A29CD14"
+			title: "What you were meant to be"
+			icon: "elementary_races:triton_ancestral_echo"
+			x: 12.5d
+			y: 7.5d
+			shape: "diamond"
+			description: [
+				"Hold the relic and right-click the &emiddle of the altar&r. Accept, then stay within 3 blocks for &e10 seconds&r with the relic in the same hand. Fight nobody and take no damage. If the ritual stops, you keep the relic."
+				""
+				"Then choose one of the two evolutions of your race. &cThis choice is permanent.&r If you close the screen, use the altar again."
+				""
+				"New talents open in &eJ&r. Four more points give you a &6second power&r on the &ecomma key&r."
+			]
+			dependencies: [
+				"515FA77BFFB7CD9E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "616D83A066E99FA3"
+					type: "advancement"
+					title: "Finish the ritual of your race"
+					icon: "elementary_races:triton_ancestral_echo"
+					advancement: "rpgpack_race_evolution:consecrated"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19BA7BD676D10E74"
+					type: "item"
+					item: "elementary_races:racial_seal"
+					count: 2
+				}
+				{
+					id: "40E18ED2532DD435"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "33249ED68C820054"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "5A0530F21839164F"
+			title: "Lootr of the lost ark"
+			icon: "lootr:trophy"
+			x: 0.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Open two hundred dungeon chests in total. Your storage at home is probably crying by now."
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6040098E69DD15BB"
+					type: "stat"
+					title: "Open 200 dungeon chests"
+					icon: "minecraft:chest"
+					stat: "lootr:looted_stat"
+					value: 200
+				}
+			]
+			rewards: [
+				{
+					id: "5AC16A4C640B42FF"
+					type: "random"
+					table_id: 7025026043269609404L
+				}
+				{
+					id: "72EC6F5C6B18F92A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "048AF508976376A1"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "117864BB6DEC807F"
+			title: "Uneasy alliance"
+			icon: "minecraft:ghast_tear"
+			x: 2.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Take a ghast through a portal, show it the blue sky, and then be very rude to it."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0960D7DC3E448857"
+					type: "advancement"
+					title: "Bring a ghast to the Overworld and defeat it"
+					icon: "minecraft:ghast_tear"
+					advancement: "minecraft:nether/uneasy_alliance"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5F49348323799971"
+					type: "item"
+					item: "minecraft:ghast_tear"
+					count: 4
+				}
+				{
+					id: "21B2C7A81F1B686F"
+					type: "random"
+					table_id: 7025026043269609404L
+				}
+				{
+					id: "39757D3FE27AD749"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2A0D95DAB1FF27EC"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "6B10B8B7CE405250"
+			title: "Feels like home"
+			icon: "minecraft:warped_fungus_on_a_stick"
+			x: 5.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Striders walk on lava, look sad about it, and are the best taxi in the Nether."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5732871005FD6CF8"
+					type: "stat"
+					title: "Ride a strider for 500 blocks"
+					icon: "minecraft:chest"
+					stat: "minecraft:strider_one_cm"
+					value: 50000
+				}
+			]
+			rewards: [
+				{
+					id: "167EAB28CC28CA64"
+					type: "item"
+					item: "minecraft:warped_fungus"
+					count: 16
+				}
+				{
+					id: "000E6D9F2BACD574"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "13513BE597B1D992"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "23A6FA91DE15E376"
+			title: "Hot tourist destinations"
+			icon: "minecraft:filled_map"
+			x: 7.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Quartz flats, toxic heap, ash barrens, weeping valley and more. Set foot in every one of the new lands of the Nether."
+			]
+			dependencies: [
+				"1EF5429A3301B4D3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3E1E7D9EE637E7AA"
+					type: "advancement"
+					title: "Visit every new Nether biome"
+					icon: "minecraft:filled_map"
+					advancement: "incendium:misc/soul_searcher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "194AF6ACDF4934BA"
+					type: "random"
+					table_id: 7025026043269609404L
+				}
+				{
+					id: "25BC77076A279E79"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "0929B47FF2352FB9"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 4
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "file": "clientsort-forge-3.82.2+1.20.1.jar",
+  "project": 1049891,
+  "id": 8978776,
+  "side": "both"
+ },
+ {
+  "file": "Nirvana Lib-forge-1.20.1-2.2.0.jar",
+  "project": 1164411,
+  "id": 7986008,
+  "side": "client"
+ },
+ {
+  "file": "dummmmmmy-1.20-2.0.12-forge.jar",
+  "project": 225738,
+  "id": 7963208,
+  "side": "both"
+ },
+ {
+  "file": "moonlight-1.20-2.16.40-forge.jar",
+  "project": 499980,
+  "id": 10493645,
+  "side": "both"
+ }
+]

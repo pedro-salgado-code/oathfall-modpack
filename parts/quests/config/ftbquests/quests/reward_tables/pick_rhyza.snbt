@@ -1,0 +1,18 @@
+{
+	id: "55FD32835B4E64BB"
+	order_index: 29
+	title: "Choose one"
+	icon: "monsterexpansion:rhyza_claw"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:greater_perk_evasion_attack"
+		}
+		{
+			item: "relics_rpgs:greater_perk_melee_stun"
+		}
+		{
+			item: "relics_rpgs:greater_perk_spell_stun"
+		}
+	]
+}

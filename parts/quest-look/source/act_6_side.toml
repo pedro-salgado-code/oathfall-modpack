@@ -1,0 +1,11 @@
+# Written by side_tabs.py. Change it there.
+number = "Act VI"
+title = "Side Quests"
+chapter = "act_6_side"
+nudge = true
+area = [-7.4, -4.8, 14.6, 7.8]
+heading = [3.6, -3.0999999999999996]
+compass = [12.4, 5.8]
+labels = [["The Long Road", 9.4, 3.75]]
+marks = [["blackcastle", 12.6, 1.0, 2.2], ["ship", 11.4, 6.0, 1.8]]
+regions = [["castle", -3, -3.6], ["castle", 4, -3.4], ["ash", 11.0, -3.4], ["castle", -4.6, 0.0], ["castle", 1.0, 0.2], ["castle", 5.4, -0.1], ["ash", 9.6, 0.0], ["ash", 13.4, 0.3], ["meadow", -4.6, 2.5], ["meadow", 1.8, 2.7], ["meadow", 4.6000000000000005, 2.4], ["crimson", 10.5, 2.5], ["crimson", 13.4, 2.8], ["home", -4.6, 5.0], ["home", 1.0, 5.2], ["home", 5.4, 4.9], ["sea", 9.6, 5.0], ["sea", 13.4, 5.3]]

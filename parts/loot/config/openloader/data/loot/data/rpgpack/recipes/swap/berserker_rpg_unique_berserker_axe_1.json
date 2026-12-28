@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/berserker_axe"
+ },
+ "result": "berserker_rpg:unique_berserker_axe_1",
+ "count": 1
+}

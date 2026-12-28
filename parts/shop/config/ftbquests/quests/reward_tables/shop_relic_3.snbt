@@ -1,0 +1,48 @@
+{
+	id: "3892D421E2F90012"
+	order_index: 1012
+	title: "Greater relic"
+	icon: "relics_rpgs:greater_perk_melee_stun"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:greater_perk_defense_block"
+		}
+		{
+			item: "relics_rpgs:greater_healing_taken"
+		}
+		{
+			item: "relics_rpgs:greater_perk_melee_stun"
+		}
+		{
+			item: "relics_rpgs:greater_perk_heal_cleanse"
+		}
+		{
+			item: "relics_rpgs:greater_perk_roll_damage"
+		}
+		{
+			item: "relics_rpgs:greater_perk_heal_danger"
+		}
+		{
+			item: "relics_rpgs:greater_perk_shield_reset"
+		}
+		{
+			item: "relics_rpgs:greater_perk_spell_stun"
+		}
+		{
+			item: "relics_rpgs:greater_proc_spell_trance"
+		}
+		{
+			item: "relics_rpgs:greater_proc_physical_trance"
+		}
+		{
+			item: "relics_rpgs:greater_perk_evasion_attack"
+		}
+		{
+			item: "relics_rpgs:greater_proc_defense_danger"
+		}
+		{
+			item: "relics_rpgs:greater_perk_ranged_levitate"
+		}
+	]
+}

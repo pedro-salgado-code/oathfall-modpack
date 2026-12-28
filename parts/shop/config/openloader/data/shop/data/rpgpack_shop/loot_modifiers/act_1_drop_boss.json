@@ -1,0 +1,35 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/amethyst_crab"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/mossy_golem"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/overgrown_colossus"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "mowziesmobs:entities/frostmaw"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "mowziesmobs:entities/umvuthi"
+    }
+   ]
+  },
+  {
+   "condition": "minecraft:killed_by_player"
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_1_drop_boss",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

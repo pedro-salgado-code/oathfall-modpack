@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "incendium:ash_barrens",
+   "required": false
+  },
+  {
+   "id": "incendium:quartz_flats",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_wastes",
+   "required": false
+  }
+ ]
+}

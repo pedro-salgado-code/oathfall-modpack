@@ -1,0 +1,1451 @@
+{
+	id: "26D4A6DB196E1DF2"
+	group: "09B66B23EFECC330"
+	order_index: 10
+	filename: "act_5"
+	title: "Main Quests"
+	icon: "minecraft:ender_eye"
+	subtitle: [
+		"Past the dragon to the three keepers of the seal. Armor to wear: netherite."
+		"Start with: Twelve eyes"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "049C23FEF207B314"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_5.png"
+			x: 6.7d
+			y: -0.3d
+			width: 29.633d
+			height: 22.633d
+		}
+	]
+	quests: [
+		{
+			id: "049C23FEF207B314"
+			title: "Twelve eyes"
+			icon: "minecraft:ender_eye"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"The Warden is silent, and in the silence you can hear what it was listening to. The last king wrote it on his gate: &7what we locked away waits at the End.&r His scholars knew the door."
+				""
+				"Craft up to twelve &aEyes of Ender&r from ender pearls and blaze powder. The frame waits in a stronghold, the kind you searched in Act 4. Some of its eyes may already be in place, but bring all twelve to be safe."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "52D10ABA1A49041E"
+					type: "item"
+					item: "minecraft:ender_eye"
+					count: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "4ADA941F38FEF983"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 8
+				}
+				{
+					id: "04AD7D12B678C150"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 16
+				}
+				{
+					id: "44CD404A52CB004C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "485790F996346F36"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "723593B7D2B1796C"
+			title: "The other side"
+			icon: "minecraft:end_portal_frame"
+			x: 2.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Fill the frame and jump. There is no way back until the dragon is dead or you are, so pack for a long fight first: food, healing, blocks, a bow or your spells, and your wings."
+				""
+				"Put a sleeping bag somewhere else. Trying to sleep in the End ends badly."
+			]
+			dependencies: [
+				"049C23FEF207B314"
+			]
+			tasks: [
+				{
+					id: "61806607BEAFD062"
+					type: "advancement"
+					title: "Step through the End portal"
+					icon: "minecraft:end_portal_frame"
+					advancement: "minecraft:story/enter_the_end"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "64C5D58B0FE14B59"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+				{
+					id: "29F471E1D05D205C"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 16
+				}
+				{
+					id: "7B8B3FA0C9112BF5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "76645979885D9AC5"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "6F5D1609910C196A"
+			title: "The first gate"
+			icon: "minecraft:dragon_head"
+			x: 4.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.75d
+			subtitle: "The Ender Dragon"
+			description: [
+				"Every other dragon you met wanted food, land or fun. The &dEnder Dragon&r was put here to keep people out. It comes when you walk up to the bell tower in the middle."
+				""
+				"The crystals heal it, so break them first, but not with your sword: they explode. A crystal in a cage has a flying guard, and the cage breaks when the guard dies."
+				""
+				"Near the end nothing hurts the dragon until it hovers over the middle. Step on the glowing spots, float up and land the last hit."
+			]
+			dependencies: [
+				"723593B7D2B1796C"
+			]
+			tasks: [
+				{
+					id: "65E36A1C67255B85"
+					type: "kill"
+					title: "Defeat the Ender Dragon"
+					entity: "minecraft:ender_dragon"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "27D3348241E74AC4"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "3BED08B1F39DC2E4"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "3E07021C1F46DB3A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "259D0D5791A5DA36"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "4EA5EE68FEA05586"
+			title: "A door the size of a pearl"
+			icon: "minecraft:ender_pearl"
+			x: 8.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"A small gateway opened when the dragon fell. Throw an ender pearl into it, or fly in, and it takes you to the outer islands."
+				""
+				"This is where the old powers live. Carved over their doors you find the same picture again and again: three keepers, one guardian, and below them a man without a face. Under the picture is a word you know. &cAzazel&r."
+			]
+			dependencies: [
+				"6F5D1609910C196A"
+			]
+			tasks: [
+				{
+					id: "62054FB7E068D54D"
+					type: "advancement"
+					title: "Go through an End gateway"
+					icon: "minecraft:ender_pearl"
+					advancement: "minecraft:end/enter_end_gateway"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6AD87F074B67BC22"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 2
+				}
+				{
+					id: "0094F39C701C514D"
+					type: "item"
+					item: "minecraft:chorus_fruit"
+					count: 16
+				}
+				{
+					id: "355D669CC661C519"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1FA8353B4AB537AB"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "27331F7F4EA88E2A"
+			title: "Keeper of the tower"
+			icon: "legendary_monsters:large_shulker_shell"
+			x: 12.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A tower where gravity comes and goes. The first keeper hides at the top and looks like part of the furniture, until it does not."
+				""
+				"Its bullets make you float. Fight near a wall or under a roof, and keep your wings on for the way down."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass shulker_mimic\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass shulker_mimic next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4EA5EE68FEA05586"
+			]
+			tasks: [
+				{
+					id: "6EF81B1CC1E8E56E"
+					type: "structure"
+					title: "Find a shulker tower"
+					icon: "minecraft:filled_map"
+					structure: "legendary_monsters:shulker_tower"
+				}
+				{
+					id: "4AD58AD5F4FEFC74"
+					type: "kill"
+					title: "Defeat the Shulker Mimic"
+					entity: "legendary_monsters:shulker_mimic"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "665A3AD33D5D4E4B"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 4
+				}
+				{
+					id: "1B3B83DEBA904A3A"
+					type: "item"
+					item: "minecraft:purpur_block"
+					count: 64
+				}
+				{
+					id: "4141F4D10E2B65DF"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "5B9C92A239703C1F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3C06227A49ED7C5C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "7E76FF4E2CB2A219"
+			title: "Keeper of the ruins"
+			icon: "legendary_monsters:chorus_crystal"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"Chorus grew through this tower, and then through its keeper. The &dChorusent&r is what was left when the plant was done."
+				""
+				"It is tall, it has a long reach and it teleports. Stay close to its legs and be ready to turn around."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass endersent\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass endersent next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4EA5EE68FEA05586"
+			]
+			tasks: [
+				{
+					id: "027481448BEE4ACC"
+					type: "structure"
+					title: "Find the remains of an ancient tower"
+					icon: "minecraft:filled_map"
+					structure: "legendary_monsters:ancient_tower_remains"
+				}
+				{
+					id: "59BF6A4EB64FD8C3"
+					type: "kill"
+					title: "Defeat the Chorusent"
+					entity: "legendary_monsters:endersent"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "65665692A24C2396"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "49EC105F3E2AD555"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "770A85D43249553D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1D1C28D2382215EE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "29C89472B109D2D4"
+			title: "Keeper of the station"
+			icon: "legendary_monsters:eye_crystal"
+			x: 12.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"Whoever built this did not come from here. The halls hang between the islands, full of green fire and soldiers who are still on duty."
+				""
+				"More than one &aAnnihilation Pursuer&r walks these halls. One is enough for the seal."
+				""
+				"On your way you may see a heavy trapdoor with a lock. Remember where it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass annihilation_pursuer\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass annihilation_pursuer next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4EA5EE68FEA05586"
+			]
+			tasks: [
+				{
+					id: "495D0E785D3509BA"
+					type: "structure"
+					title: "Find the space station"
+					icon: "minecraft:filled_map"
+					structure: "legendary_monsters:space_station"
+				}
+				{
+					id: "3A52F603DA21AFFA"
+					type: "kill"
+					title: "Defeat the Annihilation Pursuer"
+					entity: "legendary_monsters:annihilation_pursuer"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0DD211A02218B5D8"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "527CF574713D0091"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "4BC0FF0E730DC72C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "77A6E7F9FD82FE0C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "6A288E541DCF757C"
+			title: "The Ender Guardian"
+			icon: "cataclysm:gauntlet_of_guard"
+			x: 16.0d
+			y: 0.0d
+			shape: "gear"
+			size: 2.5d
+			subtitle: "Gate boss of Act 5"
+			description: [
+				"Three keepers are gone, and one guardian stands between you and the answer. Go down through the citadel to the altar in its deepest hall. The &dEnder Guardian&r appears when you come close to it, so be ready before you do."
+				""
+				"Its fists break shields and its holes in the void pull you in. Keep moving, and strike after each big punch."
+				""
+				"When it falls, listen to its last words: &7\"We were not keeping you out. We were keeping him in.\"&r"
+				""
+				"This opens &6Act 6&r."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ender_guardian\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ender_guardian next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"27331F7F4EA88E2A"
+				"7E76FF4E2CB2A219"
+				"29C89472B109D2D4"
+			]
+			tasks: [
+				{
+					id: "3BEC770D9A50D2DC"
+					type: "structure"
+					title: "Find the ruined citadel"
+					icon: "minecraft:filled_map"
+					structure: "cataclysm:ruined_citadel"
+				}
+				{
+					id: "595F9F6CC4E72A93"
+					type: "kill"
+					title: "Defeat the Ender Guardian"
+					entity: "cataclysm:ender_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "15798789C83382BA"
+					type: "choice"
+					table_id: 1973920448849195036L
+				}
+				{
+					id: "61D1412A5815503F"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "27D5876951106705"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "341FE5525BC1B134"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 48
+				}
+			]
+		}
+		{
+			id: "127C61E7190FC653"
+			title: "Watchman of the citadel"
+			icon: "cataclysm:void_stone"
+			x: 16.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The halls of the citadel have their own watchmen. An &dEnder Golem&r looks like a statue until you walk past it."
+				""
+				"Take one down before you go looking for its master. It is good practice."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ender_golem\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ender_golem next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"27331F7F4EA88E2A"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1AEB9E5AC6323B6E"
+					type: "structure"
+					title: "Find the ruined citadel"
+					icon: "minecraft:filled_map"
+					structure: "cataclysm:ruined_citadel"
+				}
+				{
+					id: "66505D2A06FC5002"
+					type: "kill"
+					title: "Defeat an Ender Golem"
+					entity: "cataclysm:ender_golem"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "17E9B9CCF9151BF9"
+					type: "item"
+					item: "cataclysm:obsidian_bricks"
+					count: 64
+				}
+				{
+					id: "3C514DF029693823"
+					type: "item"
+					item: "minecraft:end_rod"
+					count: 16
+				}
+				{
+					id: "23E66FE9F0D7A7B3"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "167AAB3F98852828"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5BD5B2E1155D51B2"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "12455A5D0D0BB2C8"
+			title: "City at the edge"
+			icon: "minecraft:purpur_block"
+			x: 8.0d
+			y: -2.0d
+			description: [
+				"The people of the End are gone, and their cities are still full. Climb to the top of the towers, where the best chests are."
+				""
+				"If a ship floats next to the city, do not leave without looking inside."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass end_city\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass end_city next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4EA5EE68FEA05586"
+			]
+			tasks: [
+				{
+					id: "5FDD8CA847E56044"
+					type: "structure"
+					title: "Find an End city"
+					icon: "minecraft:filled_map"
+					structure: "minecraft:end_city"
+				}
+			]
+			rewards: [
+				{
+					id: "664DDC03FE67F00E"
+					type: "item"
+					item: "minecraft:purpur_block"
+					count: 64
+				}
+				{
+					id: "31DFB7DC8BC1D5B0"
+					type: "item"
+					item: "minecraft:end_rod"
+					count: 16
+				}
+				{
+					id: "6A2B7C89FB3922B6"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 2
+				}
+				{
+					id: "7B1FD2CA04455F7F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5007BEB0F6DA2AC3"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "5038516FF6B91169"
+			title: "Wings of the End"
+			icon: "minecraft:elytra"
+			x: 6.0d
+			y: -2.0d
+			shape: "rsquare"
+			description: [
+				"Take the elytra from an End ship. You have had wings since the beginning, but these come with a story to tell."
+				""
+				"Fireworks carry them as far as you like."
+			]
+			dependencies: [
+				"12455A5D0D0BB2C8"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "53C978BF737A879F"
+					type: "item"
+					item: "minecraft:elytra"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7A906561635D1B6B"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 64
+				}
+				{
+					id: "092E570E0D29A698"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 8
+				}
+				{
+					id: "36899D8EC9E26FA3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3C3A312E24F88F56"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "5E7F1FFE5E8E354E"
+			title: "Bones of a giant"
+			icon: "minecraft:bone_block"
+			x: 8.0d
+			y: -4.0d
+			description: [
+				"In the shadowlands lies a dragon larger than the one you killed. Something ate the rest of it."
+				""
+				"There is no treasure here. Just stand next to a rib for a moment and feel small."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass dragon_skeleton\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass dragon_skeleton next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"12455A5D0D0BB2C8"
+			]
+			tasks: [
+				{
+					id: "584775FC33DAD6F5"
+					type: "structure"
+					title: "Find a dragon's skeleton"
+					icon: "minecraft:filled_map"
+					structure: "nullscape:dragon_skeleton"
+				}
+			]
+			rewards: [
+				{
+					id: "5742396B37DFEA23"
+					type: "item"
+					item: "minecraft:bone_block"
+					count: 64
+				}
+				{
+					id: "789C43AE3A9317A1"
+					type: "item"
+					item: "minecraft:dragon_head"
+				}
+				{
+					id: "66BCDAAC2784F377"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "62FFC459C91D2F90"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3B5E92EBEE29E670"
+			title: "The birdcage"
+			icon: "minecraft:phantom_membrane"
+			x: 10.0d
+			y: -4.0d
+			description: [
+				"Somebody kept flying things in here: phantoms, and worse. The cages are open now."
+				""
+				"It is one of the largest places in the End, and there is treasure on every floor."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass aviary\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass aviary next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5E7F1FFE5E8E354E"
+			]
+			tasks: [
+				{
+					id: "3E4D5539C07CFB20"
+					type: "structure"
+					title: "Find the aviary"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:aviary"
+				}
+			]
+			rewards: [
+				{
+					id: "7DFBADE0BDE258F7"
+					type: "item"
+					item: "minecraft:phantom_membrane"
+					count: 8
+				}
+				{
+					id: "03A18799917DB8D6"
+					type: "item"
+					item: "minecraft:feather"
+					count: 32
+				}
+				{
+					id: "162110CA5F5F9C47"
+					type: "command"
+					title: "1 class skill point"
+					icon: "minecraft:nether_star"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:class_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "11D6A4B231F1CF67"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0E9F80F93AF4C594"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3B21BD1A38C75D4B"
+			title: "The dusk hunter"
+			icon: "monsterexpansion:rhyza_claw"
+			x: 10.0d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"You see the light first, then nothing, and then the claws. &dRhyza&r blinds its prey and strikes from the side."
+				""
+				"Look away when it glows. Wear it down, make it stumble, and cut the tail if you want the tail. Its hide makes armor that hides you when you are badly hurt."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass rhyza\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass rhyza next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5E7F1FFE5E8E354E"
+			]
+			tasks: [
+				{
+					id: "4F382B1C0C60FECB"
+					type: "structure"
+					title: "Find the hunting ground of Rhyza"
+					icon: "minecraft:filled_map"
+					structure: "monsterexpansion:rhyza_structure"
+				}
+				{
+					id: "63BC5F8580DC9ABF"
+					type: "kill"
+					title: "Defeat Rhyza"
+					entity: "monsterexpansion:rhyza"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7E0A1D14FFA3BE33"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "26267578FAE4A872"
+					type: "choice"
+					title: "Choose one"
+					table_id: 6196164202085639355L
+				}
+				{
+					id: "1C629BE08A159BFD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "69B8CFE58857AF5B"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "473E3AECEB4AFEAE"
+			title: "The machine that prays"
+			icon: "cataclysm:witherite_ingot"
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"Not all old powers sleep in the End. Deep under the Overworld stands a factory that built one thing only: a machine with a Wither inside."
+				""
+				"&cThe Harbinger&r is switched off. Give it a &fnether star&r and it switches on. Find cover before the lasers start, and hit it hard while it rests between attacks."
+				""
+				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ancient_factory\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ancient_factory next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"049C23FEF207B314"
+			]
+			tasks: [
+				{
+					id: "624D3A3872679FB5"
+					type: "structure"
+					title: "Find the ancient factory (underground)"
+					icon: "minecraft:filled_map"
+					structure: "cataclysm:ancient_factory"
+				}
+				{
+					id: "07F125BA5842CD10"
+					type: "kill"
+					title: "Defeat the Harbinger"
+					entity: "cataclysm:the_harbinger"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6BC85BA1526B81A4"
+					type: "item"
+					item: "cataclysm:music_disc_the_harbinger"
+				}
+				{
+					id: "02E9AF70BEB01D5B"
+					type: "item"
+					item: "minecraft:redstone_block"
+					count: 16
+				}
+				{
+					id: "10652800635618EF"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "56F978557B3FD831"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "679C8180967F09BC"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "300AAC7554858FA3"
+			title: "Forged in souls"
+			icon: "cataclysm:monstrous_horn"
+			x: 0.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The factory had a rival. In a forge in the Nether, smiths hammered souls into metal until the metal stood up."
+				""
+				"The &6Netherite Monstrosity&r is slow, but the ground around it is not safe: it slams, and it throws lava. Drink fire resistance and stay behind it."
+				""
+				"On the anvil lies one last order that nobody picked up, closed with a seal."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass netherite_monstrosity\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass netherite_monstrosity next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"473E3AECEB4AFEAE"
+			]
+			tasks: [
+				{
+					id: "374B9A9D3336A795"
+					type: "structure"
+					title: "Find the soul forge"
+					icon: "minecraft:filled_map"
+					structure: "cataclysm:soul_black_smith"
+				}
+				{
+					id: "1BBA2AE5360D8994"
+					type: "kill"
+					title: "Defeat the Netherite Monstrosity"
+					entity: "cataclysm:netherite_monstrosity"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3BABE46D0B6E40E6"
+					type: "item"
+					item: {
+						id: "eeeabsmobs:realm_warden_egg"
+						Count: 1
+						tag: {
+							display: {
+								Name: "{\"text\":\"Seal of the Realmwarden\",\"color\":\"aqua\",\"italic\":false}"
+							}
+						}
+					}
+				}
+				{
+					id: "3B9C01C81DBCCCD5"
+					type: "item"
+					item: "cataclysm:music_disc_netherite_monstrosity"
+				}
+				{
+					id: "595F709DEE2FCF01"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "57B203BBAF7AAA89"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2BE66C954B3778FE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "20F852F92B8E2CC2"
+			title: "The last order"
+			icon: "eeeabsmobs:realm_warden_theme_music_disc"
+			x: 0.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The smiths built something for the last war and never delivered it. You hold the seal now."
+				""
+				"Break the &bSeal of the Realmwarden&r on open, flat ground, far away from anything you love. The machine fires missiles and burns the ground under itself. When it warns you about the center, get out of the center."
+			]
+			dependencies: [
+				"300AAC7554858FA3"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1B64C5B883E16C44"
+					type: "kill"
+					title: "Defeat the Realmwarden"
+					entity: "eeeabsmobs:realm_warden"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2087C77913B37831"
+					type: "item"
+					item: "eeeabsmobs:realm_warden_theme_music_disc"
+				}
+				{
+					id: "60A1AFE230CFED09"
+					type: "item"
+					item: "minecraft:end_crystal"
+					count: 2
+				}
+				{
+					id: "28035306FF3493D9"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "223639BAB0842A98"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "25E8FFFA53171DEE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "227C42310D1B2220"
+			title: "Night shift"
+			icon: "cataclysm:laser_gatling"
+			x: 2.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The guards of the factory never went home. A &cProwler&r walks on four legs, sees well in the dark and carries more guns than legs."
+				""
+				"Fight it around a corner. It needs a straight line, and you do not."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass prowler\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass prowler next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"473E3AECEB4AFEAE"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3E8ACEA90022FDFF"
+					type: "structure"
+					title: "Find the ancient factory"
+					icon: "minecraft:filled_map"
+					structure: "cataclysm:ancient_factory"
+				}
+				{
+					id: "4E797DE6376B3EA9"
+					type: "kill"
+					title: "Defeat a Prowler"
+					entity: "cataclysm:the_prowler"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1CE7EB2A0D1F20EF"
+					type: "item"
+					item: "minecraft:observer"
+					count: 8
+				}
+				{
+					id: "1CCD18994AA54EC9"
+					type: "item"
+					item: "minecraft:iron_block"
+					count: 6
+				}
+				{
+					id: "2F68A58DE3F06727"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "6897E4E77590DBA3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3C84F76FD4785699"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "264BBA34025177D6"
+			title: "Winter's bone"
+			icon: "monsterexpansion:leivekilth_tusk"
+			x: 2.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"On the frozen ocean lives the largest hunt of all. &bLeivekilth&r has more health than anything else in this act and a belly it likes to land on."
+				""
+				"When it jumps, run to the side. When it breathes in, get behind it. Its armor freezes the water under your feet, for good."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass leivekilth\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass leivekilth next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"300AAC7554858FA3"
+			]
+			tasks: [
+				{
+					id: "552B8F223D86B734"
+					type: "structure"
+					title: "Find the hunting ground of Leivekilth"
+					icon: "minecraft:filled_map"
+					structure: "monsterexpansion:leivekilth_structure"
+				}
+				{
+					id: "403E494008E87AB2"
+					type: "kill"
+					title: "Defeat Leivekilth"
+					entity: "monsterexpansion:leivekilth"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7BECF86E741B9534"
+					type: "item"
+					item: "minecraft:blue_ice"
+					count: 32
+				}
+				{
+					id: "2BDF198137C1CE27"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 4
+								}
+							]
+						}
+					}
+				}
+				{
+					id: "14F7DDD7F41266D9"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "75D6FAFE1B13B954"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "068EA8877EBFB631"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "3275D0AFC6E856D7"
+			title: "An offering in stone"
+			icon: "threateningly_mobs:ultra_summon_stone"
+			x: 4.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"You have walked past those altars with the dark stele. They answer to &dsummon stones&r, and the strongest stone calls the strongest beasts."
+				""
+				"Start with a normal stone made of magic dust, then improve it twice. Each step needs trophies from stronger monsters: the great beasts you hunted in the last two acts drop them. Search for each stone in the recipe list to see what fits."
+			]
+			dependencies: [
+				"6F5D1609910C196A"
+			]
+			tasks: [
+				{
+					id: "02125217DD566C7F"
+					type: "item"
+					item: "threateningly_mobs:ultra_summon_stone"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "008A7E7D60A1E034"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 2
+				}
+				{
+					id: "524631CEC210FADA"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 32
+				}
+				{
+					id: "5EB8E41370686B66"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "0EBE7DE305284A8E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "2D4894B5715E12F9"
+			title: "Who is out there?"
+			icon: "threateningly_mobs:furious_incisors"
+			x: 4.0d
+			y: 5.0d
+			description: [
+				"Hold an ultra summon stone and right click the stele. One of three answers: the Inferno, the Terra Dragon, or a rabbit."
+				""
+				"You want the rabbit. No, really. The &ctitan rabbit&r is the size of a house and has never been told no. If someone else shows up, beat them, wait until the stele is ready and try another stone."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass titan_altar\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass titan_altar next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"3275D0AFC6E856D7"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "7034DC3373E2D2C2"
+					type: "structure"
+					title: "Find a summoning altar"
+					icon: "minecraft:filled_map"
+					structure: "threateningly_mobs:titan_summon_altar"
+				}
+				{
+					id: "71FFD3D446E2D374"
+					type: "kill"
+					title: "Defeat 1 titan rabbit"
+					entity: "threateningly_mobs:titan_rabbit_re"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "41F7936B9484BAFA"
+					type: "item"
+					item: "minecraft:rabbit_foot"
+					count: 4
+				}
+				{
+					id: "0DD968D51DEB9157"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 32
+				}
+				{
+					id: "3D804151CC733872"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:sharpness"
+									lvl: 5
+								}
+							]
+						}
+					}
+				}
+				{
+					id: "1FD4B40A89BD3881"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "3240D26ED536394C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "7298E14D3A88DA76"
+			title: "Do not dangle your feet"
+			icon: "minecraft:heart_of_the_sea"
+			x: 4.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The same kind of altar also stands on the ocean floor, and an ultra summon stone used under water always calls the same guest."
+				""
+				"The &3Abyss Fang&r is almost all armor and teeth. Bring water breathing and good boots for the sea floor."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass underwater_altar\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass underwater_altar next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"2D4894B5715E12F9"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "60986025E219BB66"
+					type: "structure"
+					title: "Find an underwater altar"
+					icon: "minecraft:filled_map"
+					structure: "threateningly_mobs:underwater_altar"
+				}
+				{
+					id: "77A56E6C8C558D5B"
+					type: "kill"
+					title: "Defeat the Abyss Fang"
+					entity: "threateningly_mobs:abyss_fang"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2DC70AD5FAC4662C"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "52851C6AFDF0E99C"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "2B632AB04311459B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3D39E6BAEB3E3698"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "784C82E019D89E77"
+			title: "Three trials, three eyes"
+			icon: "threateningly_mobs:distortion_dimension"
+			x: 6.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"The palaces of flame, ice and forest each reward their visitors with a proof. You may have all three from Act 4 already. If not, go back and finish what you started."
+				""
+				"Put the three proofs together and they open into the &dTriple eyes&r, the key to a place that is not on any map."
+			]
+			dependencies: [
+				"3275D0AFC6E856D7"
+			]
+			tasks: [
+				{
+					id: "01D2A4FF433F2AB0"
+					type: "item"
+					item: "threateningly_mobs:distortion_dimension"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0D01FFAA0812B6C2"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+				{
+					id: "0F87425AAD88A81D"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "60D51B4460A47EBE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "600B073E6EE64B63"
+			title: "Into the distortion"
+			icon: "minecraft:crying_obsidian"
+			x: 6.0d
+			y: 5.0d
+			description: [
+				"Right click the stele of a summoning altar with the Triple eyes. A door rises from the ground. Use the eyes on its frame as well, and step through."
+				""
+				"This world was destroyed long ago and nobody told the monsters. Search one of its dungeons. The magic crystals in there are worth the trip."
+				""
+				"There is also a white palace in here. &7Leave it alone for now.&r"
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass distortion\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass distortion next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"784C82E019D89E77"
+			]
+			tasks: [
+				{
+					id: "7258B943B533C1BA"
+					type: "structure"
+					title: "Find a distorted dungeon"
+					icon: "minecraft:filled_map"
+					structure: "threateningly_mobs:distortion_dungeon"
+				}
+			]
+			rewards: [
+				{
+					id: "01A13207BB864558"
+					type: "choice"
+					title: "Choose one"
+					table_id: 6520005936007576642L
+				}
+				{
+					id: "42712DEB8F41C756"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6440EBFE3F94658E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

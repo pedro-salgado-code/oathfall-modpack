@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/shield"
+ },
+ "result": "arsenal:unique_shield_sw",
+ "count": 1
+}

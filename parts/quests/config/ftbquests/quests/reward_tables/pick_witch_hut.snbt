@@ -1,0 +1,36 @@
+{
+	id: "428272B05A20EF59"
+	order_index: 4
+	title: "Choose one"
+	icon: "minecraft:cauldron"
+	loot_size: 1
+	rewards: [
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:healing"
+				}
+			}
+		}
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:swiftness"
+				}
+			}
+		}
+		{
+			item: {
+				id: "minecraft:potion"
+				Count: 1
+				tag: {
+					Potion: "minecraft:night_vision"
+				}
+			}
+		}
+	]
+}

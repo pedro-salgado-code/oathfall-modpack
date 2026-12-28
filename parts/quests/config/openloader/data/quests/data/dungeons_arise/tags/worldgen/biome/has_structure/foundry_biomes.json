@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "terralith:cave/andesite_caves",
+   "required": false
+  },
+  {
+   "id": "terralith:cave/granite_caves",
+   "required": false
+  },
+  {
+   "id": "terralith:cave/thermal_caves",
+   "required": false
+  },
+  {
+   "id": "terralith:cave/mantle_caves",
+   "required": false
+  }
+ ]
+}

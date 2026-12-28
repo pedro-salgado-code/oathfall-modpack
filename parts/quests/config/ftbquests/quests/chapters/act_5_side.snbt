@@ -1,0 +1,756 @@
+{
+	id: "64BE2A4FCE59B979"
+	group: "09B66B23EFECC330"
+	order_index: 11
+	filename: "act_5_side"
+	title: "Side Quests"
+	icon: "minecraft:shulker_box"
+	subtitle: [
+		"Full netherite, the best bags and what the End leaves behind."
+		"Start with: The bag to end all bags"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "110F722BEA6E8797"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_5_side.png"
+			x: 4.0d
+			y: 4.0d
+			width: 26.6d
+			height: 20.533d
+		}
+	]
+	quests: [
+		{
+			id: "110F722BEA6E8797"
+			title: "The bag to end all bags"
+			icon: "sophisticatedbackpacks:netherite_backpack"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Upgrade your diamond backpack with a netherite ingot at a smithing table. It has more room than your first house did."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "5BCB3F8F2BB9ADDA"
+					type: "item"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5020D4036183833A"
+					type: "item"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_2"
+				}
+				{
+					id: "3D9642030080C078"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5E164AE70F850FD7"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0C47D80EF6B212BB"
+			title: "Your base in your pocket"
+			icon: "toms_storage:ts.adv_wireless_terminal"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Upgrade a wireless terminal with a netherite ingot. It opens your storage from much further away than the simple one."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "684D46E41B1F2EC6"
+					type: "item"
+					item: "toms_storage:ts.adv_wireless_terminal"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "72466EEE600B0F24"
+					type: "item"
+					item: "minecraft:ender_chest"
+				}
+				{
+					id: "174C7ED2B397F84C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "254E1AEC5A864DC6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "50A19F07A339B43C"
+			title: "Hollow shells"
+			icon: "minecraft:shulker_shell"
+			x: 5.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"The Shulkers in End cities leave their shells behind. Two of them and a chest make a box that keeps its contents when you break it."
+			]
+			dependencies: [
+				"12455A5D0D0BB2C8"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0AB163DEEEA6C95A"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "162E23EEC8AAD5DA"
+					type: "item"
+					item: "minecraft:chest"
+				}
+				{
+					id: "3A982147DE3F6E99"
+					type: "item"
+					item: "minecraft:purple_dye"
+					count: 4
+				}
+				{
+					id: "524E57ACC606DA44"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "71E08C6160BBD618"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "78E2C9507E400414"
+			title: "Chests that travel"
+			icon: "minecraft:shulker_box"
+			x: 7.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Two shulker shells and a chest make a box that keeps its contents when you pick it up. Pack one for boss fights and one for the loot."
+			]
+			dependencies: [
+				"50A19F07A339B43C"
+			]
+			tasks: [
+				{
+					id: "3EFC013B42695B45"
+					type: "item"
+					item: "minecraft:shulker_box"
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "287D3F16E9ED5D34"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 4
+				}
+				{
+					id: "6A53C1016C5E3C78"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "434A96868FCE55F4"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "4DB04A4D82B01533"
+			title: "A way home from nowhere"
+			icon: "waystones:end_stone_waystone"
+			x: 10.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Build a waystone out of End stone and put it on the outer islands. The next time you come here, you can skip the dragon's island and the long flight."
+			]
+			dependencies: [
+				"723593B7D2B1796C"
+			]
+			tasks: [
+				{
+					id: "5DB27E215A886C60"
+					type: "item"
+					item: "waystones:end_stone_waystone"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2DCCA21F2C5FA7BF"
+					type: "item"
+					item: "waystones:warp_scroll"
+					count: 3
+				}
+				{
+					id: "0CFBF35F32248BA2"
+					type: "item"
+					item: "minecraft:end_rod"
+					count: 16
+				}
+				{
+					id: "3F5E7132E4DE7681"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "6B223CEAE71374BD"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "1004175848CA11B2"
+			title: "Black as night"
+			icon: "minecraft:netherite_chestplate"
+			x: 0.0d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"The End is not kind to diamond. Put on a full set of netherite level armor: plain netherite, the netherite version of your class set, or one of the special sets you found on the way."
+				""
+				"Enchant it before you go. With good protection, a clean hit from a boss of this act takes about four to five hearts."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "0C661611C2F080CE"
+					type: "checkmark"
+					title: "I wear a full netherite level set"
+				}
+			]
+			rewards: [
+				{
+					id: "0C5C0B1802A6C21D"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 4
+				}
+				{
+					id: "1FDA497E5D2964A7"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 32
+				}
+				{
+					id: "0C846C5EFDFE7E0B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "21604740996120B9"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3D1FF8A8ACFA24CD"
+			title: "Beyond netherite"
+			icon: "armory_rpgs:epic_armor_upgrade"
+			x: 2.5d
+			y: 2.5d
+			shape: "rsquare"
+			description: [
+				"Your class set is not finished. With an &6epic armor upgrade&r and a lost crystal, a smithing table turns it into one of the great sets."
+				""
+				"Each class family has its own crystal. If you find the wrong one, put it in a stonecutter and swap it. The bosses of this act start dropping them, and the last boss lets you choose."
+			]
+			dependencies: [
+				"1004175848CA11B2"
+			]
+			tasks: [
+				{
+					id: "597E88536E08EF27"
+					type: "item"
+					item: "armory_rpgs:epic_armor_upgrade"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "386E90B5B3CFFC79"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 2
+				}
+				{
+					id: "62C317D928BDF1A4"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1B2B96D9BD31311E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "63274018B5B5689E"
+			title: "Not a mint"
+			icon: "minecraft:dragon_breath"
+			x: 5.0d
+			y: 2.5d
+			shape: "diamond"
+			description: [
+				"Hold an empty bottle into the purple cloud that the Ender Dragon leaves behind. It makes potions that linger, and an excellent reason to stand in dragon breath."
+			]
+			dependencies: [
+				"6F5D1609910C196A"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "70804BD0AC4A9C9D"
+					type: "item"
+					item: "minecraft:dragon_breath"
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "677E5416E9D5C7B7"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 16
+				}
+				{
+					id: "0AAEDC7D56B4E21D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4F107640A03DF701"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "6BA6FDA16A0F3036"
+			title: "Darkness has risen"
+			icon: "saintsdragons:draconian_nucleus"
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Now you know what ate the giant. A dark heart floats inside a ring of obsidian, and it wakes when you come near."
+				""
+				"The &dswarm&r attacks in three waves. Some latch on to you, some dive from above, and the big ones charge. Fight with your back to something solid. When all three waves are dead, you can break the heart and take it home."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass draconian_nucleus\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass draconian_nucleus next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5E7F1FFE5E8E354E"
+			]
+			tasks: [
+				{
+					id: "5792C09F9749170B"
+					type: "structure"
+					title: "Find a draconian nucleus"
+					icon: "minecraft:filled_map"
+					structure: "saintsdragons:draconian_nucleus"
+				}
+				{
+					id: "27F851D0EBA151E2"
+					type: "advancement"
+					title: "Slay the draconian swarm"
+					icon: "saintsdragons:draconian_nucleus"
+					advancement: "saintsdragons:vanquish_draconian_swarm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "67D3F4C82626B4D0"
+					type: "item"
+					item: "saintsdragons:hearty_dragon_meal"
+					count: 6
+				}
+				{
+					id: "1ADC285D6D807F57"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 6
+				}
+				{
+					id: "2BB7969990C3B57F"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "310902F8C40BD27F"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "14E926D93107AED9"
+			title: "The gap between stars"
+			icon: "saintsdragons:nulljaw_binder"
+			x: 2.5d
+			y: 5.0d
+			shape: "rsquare"
+			description: [
+				"Quiet dragons drift in groups through the barren parts of the End. &bNulljaws&r want nothing from anybody, which makes them the best company out here."
+				""
+				"Look one up in the Draconic Codex and win it over. Please do not fight it. It did nothing wrong."
+			]
+			dependencies: [
+				"5E7F1FFE5E8E354E"
+			]
+			tasks: [
+				{
+					id: "15449526D46A59F9"
+					type: "advancement"
+					title: "Tame a Nulljaw"
+					icon: "saintsdragons:nulljaw_binder"
+					advancement: "saintsdragons:tame_nulljaw"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "21B011C503EC312D"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+				{
+					id: "6646FD90FE0CCFAF"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "40698EC65B707E82"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "43EB798B9E2D8A9F"
+			title: "One chest, everywhere"
+			icon: "minecraft:ender_chest"
+			x: 0.0d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Craft an &dender chest&r. What you put in one can be taken out of every other, in any world, and only by you."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5D92E54D27675EF1"
+					type: "item"
+					item: "minecraft:ender_chest"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "119871F20B225491"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 8
+				}
+				{
+					id: "2C52F8F7C6F00A92"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 4
+				}
+				{
+					id: "4E1F45D4B4D56931"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3B6D18868C70D200"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "4A6E99A67A7A8AA2"
+			title: "Fruit that moves you"
+			icon: "minecraft:chorus_fruit"
+			x: 2.5d
+			y: 7.5d
+			shape: "rsquare"
+			description: [
+				"Harvest chorus fruit on the outer islands. Eating it throws you a few steps away, which has saved people from long falls."
+			]
+			dependencies: [
+				"12455A5D0D0BB2C8"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0A203A4BC1CBD03B"
+					type: "item"
+					item: "minecraft:chorus_fruit"
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "724DA99340678D99"
+					type: "item"
+					item: "minecraft:chorus_flower"
+					count: 2
+				}
+				{
+					id: "3016D2D1E53CA413"
+					type: "item"
+					item: "minecraft:end_stone"
+					count: 16
+				}
+				{
+					id: "56BAFB4950C612E6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "14EE2379A6C883FA"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "6F8AFD189019F2BB"
+			title: "Nothing left behind"
+			icon: "minecraft:ender_chest"
+			x: 0.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Open four hundred dungeon chests in total. The End cities and the aviary will help."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6F2BEE5C077C7424"
+					type: "stat"
+					title: "Open 400 dungeon chests"
+					icon: "minecraft:chest"
+					stat: "lootr:looted_stat"
+					value: 400
+				}
+			]
+			rewards: [
+				{
+					id: "389C3D5A52EB54B3"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "1D4B6A550A77D731"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "0645F1212776EFBD"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "034E52FF4DFA0494"
+			title: "A hundred kilometers of sky"
+			icon: "icarus:purple_dragon_wings"
+			x: 2.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Glide one hundred kilometers on your own wings. The outer islands are a good place to fill the last few."
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "4B062F496F713529"
+					type: "stat"
+					title: "Glide 100 kilometers"
+					icon: "minecraft:chest"
+					stat: "minecraft:aviate_one_cm"
+					value: 10000000
+				}
+			]
+			rewards: [
+				{
+					id: "1F56E4019895DD2D"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "6F42438CBE557F29"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "63223E4AF6ACE380"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "21B41C03323682D4"
+			title: "Great view from up here"
+			icon: "minecraft:shulker_shell"
+			x: 5.0d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Let a shulker hit you, relax and enjoy the ride. The way up is free. Think about the way down before you start."
+			]
+			dependencies: [
+				"12455A5D0D0BB2C8"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "7ADC90D22D2F63AD"
+					type: "advancement"
+					title: "Float up 50 blocks from a shulker's attack"
+					icon: "minecraft:shulker_shell"
+					advancement: "minecraft:end/levitate"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2787B4D61FD3FE83"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 4
+				}
+				{
+					id: "110237E8C963A92A"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "646A8075DD91705D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "7AAA626619A88582"
+			title: "The End... again"
+			icon: "minecraft:end_crystal"
+			x: 7.5d
+			y: 10.0d
+			shape: "diamond"
+			description: [
+				"Four End crystals around the exit portal bring the dragon back. It will not be happy to see you. Missed the breath the first time? Here is your chance."
+			]
+			dependencies: [
+				"6F5D1609910C196A"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "6C91C0318CB17CF2"
+					type: "advancement"
+					title: "Bring the Ender Dragon back"
+					icon: "minecraft:end_crystal"
+					advancement: "minecraft:end/respawn_dragon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7CF78A62D2F92064"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "093FED944C0FBEEB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "536D1EC099F009F9"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

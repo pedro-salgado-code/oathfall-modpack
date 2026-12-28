@@ -1,0 +1,318 @@
+TT TREE minecraft:oak logs=6 left=0 worst=6
+TT TREE minecraft:birch logs=7 left=0 worst=7
+TT TREE minecraft:spruce logs=7 left=0 worst=7
+TT TREE minecraft:jungle_tree logs=4 left=0 worst=4
+TT TREE minecraft:mega_jungle_tree logs=121 left=0 worst=121
+TT TREE minecraft:mega_spruce logs=53 left=0 worst=53
+TT TREE minecraft:mega_pine logs=65 left=0 worst=65
+TT TREE minecraft:dark_oak logs=38 left=0 worst=38
+TT TREE minecraft:acacia logs=7 left=0 worst=7
+TT TREE minecraft:cherry logs=23 left=0 worst=23
+TT TREE minecraft:mangrove logs=2 left=0 worst=2
+TT TREE minecraft:tall_mangrove logs=17 left=0 worst=17
+TT TREE minecraft:fancy_oak logs=5 left=0 worst=5
+TT TREE minecraft:swamp_oak logs=5 left=0 worst=5
+TT TREE minecraft:azalea_tree logs=9 left=0 worst=9
+TT TREE minecraft:crimson_fungus logs=11 left=0 worst=11
+TT TREE minecraft:warped_fungus logs=11 left=0 worst=11
+TT TREE minecraft:huge_red_mushroom none
+TT TREE aether:crystal_tree logs=15 left=0 worst=15
+TT TREE aether:golden_oak_tree logs=15 left=0 worst=15
+TT TREE aether:holiday_tree logs=9 left=0 worst=9
+TT TREE aether:skyroot_tree logs=4 left=0 worst=4
+TT TREE deeperdarker:tree_echo logs=18 left=0 worst=18
+TT TREE eeeabsmobs:blighted_oak logs=11 left=10 worst=1
+TT TREE incendium:ash_barrens/tree logs=7 left=0 worst=7
+TT TREE incendium:ash_barrens/tree_bend logs=9 left=0 worst=9
+TT TREE incendium:ash_barrens/tree_big logs=6 left=0 worst=6
+TT TREE nullscape:boneyard/bone_tree none
+TT TREE nullscape:boneyard/soul_sand none
+TT TREE nullscape:glowstone/roots none
+TT TREE nullscape:glowstone/tree none
+TT TREE nullscape:glowstone/tree2 none
+TT TREE nullscape:glowstone/tree_d1 none
+TT TREE nullscape:shadow/bone_tree none
+TT TREE nullscape:tar/glass_column none
+TT TREE terralith:birch/cloud_tree_tall logs=11 left=0 worst=11
+TT TREE terralith:birch/trees_forest logs=6 left=0 worst=6
+TT TREE terralith:birch/trees_forest_negative logs=5 left=0 worst=5
+TT TREE terralith:canyon/red_sandstone/palm_1 logs=5 left=0 worst=5
+TT TREE terralith:canyon/red_sandstone/palm_medium logs=12 left=0 worst=12
+TT TREE terralith:canyon/red_sandstone/palm_tall logs=18 left=0 worst=18
+TT TREE terralith:canyon/sandstone/palm_1 logs=7 left=0 worst=7
+TT TREE terralith:canyon/sandstone/palm_medium logs=11 left=0 worst=11
+TT TREE terralith:canyon/sandstone/palm_tall logs=20 left=0 worst=20
+TT TREE terralith:cave/fungal/mushroom/brown_large none
+TT TREE terralith:cave/fungal/mushroom/brown_medium none
+TT TREE terralith:cave/fungal/mushroom/brown_small none
+TT TREE terralith:cave/fungal/mushroom/red_large none
+TT TREE terralith:cave/fungal/mushroom/red_medium none
+TT TREE terralith:cave/fungal/mushroom/red_small none
+TT TREE terralith:cave/jungle/azalea_bush none
+TT TREE terralith:cave/jungle/cherry_tree logs=18 left=0 worst=18
+TT TREE terralith:cave/jungle/tree_1 logs=8 left=0 worst=8
+TT TREE terralith:cave/jungle/tree_lollipop logs=6 left=0 worst=6
+TT TREE terralith:cave/jungle/tree_pompom logs=10 left=0 worst=10
+TT TREE terralith:cave/jungle/tree_small logs=24 left=0 worst=24
+TT TREE terralith:cave/jungle/tree_very_large logs=45 left=0 worst=45
+TT TREE terralith:cherry/azalea_bush none
+TT TREE terralith:cliffs/white/birch_alt logs=9 left=0 worst=9
+TT TREE terralith:coastal/bending_acacia logs=15 left=0 worst=15
+TT TREE terralith:coastal/big_hawaii logs=8 left=0 worst=8
+TT TREE terralith:coastal/fancy_oak logs=22 left=0 worst=22
+TT TREE terralith:coastal/jungle_tree logs=5 left=0 worst=5
+TT TREE terralith:dark/birch logs=11 left=0 worst=11
+TT TREE terralith:dark/brown_mushroom none
+TT TREE terralith:dark/brown_mushroom_2 none
+TT TREE terralith:dark/dark_oak logs=65 left=0 worst=65
+TT TREE terralith:dark/oak logs=11 left=0 worst=11
+TT TREE terralith:dark/red_mushroom none
+TT TREE terralith:dark/red_mushroom_2 none
+TT TREE terralith:dark/twilight_tree logs=17 left=0 worst=17
+TT TREE terralith:enchanted/big_tree logs=161 left=0 worst=161
+TT TREE terralith:enchanted/enchanted_oak logs=7 left=6 worst=1
+TT TREE terralith:enchanted/jungle_tree logs=13 left=0 worst=13
+TT TREE terralith:enchanted/shrooms none
+TT TREE terralith:enchanted/shrooms_brown none
+TT TREE terralith:flower/blue/birch_tree logs=15 left=14 worst=1
+TT TREE terralith:flower/blue/blue_tree logs=12 left=0 worst=12
+TT TREE terralith:flower/blue/main_tree logs=19 left=0 worst=19
+TT TREE terralith:flower/lavender/flower logs=20 left=0 worst=20
+TT TREE terralith:flower/lavender/main_tree logs=11 left=0 worst=11
+TT TREE terralith:flower/white/birch_bending logs=13 left=0 worst=13
+TT TREE terralith:flower/white/cloud_tree logs=19 left=11 worst=8
+TT TREE terralith:flower/white/cloud_tree_bending logs=12 left=0 worst=12
+TT TREE terralith:flower/white/twilight_tree logs=20 left=0 worst=20
+TT TREE terralith:forest/flower/cloud_tree logs=24 left=8 worst=16
+TT TREE terralith:forest/flower/mid/birch_mid logs=9 left=0 worst=9
+TT TREE terralith:forest/flower/mid/oak_mid logs=9 left=0 worst=9
+TT TREE terralith:forest/flower/mid/oak_mid_m logs=10 left=0 worst=10
+TT TREE terralith:forest/flower/small/birch_small logs=7 left=0 worst=7
+TT TREE terralith:forest/flower/small/oak_small logs=4 left=0 worst=4
+TT TREE terralith:forest/flower/small/oak_small_m logs=8 left=0 worst=8
+TT TREE terralith:forest/vanilla/fancy_oak logs=29 left=0 worst=29
+TT TREE terralith:forest/vanilla/oak logs=9 left=0 worst=9
+TT TREE terralith:highlands/alpine/pine logs=6 left=0 worst=6
+TT TREE terralith:highlands/alpine/spruce_pine logs=5 left=0 worst=5
+TT TREE terralith:highlands/arid/bush_medium none
+TT TREE terralith:highlands/arid/bush_small logs=51 left=50 worst=1
+TT TREE terralith:highlands/arid/tree logs=43 left=40 worst=3
+TT TREE terralith:highlands/forest/mid/pine_mid logs=89 left=81 worst=8
+TT TREE terralith:highlands/forest/mid/spruce_mid_m logs=32 left=22 worst=10
+TT TREE terralith:highlands/forest/tree_maple_cold logs=11 left=0 worst=11
+TT TREE terralith:highlands/forest/trees_maple logs=19 left=0 worst=19
+TT TREE terralith:highlands/steppe/bush_medium none
+TT TREE terralith:highlands/steppe/bush_small logs=35 left=34 worst=1
+TT TREE terralith:highlands/temperate/cloud_trees logs=58 left=37 worst=21
+TT TREE terralith:highlands/temperate/dark_oak logs=33 left=27 worst=6
+TT TREE terralith:highlands/temperate/mid/pine_mid logs=10 left=0 worst=10
+TT TREE terralith:highlands/temperate/mid/spruce_mid logs=11 left=0 worst=11
+TT TREE terralith:highlands/temperate/mid/spruce_mid_m logs=11 left=0 worst=11
+TT TREE terralith:highlands/temperate/small/pine_small logs=6 left=0 worst=6
+TT TREE terralith:highlands/temperate/small/spruce_small logs=8 left=0 worst=8
+TT TREE terralith:highlands/temperate/small/spruce_small_m logs=144 left=130 worst=14
+TT TREE terralith:highlands/temperate/tall/pine_tall logs=25 left=5 worst=20
+TT TREE terralith:highlands/temperate/tall/spruce_tall logs=18 left=11 worst=7
+TT TREE terralith:highlands/temperate/tall/spruce_tall_m logs=21 left=14 worst=7
+TT TREE terralith:highlands/temperate/tiny/pine_tiny logs=140 left=133 worst=7
+TT TREE terralith:highlands/temperate/tiny/spruce_tiny logs=148 left=135 worst=13
+TT TREE terralith:highlands/temperate/tiny/spruce_tiny_m logs=129 left=119 worst=10
+TT TREE terralith:highlands/temperate/trees_neg logs=79 left=22 worst=57
+TT TREE terralith:highlands/temperate/trees_orange logs=18 left=6 worst=12
+TT TREE terralith:highlands/temperate/trees_pos none
+TT TREE terralith:jungle/amethyst/acacia_azalea logs=479 left=469 worst=10
+TT TREE terralith:jungle/amethyst/bending_acacia logs=17 left=2 worst=15
+TT TREE terralith:jungle/amethyst/big_hawaii logs=10 left=0 worst=10
+TT TREE terralith:jungle/amethyst/small_azalea logs=9 left=0 worst=9
+TT TREE terralith:jungle/amethyst/tree_2x2 logs=150 left=0 worst=150
+TT TREE terralith:jungle/amethyst/tree_2x2_azalea logs=49 left=0 worst=49
+TT TREE terralith:jungle/amethyst/tree_2x2_azalea_flowering none
+TT TREE terralith:jungle/mega/giant_tree/branch logs=17 left=1 worst=16
+TT TREE terralith:jungle/mega/giant_tree/branch_2 logs=28 left=0 worst=28
+TT TREE terralith:jungle/mega/giant_tree/top logs=45 left=10 worst=35
+TT TREE terralith:jungle/mega/giant_tree/trunk logs=80 left=79 worst=1
+TT TREE terralith:jungle/vanilla/bending_jungle_tree logs=15 left=0 worst=15
+TT TREE terralith:jungle/vanilla/fancy_oak_bend logs=13 left=0 worst=13
+TT TREE terralith:jungle/vanilla/fence_tree logs=7 left=0 worst=7
+TT TREE terralith:mountains/emerald/trees/mid/pine_mid logs=97 left=83 worst=14
+TT TREE terralith:mountains/emerald/trees/mid/spruce_mid logs=233 left=222 worst=11
+TT TREE terralith:mountains/emerald/trees/mid/spruce_mid_m logs=182 left=156 worst=26
+TT TREE terralith:mountains/emerald/trees/small/pine_small logs=10 left=0 worst=10
+TT TREE terralith:mountains/emerald/trees/small/spruce_small logs=8 left=0 worst=8
+TT TREE terralith:mountains/emerald/trees/small/spruce_small_m logs=6 left=0 worst=6
+TT TREE terralith:mountains/emerald/trees/tall/pine_tall logs=16 left=0 worst=16
+TT TREE terralith:mountains/emerald/trees/tall/spruce_tall logs=24 left=0 worst=24
+TT TREE terralith:mountains/emerald/trees/tall/spruce_tall_m logs=6 left=0 worst=6
+TT TREE terralith:mountains/emerald/trees/tiny/pine_tiny none
+TT TREE terralith:mountains/emerald/trees/tiny/spruce_tiny logs=5 left=0 worst=5
+TT TREE terralith:mountains/emerald/trees/tiny/spruce_tiny_m logs=6 left=0 worst=6
+TT TREE terralith:mountains/misty/trees_base logs=6 left=0 worst=6
+TT TREE terralith:mountains/misty/trees_birch logs=9 left=0 worst=9
+TT TREE terralith:mountains/misty/trees_mid logs=10 left=0 worst=10
+TT TREE terralith:mountains/misty/trees_top logs=5 left=0 worst=5
+TT TREE terralith:mountains/misty/v_lake logs=86 left=81 worst=5
+TT TREE terralith:mushroom/brown_mushroom logs=47 left=35 worst=12
+TT TREE terralith:mushroom/brown_mushroom_2 none
+TT TREE terralith:mushroom/red_mushroom none
+TT TREE terralith:mushroom/red_mushroom_2 none
+TT TREE terralith:sakura/bush none
+TT TREE terralith:sakura/tree_huge_cherry logs=38 left=0 worst=38
+TT TREE terralith:sakura/tree_huge_dark_oak logs=80 left=0 worst=80
+TT TREE terralith:sakura/tree_medium_cherry none
+TT TREE terralith:sakura/tree_medium_dark_oak logs=4 left=0 worst=4
+TT TREE terralith:sakura/tree_roof_cherry logs=39 left=0 worst=39
+TT TREE terralith:sakura/tree_roof_dark_oak logs=43 left=0 worst=43
+TT TREE terralith:savanna/baobabs logs=84 left=83 worst=1
+TT TREE terralith:savanna/shattered/acacia logs=18 left=0 worst=18
+TT TREE terralith:savanna/shattered/med/acacia_med logs=25 left=0 worst=25
+TT TREE terralith:savanna/shattered/med/oak_med logs=39 left=8 worst=31
+TT TREE terralith:savanna/shattered/oak_mutated logs=58 left=0 worst=58
+TT TREE terralith:savanna/shattered/small/trees_small logs=40 left=0 worst=40
+TT TREE terralith:savanna/shattered/tiny/oak_tiny logs=33 left=0 worst=33
+TT TREE terralith:shield/birch logs=8 left=0 worst=8
+TT TREE terralith:shield/dark_oak logs=17 left=0 worst=17
+TT TREE terralith:shield/spruce_big logs=10 left=0 worst=10
+TT TREE terralith:shrubland/bushes none
+TT TREE terralith:shrubland/cold/bushes none
+TT TREE terralith:shrubland/cold/cone_trees logs=14 left=0 worst=14
+TT TREE terralith:shrubland/cold/small_tree logs=4 left=0 worst=4
+TT TREE terralith:shrubland/cold/tiny_trees logs=3 left=0 worst=3
+TT TREE terralith:shrubland/cone_trees logs=10 left=0 worst=10
+TT TREE terralith:shrubland/hot/bushes none
+TT TREE terralith:shrubland/hot/cone_trees logs=13 left=0 worst=13
+TT TREE terralith:shrubland/hot/small_tree logs=5 left=0 worst=5
+TT TREE terralith:shrubland/hot/tiny_trees logs=17 left=14 worst=3
+TT TREE terralith:shrubland/small_tree logs=5 left=0 worst=5
+TT TREE terralith:skylands/big_cone_tree logs=14 left=0 worst=14
+TT TREE terralith:skylands/cloud_tree_birch logs=12 left=0 worst=12
+TT TREE terralith:skylands/mega_tree logs=117 left=20 worst=97
+TT TREE terralith:skylands/mid_tree logs=11 left=0 worst=11
+TT TREE terralith:skylands/summer/bending_acacia logs=13 left=0 worst=13
+TT TREE terralith:skylands/winter/big_oak logs=73 left=0 worst=73
+TT TREE terralith:skylands/winter/mega_spruce logs=97 left=0 worst=97
+TT TREE terralith:skylands/winter/oak logs=8 left=0 worst=8
+TT TREE terralith:snowy/max_spruce logs=169 left=0 worst=169
+TT TREE terralith:snowy/mega_spruce logs=85 left=0 worst=85
+TT TREE terralith:snowy/spruce logs=9 left=0 worst=9
+TT TREE terralith:snowy/spruce_tiny logs=8 left=0 worst=8
+TT TREE terralith:swamp/ice/small/swamp_small logs=6 left=0 worst=6
+TT TREE terralith:swamp/ice/small/swamp_special_small logs=10 left=0 worst=10
+TT TREE terralith:swamp/ice/tiny/swamp_special_tiny logs=10 left=0 worst=10
+TT TREE terralith:swamp/ice/tiny/swamp_tiny logs=4 left=3 worst=1
+TT TREE terralith:swamp/orchid/small/swamp_small logs=7 left=0 worst=7
+TT TREE terralith:swamp/orchid/small/swamp_special_small logs=8 left=0 worst=8
+TT TREE terralith:swamp/orchid/tiny/swamp_special_tiny logs=8 left=0 worst=8
+TT TREE terralith:swamp/orchid/tiny/swamp_tiny logs=5 left=4 worst=1
+TT TREE terralith:swamp/vanilla/tree logs=10 left=0 worst=10
+TT TREE terralith:taiga/birch/birch logs=9 left=0 worst=9
+TT TREE terralith:taiga/birch/birch_small logs=9 left=0 worst=9
+TT TREE terralith:taiga/birch/cloud_tree logs=12 left=0 worst=12
+TT TREE terralith:taiga/birch/oak logs=14 left=0 worst=14
+TT TREE terralith:taiga/mid/pine_mid logs=12 left=0 worst=12
+TT TREE terralith:taiga/mid/spruce_mid logs=12 left=0 worst=12
+TT TREE terralith:taiga/mid/spruce_mid_m logs=12 left=0 worst=12
+TT TREE terralith:taiga/siberian/tall_tree logs=18 left=0 worst=18
+TT TREE terralith:taiga/siberian/tall_tree_orange logs=17 left=0 worst=17
+TT TREE terralith:taiga/small/pine_small logs=9 left=0 worst=9
+TT TREE terralith:taiga/small/spruce_small logs=7 left=0 worst=7
+TT TREE terralith:taiga/small/spruce_small_m logs=7 left=0 worst=7
+TT TREE terralith:taiga/tall/pine_tall logs=19 left=0 worst=19
+TT TREE terralith:taiga/tall/spruce_tall logs=19 left=0 worst=19
+TT TREE terralith:taiga/tall/spruce_tall_m logs=16 left=0 worst=16
+TT TREE terralith:taiga/tiny/pine_tiny logs=6 left=0 worst=6
+TT TREE terralith:taiga/tiny/spruce_tiny logs=5 left=0 worst=5
+TT TREE terralith:taiga/tiny/spruce_tiny_m logs=6 left=0 worst=6
+TT TREE terralith:volcano/lava_flow none
+TT TREE terralith:yellowstone/birch logs=9 left=0 worst=9
+TT TREE terralith:yellowstone/birch_alt logs=8 left=0 worst=8
+TT TREE terralith:yellowstone/spruce_big logs=16 left=0 worst=16
+TT TREE terralith:yellowstone/spruce_big_alt logs=14 left=0 worst=14
+TT TREE terralith:yosemite/oak logs=12 left=0 worst=12
+TT TREE terralith:yosemite/oak_mega logs=6 left=0 worst=6
+TT TREE terralith:yosemite/waterfall none
+TT HOUSE minecraft:village/plains/houses/plains_small_house_1 logs=16 left=10 worst=1
+TT HOUSE minecraft:village/plains/houses/plains_small_house_2 logs=16 left=10 worst=1
+TT HOUSE minecraft:village/plains/houses/plains_small_house_3 logs=22 left=16 worst=1
+TT HOUSE minecraft:village/taiga/houses/taiga_small_house_1 logs=107 left=101 worst=1
+TT HOUSE minecraft:village/taiga/houses/taiga_small_house_2 logs=53 left=47 worst=1
+TT HOUSE minecraft:village/taiga/houses/taiga_small_house_3 logs=65 left=59 worst=1
+TT HOUSE minecraft:village/savanna/houses/savanna_small_house_1 logs=10 left=4 worst=1
+TT HOUSE minecraft:village/savanna/houses/savanna_small_house_2 logs=10 left=4 worst=1
+TT HOUSE minecraft:village/savanna/houses/savanna_small_house_3 logs=10 left=4 worst=1
+TT HOUSE minecraft:village/snowy/houses/snowy_small_house_1 none
+TT HOUSE minecraft:village/snowy/houses/snowy_small_house_2 logs=59 left=53 worst=1
+TT HOUSE minecraft:village/snowy/houses/snowy_small_house_3 logs=24 left=18 worst=1
+TT HOUSE terralith:village/desert/houses/farm1 logs=127 left=89 worst=32
+TT HOUSE ctov:village/mountain_alpine/jobsite/fd_farm logs=43 left=37 worst=1
+TT HOUSE ctov:village/mountain/deco/bard_house logs=22 left=16 worst=1
+TT HOUSE dungeons_arise:mushroom_village_old/mushroom_village_house_16 none
+TT HOUSE ctov:village/desert/house/small_3 logs=3 left=0 worst=1
+TT HOUSE ctov:village/mushroom/house/small_1 none
+TT HOUSE ctov:village/jungle_tree/house/house_1 logs=165 left=159 worst=1
+TT HOUSE ctov:village/plains/house/med_1 logs=60 left=54 worst=1
+TT HOUSE ctov:village/mountain_alpine/house/med_3 logs=52 left=46 worst=1
+TT HOUSE dungeons_arise:jungle_tree_house/jungle_tree_house_skeleton_0 none
+TT HOUSE ctov:village/mushroom/house/small_2 none
+TT HOUSE dungeons_arise:bandit_village/bandit_village_house_6 logs=38 left=32 worst=1
+TT HOUSE ctov:village/taiga_fortified/house/med_2 logs=48 left=42 worst=1
+TT HOUSE ctov:village/jungle/jobsite/warehouse logs=51 left=45 worst=1
+TT HOUSE terralith:village/fortified/houses/cartographer logs=163 left=157 worst=1
+TT HOUSE ctov:village/mountain/house/med_2 logs=93 left=87 worst=1
+TT HOUSE terralith:village/desert/houses/weaponsmith1 none
+TT HOUSE incendium:cvill/houses/large2 logs=100 left=94 worst=1
+TT HOUSE ctov:village/savanna_na/jobsite/farm logs=30 left=24 worst=1
+TT HOUSE ctov:village/mesa_fortified/jobsite/sheep_farm none
+TT HOUSE ctov:village/mountain/house/med_1 logs=126 left=120 worst=1
+TT HOUSE ctov:village/jungle_tree/house/house_2 logs=293 left=171 worst=117
+TT HOUSE ctov:village/desert_oasis/house/small_3 logs=12 left=6 worst=1
+TT HOUSE ctov:village/plains/jobsite/farm logs=37 left=31 worst=1
+TT HOUSE ctov:village/underground/house/house_3 logs=55 left=49 worst=1
+TT HOUSE dungeons_arise:small_prairie_house/small_prairie_house_clean_0_top logs=69 left=63 worst=1
+TT HOUSE terralith:village/desert/houses/generic6 logs=13 left=7 worst=1
+TT HOUSE ctov:village/plains/house/small_4 logs=24 left=18 worst=1
+TT HOUSE archers:village/plains/archery_range_small logs=75 left=69 worst=1
+TT HOUSE ctov:village/mesa_fortified/house/med_4 none
+TT HOUSE ctov:village/desert_oasis/house/med_1 logs=17 left=10 worst=3
+TT HOUSE ctov:village/snowy_igloo/jobsite/fd_farm none
+TT HOUSE dungeons_arise:bandit_village/bandit_village_house_7 logs=2 left=0 worst=1
+TT HOUSE ctov:village/plains_fortified/jobsite/flower_farm logs=30 left=24 worst=1
+TT HOUSE ctov:village/swamp_fortified/house/big_1 logs=70 left=64 worst=1
+TT HOUSE dungeons_arise:jungle_tree_house/jungle_tree_house_husk_0 none
+TT HOUSE incendium:castle/rooms/2x2/warped_greenhouse_broken logs=503 left=409 worst=48
+TT HOUSE ctov:village/swamp/house/small_1 logs=28 left=22 worst=1
+TT HOUSE ctov:village/mountain_alpine/jobsite/farm logs=43 left=37 worst=1
+TT HOUSE dungeons_arise:bathhouse/bathhouse_spawner_1 none
+TT HOUSE ctov:village/beach/house/big_1 logs=174 left=168 worst=1
+TT HOUSE ctov:village/swamp_fortified/house/med_1 logs=40 left=34 worst=1
+TT HOUSE dungeons_arise:bathhouse/bathhouse_base_5 none
+TT HOUSE ctov:village/taiga/jobsite/fd_farm logs=20 left=14 worst=1
+TT HOUSE archers:village/desert/archery_range_small logs=11 left=5 worst=1
+TT HOUSE terralith:village/fortified/houses/shepherd logs=73 left=67 worst=1
+TT HOUSE ctov:village/mountain_alpine/jobsite/flower_farm logs=30 left=24 worst=1
+TT HOUSE ctov:village/savanna_na/jobsite/fd_farm logs=30 left=24 worst=1
+TT HOUSE saintsdragons:ivy_house logs=98 left=92 worst=1
+TT HOUSE ctov:village/desert_oasis/house/big_2 logs=27 left=17 worst=5
+TT HOUSE ctov:village/savanna_na/house/tipi_1 none
+TT HOUSE ctov:village/swamp_fortified/house/small_1 logs=32 left=26 worst=1
+TT HOUSE ctov:village/halloween/house/small_2 logs=24 left=18 worst=1
+TT HOUSE ctov:village/desert_oasis/house/small_2 logs=12 left=6 worst=1
+TT HOUSE ctov:village/snowy_igloo/deco/bard_house none
+TT HOUSE ctov:village/taiga/deco/bard_house logs=4 left=0 worst=1
+TT HOUSE ctov:village/mountain_alpine/house/med_1 logs=56 left=50 worst=1
+TT HOUSE ctov:village/jungle/deco/bard_house logs=4 left=0 worst=1
+TT HOUSE dungeons_arise:mushroom_village_old/mushroom_village_house_2 logs=12 left=6 worst=1
+TT HOUSE ctov:village/desert/house/small_1 logs=2 left=0 worst=1
+TT HOUSE dungeons_arise:mushroom_village/mushroom_village_house_big_0 logs=239 left=233 worst=1
+TT HOUSE dungeons_arise:bathhouse/bathhouse_middle_2 logs=635 left=629 worst=1
+TT HOUSE dungeons_arise:mushroom_village_old/mushroom_village_house_3 logs=53 left=47 worst=1
+TT HOUSE ctov:village/mesa/house/big_3 logs=76 left=70 worst=1
+TT HOUSE terralith:village/desert/houses/fisherman2 logs=11 left=5 worst=1
+TT HOUSE ctov:village/plains_fortified/jobsite/loomhouse logs=39 left=33 worst=1
+TT HOUSE ctov:village/halloween/jobsite/fd_farm none
+TT HOUSE ctov:village/swamp_fortified/house/big_2 logs=96 left=90 worst=1
+TT HOUSE ctov:village/taiga_fortified/jobsite/warehouse logs=44 left=38 worst=1
+TT HOUSE ctov:village/halloween/house/med_1 logs=84 left=78 worst=1
+TT WALLTREE logs=28 left=0 worst=28
+TT WALLTREE logs=28 left=0 worst=28
+TT WALLTREE logs=31 left=0 worst=31
+TT END

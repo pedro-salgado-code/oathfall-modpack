@@ -1,0 +1,645 @@
+act = 1
+# ---------- Main path ----------
+
+[[quest]]
+id = "small_dungeon"
+at = [0, 0]
+needs = ["iron"]
+title = "Something under the grass"
+icon = "minecraft:mossy_cobblestone"
+rewards = [["minecraft:torch", 32], { book = "minecraft:unbreaking", level = 2 }]
+place = "betterdungeons:small_dungeon"
+underground = true
+own_directions = true
+place_name = "a small dungeon"
+kill = [["minecraft:zombie", 10, "zombies"]]
+text = """
+A small dungeon is a closed room of old cobblestone, buried in the ground. You can't see it from above, and it has no door.
+
+&e1.&r Follow the needle until the distance is almost 0.
+&e2.&r Dig down in steps, with torches and a pickaxe. The compass tells you how deep.
+&e3.&r Walk into the room and take what is in the chests.
+
+You also need to defeat 10 zombies. They count anywhere, not only in the dungeon."""
+
+[[quest]]
+id = "campsite"
+at = [4, 0]
+needs = ["small_dungeon"]
+title = "Smoke on the horizon"
+icon = "minecraft:campfire"
+rewards = [["comforts:sleeping_bag_red", 1], ["minecraft:campfire", 2], ["minecraft:cooked_beef", 8]]
+place = "dungeons_arise:illager_campsite"
+place_name = "an illager campsite"
+kill = [["minecraft:pillager", 5, "pillagers"]]
+text = """
+The illagers have been setting up camps closer and closer to the villages. Raid one and see what they are after."""
+
+[[quest]]
+id = "windmill"
+at = [8, 0]
+needs = ["campsite"]
+title = "The stolen windmill"
+icon = "minecraft:hay_block"
+rewards = [["minecraft:hay_block", 8], ["minecraft:bread", 16]]
+skill_point = "weapon"
+place = "dungeons_arise:illager_windmill"
+place_name = "the illager windmill"
+kill = [["minecraft:vindicator", 2, "vindicators"]]
+text = """
+They took a whole windmill and locked its people inside as zombie villagers. A splash potion of weakness and a golden apple can still save them.
+
+Maps on the walls mark three beasts of the wild. Whoever tames these lands has to face them."""
+
+[[quest]]
+id = "umvuthi"
+at = [12, 0]
+needs = ["windmill"]
+title = "The Sunbird's throne"
+boss_name = "Umvuthi, the Sunbird"
+icon = "mowziesmobs:sol_visage"
+rewards = [["mowziesmobs:gong", 1], ["minecraft:acacia_sapling", 8]]
+place = "mowziesmobs:umvuthana_grove"
+place_name = "an Umvuthana grove"
+boss = "mowziesmobs:umvuthi"
+text = """
+In the savanna a masked tribe dances around its sun chief. The masks fight as a pack, so thin them out before you step up to the throne.
+
+&6Umvuthi&r burns whatever stands in front of him. Stay close and keep moving around him.
+
+&7Wear one of the tribe's masks and they may leave you alone for a while."""
+
+[[quest]]
+id = "colossus"
+at = [12, -2.5]
+needs = ["windmill"]
+title = "The beast in the moss"
+boss_name = "the Overgrown Colossus"
+icon = "legendary_monsters:nature_crystal"
+place = "legendary_monsters:mossy_temple"
+place_name = "a mossy temple"
+boss = "legendary_monsters:overgrown_colossus"
+text = """
+Deep in the jungle a temple has grown a guardian. The &aOvergrown Colossus&r sleeps until you come near, and nothing hurts it while it sleeps.
+
+It drops a nature crystal. Keep it, you can make a friend out of it."""
+
+[[quest]]
+id = "crab"
+at = [12, 2.5]
+needs = ["windmill"]
+title = "Claws in the crystal cave"
+boss_name = "the Amethyst Crab"
+icon = "cataclysm:amethyst_crab_shell"
+place = "cataclysm:amethyst_nest"
+underground = true
+place_name = "an amethyst nest"
+boss = "cataclysm:amethyst_crab"
+text = """
+Under the lush caves something has been eating the amethyst. The &dAmethyst Crab&r digs itself in and comes up below your feet, so do not stand still."""
+
+[[quest]]
+id = "frostmaw"
+at = [16, 0]
+needs = ["umvuthi", "colossus", "crab"]
+title = "Frostmaw"
+racial_points = 1
+subtitle = "Gate boss of Act 1"
+boss_name = "Frostmaw"
+icon = "mowziesmobs:ice_crystal"
+place = "mowziesmobs:frostmaw_spawn"
+place_name = "Frostmaw's lair"
+boss = "mowziesmobs:frostmaw"
+gate = true
+levels = 10
+text = """
+In the far snow a giant sleeps around a crystal of ice that never melts. While &bFrostmaw&r lies there, no one crosses to the old kingdoms beyond.
+
+Arrows bounce off its fur, but fire hurts it more than anything else. Its breath freezes you where you stand, so get out from in front of it.
+
+Defeat it to open &6Act 2&r."""
+
+# ---------- Under the ground ----------
+[[quest]]
+id = "mineshaft"
+at = [0, -2]
+needs = ["small_dungeon"]
+title = "Forgotten rails"
+icon = "minecraft:rail"
+rewards = [["minecraft:rail", 32], ["minecraft:powered_rail", 8], ["minecraft:minecart", 1]]
+place = ["bettermineshafts:mineshaft_acacia", "bettermineshafts:mineshaft_desert", "bettermineshafts:mineshaft_dripstone", "bettermineshafts:mineshaft_ice", "bettermineshafts:mineshaft_jungle", "bettermineshafts:mineshaft_lush", "bettermineshafts:mineshaft_mesa", "bettermineshafts:mineshaft_mushroom", "bettermineshafts:mineshaft_oak", "bettermineshafts:mineshaft_overgrown", "bettermineshafts:mineshaft_red_desert", "bettermineshafts:mineshaft_spruce", "bettermineshafts:mineshaft_spruce_snowy"]
+underground = true
+place_name = "a mineshaft"
+text = """
+Every land has its own kind of mineshaft here: jungle, ice, mushroom, desert and more. Walk one and bring back some rails."""
+
+[[quest]]
+id = "spider_dungeon"
+at = [0, -4]
+needs = ["mineshaft"]
+title = "Eight legs too many"
+icon = "minecraft:cobweb"
+rewards = [{ book = "minecraft:bane_of_arthropods", level = 3 }, ["minecraft:milk_bucket", 1], ["minecraft:string", 16]]
+place = "betterdungeons:spider_dungeon"
+underground = "Part of it often reaches the surface, so look for an opening near the needle before you dig."
+place_name = "a spider dungeon"
+kill = [["minecraft:cave_spider", 10, "cave spiders"]]
+text = """
+A nest of tunnels wrapped in web. Bring milk against the poison and shears or a sword for the webs."""
+
+[[quest]]
+id = "deep_cabin"
+at = [-2, -2]
+needs = ["mineshaft"]
+title = "A cabin with no sky"
+icon = "minecraft:glow_berries"
+rewards = [["minecraft:lantern", 6], ["minecraft:bookshelf", 3]]
+optional = true
+place = "terralith:underground/oak_cabin"
+underground = true
+place_name = "an underground cabin"
+text = """
+Someone liked the lush caves so much that they moved in."""
+
+[[quest]]
+id = "mining_outpost"
+at = [-2, -4]
+needs = ["spider_dungeon"]
+title = "The last miners"
+icon = "minecraft:lantern"
+rewards = [["minecraft:iron_ingot", 12], ["minecraft:coal", 32], ["minecraft:tnt", 4]]
+optional = true
+place = "terralith:underground/mining_outpost"
+underground = true
+place_name = "a mining outpost"
+text = """
+Far down in the deep caves the miners built an outpost. Nobody has heard from them in years."""
+
+# ---------- Along the road ----------
+[[quest]]
+id = "pub"
+at = [4, -2]
+needs = ["campsite"]
+title = "One for the road"
+icon = "minecraft:honey_bottle"
+rewards = [["minecraft:honey_bottle", 4], ["minecraft:baked_potato", 16], ["minecraft:painting", 3]]
+place = "dungeons_arise:greenwood_pub"
+place_name = "the Greenwood pub"
+text = """
+The best stew in the forest, they say. Lately some of the guests have been carrying axes. Look upstairs too."""
+
+[[quest]]
+id = "druid_camp"
+at = [4, -4]
+needs = ["pub"]
+title = "Friends of the forest"
+icon = "minecraft:oak_leaves"
+pick = [["runes:healing_stone", 24], ["minecraft:flowering_azalea", 8], ["minecraft:bee_nest", 1]]
+place = "druids:druid_camp"
+place_name = "a druid camp"
+text = """
+Druids live in the woods and keep to themselves. Visit their camp and look at how they fight. Their path is open to you as well.
+
+They also know the way to someone you should meet. Claim the map in the rewards."""
+rewards = [["saintsdragons:ivy_house_map", 1]]
+
+[[quest]]
+id = "ivy"
+title = "The dragon keeper"
+icon = "saintsdragons:ivy_octopus_plushie"
+rewards = [["saintsdragons:ivy_octopus_plushie", 1]]
+shape = "circle"
+advancement = ["saintsdragons:meet_ivy", "Meet Ivy"]
+text = """
+Somewhere in the woods lives Ivy, who knows more about dragons than anyone else alive.
+
+The druids gave you a map in the mission before this one. Hold it and right click in the Overworld, and it marks her house. See what she trades before you go looking for a dragon of your own."""
+levels = 3
+
+[[quest]]
+id = "preacher"
+at = [6, -2]
+needs = ["pub"]
+title = "The preacher"
+icon = "minecraft:candle"
+rewards = [["minecraft:candle", 8], ["minecraft:book", 6]]
+place = "netherman:believer_house"
+place_name = "the preacher's house"
+text = """
+A lonely house, a lonely preacher, and a name he will not stop saying: &4Azazel&r. Remember it. You will hear it again much later."""
+
+[[quest]]
+id = "geyser"
+at = [6, -4]
+needs = ["preacher"]
+title = "Where the ground boils"
+icon = "minecraft:magma_block"
+rewards = [["minecraft:magma_block", 16], ["minecraft:blackstone", 32]]
+optional = true
+place = "netherman:nether_geyser"
+underground = true
+place_name = "a Nether geyser"
+text = """
+In a few places the Nether leaks into our world. The preacher says it is a sign."""
+
+[[quest]]
+id = "lighthouse"
+at = [4, -6]
+needs = ["druid_camp"]
+title = "Light on the shore"
+icon = "minecraft:sea_lantern"
+rewards = [["minecraft:sea_lantern", 6], ["minecraft:oak_boat", 1], ["minecraft:spyglass", 1]]
+place = "dungeons_arise:lighthouse"
+place_name = "a lighthouse"
+text = """
+Climb to the top and look at the sea. Things sail out there that you do not want to meet yet."""
+
+[[quest]]
+id = "fishing_hut"
+at = [2, -6]
+needs = ["lighthouse"]
+title = "Gone fishing"
+icon = "minecraft:fishing_rod"
+rewards = [{ book = "minecraft:lure", level = 2 }, ["minecraft:cooked_salmon", 12]]
+optional = true
+place = "dungeons_arise:fishing_hut"
+place_name = "a fishing hut"
+stat = ["minecraft:fish_caught", 10, "Catch 10 fish"]
+text = """
+A quiet hut by the beach. Sit down for a while and catch something."""
+
+[[quest]]
+id = "bathhouse"
+at = [8, -4]
+needs = ["merchant"]
+title = "A bath full of ghosts"
+icon = "minecraft:water_bucket"
+rewards = [{ potion = "minecraft:regeneration" }, ["minecraft:soul_lantern", 4]]
+place = "dungeons_arise:bathhouse"
+place_name = "the bathhouse"
+text = """
+It was the pride of the kingdom once. The water is still warm, but the guests are long dead, and there is a lot of treasure behind them."""
+
+[[quest]]
+id = "blimp"
+at = [8, -6]
+needs = ["bathhouse"]
+title = "Up in the air"
+icon = "icarus:white_feathered_wings"
+rewards = [["minecraft:firework_rocket", 24], ["minecraft:white_wool", 16]]
+place = "dungeons_arise:small_blimp"
+place_name = "a small blimp"
+text = """
+Look up! An airship hangs over the land. Fly up with your wings or use the ladder below it, and mind the crew."""
+
+[[quest]]
+id = "merchant"
+at = [8, -2]
+needs = ["windmill"]
+title = "Travelling merchants"
+icon = "minecraft:emerald"
+rewards = [["minecraft:emerald", 12], ["minecraft:lead", 2]]
+optional = true
+place = "dungeons_arise:merchant_campsite"
+place_name = "a merchant campsite"
+stat = ["minecraft:traded_with_villager", 5, "Trade 5 times with villagers"]
+text = """
+Tents, lamps and good prices. Do some business while you are there."""
+
+[[quest]]
+id = "mushroom_house"
+at = [10, -6]
+needs = ["blimp"]
+title = "The house with the red roof"
+icon = "minecraft:red_mushroom_block"
+rewards = [["minecraft:mushroom_stew", 1], ["minecraft:red_mushroom_block", 16], ["minecraft:mushroom_stem", 8]]
+optional = true
+place = "dungeons_arise:mushroom_house"
+place_name = "a mushroom house"
+text = """
+It looks like it came out of a story. It is the kind of story where someone gets eaten."""
+
+[[quest]]
+id = "tree_house"
+at = [10, -4]
+needs = ["bathhouse"]
+title = "Branches and bones"
+icon = "minecraft:jungle_log"
+rewards = [["minecraft:jungle_sapling", 8], ["minecraft:scaffolding", 32], ["minecraft:cocoa_beans", 16]]
+optional = true
+place = "dungeons_arise:jungle_tree_house"
+place_name = "a jungle tree house"
+text = """
+High in the jungle someone built a home between the branches. The new owners do not breathe."""
+
+[[quest]]
+id = "wishing_well"
+at = [10, -2]
+needs = ["merchant"]
+title = "Make a wish"
+icon = "minecraft:gold_nugget"
+pick = [["relics_rpgs:lesser_evasion", 1], ["minecraft:gold_ingot", 12], ["minecraft:experience_bottle", 12]]
+optional = true
+place = "dungeons_arise:wishing_well"
+place_name = "the wishing well"
+text = """
+Throw something in and wish for a legendary drop. It cannot hurt."""
+
+# ---------- Hermits ----------
+[[quest]]
+id = "valley_lodge"
+at = [12, -6]
+needs = ["mushroom_house"]
+title = "Lodge in the valley"
+icon = "minecraft:spruce_door"
+rewards = [["minecraft:spruce_log", 32], ["comforts:hammock_green", 1], ["minecraft:cooked_mutton", 8]]
+optional = true
+place = "terralith:valley_lodge"
+place_name = "a valley lodge"
+text = """
+A warm lodge in a clearing between the mountains. One of the best views in the world comes with it."""
+
+[[quest]]
+id = "desert_outpost"
+at = [14, -6]
+needs = ["valley_lodge"]
+title = "Shade in the desert"
+icon = "minecraft:cactus"
+rewards = [["comforts:hammock_yellow", 1], ["minecraft:terracotta", 32], ["minecraft:cactus", 8]]
+optional = true
+place = "terralith:desert_outpost"
+place_name = "a desert outpost"
+text = """
+The last stop before the deep desert. Fill your bottles. The sand moves out there, and in Act 2 you will find out why."""
+
+[[quest]]
+id = "witch_hut"
+at = [16, -6]
+needs = ["desert_outpost"]
+title = "Something is cooking"
+icon = "minecraft:cauldron"
+pick = [{ potion = "minecraft:healing" }, { potion = "minecraft:swiftness" }, { potion = "minecraft:night_vision" }]
+optional = true
+place = "terralith:witch_hut"
+place_name = "a witch's hut"
+kill = [["minecraft:witch", 1, "witch"]]
+text = """
+Follow the smell into the swamp. Do not drink anything you are offered."""
+
+[[quest]]
+id = "glacial_hut"
+at = [18, -6]
+needs = ["witch_hut"]
+title = "Cold comfort"
+icon = "minecraft:snowball"
+rewards = [["minecraft:packed_ice", 32], ["minecraft:sweet_berries", 16], ["minecraft:powder_snow_bucket", 1]]
+optional = true
+place = "terralith:glacial_hut"
+place_name = "a glacial hut"
+text = """
+A hut in a chasm of ice. Whoever lived here was watching something big sleep."""
+
+# ---------- Home and gear ----------
+[[quest]]
+id = "bed_roll"
+title = "Sleep anywhere"
+icon = "comforts:sleeping_bag_red"
+stat = ["minecraft:sleep_in_bed", 1, "Sleep through a night"]
+text = """
+A sleeping bag gets you through the night on the road, and your bed at home stays the place where you wake up after a death. Three wool make one."""
+rewards = [["minecraft:cooked_mutton", 12]]
+levels = 1
+
+[[quest]]
+id = "cook"
+title = "A proper meal"
+icon = "minecraft:rabbit_stew"
+optional = true
+items = [["minecraft:cake", 1], ["minecraft:golden_carrot", 4], ["minecraft:pumpkin_pie", 2]]
+text = """
+Bosses are easier on a full stomach. Bake a cake for the base, and carry golden carrots for the road."""
+rewards = [["minecraft:emerald", 6]]
+levels = 2
+
+[[quest]]
+id = "villager_care"
+title = "Carry a villager home"
+icon = "easy_villagers:trader"
+optional = true
+items = [["easy_villagers:trader", 1]]
+text = """
+Sneak and right click a villager to pick it up. Craft a &btrader&r block, put the villager and its work block inside, and you have a shop that never runs away."""
+rewards = [["minecraft:emerald", 16]]
+levels = 3
+
+[[quest]]
+id = "iron_backpack"
+title = "A bigger bag"
+icon = "sophisticatedbackpacks:iron_backpack"
+items = [["sophisticatedbackpacks:iron_backpack", 1]]
+text = """
+Upgrade your backpack with iron. While you are at it, look up its upgrades: a pickup upgrade saves a lot of clicking in dungeons."""
+rewards = [["sophisticatedbackpacks:upgrade_base", 2]]
+levels = 3
+
+[[quest]]
+id = "jewelry"
+title = "Rings and things"
+icon = "jewelry:gold_ring"
+items = [["jewelry:gold_ring", 1]]
+text = """
+Rings and necklaces go in their own slots and make your class stronger. Start with a simple gold ring. Colored gems from the caves make better ones."""
+rewards = [["jewelry:ruby", 1], ["jewelry:topaz", 1]]
+levels = 2
+
+[[quest]]
+id = "enchant"
+title = "First enchantments"
+icon = "minecraft:enchanting_table"
+items = [["minecraft:enchanting_table", 1]]
+text = """
+Craft an enchanting table and enchant your gear. Your items stay on the table when you close it, so you can come back with more levels.
+
+&7Protection is only half as strong in this world, so Unbreaking, Mending and weapon enchantments are worth more than you are used to."""
+rewards = [["minecraft:lapis_lazuli", 24], ["minecraft:bookshelf", 4]]
+levels = 5
+
+[[quest]]
+id = "mossy_golem"
+title = "A friend made of moss"
+icon = "legendary_monsters:totem_of_moss"
+items = [["legendary_monsters:totem_of_moss", 1]]
+text = """
+Make a &aTotem of Moss&r from the nature crystal of the Overgrown Colossus, some seeds and cobblestone. Right click the ground and a &aMossy Golem&r comes to fight for you.
+
+It also makes your crops grow faster. If it falls, you can call it again."""
+rewards = [["minecraft:bone_meal", 32]]
+levels = 3
+
+[[quest]]
+id = "diamond"
+title = "Shine bright"
+icon = "minecraft:diamond_chestplate"
+items = [["minecraft:diamond", 12]]
+text = """
+Act 2 hits harder. Collect diamonds for your next set. Diamonds also upgrade the armor of most classes, so check your class set before you craft the plain one."""
+rewards = [["minecraft:experience_bottle", 16]]
+levels = 3
+
+# ---------- Challenges ----------
+[[quest]]
+id = "wayfarer"
+shape = "diamond"
+title = "Wayfarer"
+icon = "waystones:mossy_waystone"
+optional = true
+stat = ["waystones:waystone_activated", 5, "Activate 5 waystones"]
+text = """
+Build a small network. A waystone near each dungeon region saves you hours later on."""
+rewards = [["waystones:warp_dust", 4]]
+levels = 5
+
+[[quest]]
+id = "looter_1"
+shape = "diamond"
+title = "Treasure hunter"
+icon = "minecraft:chest"
+optional = true
+stat = ["lootr:looted_stat", 25, "Open 25 dungeon chests"]
+text = """
+Each of you gets your own loot from every dungeon chest, so there is no need to share or to race. Open twenty-five of them."""
+pool = true
+levels = 5
+
+[[quest]]
+id = "wings"
+shape = "diamond"
+title = "Born to fly"
+icon = "minecraft:feather"
+optional = true
+stat = ["minecraft:aviate_one_cm", 1000000, "Glide 10,000 blocks"]
+text = """
+You were given wings. Use them until the wind knows your name."""
+rewards = [["minecraft:firework_rocket", 32]]
+levels = 5
+
+[[quest]]
+id = "dragon_first"
+title = "Dragons are real"
+icon = "saintsdragons:stegonaut_scale"
+advancement = ["saintsdragons:encounter_dragon", "Get close to a dragon"]
+text = """
+Many kinds of dragons live in these lands, and no two behave alike. Some graze in peace, some hunt over the hills, some only come with the storm.
+
+Find one and look at it from a safe distance. You will tame your own in Act 2."""
+rewards = [["minecraft:spyglass", 1], ["minecraft:cooked_beef", 16]]
+levels = 5
+
+# ---------- Places from the monster mods ----------
+[[quest]]
+id = "forest_drake"
+title = "Wings between the birches"
+icon = "minecraft:oak_leaves"
+rewards = [["minecraft:birch_sapling", 8], ["saintsdragons:dragon_brush", 1]]
+place = "threateningly_mobs:forestdrake_nest"
+place_name = "a forest drake nest"
+text = """
+The druids know of small green drakes that nest among the birches. There is a chest in the nest, and the drakes would like to keep it."""
+
+[[quest]]
+id = "sea_cucumber"
+at = [0, -6]
+needs = ["fishing_hut"]
+title = "What is that thing?"
+icon = "minecraft:sea_pickle"
+rewards = [["minecraft:sea_pickle", 16], ["minecraft:prismarine_shard", 8], { potion = "minecraft:water_breathing" }]
+place = "threateningly_mobs:sea_cucumber_nest"
+place_name = "a giant sea cucumber nest"
+optional = true
+text = """
+The fishermen swear there is a sea cucumber down there as long as a boat. Take a deep breath and find out."""
+
+[[quest]]
+id = "sorcerer_hut"
+at = [18, -4]
+needs = ["witch_hut"]
+title = "The sorcerer next door"
+icon = "minecraft:purple_banner"
+pick = [["runes:arcane_stone", 24], ["runes:fire_stone", 24], ["runes:frost_stone", 24]]
+place = "illagerinvasion:sorcerer_hut"
+place_name = "a sorcerer's hut"
+kill = [["illagerinvasion:sorcerer", 1, "sorcerer"]]
+optional = true
+text = """
+Not every illager lives in a camp. This one studies alone in a dark forest and does not like visitors."""
+
+[[quest]]
+id = "racial_seal"
+title = "A seal of your people"
+racial_points = 1
+icon = "elementary_races:racial_seal"
+text = """
+Chests in ruins and dungeons sometimes hold a &dRacial Seal&r. Use it to gain a racial point, then press &eJ&r to spend it on a talent of your race.
+
+If you already used your first one, the next seal counts just as well.
+
+The great bosses of Acts 1 and 2 give a seal too. Put &e7 points into one branch&r and the 8th into its &6final talent&r: that opens the evolution of your race in Act 3."""
+items = [["elementary_races:racial_seal", 1]]
+rewards = [["minecraft:experience_bottle", 8]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "tame_animal"
+title = "A loyal friend"
+icon = "minecraft:bone"
+text = """
+Tame an animal: a wolf with bones, a cat with fish, a horse with patience."""
+advancement = ["minecraft:husbandry/tame_an_animal", "Tame an animal"]
+rewards = [["minecraft:name_tag", 1], ["minecraft:lead", 2]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "shield_block"
+title = "Not today"
+icon = "minecraft:shield"
+text = """
+Raise a shield and stop an arrow with it. Skeletons will be glad to help you practice."""
+advancement = ["minecraft:story/deflect_arrow", "Block an arrow with a shield"]
+rewards = [["minecraft:iron_ingot", 6]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "lava_bucket"
+title = "Hot stuff"
+icon = "minecraft:lava_bucket"
+text = """
+Fill a bucket with lava. One bucket melts 100 items in a furnace, and water poured over lava turns it into obsidian."""
+advancement = ["minecraft:story/lava_bucket", "Fill a bucket with lava"]
+rewards = [["minecraft:bucket", 2], ["minecraft:raw_iron", 12]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "obsidian"
+title = "Fire meets water"
+icon = "minecraft:obsidian"
+text = """
+Pour water over lava and mine the &dobsidian&r with a diamond pickaxe. Four blocks go into an enchanting table. Ten make the frame of a Nether portal, but that journey can wait until Act 3."""
+advancement = ["minecraft:story/form_obsidian", "Get a block of obsidian"]
+rewards = [["minecraft:obsidian", 4], ["minecraft:book", 1]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "enchant_item"
+title = "A touch of magic"
+icon = "minecraft:enchanted_book"
+text = """
+Enchant something at your table. Bookshelves around it unlock stronger enchantments."""
+advancement = ["minecraft:story/enchant_item", "Enchant an item"]
+rewards = [{ book = "minecraft:unbreaking", level = 2 }]
+levels = 1
+optional = true

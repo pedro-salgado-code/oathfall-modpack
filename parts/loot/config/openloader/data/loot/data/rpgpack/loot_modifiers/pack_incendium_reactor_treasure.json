@@ -1,0 +1,11 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "forge:loot_table_id",
+   "loot_table_id": "incendium:reactor/treasure"
+  }
+ ],
+ "loot_table": "rpgpack:chests/act_3_treasure",
+ "loot_table_to_inject_into": "incendium:reactor/treasure"
+}

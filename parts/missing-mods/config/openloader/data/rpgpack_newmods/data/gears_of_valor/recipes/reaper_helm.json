@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SSS",
+  "SNS",
+  " U "
+ ],
+ "key": {
+  "S": {
+   "item": "gears_of_valor:soulinite"
+  },
+  "N": {
+   "item": "minecraft:netherite_ingot"
+  },
+  "U": {
+   "item": "gears_of_valor:unseen_soul"
+  }
+ },
+ "result": {
+  "item": "gears_of_valor:reapers_embrace_helmet",
+  "count": 1
+ }
+}

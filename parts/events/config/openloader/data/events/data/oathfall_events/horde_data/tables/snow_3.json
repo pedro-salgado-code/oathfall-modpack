@@ -1,0 +1,38 @@
+[
+ {
+  "entity": "illagerinvasion:basher",
+  "weight": 35
+ },
+ {
+  "entity": "illagerinvasion:marauder",
+  "weight": 52
+ },
+ {
+  "entity": "minecraft:pillager",
+  "weight": 52
+ },
+ {
+  "entity": "minecraft:stray",
+  "weight": 90
+ },
+ {
+  "entity": "minecraft:zombie",
+  "weight": 120
+ },
+ {
+  "entity": "threateningly_mobs:elite_zombie_warrior",
+  "weight": 96
+ },
+ {
+  "entity": "threateningly_mobs:frostbite",
+  "weight": 144
+ },
+ {
+  "entity": "threateningly_mobs:snow_servent",
+  "weight": 320
+ },
+ {
+  "entity": "variantsandventures:gelid",
+  "weight": 90
+ }
+]

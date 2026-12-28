@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="rpgpack_balance"
+version="1.3.0"
+displayName="RPG Pack Balance"
+description="Corrects boss attacks that ignore the attack damage attribute. Numbers are in config/rpgpack/boss_damage.json. Also keeps Structurify from erasing finished places after a restart, and lets right click revive a downed player whatever you hold."
+displayTest="IGNORE_SERVER_VERSION"
+[[dependencies.rpgpack_balance]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.rpgpack_balance]]
+modId="structurify"
+mandatory=true
+versionRange="[2.0.43,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.rpgpack_balance]]
+modId="hardcorerevival"
+mandatory=true
+versionRange="[20.1.19,)"
+ordering="AFTER"
+side="BOTH"

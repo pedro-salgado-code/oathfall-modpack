@@ -1,0 +1,1597 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "aquamirae:dagger_of_greed",
+   "required": false
+  },
+  {
+   "id": "aquamirae:jawbreaker",
+   "required": false
+  },
+  {
+   "id": "aquamirae:maze_rose",
+   "required": false
+  },
+  {
+   "id": "aquamirae:remnant_saber",
+   "required": false
+  },
+  {
+   "id": "aquamirae:shatterblade",
+   "required": false
+  },
+  {
+   "id": "aquamirae:shatterspike",
+   "required": false
+  },
+  {
+   "id": "aquamirae:terrible_blade",
+   "required": false
+  },
+  {
+   "id": "aquamirae:terrible_chakram",
+   "required": false
+  },
+  {
+   "id": "aquamirae:terrible_cleaver",
+   "required": false
+  },
+  {
+   "id": "aquamirae:terrible_fang",
+   "required": false
+  },
+  {
+   "id": "aquamirae:tidepiercer",
+   "required": false
+  },
+  {
+   "id": "archers:aeternium_spear",
+   "required": false
+  },
+  {
+   "id": "archers:aether_spear",
+   "required": false
+  },
+  {
+   "id": "archers:diamond_spear",
+   "required": false
+  },
+  {
+   "id": "archers:flint_spear",
+   "required": false
+  },
+  {
+   "id": "archers:golden_spear",
+   "required": false
+  },
+  {
+   "id": "archers:iron_spear",
+   "required": false
+  },
+  {
+   "id": "archers:netherite_spear",
+   "required": false
+  },
+  {
+   "id": "archers:ruby_spear",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_claymore_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_claymore_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_claymore_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_dagger_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_dagger_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_dagger_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_double_axe_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_double_axe_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_double_axe_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_glaive_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_glaive_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_glaive_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_hammer_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_hammer_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_hammer_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_longsword_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_mace_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_mace_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_mace_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_sickle_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_sickle_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_sickle_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_spear_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_spear_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_spear_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_3",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_4",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_5",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_6",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_damage_sw",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_heal_1",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_heal_2",
+   "required": false
+  },
+  {
+   "id": "arsenal:unique_staff_heal_sw",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:aeternium_lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:aeternium_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:aether_lute",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:aether_lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:aether_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:diamond_lute",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:diamond_lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:diamond_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:elder_guardian_lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:elder_guardian_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:ender_dragon_lute",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:ender_dragon_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:glacial_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:golden_lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:golden_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:iron_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:lute",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:netherite_lute",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:netherite_lyre",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:netherite_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:ruby_lute",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:ruby_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:unique_lute_0",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:unique_lute_1",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:unique_lyre_0",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:unique_lyre_1",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:unique_rapier_0",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:unique_rapier_1",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:wither_rapier",
+   "required": false
+  },
+  {
+   "id": "bards_rpg:wooden_lute",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:aeternium_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:aether_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:diamond_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:elder_guardian_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:ender_dragon_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:flint_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:glacial_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:golden_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:iron_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:netherite_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:ruby_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:stone_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:unique_berserker_axe_1",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:unique_berserker_axe_2",
+   "required": false
+  },
+  {
+   "id": "berserker_rpg:wither_berserker_axe",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:dagger",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:knight_sword",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:large_sword",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:pirate_saber",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:warrior_sword",
+   "required": false
+  },
+  {
+   "id": "cataclysm:astrape",
+   "required": false
+  },
+  {
+   "id": "cataclysm:athame",
+   "required": false
+  },
+  {
+   "id": "cataclysm:bulwark_of_the_flame",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ceraunus",
+   "required": false
+  },
+  {
+   "id": "cataclysm:coral_bardiche",
+   "required": false
+  },
+  {
+   "id": "cataclysm:coral_spear",
+   "required": false
+  },
+  {
+   "id": "cataclysm:infernal_forge",
+   "required": false
+  },
+  {
+   "id": "cataclysm:the_incinerator",
+   "required": false
+  },
+  {
+   "id": "cataclysm:tidal_claws",
+   "required": false
+  },
+  {
+   "id": "cataclysm:void_forge",
+   "required": false
+  },
+  {
+   "id": "druids:staff_moon",
+   "required": false
+  },
+  {
+   "id": "druids:staff_nature",
+   "required": false
+  },
+  {
+   "id": "druids:staff_netherite_nature",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_aeternium_wind",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_aether",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_aqua",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_crystal_aqua",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_elemental",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_netherite_aqua",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_netherite_terra",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_netherite_wind",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_ruby_terra",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_terra",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:staff_wind",
+   "required": false
+  },
+  {
+   "id": "elemental_wizards_rpg:unique_staff_1",
+   "required": false
+  },
+  {
+   "id": "elementary_races:cathedral_maul",
+   "required": false
+  },
+  {
+   "id": "elementary_races:consecrated_sword",
+   "required": false
+  },
+  {
+   "id": "elementary_races:dawnwatch_sword",
+   "required": false
+  },
+  {
+   "id": "elementary_races:oathkeeper_maul",
+   "required": false
+  },
+  {
+   "id": "elementary_races:paladin_lance",
+   "required": false
+  },
+  {
+   "id": "elementary_races:sentinel_lance",
+   "required": false
+  },
+  {
+   "id": "elementary_races:solar_judgement_sword",
+   "required": false
+  },
+  {
+   "id": "elementary_races:sunsovereign_maul",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:aeternium_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:aether_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:diamond_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:elder_guardian_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:ender_dragon_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:glacial_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:golden_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:iron_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:netherite_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:ruby_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:stone_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:unique_knuckle_0",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:unique_knuckle_1",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:wither_knuckle",
+   "required": false
+  },
+  {
+   "id": "forcemaster_rpg:wooden_knuckle",
+   "required": false
+  },
+  {
+   "id": "gears_of_valor:furys_call",
+   "required": false
+  },
+  {
+   "id": "gears_of_valor:harbringer",
+   "required": false
+  },
+  {
+   "id": "gears_of_valor:heavens_fall",
+   "required": false
+  },
+  {
+   "id": "gears_of_valor:shadow_stalker",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:anchor_handle",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:axe_of_lightning",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:dinosaur_bone_club",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:fiery_jaw",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:golden_halbert",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:knights_sword",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:monstrous_anchor",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:mossy_hammer",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:soul_great_sword",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:the_chorus_blade",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:the_great_frost",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:the_tesseract",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:withered_scythe",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:netherite_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_sword",
+   "required": false
+  },
+  {
+   "id": "minecraft:trident",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_sword",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:charcraw",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:diamond_mace",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:diamond_spear",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:duskrend",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:golden_mace",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:golden_spear",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:horn_of_the_shattercry",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:iron_mace",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:iron_spear",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:netherite_mace",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:netherite_spear",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:rimescourge",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:spire_shell_bulwark",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:stone_mace",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:stone_spear",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:wooden_mace",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:wooden_spear",
+   "required": false
+  },
+  {
+   "id": "paladins:aeternium_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:aeternium_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:aeternium_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:aether_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:aether_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:aether_holy_staff",
+   "required": false
+  },
+  {
+   "id": "paladins:aether_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:diamond_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:diamond_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:diamond_holy_staff",
+   "required": false
+  },
+  {
+   "id": "paladins:diamond_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:golden_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:golden_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:golden_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:holy_staff",
+   "required": false
+  },
+  {
+   "id": "paladins:iron_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:iron_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:iron_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:netherite_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:netherite_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:netherite_holy_staff",
+   "required": false
+  },
+  {
+   "id": "paladins:netherite_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:ruby_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:ruby_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:ruby_holy_staff",
+   "required": false
+  },
+  {
+   "id": "paladins:ruby_mace",
+   "required": false
+  },
+  {
+   "id": "paladins:stone_claymore",
+   "required": false
+  },
+  {
+   "id": "paladins:stone_great_hammer",
+   "required": false
+  },
+  {
+   "id": "paladins:wooden_great_hammer",
+   "required": false
+  },
+  {
+   "id": "rogues:aeternium_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:aeternium_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:aeternium_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:aeternium_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:aether_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:aether_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:aether_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:aether_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:diamond_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:diamond_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:diamond_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:diamond_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:flint_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:golden_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:golden_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:golden_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:golden_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:iron_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:iron_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:iron_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:iron_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:netherite_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:netherite_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:netherite_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:netherite_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:ruby_dagger",
+   "required": false
+  },
+  {
+   "id": "rogues:ruby_double_axe",
+   "required": false
+  },
+  {
+   "id": "rogues:ruby_glaive",
+   "required": false
+  },
+  {
+   "id": "rogues:ruby_sickle",
+   "required": false
+  },
+  {
+   "id": "rogues:stone_double_axe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:arcanethyst",
+   "required": false
+  },
+  {
+   "id": "simplyswords:awakened_lichblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:bloodwake",
+   "required": false
+  },
+  {
+   "id": "simplyswords:bramblethorn",
+   "required": false
+  },
+  {
+   "id": "simplyswords:brimstone_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:caelestis",
+   "required": false
+  },
+  {
+   "id": "simplyswords:chompolotl",
+   "required": false
+  },
+  {
+   "id": "simplyswords:dawnquiver",
+   "required": false
+  },
+  {
+   "id": "simplyswords:decaying_relic",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_chakram",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_cutlass",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_glaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_halberd",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_katana",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_longsword",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_rapier",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_sai",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_spear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_twinblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:diamond_warglaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:dormant_relic",
+   "required": false
+  },
+  {
+   "id": "simplyswords:dreadtide",
+   "required": false
+  },
+  {
+   "id": "simplyswords:dreadwhisper",
+   "required": false
+  },
+  {
+   "id": "simplyswords:electric_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:emberblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:emberlash",
+   "required": false
+  },
+  {
+   "id": "simplyswords:enigma",
+   "required": false
+  },
+  {
+   "id": "simplyswords:flamewind",
+   "required": false
+  },
+  {
+   "id": "simplyswords:frostfall",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gloampiercer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_chakram",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_cutlass",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_glaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_halberd",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_katana",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_longsword",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_rapier",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_sai",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_spear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_twinblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_warglaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:harbinger",
+   "required": false
+  },
+  {
+   "id": "simplyswords:hearthflame",
+   "required": false
+  },
+  {
+   "id": "simplyswords:hiveheart",
+   "required": false
+  },
+  {
+   "id": "simplyswords:icewhisper",
+   "required": false
+  },
+  {
+   "id": "simplyswords:ionbound_stormscale",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_chakram",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_cutlass",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_glaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_halberd",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_katana",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_longsword",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_rapier",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_sai",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_spear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_twinblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_warglaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:livyatan",
+   "required": false
+  },
+  {
+   "id": "simplyswords:magiblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:magic_estoc",
+   "required": false
+  },
+  {
+   "id": "simplyswords:magiscythe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:magispear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:mjolnir",
+   "required": false
+  },
+  {
+   "id": "simplyswords:molten_edge",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_chakram",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_cutlass",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_glaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_halberd",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_katana",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_longsword",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_rapier",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_sai",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_spear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_twinblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_warglaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:ribboncleaver",
+   "required": false
+  },
+  {
+   "id": "simplyswords:riftmane",
+   "required": false
+  },
+  {
+   "id": "simplyswords:righteous_relic",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_chakram",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_cutlass",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_glaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_halberd",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_katana",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_longsword",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_rapier",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_sai",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_spear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_twinblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_warglaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:shadowsting",
+   "required": false
+  },
+  {
+   "id": "simplyswords:slumbering_lichblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:soulkeeper",
+   "required": false
+  },
+  {
+   "id": "simplyswords:soulpyre",
+   "required": false
+  },
+  {
+   "id": "simplyswords:soulrender",
+   "required": false
+  },
+  {
+   "id": "simplyswords:soulstalker",
+   "required": false
+  },
+  {
+   "id": "simplyswords:soulstealer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:stars_edge",
+   "required": false
+  },
+  {
+   "id": "simplyswords:stormbringer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:storms_edge",
+   "required": false
+  },
+  {
+   "id": "simplyswords:stormscale",
+   "required": false
+  },
+  {
+   "id": "simplyswords:sunfire",
+   "required": false
+  },
+  {
+   "id": "simplyswords:sword_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "simplyswords:tainted_relic",
+   "required": false
+  },
+  {
+   "id": "simplyswords:tempest",
+   "required": false
+  },
+  {
+   "id": "simplyswords:the_devourer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:the_dispatcher",
+   "required": false
+  },
+  {
+   "id": "simplyswords:thunderbrand",
+   "required": false
+  },
+  {
+   "id": "simplyswords:toxic_longsword",
+   "required": false
+  },
+  {
+   "id": "simplyswords:twilight",
+   "required": false
+  },
+  {
+   "id": "simplyswords:twisted_blade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:waking_lichblade",
+   "required": false
+  },
+  {
+   "id": "simplyswords:watcher_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:watching_warglaive",
+   "required": false
+  },
+  {
+   "id": "simplyswords:waxweaver",
+   "required": false
+  },
+  {
+   "id": "simplyswords:whisperwind",
+   "required": false
+  },
+  {
+   "id": "simplyswords:wickpiercer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:wraithfang",
+   "required": false
+  },
+  {
+   "id": "simplyswords:wraithmaw",
+   "required": false
+  },
+  {
+   "id": "wizards:aether_wizard_staff",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_arcane",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_crystal_arcane",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_fire",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_frost",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_netherite_arcane",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_netherite_fire",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_netherite_frost",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_ruby_fire",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_smaragdant_frost",
+   "required": false
+  },
+  {
+   "id": "wizards:staff_wizard",
+   "required": false
+  }
+ ]
+}

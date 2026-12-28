@@ -1,0 +1,59 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "block_factorys_bosses:entities/infernal_dragon"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "block_factorys_bosses:entities/sandworm"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "block_factorys_bosses:entities/yeti"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/coralssus"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/cloud_golem"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/dune_sentinel"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/frostbitten_golem"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "monsterexpansion:entities/ignathos"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "mowziesmobs:entities/ferrous_wroughtnaut"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "mowziesmobs:entities/sculptor"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:entities/ferox_death_worm"
+    }
+   ]
+  },
+  {
+   "condition": "minecraft:killed_by_player"
+  }
+ ],
+ "loot_table": "oathfall_enchants:books/act_2_drop_boss",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

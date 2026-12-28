@@ -1,0 +1,12 @@
+# Written by side_tabs.py. Change it there.
+number = "Act II"
+title = "Side Quests"
+chapter = "act_2_side"
+nudge = true
+area = [-7.4, -4.8, 15.4, 12.8]
+heading = [4.0, -3.0999999999999996]
+compass = [13.2, 10.8]
+labels = [["Castle Road", 13, 3.5]]
+marks = [["castle", 13, 2.5, 2.2], ["pyramid", 10.4, 10.5, 1.9]]
+regions = [["home", -3, -3.6], ["home", 4, -3.4], ["ice", 11.8, -3.4], ["home", -4.6, 0.0], ["home", 1.0, 0.2], ["home", 5.4, -0.1], ["ice", 10.4, 0.0], ["ice", 14.2, 0.3], ["mage", -4.6, 2.5], ["mage", 1.8, 2.7], ["mage", 4.6000000000000005, 2.4], ["ice", 11.3, 2.5], ["ice", 14.2, 2.8], ["ash", -4.6, 5.0], ["ash", 1.0, 5.2], ["ash", 5.4, 4.9], ["castle", 10.4, 5.0], ["castle", 14.2, 5.3], ["meadow", -4.6, 7.5], ["meadow", 1.8, 7.7], ["meadow", 4.6000000000000005, 7.4], ["ash", 11.3, 7.5], ["ash", 14.2, 7.8], ["jungle", -4.6, 10.0], ["jungle", 1.0, 10.2], ["jungle", 5.4, 9.9], ["desert", 10.4, 10.0], ["desert", 14.2, 10.3]]
+dragon = [13.4, 5.5, 3.4]

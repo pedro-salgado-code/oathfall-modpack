@@ -1,0 +1,524 @@
+[
+ {
+  "act": 1,
+  "name": "The Wild Lands",
+  "y": 0.0,
+  "goods": [
+   {
+    "id": "iron_8",
+    "title": "8 iron ingots",
+    "price": 4,
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "gold_8",
+    "title": "8 gold ingots",
+    "price": 5,
+    "x": 2.4,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "arrows",
+    "title": "64 arrows",
+    "price": 3,
+    "x": 4.8,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "runes_1",
+    "title": "32 runes of your choice",
+    "price": 4,
+    "x": 7.2,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "healing",
+    "title": "3 healing potions",
+    "price": 6,
+    "x": 9.6,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "golden_apple",
+    "title": "2 golden apples",
+    "price": 12,
+    "x": 12.0,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "diamond_2",
+    "title": "2 diamonds",
+    "price": 16,
+    "x": 14.4,
+    "y": 0.0,
+    "size": 1.1
+   },
+   {
+    "id": "weapon_1",
+    "title": "Iron class weapon",
+    "price": 30,
+    "x": 16.8,
+    "y": 0.0,
+    "size": 1.4
+   },
+   {
+    "id": "seal_colossus",
+    "title": "Seal of the Overgrown Colossus",
+    "price": 35,
+    "x": 19.2,
+    "y": 0.0,
+    "size": 1.5
+   },
+   {
+    "id": "seal_frostmaw",
+    "title": "Seal of Frostmaw",
+    "price": 50,
+    "x": 21.6,
+    "y": 0.0,
+    "size": 1.5
+   }
+  ]
+ },
+ {
+  "act": 2,
+  "name": "Castles and Crypts",
+  "y": 2.55,
+  "goods": [
+   {
+    "id": "lapis",
+    "title": "32 lapis lazuli",
+    "price": 5,
+    "x": 0.0,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "pearls",
+    "title": "8 ender pearls",
+    "price": 12,
+    "x": 2.4,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "xp_16",
+    "title": "16 bottles o' enchanting",
+    "price": 16,
+    "x": 4.8,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "gems",
+    "title": "2 gems of your choice",
+    "price": 16,
+    "x": 7.2,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "diamond_4",
+    "title": "4 diamonds",
+    "price": 30,
+    "x": 9.6,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "oblivion",
+    "title": "Orb of Oblivion",
+    "price": 40,
+    "x": 12.0,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "armor_2",
+    "title": "Surprise armor, diamond class",
+    "price": 60,
+    "x": 14.4,
+    "y": 2.55,
+    "size": 1.1
+   },
+   {
+    "id": "weapon_2",
+    "title": "Diamond class weapon",
+    "price": 120,
+    "x": 16.8,
+    "y": 2.55,
+    "size": 1.4
+   },
+   {
+    "id": "seal_yeti",
+    "title": "Seal of the Yeti",
+    "price": 60,
+    "x": 19.2,
+    "y": 2.55,
+    "size": 1.5
+   },
+   {
+    "id": "seal_infernal_dragon",
+    "title": "Seal of the Infernal Dragon",
+    "price": 90,
+    "x": 21.6,
+    "y": 2.55,
+    "size": 1.5
+   }
+  ]
+ },
+ {
+  "act": 3,
+  "name": "Fire and Sky",
+  "y": 5.1,
+  "goods": [
+   {
+    "id": "runes_3",
+    "title": "64 runes of your choice",
+    "price": 8,
+    "x": 0.0,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "blaze_rods",
+    "title": "8 blaze rods",
+    "price": 16,
+    "x": 2.4,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "scrap",
+    "title": "2 netherite scrap",
+    "price": 80,
+    "x": 4.8,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "diamond_8",
+    "title": "8 diamonds",
+    "price": 56,
+    "x": 7.2,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "books",
+    "title": "Rare enchanted book",
+    "price": 75,
+    "x": 9.6,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "jewelry_2",
+    "title": "Gem ring or necklace",
+    "price": 95,
+    "x": 12.0,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "totem",
+    "title": "Totem of Undying",
+    "price": 110,
+    "x": 14.4,
+    "y": 5.1,
+    "size": 1.1
+   },
+   {
+    "id": "wither",
+    "title": "The Wither, ready to build",
+    "price": 140,
+    "x": 16.8,
+    "y": 5.1,
+    "size": 1.4
+   },
+   {
+    "id": "seal_skeletosaurus",
+    "title": "Seal of the Skeletosaurus",
+    "price": 90,
+    "x": 19.2,
+    "y": 5.1,
+    "size": 1.5
+   },
+   {
+    "id": "seal_underworld_knight",
+    "title": "Seal of the Underworld Knight",
+    "price": 130,
+    "x": 21.6,
+    "y": 5.1,
+    "size": 1.5
+   }
+  ]
+ },
+ {
+  "act": 4,
+  "name": "The Fallen Kingdom",
+  "y": 7.65,
+  "goods": [
+   {
+    "id": "xp_48",
+    "title": "48 bottles o' enchanting",
+    "price": 45,
+    "x": 0.0,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "template",
+    "title": "Netherite upgrade template",
+    "price": 80,
+    "x": 2.4,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "netherite_1",
+    "title": "Netherite ingot",
+    "price": 160,
+    "x": 4.8,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "notch_apple",
+    "title": "Enchanted golden apple",
+    "price": 180,
+    "x": 7.2,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "armor_3",
+    "title": "Surprise armor, netherite class",
+    "price": 240,
+    "x": 9.6,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "relic_2",
+    "title": "Medium relic",
+    "price": 220,
+    "x": 12.0,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "jewelry_3",
+    "title": "Netherite ring or necklace",
+    "price": 300,
+    "x": 14.4,
+    "y": 7.65,
+    "size": 1.1
+   },
+   {
+    "id": "weapon_3",
+    "title": "Netherite class weapon",
+    "price": 450,
+    "x": 16.8,
+    "y": 7.65,
+    "size": 1.4
+   },
+   {
+    "id": "seal_relic_annihilator",
+    "title": "Seal of the Relic Annihilator",
+    "price": 160,
+    "x": 19.2,
+    "y": 7.65,
+    "size": 1.5
+   },
+   {
+    "id": "seal_paladin",
+    "title": "Seal of the Possessed Paladin",
+    "price": 190,
+    "x": 21.6,
+    "y": 7.65,
+    "size": 1.5
+   }
+  ]
+ },
+ {
+  "act": 5,
+  "name": "The End and the Old Powers",
+  "y": 10.2,
+  "goods": [
+   {
+    "id": "rockets",
+    "title": "64 firework rockets",
+    "price": 16,
+    "x": 0.0,
+    "y": 10.2,
+    "size": 1.1
+   },
+   {
+    "id": "shells",
+    "title": "2 shulker shells",
+    "price": 70,
+    "x": 2.4,
+    "y": 10.2,
+    "size": 1.1
+   },
+   {
+    "id": "totem_2",
+    "title": "2 Totems of Undying",
+    "price": 210,
+    "x": 4.8,
+    "y": 10.2,
+    "size": 1.1
+   },
+   {
+    "id": "netherite_2",
+    "title": "2 netherite ingots",
+    "price": 310,
+    "x": 7.2,
+    "y": 10.2,
+    "size": 1.1
+   },
+   {
+    "id": "elytra",
+    "title": "Elytra",
+    "price": 350,
+    "x": 9.6,
+    "y": 10.2,
+    "size": 1.1
+   },
+   {
+    "id": "relic_3",
+    "title": "Greater relic",
+    "price": 420,
+    "x": 12.0,
+    "y": 10.2,
+    "size": 1.1
+   },
+   {
+    "id": "armor_upgrade",
+    "title": "Epic armor upgrade",
+    "price": 550,
+    "x": 14.4,
+    "y": 10.2,
+    "size": 1.4
+   },
+   {
+    "id": "unique_sword",
+    "title": "Surprise named weapon",
+    "price": 550,
+    "x": 16.8,
+    "y": 10.2,
+    "size": 1.4
+   },
+   {
+    "id": "seal_monstrosity",
+    "title": "Seal of the Netherite Monstrosity",
+    "price": 280,
+    "x": 19.2,
+    "y": 10.2,
+    "size": 1.5
+   },
+   {
+    "id": "seal_ender_guardian",
+    "title": "Seal of the Ender Guardian",
+    "price": 300,
+    "x": 21.6,
+    "y": 10.2,
+    "size": 1.5
+   }
+  ]
+ },
+ {
+  "act": 6,
+  "name": "The Last Hunt",
+  "y": 12.75,
+  "goods": [
+   {
+    "id": "xp_64",
+    "title": "64 bottles o' enchanting",
+    "price": 60,
+    "x": 0.0,
+    "y": 12.75,
+    "size": 1.1
+   },
+   {
+    "id": "star",
+    "title": "Nether star",
+    "price": 260,
+    "x": 2.4,
+    "y": 12.75,
+    "size": 1.1
+   },
+   {
+    "id": "crystal",
+    "title": "Armor upgrade crystal",
+    "price": 750,
+    "x": 4.8,
+    "y": 12.75,
+    "size": 1.1
+   },
+   {
+    "id": "jewelry_4",
+    "title": "Legendary ring or necklace",
+    "price": 800,
+    "x": 7.2,
+    "y": 12.75,
+    "size": 1.1
+   },
+   {
+    "id": "relic_4",
+    "title": "Superior relic",
+    "price": 850,
+    "x": 9.6,
+    "y": 12.75,
+    "size": 1.1
+   },
+   {
+    "id": "legendary_random",
+    "title": "Surprise legendary weapon",
+    "price": 950,
+    "x": 12.0,
+    "y": 12.75,
+    "size": 1.4
+   },
+   {
+    "id": "legendary_pick",
+    "title": "The legendary weapon you want",
+    "price": 1500,
+    "x": 14.4,
+    "y": 12.75,
+    "size": 1.4
+   },
+   {
+    "id": "seal_maledictus",
+    "title": "Seal of Maledictus",
+    "price": 550,
+    "x": 16.8,
+    "y": 12.75,
+    "size": 1.5
+   },
+   {
+    "id": "seal_ignis",
+    "title": "Seal of Ignis",
+    "price": 550,
+    "x": 19.2,
+    "y": 12.75,
+    "size": 1.5
+   },
+   {
+    "id": "seal_remnant",
+    "title": "Seal of the Ancient Remnant",
+    "price": 550,
+    "x": 21.6,
+    "y": 12.75,
+    "size": 1.5
+   }
+  ]
+ }
+]

@@ -1,0 +1,45 @@
+{
+	id: "71D851401A0F7B50"
+	order_index: 1007
+	title: "Gem ring or necklace"
+	icon: "jewelry:ruby_ring"
+	loot_size: 1
+	rewards: [
+		{
+			item: "jewelry:ruby_necklace"
+		}
+		{
+			item: "jewelry:citrine_necklace"
+		}
+		{
+			item: "jewelry:jade_necklace"
+		}
+		{
+			item: "jewelry:tanzanite_ring"
+		}
+		{
+			item: "jewelry:sapphire_necklace"
+		}
+		{
+			item: "jewelry:topaz_necklace"
+		}
+		{
+			item: "jewelry:citrine_ring"
+		}
+		{
+			item: "jewelry:sapphire_ring"
+		}
+		{
+			item: "jewelry:tanzanite_necklace"
+		}
+		{
+			item: "jewelry:ruby_ring"
+		}
+		{
+			item: "jewelry:topaz_ring"
+		}
+		{
+			item: "jewelry:jade_ring"
+		}
+	]
+}

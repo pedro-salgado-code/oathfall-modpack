@@ -1,0 +1,856 @@
+{
+ "1": {
+  "bosses": {
+   "mowziesmobs:umvuthi": [
+    {
+     "item": "minecraft:diamond",
+     "count": 2
+    }
+   ],
+   "cataclysm:amethyst_crab": [
+    {
+     "item": "minecraft:diamond",
+     "count": 2
+    }
+   ],
+   "legendary_monsters:mossy_golem": [
+    {
+     "item": "minecraft:diamond",
+     "count": 2
+    }
+   ],
+   "legendary_monsters:overgrown_colossus": [
+    {
+     "item": "minecraft:diamond",
+     "count": 2
+    }
+   ]
+  },
+  "dungeon": [
+   {
+    "item": "runes:arcane_stone",
+    "count": 16
+   },
+   {
+    "item": "runes:fire_stone",
+    "count": 16
+   },
+   {
+    "item": "runes:frost_stone",
+    "count": 16
+   },
+   {
+    "item": "runes:healing_stone",
+    "count": 16
+   },
+   {
+    "item": "runes:lightning_stone",
+    "count": 16
+   },
+   {
+    "item": "runes:soul_stone",
+    "count": 16
+   },
+   {
+    "item": "jewelry:ruby",
+    "count": 1
+   },
+   {
+    "item": "jewelry:topaz",
+    "count": 1
+   },
+   {
+    "item": "jewelry:citrine",
+    "count": 1
+   },
+   {
+    "item": "jewelry:jade",
+    "count": 1
+   },
+   {
+    "item": "jewelry:sapphire",
+    "count": 1
+   },
+   {
+    "item": "jewelry:tanzanite",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 8
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "count": 16
+   },
+   {
+    "item": "jewelry:gold_ring",
+    "count": 1
+   }
+  ],
+  "gate": [
+   {
+    "item": "minecraft:diamond",
+    "count": 6
+   },
+   {
+    "item": "jewelry:diamond_ring",
+    "count": 1
+   },
+   {
+    "item": "runes:small_rune_pouch",
+    "count": 1
+   }
+  ]
+ },
+ "2": {
+  "bosses": {
+   "mowziesmobs:ferrous_wroughtnaut": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "mowziesmobs:sculptor": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "legendary_monsters:dune_sentinel": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "legendary_monsters:frostbitten_golem": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "legendary_monsters:cloud_golem": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "block_factorys_bosses:yeti": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "block_factorys_bosses:sandworm": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "monsterexpansion:ignathos": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "cataclysm:coralssus": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ],
+   "threateningly_mobs:ferox_death_worm": [
+    {
+     "item": "minecraft:diamond",
+     "count": 3
+    }
+   ]
+  },
+  "dungeon": [
+   {
+    "item": "runes:arcane_stone",
+    "count": 24
+   },
+   {
+    "item": "runes:fire_stone",
+    "count": 24
+   },
+   {
+    "item": "runes:frost_stone",
+    "count": 24
+   },
+   {
+    "item": "runes:healing_stone",
+    "count": 24
+   },
+   {
+    "item": "runes:lightning_stone",
+    "count": 24
+   },
+   {
+    "item": "runes:soul_stone",
+    "count": 24
+   },
+   {
+    "item": "jewelry:ruby",
+    "count": 2
+   },
+   {
+    "item": "jewelry:topaz",
+    "count": 2
+   },
+   {
+    "item": "jewelry:citrine",
+    "count": 2
+   },
+   {
+    "item": "jewelry:jade",
+    "count": 2
+   },
+   {
+    "item": "jewelry:sapphire",
+    "count": 2
+   },
+   {
+    "item": "jewelry:tanzanite",
+    "count": 2
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 1
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "count": 24
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 10
+   }
+  ],
+  "gate": [
+   {
+    "item": "minecraft:diamond",
+    "count": 8
+   },
+   {
+    "item": "jewelry:ruby_necklace",
+    "count": 1
+   },
+   {
+    "item": "runes:medium_rune_pouch",
+    "count": 1
+   }
+  ]
+ },
+ "3": {
+  "bosses": {
+   "legendary_monsters:lava_eater": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "legendary_monsters:skeletosaurus": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "legendary_monsters:warped_fungussus": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "legendary_monsters:withered_abomination": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "netherman:gilded_golem": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "aether:slider": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "aether:valkyrie_queen": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "aether:sun_spirit": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "minecraft:wither": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ],
+   "cataclysm:wadjet": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 2
+    }
+   ]
+  },
+  "dungeon": [
+   {
+    "item": "runes:arcane_stone",
+    "count": 32
+   },
+   {
+    "item": "runes:fire_stone",
+    "count": 32
+   },
+   {
+    "item": "runes:frost_stone",
+    "count": 32
+   },
+   {
+    "item": "runes:healing_stone",
+    "count": 32
+   },
+   {
+    "item": "runes:lightning_stone",
+    "count": 32
+   },
+   {
+    "item": "runes:soul_stone",
+    "count": 32
+   },
+   {
+    "item": "jewelry:ruby",
+    "count": 2
+   },
+   {
+    "item": "jewelry:topaz",
+    "count": 2
+   },
+   {
+    "item": "jewelry:citrine",
+    "count": 2
+   },
+   {
+    "item": "jewelry:jade",
+    "count": 2
+   },
+   {
+    "item": "jewelry:sapphire",
+    "count": 2
+   },
+   {
+    "item": "jewelry:tanzanite",
+    "count": 2
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 3
+   },
+   {
+    "item": "minecraft:quartz",
+    "count": 24
+   },
+   {
+    "item": "minecraft:netherite_scrap",
+    "count": 1
+   }
+  ],
+  "gate": [
+   {
+    "item": "minecraft:netherite_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:netherite_upgrade_smithing_template",
+    "count": 1
+   },
+   {
+    "item": "runes:large_rune_pouch",
+    "count": 1
+   }
+  ]
+ },
+ "4": {
+  "bosses": {
+   "legendary_monsters:beheaded_knight": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "legendary_monsters:resurrected_knight": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "legendary_monsters:posessed_paladin": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "legendary_monsters:ancient_guardian": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "block_factorys_bosses:kraken": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "monsterexpansion:skrythe": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "monsterexpansion:rakoth": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "eeeabsmobs:nameless_guardian": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "eeeabsmobs:relic_annihilator": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "eeeabsmobs:immortal": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "cataclysm:aptrgangr": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "deeperdarker:stalker": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "ydtwo:twisted_warden": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "threateningly_mobs:terra_dragon_re": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "threateningly_mobs:the_inferno": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ],
+   "threateningly_mobs:ferox_iceworm": [
+    {
+     "item": "minecraft:netherite_scrap",
+     "count": 4
+    }
+   ]
+  },
+  "dungeon": [
+   {
+    "item": "runes:arcane_stone",
+    "count": 48
+   },
+   {
+    "item": "runes:fire_stone",
+    "count": 48
+   },
+   {
+    "item": "runes:frost_stone",
+    "count": 48
+   },
+   {
+    "item": "runes:healing_stone",
+    "count": 48
+   },
+   {
+    "item": "runes:lightning_stone",
+    "count": 48
+   },
+   {
+    "item": "runes:soul_stone",
+    "count": 48
+   },
+   {
+    "item": "jewelry:ruby",
+    "count": 3
+   },
+   {
+    "item": "jewelry:topaz",
+    "count": 3
+   },
+   {
+    "item": "jewelry:citrine",
+    "count": 3
+   },
+   {
+    "item": "jewelry:jade",
+    "count": 3
+   },
+   {
+    "item": "jewelry:sapphire",
+    "count": 3
+   },
+   {
+    "item": "jewelry:tanzanite",
+    "count": 3
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 4
+   },
+   {
+    "item": "minecraft:netherite_scrap",
+    "count": 1
+   },
+   {
+    "item": "minecraft:experience_bottle",
+    "count": 16
+   }
+  ],
+  "gate": [
+   {
+    "item": "minecraft:netherite_ingot",
+    "count": 4
+   },
+   {
+    "item": "jewelry:netherite_ruby_necklace",
+    "count": 1
+   }
+  ]
+ },
+ "5": {
+  "bosses": {
+   "minecraft:ender_dragon": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "legendary_monsters:shulker_mimic": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "legendary_monsters:endersent": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "legendary_monsters:annihilation_pursuer": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "monsterexpansion:rhyza": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "monsterexpansion:leivekilth": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "cataclysm:ender_golem": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "cataclysm:the_harbinger": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "cataclysm:netherite_monstrosity": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "eeeabsmobs:realm_warden": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "threateningly_mobs:titan_rabbit_re": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "threateningly_mobs:abyss_fang": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "cataclysm:the_prowler": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ]
+  },
+  "dungeon": [
+   {
+    "item": "runes:arcane_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:fire_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:frost_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:healing_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:lightning_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:soul_stone",
+    "count": 64
+   },
+   {
+    "item": "jewelry:ruby",
+    "count": 4
+   },
+   {
+    "item": "jewelry:topaz",
+    "count": 4
+   },
+   {
+    "item": "jewelry:citrine",
+    "count": 4
+   },
+   {
+    "item": "jewelry:jade",
+    "count": 4
+   },
+   {
+    "item": "jewelry:sapphire",
+    "count": 4
+   },
+   {
+    "item": "jewelry:tanzanite",
+    "count": 4
+   },
+   {
+    "item": "minecraft:netherite_scrap",
+    "count": 2
+   },
+   {
+    "item": "minecraft:experience_bottle",
+    "count": 32
+   }
+  ],
+  "gate": [
+   {
+    "item": "armory_rpgs:epic_armor_upgrade",
+    "count": 1
+   },
+   {
+    "item": "armory_rpgs:champion_upgrade_crystal",
+    "count": 1
+   }
+  ]
+ },
+ "6": {
+  "bosses": {
+   "cataclysm:ancient_remnant": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "cataclysm:maledictus": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "cataclysm:the_leviathan": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "cataclysm:scylla": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "legendary_monsters:the_obliterator": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "netherman:azazel": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "cataclysm:ignis": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "threateningly_mobs:corrupted_heroicsoul": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "threateningly_mobs:hypocritical_saint": [
+    {
+     "item": "armory_rpgs:champion_upgrade_crystal",
+     "count": 1
+    }
+   ],
+   "cataclysm:kobolediator": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "cataclysm:clawdian": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ],
+   "netherman:bell_guardian": [
+    {
+     "item": "minecraft:netherite_ingot",
+     "count": 1
+    }
+   ]
+  },
+  "dungeon": [
+   {
+    "item": "runes:arcane_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:fire_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:frost_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:healing_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:lightning_stone",
+    "count": 64
+   },
+   {
+    "item": "runes:soul_stone",
+    "count": 64
+   },
+   {
+    "item": "jewelry:ruby",
+    "count": 6
+   },
+   {
+    "item": "jewelry:topaz",
+    "count": 6
+   },
+   {
+    "item": "jewelry:citrine",
+    "count": 6
+   },
+   {
+    "item": "jewelry:jade",
+    "count": 6
+   },
+   {
+    "item": "jewelry:sapphire",
+    "count": 6
+   },
+   {
+    "item": "jewelry:tanzanite",
+    "count": 6
+   },
+   {
+    "item": "minecraft:netherite_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:experience_bottle",
+    "count": 48
+   }
+  ],
+  "gate": [
+   {
+    "item": "armory_rpgs:epic_armor_upgrade",
+    "count": 2
+   },
+   {
+    "item": "minecraft:netherite_block",
+    "count": 1
+   }
+  ]
+ }
+}

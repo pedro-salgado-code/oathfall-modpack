@@ -1,0 +1,1 @@
+{"required": true, "package": "oathfall.raids.mixin", "compatibilityLevel": "JAVA_17", "minVersion": "0.8", "mixins": ["RaidNeedsVillagersMixin", "PickUpMixin"], "injectors": {"defaultRequire": 1}}

@@ -1,0 +1,2 @@
+# Add these lines to parts/quests/source/biomes.toml. Swamps are rare with Terralith, so the nearest Keep Kayra was 10,700 blocks away.
+"dungeons_arise:has_structure/keep_kayra_biomes" = ["terralith:orchid_swamp", "terralith:ice_marsh"]

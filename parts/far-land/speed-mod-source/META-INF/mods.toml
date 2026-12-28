@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_speed"
+version="1.0.2"
+displayName="Oathfall Speed"
+description="Stops Distant Horizons 3.5.0 from keeping one processor core busy while it waits for new land, and keeps its far land visible on Macs."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_speed]]
+modId="distanthorizons"
+mandatory=true
+versionRange="[3.5.0,3.5.1)"
+ordering="AFTER"
+side="BOTH"

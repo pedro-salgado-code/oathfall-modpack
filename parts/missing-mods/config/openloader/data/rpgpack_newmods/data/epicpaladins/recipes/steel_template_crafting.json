@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#T#",
+  "#N#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "tag": "forge:ingots/steel"
+  },
+  "N": {
+   "item": "minecraft:cobblestone"
+  },
+  "T": {
+   "item": "minecraft:iron_block"
+  }
+ },
+ "result": {
+  "item": "epicpaladins:steel_template"
+ }
+}

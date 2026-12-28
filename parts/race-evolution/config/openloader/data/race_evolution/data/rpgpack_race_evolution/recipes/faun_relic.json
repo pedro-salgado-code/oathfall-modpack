@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BTB",
+  "TAT",
+  "BTB"
+ ],
+ "key": {
+  "B": {
+   "item": "block_factorys_bosses:dragon_bone"
+  },
+  "T": {
+   "item": "minecraft:wheat"
+  },
+  "A": {
+   "item": "minecraft:amethyst_block"
+  }
+ },
+ "result": {
+  "item": "elementary_races:faun_relic"
+ }
+}

@@ -1,0 +1,34 @@
+{
+	chapter_groups: [
+		{
+			id: "3226E29F72B912FB"
+			title: "Act 1: The Wild Lands"
+			icon: "minecraft:oak_sapling"
+		}
+		{
+			id: "62D91F3944B2379A"
+			title: "Act 2: Castles and Crypts"
+			icon: "minecraft:chiseled_stone_bricks"
+		}
+		{
+			id: "5BA9196E871116E7"
+			title: "Act 3: Fire and Sky"
+			icon: "minecraft:blaze_powder"
+		}
+		{
+			id: "3A6715043A51EB5F"
+			title: "Act 4: The Deep and the Fallen Kingdom"
+			icon: "minecraft:sculk_shrieker"
+		}
+		{
+			id: "09B66B23EFECC330"
+			title: "Act 5: The End and the Old Powers"
+			icon: "minecraft:ender_eye"
+		}
+		{
+			id: "5BD298D938C4DF27"
+			title: "Act 6: The Last Hunt"
+			icon: "netherman:azazel_trophy"
+		}
+	]
+}

@@ -1,0 +1,132 @@
+{
+ "values": [
+  {
+   "id": "betterdungeons:small_dungeon",
+   "required": false
+  },
+  {
+   "id": "cataclysm:amethyst_nest",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_acacia",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_desert",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_dripstone",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_ice",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_jungle",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_lush",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_mesa",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_mushroom",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_oak",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_overgrown",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_red_desert",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_spruce",
+   "required": false
+  },
+  {
+   "id": "bettermineshafts:mineshaft_spruce_snowy",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:spider_dungeon",
+   "required": false
+  },
+  {
+   "id": "terralith:underground/oak_cabin",
+   "required": false
+  },
+  {
+   "id": "terralith:underground/mining_outpost",
+   "required": false
+  },
+  {
+   "id": "netherman:nether_geyser",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:zombie_dungeon",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:skeleton_dungeon",
+   "required": false
+  },
+  {
+   "id": "terralith:underground/frosted_dungeon",
+   "required": false
+  },
+  {
+   "id": "terralith:underground/sunken_tower",
+   "required": false
+  },
+  {
+   "id": "terralith:underground/old_refinery",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:plague_asylum",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:foundry",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:wrought_chamber",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:castylosaurus_nest",
+   "required": false
+  },
+  {
+   "id": "minecraft:ancient_city",
+   "required": false
+  },
+  {
+   "id": "betterstrongholds:stronghold",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_factory",
+   "required": false
+  },
+  {
+   "id": "netherman:maze",
+   "required": false
+  }
+ ]
+}

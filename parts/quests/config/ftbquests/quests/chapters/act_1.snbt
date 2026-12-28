@@ -1,0 +1,1726 @@
+{
+	id: "309E18D18BFD94D6"
+	group: "3226E29F72B912FB"
+	order_index: 2
+	filename: "act_1"
+	title: "Main Quests"
+	icon: "minecraft:oak_sapling"
+	subtitle: [
+		"Follow the illagers and wake the beast in the snow. Armor to wear: iron."
+		"Start with: Something under the grass"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "6A1553F5B2B35EB3"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_1.png"
+			x: 8.2d
+			y: -1.1d
+			width: 30.8d
+			height: 20.3d
+		}
+	]
+	quests: [
+		{
+			id: "6A1553F5B2B35EB3"
+			title: "Something under the grass"
+			icon: "minecraft:mossy_cobblestone"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"A small dungeon is a closed room of old cobblestone, buried in the ground. You can't see it from above, and it has no door."
+				""
+				"&e1.&r Follow the needle until the distance is almost 0."
+				"&e2.&r Dig down in steps, with torches and a pickaxe. The compass tells you how deep."
+				"&e3.&r Walk into the room and take what is in the chests."
+				""
+				"You also need to defeat 10 zombies. They count anywhere, not only in the dungeon."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass small_dungeon\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass small_dungeon next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "5797FB9154FB55C8"
+					type: "structure"
+					title: "Find a small dungeon (underground)"
+					icon: "minecraft:filled_map"
+					structure: "betterdungeons:small_dungeon"
+				}
+				{
+					id: "5CDBB4EF4221F652"
+					type: "kill"
+					title: "Defeat 10 zombies"
+					entity: "minecraft:zombie"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "0E940EA6883170EE"
+					type: "item"
+					item: "minecraft:torch"
+					count: 32
+				}
+				{
+					id: "2EC495795EC3EDFB"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:unbreaking"
+									lvl: 2
+								}
+							]
+						}
+					}
+				}
+				{
+					id: "5EF208CD5E311B5F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7CBA2E1A6247E68D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "63371516010C240D"
+			title: "Smoke on the horizon"
+			icon: "minecraft:campfire"
+			x: 4.0d
+			y: 0.0d
+			description: [
+				"The illagers have been setting up camps closer and closer to the villages. Raid one and see what they are after."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass campsite\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass campsite next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A1553F5B2B35EB3"
+			]
+			tasks: [
+				{
+					id: "651670774D28F398"
+					type: "structure"
+					title: "Find an illager campsite"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:illager_campsite"
+				}
+				{
+					id: "526E90B1390770CC"
+					type: "kill"
+					title: "Defeat 5 pillagers"
+					entity: "minecraft:pillager"
+					value: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "5145F7114A7C00E2"
+					type: "item"
+					item: "comforts:sleeping_bag_red"
+				}
+				{
+					id: "6F76E05DD2F255F2"
+					type: "item"
+					item: "minecraft:campfire"
+					count: 2
+				}
+				{
+					id: "4E07021BE728DA63"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 8
+				}
+				{
+					id: "1ADB7448425A5A0A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7123D0576B6A2157"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "084A339B96F4273D"
+			title: "The stolen windmill"
+			icon: "minecraft:hay_block"
+			x: 8.0d
+			y: 0.0d
+			description: [
+				"They took a whole windmill and locked its people inside as zombie villagers. A splash potion of weakness and a golden apple can still save them."
+				""
+				"Maps on the walls mark three beasts of the wild. Whoever tames these lands has to face them."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass windmill\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass windmill next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"63371516010C240D"
+			]
+			tasks: [
+				{
+					id: "5205F99FCB62E9DA"
+					type: "structure"
+					title: "Find the illager windmill"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:illager_windmill"
+				}
+				{
+					id: "6D9ACFDBDADB18EF"
+					type: "kill"
+					title: "Defeat 2 vindicators"
+					entity: "minecraft:vindicator"
+					value: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "59A28455371B513B"
+					type: "item"
+					item: "minecraft:hay_block"
+					count: 8
+				}
+				{
+					id: "490010CEED7AC11C"
+					type: "item"
+					item: "minecraft:bread"
+					count: 16
+				}
+				{
+					id: "21F0CDC2E1003266"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "552F5774B8DCAF80"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4004C959251A3E83"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "382618276D86A38B"
+			title: "The Sunbird's throne"
+			icon: "mowziesmobs:sol_visage"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"In the savanna a masked tribe dances around its sun chief. The masks fight as a pack, so thin them out before you step up to the throne."
+				""
+				"&6Umvuthi&r burns whatever stands in front of him. Stay close and keep moving around him."
+				""
+				"&7Wear one of the tribe's masks and they may leave you alone for a while."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass umvuthi\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass umvuthi next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"084A339B96F4273D"
+			]
+			tasks: [
+				{
+					id: "2D928B9AEC858533"
+					type: "structure"
+					title: "Find an Umvuthana grove"
+					icon: "minecraft:filled_map"
+					structure: "mowziesmobs:umvuthana_grove"
+				}
+				{
+					id: "36B43139DD836681"
+					type: "kill"
+					title: "Defeat Umvuthi, the Sunbird"
+					entity: "mowziesmobs:umvuthi"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "57E1B3E1705AA839"
+					type: "item"
+					item: "mowziesmobs:gong"
+				}
+				{
+					id: "23DD7970118C12D1"
+					type: "item"
+					item: "minecraft:acacia_sapling"
+					count: 8
+				}
+				{
+					id: "1709B69877CCE29D"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "555C644B9E2C2491"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26F7DB722C85D450"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "2103AEF4696FC4F4"
+			title: "The beast in the moss"
+			icon: "legendary_monsters:nature_crystal"
+			x: 12.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"Deep in the jungle a temple has grown a guardian. The &aOvergrown Colossus&r sleeps until you come near, and nothing hurts it while it sleeps."
+				""
+				"It drops a nature crystal. Keep it, you can make a friend out of it."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass colossus\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass colossus next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"084A339B96F4273D"
+			]
+			tasks: [
+				{
+					id: "04BBF57EF869DC85"
+					type: "structure"
+					title: "Find a mossy temple"
+					icon: "minecraft:filled_map"
+					structure: "legendary_monsters:mossy_temple"
+				}
+				{
+					id: "423124BC359407D5"
+					type: "kill"
+					title: "Defeat the Overgrown Colossus"
+					entity: "legendary_monsters:overgrown_colossus"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "47225FC3EEB17B93"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "78336D5C9DB3D8BB"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "7C325F03EF3DFC0F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "77BEEC7AF5B3F9D1"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3349A915F7CD0C2F"
+			title: "Claws in the crystal cave"
+			icon: "cataclysm:amethyst_crab_shell"
+			x: 12.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"Under the lush caves something has been eating the amethyst. The &dAmethyst Crab&r digs itself in and comes up below your feet, so do not stand still."
+				""
+				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass crab\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass crab next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"084A339B96F4273D"
+			]
+			tasks: [
+				{
+					id: "03EE4004862EDD69"
+					type: "structure"
+					title: "Find an amethyst nest (underground)"
+					icon: "minecraft:filled_map"
+					structure: "cataclysm:amethyst_nest"
+				}
+				{
+					id: "211157518492F172"
+					type: "kill"
+					title: "Defeat the Amethyst Crab"
+					entity: "cataclysm:amethyst_crab"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7CEA5C27A3A9EB8B"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+				}
+				{
+					id: "76328400760D1960"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "6268E60A53A14BF0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "19715F79448CC3FF"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "5625B3A852FAB433"
+			title: "Frostmaw"
+			icon: "mowziesmobs:ice_crystal"
+			x: 16.0d
+			y: 0.0d
+			shape: "gear"
+			size: 2.5d
+			subtitle: "Gate boss of Act 1"
+			description: [
+				"In the far snow a giant sleeps around a crystal of ice that never melts. While &bFrostmaw&r lies there, no one crosses to the old kingdoms beyond."
+				""
+				"Arrows bounce off its fur, but fire hurts it more than anything else. Its breath freezes you where you stand, so get out from in front of it."
+				""
+				"Defeat it to open &6Act 2&r."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass frostmaw\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass frostmaw next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"382618276D86A38B"
+				"2103AEF4696FC4F4"
+				"3349A915F7CD0C2F"
+			]
+			tasks: [
+				{
+					id: "63AC8E4000981A35"
+					type: "structure"
+					title: "Find Frostmaw's lair"
+					icon: "minecraft:filled_map"
+					structure: "mowziesmobs:frostmaw_spawn"
+				}
+				{
+					id: "250DE1CFE7CA06CF"
+					type: "kill"
+					title: "Defeat Frostmaw"
+					entity: "mowziesmobs:frostmaw"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3E408A2F09174D49"
+					type: "item"
+					item: "elementary_races:racial_seal"
+				}
+				{
+					id: "6472DC9464732876"
+					type: "choice"
+					table_id: 3071433089821411874L
+				}
+				{
+					id: "2F4768EADE14EFDE"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "06CC13D52424B107"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "4F12F54FA580ADF5"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "4B9A25720C5047BA"
+			title: "Forgotten rails"
+			icon: "minecraft:rail"
+			x: 0.0d
+			y: -2.0d
+			description: [
+				"Every land has its own kind of mineshaft here: jungle, ice, mushroom, desert and more. Walk one and bring back some rails."
+				""
+				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mineshaft\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mineshaft next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A1553F5B2B35EB3"
+			]
+			tasks: [
+				{
+					id: "324BEA39852A9605"
+					type: "structure"
+					title: "Find a mineshaft (underground)"
+					icon: "minecraft:filled_map"
+					structure: "#quests:mineshaft"
+				}
+			]
+			rewards: [
+				{
+					id: "217FD85CD8364423"
+					type: "item"
+					item: "minecraft:rail"
+					count: 32
+				}
+				{
+					id: "6FF62114BDD339D9"
+					type: "item"
+					item: "minecraft:powered_rail"
+					count: 8
+				}
+				{
+					id: "24FD3A5CF5B20D06"
+					type: "item"
+					item: "minecraft:minecart"
+				}
+				{
+					id: "2A7B7778913A246B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "16CD40363DC185BE"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "669B34E6681189B7"
+			title: "Eight legs too many"
+			icon: "minecraft:cobweb"
+			x: 0.0d
+			y: -4.0d
+			description: [
+				"A nest of tunnels wrapped in web. Bring milk against the poison and shears or a sword for the webs."
+				""
+				"&bThis place is under the ground.&r Part of it often reaches the surface, so look for an opening near the needle before you dig. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass spider_dungeon\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass spider_dungeon next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4B9A25720C5047BA"
+			]
+			tasks: [
+				{
+					id: "5C69BA226803EE88"
+					type: "structure"
+					title: "Find a spider dungeon (underground)"
+					icon: "minecraft:filled_map"
+					structure: "betterdungeons:spider_dungeon"
+				}
+				{
+					id: "317FCB84B2B01F71"
+					type: "kill"
+					title: "Defeat 10 cave spiders"
+					entity: "minecraft:cave_spider"
+					value: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "0D7BA4ED5536C682"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:bane_of_arthropods"
+									lvl: 3
+								}
+							]
+						}
+					}
+				}
+				{
+					id: "531174A9AF21BDBA"
+					type: "item"
+					item: "minecraft:milk_bucket"
+				}
+				{
+					id: "2D0BA79100ADA237"
+					type: "item"
+					item: "minecraft:string"
+					count: 16
+				}
+				{
+					id: "2BDACA3DD78B879E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "24ED0F653A554C45"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "750688672B049491"
+			title: "A cabin with no sky"
+			icon: "minecraft:glow_berries"
+			x: -2.0d
+			y: -2.0d
+			description: [
+				"Someone liked the lush caves so much that they moved in."
+				""
+				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass deep_cabin\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass deep_cabin next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4B9A25720C5047BA"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "02E3FE3EF7B8FBE8"
+					type: "structure"
+					title: "Find an underground cabin"
+					icon: "minecraft:filled_map"
+					structure: "terralith:underground/oak_cabin"
+				}
+			]
+			rewards: [
+				{
+					id: "6BD0EFAFBC234A03"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 6
+				}
+				{
+					id: "71F9729CCF2B5C17"
+					type: "item"
+					item: "minecraft:bookshelf"
+					count: 3
+				}
+				{
+					id: "53BA40BB6D38CAB7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5DE98B38E3EA92E6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "433F3F8F40CB770C"
+			title: "The last miners"
+			icon: "minecraft:lantern"
+			x: -2.0d
+			y: -4.0d
+			description: [
+				"Far down in the deep caves the miners built an outpost. Nobody has heard from them in years."
+				""
+				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mining_outpost\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mining_outpost next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"669B34E6681189B7"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "41AB8F5894F14BED"
+					type: "structure"
+					title: "Find a mining outpost (underground)"
+					icon: "minecraft:filled_map"
+					structure: "terralith:underground/mining_outpost"
+				}
+			]
+			rewards: [
+				{
+					id: "622783CF9925F0E0"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 12
+				}
+				{
+					id: "50618D1F5AF8A337"
+					type: "item"
+					item: "minecraft:coal"
+					count: 32
+				}
+				{
+					id: "3B6163319C15B18E"
+					type: "item"
+					item: "minecraft:tnt"
+					count: 4
+				}
+				{
+					id: "184ED968A9732E7C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "171E6397405721F6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "0017DEA7770F7ECF"
+			title: "One for the road"
+			icon: "minecraft:honey_bottle"
+			x: 4.0d
+			y: -2.0d
+			description: [
+				"The best stew in the forest, they say. Lately some of the guests have been carrying axes. Look upstairs too."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass pub\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass pub next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"63371516010C240D"
+			]
+			tasks: [
+				{
+					id: "445924776A5EF5F2"
+					type: "structure"
+					title: "Find the Greenwood pub"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:greenwood_pub"
+				}
+			]
+			rewards: [
+				{
+					id: "07A357DF07855FA8"
+					type: "item"
+					item: "minecraft:honey_bottle"
+					count: 4
+				}
+				{
+					id: "04551739483FB249"
+					type: "item"
+					item: "minecraft:baked_potato"
+					count: 16
+				}
+				{
+					id: "64F17BD88C0C4D0A"
+					type: "item"
+					item: "minecraft:painting"
+					count: 3
+				}
+				{
+					id: "1AD47D2F30727581"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2E9EE1CE8ADF13D1"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "44665F5E98851B8D"
+			title: "Friends of the forest"
+			icon: "minecraft:oak_leaves"
+			x: 4.0d
+			y: -4.0d
+			description: [
+				"Druids live in the woods and keep to themselves. Visit their camp and look at how they fight. Their path is open to you as well."
+				""
+				"They also know the way to someone you should meet. Claim the map in the rewards."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass druid_camp\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass druid_camp next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0017DEA7770F7ECF"
+			]
+			tasks: [
+				{
+					id: "07DB6D04E04A0C8E"
+					type: "structure"
+					title: "Find a druid camp"
+					icon: "minecraft:filled_map"
+					structure: "druids:druid_camp"
+				}
+			]
+			rewards: [
+				{
+					id: "23036C63B97AAAFE"
+					type: "item"
+					item: "saintsdragons:ivy_house_map"
+				}
+				{
+					id: "7198731A337412F8"
+					type: "choice"
+					title: "Choose one"
+					table_id: 550057541148662161L
+				}
+				{
+					id: "19A0A1EB90E11F4F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "45AA10CF93842D73"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "009C398466693E00"
+			title: "The preacher"
+			icon: "minecraft:candle"
+			x: 6.0d
+			y: -2.0d
+			description: [
+				"A lonely house, a lonely preacher, and a name he will not stop saying: &4Azazel&r. Remember it. You will hear it again much later."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass preacher\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass preacher next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0017DEA7770F7ECF"
+			]
+			tasks: [
+				{
+					id: "637F9FAB87471716"
+					type: "structure"
+					title: "Find the preacher's house"
+					icon: "minecraft:filled_map"
+					structure: "netherman:believer_house"
+				}
+			]
+			rewards: [
+				{
+					id: "61DC99AAE3C8D2C4"
+					type: "item"
+					item: "minecraft:candle"
+					count: 8
+				}
+				{
+					id: "2B6C627761757F22"
+					type: "item"
+					item: "minecraft:book"
+					count: 6
+				}
+				{
+					id: "50CB09B7717D4321"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6E107C6ED9340F81"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "661D15D58F92D4C1"
+			title: "Where the ground boils"
+			icon: "minecraft:magma_block"
+			x: 6.0d
+			y: -4.0d
+			description: [
+				"In a few places the Nether leaks into our world. The preacher says it is a sign."
+				""
+				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass geyser\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass geyser next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"009C398466693E00"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "662A7ECF65872BF3"
+					type: "structure"
+					title: "Find a Nether geyser (underground)"
+					icon: "minecraft:filled_map"
+					structure: "netherman:nether_geyser"
+				}
+			]
+			rewards: [
+				{
+					id: "3BE0CDE5A605B3A1"
+					type: "item"
+					item: "minecraft:magma_block"
+					count: 16
+				}
+				{
+					id: "226E7957E1222721"
+					type: "item"
+					item: "minecraft:blackstone"
+					count: 32
+				}
+				{
+					id: "36493D4BE06D905A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7BBCA3BBBF3E58D9"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3370DE14E94142D4"
+			title: "Light on the shore"
+			icon: "minecraft:sea_lantern"
+			x: 4.0d
+			y: -6.0d
+			description: [
+				"Climb to the top and look at the sea. Things sail out there that you do not want to meet yet."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass lighthouse\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass lighthouse next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"44665F5E98851B8D"
+			]
+			tasks: [
+				{
+					id: "1B72182E598CC4E0"
+					type: "structure"
+					title: "Find a lighthouse"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:lighthouse"
+				}
+			]
+			rewards: [
+				{
+					id: "044CDB00B96F310F"
+					type: "item"
+					item: "minecraft:sea_lantern"
+					count: 6
+				}
+				{
+					id: "5ECAC8AC5AC84BAE"
+					type: "item"
+					item: "minecraft:oak_boat"
+				}
+				{
+					id: "3BD585F27CDFAD48"
+					type: "item"
+					item: "minecraft:spyglass"
+				}
+				{
+					id: "7B67C0CD128B44A7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5CCD645607A11BF2"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3D7FD13B333EA3E8"
+			title: "Gone fishing"
+			icon: "minecraft:fishing_rod"
+			x: 2.0d
+			y: -6.0d
+			description: [
+				"A quiet hut by the beach. Sit down for a while and catch something."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fishing_hut\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fishing_hut next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"3370DE14E94142D4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "2EFFFBEC7C60005C"
+					type: "structure"
+					title: "Find a fishing hut"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:fishing_hut"
+				}
+				{
+					id: "236D6151EBAF8AF2"
+					type: "stat"
+					title: "Catch 10 fish"
+					icon: "minecraft:chest"
+					stat: "minecraft:fish_caught"
+					value: 10
+				}
+			]
+			rewards: [
+				{
+					id: "645C009BA7969AAF"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1
+						tag: {
+							StoredEnchantments: [
+								{
+									id: "minecraft:lure"
+									lvl: 2
+								}
+							]
+						}
+					}
+				}
+				{
+					id: "62646DC6B126CFF1"
+					type: "item"
+					item: "minecraft:cooked_salmon"
+					count: 12
+				}
+				{
+					id: "38364E6231CFF2E4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "15AC3FE55727A8F2"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4EFCDC489A4AD6CB"
+			title: "A bath full of ghosts"
+			icon: "minecraft:water_bucket"
+			x: 8.0d
+			y: -4.0d
+			description: [
+				"It was the pride of the kingdom once. The water is still warm, but the guests are long dead, and there is a lot of treasure behind them."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass bathhouse\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass bathhouse next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"1E786CCE0D95F0F6"
+			]
+			tasks: [
+				{
+					id: "2E448D76562EE558"
+					type: "structure"
+					title: "Find the bathhouse"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:bathhouse"
+				}
+			]
+			rewards: [
+				{
+					id: "10B4CA99E682E433"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:regeneration"
+						}
+					}
+				}
+				{
+					id: "3FD53A3E21DF71D9"
+					type: "item"
+					item: "minecraft:soul_lantern"
+					count: 4
+				}
+				{
+					id: "3971E107CDA60A8A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0FA8541507D96EC7"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "53ECB9B337A26317"
+			title: "Up in the air"
+			icon: "icarus:white_feathered_wings"
+			x: 8.0d
+			y: -6.0d
+			description: [
+				"Look up! An airship hangs over the land. Fly up with your wings or use the ladder below it, and mind the crew."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass blimp\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass blimp next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4EFCDC489A4AD6CB"
+			]
+			tasks: [
+				{
+					id: "5E47979993777BC9"
+					type: "structure"
+					title: "Find a small blimp"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:small_blimp"
+				}
+			]
+			rewards: [
+				{
+					id: "35FAC35336241F49"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 24
+				}
+				{
+					id: "4C0BFC2572506C5F"
+					type: "item"
+					item: "minecraft:white_wool"
+					count: 16
+				}
+				{
+					id: "1C9EA9926A96AC86"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0F5EAE0C1C5B8294"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1E786CCE0D95F0F6"
+			title: "Travelling merchants"
+			icon: "minecraft:emerald"
+			x: 8.0d
+			y: -2.0d
+			description: [
+				"Tents, lamps and good prices. Do some business while you are there."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass merchant\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass merchant next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"084A339B96F4273D"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "761C83491212BC02"
+					type: "structure"
+					title: "Find a merchant campsite"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:merchant_campsite"
+				}
+				{
+					id: "1C7EE654E2BC807E"
+					type: "stat"
+					title: "Trade 5 times with villagers"
+					icon: "minecraft:chest"
+					stat: "minecraft:traded_with_villager"
+					value: 5
+				}
+			]
+			rewards: [
+				{
+					id: "1C844F453BAB2C5F"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 12
+				}
+				{
+					id: "0A901CC708E24A56"
+					type: "item"
+					item: "minecraft:lead"
+					count: 2
+				}
+				{
+					id: "772FF43AB2A4E505"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "45E633B0FD3AA250"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3169043EA5AE03F2"
+			title: "The house with the red roof"
+			icon: "minecraft:red_mushroom_block"
+			x: 10.0d
+			y: -6.0d
+			description: [
+				"It looks like it came out of a story. It is the kind of story where someone gets eaten."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mushroom_house\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mushroom_house next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"53ECB9B337A26317"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1C9C1DE1FC99C175"
+					type: "structure"
+					title: "Find a mushroom house"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:mushroom_house"
+				}
+			]
+			rewards: [
+				{
+					id: "2CBEE10C230D0E18"
+					type: "item"
+					item: "minecraft:mushroom_stew"
+				}
+				{
+					id: "4209F23BB4EA94BC"
+					type: "item"
+					item: "minecraft:red_mushroom_block"
+					count: 16
+				}
+				{
+					id: "103C0F5AA259352B"
+					type: "item"
+					item: "minecraft:mushroom_stem"
+					count: 8
+				}
+				{
+					id: "01695BB8A80435C7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "7FE2A37D74627850"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "372EC5B19E9D9A73"
+			title: "Branches and bones"
+			icon: "minecraft:jungle_log"
+			x: 10.0d
+			y: -4.0d
+			description: [
+				"High in the jungle someone built a home between the branches. The new owners do not breathe."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass tree_house\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass tree_house next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4EFCDC489A4AD6CB"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "39C1237C5E03EAB6"
+					type: "structure"
+					title: "Find a jungle tree house"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:jungle_tree_house"
+				}
+			]
+			rewards: [
+				{
+					id: "263C03D923094092"
+					type: "item"
+					item: "minecraft:jungle_sapling"
+					count: 8
+				}
+				{
+					id: "12191DFF7D559B9D"
+					type: "item"
+					item: "minecraft:scaffolding"
+					count: 32
+				}
+				{
+					id: "6E965C84AA192241"
+					type: "item"
+					item: "minecraft:cocoa_beans"
+					count: 16
+				}
+				{
+					id: "0A8993C4E678FC8D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0B0275B4E98A3485"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "7A5BC45635F27949"
+			title: "Make a wish"
+			icon: "minecraft:gold_nugget"
+			x: 10.0d
+			y: -2.0d
+			description: [
+				"Throw something in and wish for a legendary drop. It cannot hurt."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass wishing_well\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass wishing_well next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"1E786CCE0D95F0F6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "581391E77BC8585E"
+					type: "structure"
+					title: "Find the wishing well"
+					icon: "minecraft:filled_map"
+					structure: "dungeons_arise:wishing_well"
+				}
+			]
+			rewards: [
+				{
+					id: "0CA85BD9387A2DCC"
+					type: "choice"
+					title: "Choose one"
+					table_id: 5370095094333115947L
+				}
+				{
+					id: "4CAAC847CAB260E3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "0165DF1EC34873B3"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "17D2994E5D411510"
+			title: "Lodge in the valley"
+			icon: "minecraft:spruce_door"
+			x: 12.0d
+			y: -6.0d
+			description: [
+				"A warm lodge in a clearing between the mountains. One of the best views in the world comes with it."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass valley_lodge\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass valley_lodge next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"3169043EA5AE03F2"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "589C1B9C55796F77"
+					type: "structure"
+					title: "Find a valley lodge"
+					icon: "minecraft:filled_map"
+					structure: "terralith:valley_lodge"
+				}
+			]
+			rewards: [
+				{
+					id: "034ACD28601D0E71"
+					type: "item"
+					item: "minecraft:spruce_log"
+					count: 32
+				}
+				{
+					id: "3C2BF019C67B3E2A"
+					type: "item"
+					item: "comforts:hammock_green"
+				}
+				{
+					id: "3F1023F280ACA4F8"
+					type: "item"
+					item: "minecraft:cooked_mutton"
+					count: 8
+				}
+				{
+					id: "3453944789168351"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6AEEBB88DC068B8E"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "31AB7808EE53A58B"
+			title: "Shade in the desert"
+			icon: "minecraft:cactus"
+			x: 14.0d
+			y: -6.0d
+			description: [
+				"The last stop before the deep desert. Fill your bottles. The sand moves out there, and in Act 2 you will find out why."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass desert_outpost\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass desert_outpost next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"17D2994E5D411510"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "4F6B22C5413D1B39"
+					type: "structure"
+					title: "Find a desert outpost"
+					icon: "minecraft:filled_map"
+					structure: "terralith:desert_outpost"
+				}
+			]
+			rewards: [
+				{
+					id: "7C4A90FA8DF9D922"
+					type: "item"
+					item: "comforts:hammock_yellow"
+				}
+				{
+					id: "313C3DCB21BCF4CF"
+					type: "item"
+					item: "minecraft:terracotta"
+					count: 32
+				}
+				{
+					id: "490590277EFD5664"
+					type: "item"
+					item: "minecraft:cactus"
+					count: 8
+				}
+				{
+					id: "1448DA66D2B44210"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "39AEE3A002ED1462"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "6C69E72352ADFDF6"
+			title: "Something is cooking"
+			icon: "minecraft:cauldron"
+			x: 16.0d
+			y: -6.0d
+			description: [
+				"Follow the smell into the swamp. Do not drink anything you are offered."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass witch_hut\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass witch_hut next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"31AB7808EE53A58B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "295C11BC05F39E3F"
+					type: "structure"
+					title: "Find a witch's hut"
+					icon: "minecraft:filled_map"
+					structure: "terralith:witch_hut"
+				}
+				{
+					id: "6D1740D14E4F6210"
+					type: "kill"
+					title: "Defeat 1 witch"
+					entity: "minecraft:witch"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "52BBEE0775B343FF"
+					type: "choice"
+					title: "Choose one"
+					table_id: 4792519055227547481L
+				}
+				{
+					id: "502DE01C4A7F6282"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "1FF8C1F0F0477A30"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "0EAC733A85F9E484"
+			title: "Cold comfort"
+			icon: "minecraft:snowball"
+			x: 18.0d
+			y: -6.0d
+			description: [
+				"A hut in a chasm of ice. Whoever lived here was watching something big sleep."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass glacial_hut\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass glacial_hut next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6C69E72352ADFDF6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0E3ED695924DC37E"
+					type: "structure"
+					title: "Find a glacial hut"
+					icon: "minecraft:filled_map"
+					structure: "terralith:glacial_hut"
+				}
+			]
+			rewards: [
+				{
+					id: "278A48E0234FF5C0"
+					type: "item"
+					item: "minecraft:packed_ice"
+					count: 32
+				}
+				{
+					id: "3D29050F233BA005"
+					type: "item"
+					item: "minecraft:sweet_berries"
+					count: 16
+				}
+				{
+					id: "48C7CDD83BA06733"
+					type: "item"
+					item: "minecraft:powder_snow_bucket"
+				}
+				{
+					id: "23DDD9A8B27100DD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "54725660BB536675"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "136C45AF04D30560"
+			title: "What is that thing?"
+			icon: "minecraft:sea_pickle"
+			x: 0.0d
+			y: -6.0d
+			description: [
+				"The fishermen swear there is a sea cucumber down there as long as a boat. Take a deep breath and find out."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass sea_cucumber\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass sea_cucumber next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"3D7FD13B333EA3E8"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "0446AB53B2FE2F7C"
+					type: "structure"
+					title: "Find a giant sea cucumber nest"
+					icon: "minecraft:filled_map"
+					structure: "threateningly_mobs:sea_cucumber_nest"
+				}
+			]
+			rewards: [
+				{
+					id: "5A07C4238850963D"
+					type: "item"
+					item: "minecraft:sea_pickle"
+					count: 16
+				}
+				{
+					id: "3A19CCBC2B36F279"
+					type: "item"
+					item: "minecraft:prismarine_shard"
+					count: 8
+				}
+				{
+					id: "4067339D03BFCA84"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+				}
+				{
+					id: "26F040EABF2F0DF1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "45C5C89BF93768F8"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "2797C37372321A70"
+			title: "The sorcerer next door"
+			icon: "minecraft:purple_banner"
+			x: 18.0d
+			y: -4.0d
+			description: [
+				"Not every illager lives in a camp. This one studies alone in a dark forest and does not like visitors."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass sorcerer_hut\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass sorcerer_hut next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6C69E72352ADFDF6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "5E7C8D8A91D60CBA"
+					type: "structure"
+					title: "Find a sorcerer's hut"
+					icon: "minecraft:filled_map"
+					structure: "illagerinvasion:sorcerer_hut"
+				}
+				{
+					id: "236EFDBAF7597C5F"
+					type: "kill"
+					title: "Defeat 1 sorcerer"
+					entity: "illagerinvasion:sorcerer"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7D4BC1EDEE6038FE"
+					type: "choice"
+					title: "Choose one"
+					table_id: 8417231718425156495L
+				}
+				{
+					id: "6A42A4D744037786"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "6F51397801983273"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 2
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

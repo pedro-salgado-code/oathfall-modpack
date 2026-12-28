@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_stable"
+version="1.0.0"
+displayName="Oathfall Stable"
+description="Stops the crash 'Accessing LegacyRandomSource from multiple threads', which came when mods used the world's random numbers while new land was being created."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_stable]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

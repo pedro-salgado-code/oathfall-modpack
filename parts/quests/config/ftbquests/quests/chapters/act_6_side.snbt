@@ -1,0 +1,528 @@
+{
+	id: "1AA1B5D12FD0BD15"
+	group: "5BD298D938C4DF27"
+	order_index: 13
+	filename: "act_6_side"
+	title: "Side Quests"
+	icon: "minecraft:beacon"
+	subtitle: [
+		"The greatest gear, and the last things worth bragging about."
+		"Start with: Dressed for the end"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "4B24056E68B1FE11"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_quests:textures/act_6_side.png"
+			x: 3.6d
+			y: 1.5d
+			width: 25.667d
+			height: 14.7d
+		}
+	]
+	quests: [
+		{
+			id: "4B24056E68B1FE11"
+			title: "Dressed for the end"
+			icon: "armory_rpgs:destroyer_armor_chest"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.5d
+			description: [
+				"Finish the upgrade of your class set, all four pieces. The five lords drop the crystals and upgrades you still need."
+				""
+				"There are several great sets for each class. Read what the full set does before you choose. Some change how you play."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "1BBDA1CC84150766"
+					type: "checkmark"
+					title: "I wear a full upgraded set"
+				}
+			]
+			rewards: [
+				{
+					id: "55E2B7741EC50911"
+					type: "item"
+					item: "armory_rpgs:epic_armor_upgrade"
+				}
+				{
+					id: "312FE55BDDF1FAFD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5518E2788055F9E1"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "474BA16A95D18278"
+			title: "A weapon with a name"
+			icon: "arsenal:unique_longsword_sw"
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Legendary weapons drop from the bosses of this act, about one from each. Most of them have a power of their own."
+				""
+				"Got one for the wrong class? Two legendaries you do not want and a netherite weapon of your class make a legendary of your weapon type. A stonecutter swaps it for another one of the same type, but that takes the enchantments off, so enchant it last."
+			]
+			dependencies: [
+				"4B24056E68B1FE11"
+			]
+			tasks: [
+				{
+					id: "0143AA8038DDC50E"
+					type: "checkmark"
+					title: "I carry a legendary weapon"
+				}
+			]
+			rewards: [
+				{
+					id: "0C0EBE8EEC32049A"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+					count: 2
+				}
+				{
+					id: "29FD5EE0BBD75196"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "5BB009513BAE4E49"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "5313A0833CE76571"
+			title: "Still warm"
+			icon: "cataclysm:ignitium_chestplate"
+			x: 5.0d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"The champion of the arena leaves metal that never cools. With &6ignitium&r you can turn netherite armor into a set that answers every hit with fire."
+				""
+				"It is one of the toughest sets in the world, and it goes well with your last fight."
+			]
+			dependencies: [
+				"702FCE0CD2FE3203"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1508F27D197DDEF3"
+					type: "item"
+					item: "cataclysm:ignitium_ingot"
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2A43F4E8090BDD32"
+					type: "item"
+					item: "minecraft:magma_cream"
+					count: 16
+				}
+				{
+					id: "50E0352CCBB9E707"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "2B8FA48AB2AB521B"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "0A62E967FCD6DFA5"
+			title: "A light you can see from anywhere"
+			icon: "minecraft:beacon"
+			x: 7.5d
+			y: 0.0d
+			shape: "rsquare"
+			description: [
+				"Build a beacon on the full pyramid of 164 blocks at your base. Iron is fine. Nobody has to know."
+				""
+				"If you ever get lost out there, you will find the light."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "600B4B91A1073EB1"
+					type: "advancement"
+					title: "Bring a beacon to full power"
+					icon: "minecraft:beacon"
+					advancement: "minecraft:nether/create_full_beacon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "73B32D56103BE241"
+					type: "item"
+					item: "minecraft:nether_star"
+				}
+				{
+					id: "7EA331B31ABCDDF7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "110C0B32FBB4D900"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "70EB0C3EB246F36D"
+			title: "Legend of the hunt"
+			icon: "minecraft:netherite_sword"
+			x: 0.0d
+			y: 2.5d
+			shape: "diamond"
+			description: [
+				"Three thousand monsters and animals since the first night. They tell stories about you now, too."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "652141A655E5411A"
+					type: "stat"
+					title: "Defeat 3,000 creatures"
+					icon: "minecraft:chest"
+					stat: "minecraft:mob_kills"
+					value: 3000
+				}
+			]
+			rewards: [
+				{
+					id: "1002062C7CAA7249"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "6B816BCAC51FBAD2"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6751D604AED83781"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3E5A8198E4975487"
+			title: "The summit"
+			icon: "cataclysm:the_incinerator"
+			x: 2.5d
+			y: 2.5d
+			shape: "diamond"
+			description: [
+				"Each of the great beasts and lords has its own page in the advancement screen, under Cataclysm. Fill every page."
+				""
+				"You have done most of it already. Look there to see who is missing."
+			]
+			dependencies: [
+				"702FCE0CD2FE3203"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "14C6198B2FE97C3E"
+					type: "advancement"
+					title: "Defeat every great boss of the Cataclysm"
+					icon: "cataclysm:the_incinerator"
+					advancement: "cataclysm:kill_all_bosses"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "287FE1CBCA6CD7CE"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "02F4A3E05C930C2B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "3066B4D857D354A4"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "5460C0D2254B8FD0"
+			title: "Been everywhere"
+			icon: "minecraft:diamond_boots"
+			x: 5.0d
+			y: 2.5d
+			shape: "diamond"
+			description: [
+				"Walk two hundred kilometers in total. On foot, not on wings. Somebody has to see the flowers."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "15FC0A9C96BBA227"
+					type: "stat"
+					title: "Walk 200 kilometers"
+					icon: "minecraft:chest"
+					stat: "minecraft:walk_one_cm"
+					value: 20000000
+				}
+			]
+			rewards: [
+				{
+					id: "7C274B17C527F73C"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 64
+				}
+				{
+					id: "759432BDE1D5CD37"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "1205931E1EC0D57E"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "352C71DBBD9DE6E2"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "765262C4E12B117C"
+			title: "Caves and cliffs"
+			icon: "minecraft:water_bucket"
+			x: 0.0d
+			y: 5.0d
+			shape: "diamond"
+			description: [
+				"Fall from the build limit to the bottom of the world and survive. Wings are for people with less confidence and no water bucket."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "27427869C070FF41"
+					type: "advancement"
+					title: "Fall from the top of the world to the bottom and live"
+					icon: "minecraft:water_bucket"
+					advancement: "minecraft:adventure/fall_from_world_height"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "557822C0064A8509"
+					type: "item"
+					item: "minecraft:slime_block"
+					count: 8
+				}
+				{
+					id: "1B0DBEEEDEFB735E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "732852C85BBB51BA"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1DEC3095F46A5060"
+			title: "Serious dedication"
+			icon: "minecraft:netherite_hoe"
+			x: 2.5d
+			y: 5.0d
+			shape: "diamond"
+			description: [
+				"You could have upgraded a weapon. You could have upgraded armor. Upgrade a hoe instead and think about your life."
+				""
+				"We pay you back the netherite. Nobody should suffer for a joke."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "79966B1BF4B6A6E6"
+					type: "advancement"
+					title: "Upgrade a hoe to netherite"
+					icon: "minecraft:netherite_hoe"
+					advancement: "minecraft:husbandry/obtain_netherite_hoe"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3533ACD5C56F7798"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 64
+				}
+				{
+					id: "63ED50FBBCD4FB57"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+				}
+				{
+					id: "6DF03B4C39C62E1C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "77AEA04A41F52E84"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "01CF9F56A3003B21"
+			title: "Dead center"
+			icon: "minecraft:target"
+			x: 5.0d
+			y: 5.0d
+			shape: "diamond"
+			description: [
+				"Hit the middle of a target block with an arrow from at least 30 blocks away."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "52E39ED94FF40FED"
+					type: "advancement"
+					title: "Hit a bullseye from 30 blocks"
+					icon: "minecraft:target"
+					advancement: "minecraft:adventure/bullseye"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "54965DDEC52B6326"
+					type: "item"
+					item: "minecraft:spectral_arrow"
+					count: 32
+				}
+				{
+					id: "0A4C08ABC34B3130"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1480DA20FDD66F30"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "51C5A8296A032CE7"
+			title: "One for the wall"
+			icon: "minecraft:painting"
+			x: 7.5d
+			y: 5.0d
+			shape: "diamond"
+			description: [
+				"Put on your best armor, get everyone together somewhere beautiful and take a picture. F2 saves it."
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "58968D02FCBD6877"
+					type: "checkmark"
+					title: "We look great"
+				}
+			]
+			rewards: [
+				{
+					id: "58D7588382F6344A"
+					type: "item"
+					item: "minecraft:painting"
+					count: 4
+				}
+				{
+					id: "3B5411C0771778D4"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 16
+				}
+				{
+					id: "2222AD6CB226D1F7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "500E03284DC91839"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 8
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/spear"
+ },
+ "result": "arsenal:unique_spear_2",
+ "count": 1
+}

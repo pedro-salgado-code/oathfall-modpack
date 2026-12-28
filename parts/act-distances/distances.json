@@ -1,0 +1,7 @@
+{
+ "2": {"min": 800, "places": ["legendary_monsters:ruined_pyramid", "legendary_monsters:cloudy_temple", "legendary_monsters:frostbitten_temple", "block_factorys_bosses:dragon_tower", "block_factorys_bosses:sandworm_nest", "block_factorys_bosses:yeti_hideout", "mowziesmobs:wrought_chamber", "mowziesmobs:monastery", "monsterexpansion:ignathos_structure"]},
+ "3": {"min": 1400, "places": ["cataclysm:desert_site"]},
+ "4": {"min": 2000, "places": ["legendary_monsters:collapsed_kingdom", "legendary_monsters:ancient_stronghold", "block_factorys_bosses:kraken_ship", "eeeabsmobs:coreforge_ruins", "minecraft:ancient_city", "threateningly_mobs:forestpalace", "threateningly_mobs:flamepalace", "threateningly_mobs:icepalace", "cataclysm:abandoned_temple", "monsterexpansion:skrythe_structure", "monsterexpansion:rakoth_structure"]},
+ "5": {"min": 2800, "places": ["cataclysm:ancient_factory", "monsterexpansion:leivekilth_structure"]},
+ "6": {"min": 3500, "places": ["cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:sunken_city", "cataclysm:acropolis", "netherman:maze"]}
+}

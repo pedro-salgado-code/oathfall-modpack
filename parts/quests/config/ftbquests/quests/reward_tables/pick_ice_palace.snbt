@@ -1,0 +1,30 @@
+{
+	id: "31AF51D5174A9D94"
+	order_index: 23
+	title: "Choose one"
+	icon: "minecraft:packed_ice"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:frost_stone"
+			count: 64
+		}
+		{
+			item: "relics_rpgs:medium_proc_frost_power"
+		}
+		{
+			item: {
+				id: "minecraft:enchanted_book"
+				Count: 1
+				tag: {
+					StoredEnchantments: [
+						{
+							id: "minecraft:frost_walker"
+							lvl: 2
+						}
+					]
+				}
+			}
+		}
+	]
+}

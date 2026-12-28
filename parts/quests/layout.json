@@ -1,0 +1,3659 @@
+{
+ "getting_started": {
+  "group": "",
+  "title": "Getting Started",
+  "goal": "Set up your hero, then open Act 1.",
+  "start": "welcome",
+  "labels": [
+   {
+    "text": "Your hero",
+    "y": 0.0
+   },
+   {
+    "text": "First steps",
+    "y": 2.5
+   },
+   {
+    "text": "Around you",
+    "y": 5.0
+   },
+   {
+    "text": "Make it yours",
+    "y": 7.5
+   }
+  ],
+  "missions": [
+   {
+    "id": "welcome",
+    "title": "Welcome, adventurer",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "race",
+    "title": "Who are you?",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "welcome"
+    ]
+   },
+   {
+    "id": "party",
+    "title": "Better together",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "race"
+    ]
+   },
+   {
+    "id": "skills",
+    "title": "Your first skill point",
+    "x": 12.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "iron_armor"
+    ]
+   },
+   {
+    "id": "class",
+    "title": "Choose your path",
+    "x": 15.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "iron"
+    ]
+   },
+   {
+    "id": "wood",
+    "title": "The first tree",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "welcome"
+    ]
+   },
+   {
+    "id": "stone_tools",
+    "title": "Better than wood",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "wood"
+    ]
+   },
+   {
+    "id": "smelt_iron",
+    "title": "The first iron",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "stone_tools"
+    ]
+   },
+   {
+    "id": "iron_tools",
+    "title": "Tools that last",
+    "x": 10.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "smelt_iron"
+    ]
+   },
+   {
+    "id": "iron_armor",
+    "title": "Suit up",
+    "x": 12.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "iron_tools"
+    ]
+   },
+   {
+    "id": "iron",
+    "title": "Ready for the wild",
+    "x": 15.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "iron_armor"
+    ]
+   },
+   {
+    "id": "village",
+    "title": "Smoke over the roofs",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "welcome"
+    ]
+   },
+   {
+    "id": "first_meal",
+    "title": "A full stomach",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "wood"
+    ]
+   },
+   {
+    "id": "first_fight",
+    "title": "Something in the dark",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "stone_tools"
+    ]
+   },
+   {
+    "id": "waystone",
+    "title": "The way home",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "village"
+    ]
+   },
+   {
+    "id": "field",
+    "title": "A field of your own",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "first_meal"
+    ]
+   },
+   {
+    "id": "first_chest",
+    "title": "Finders keepers",
+    "x": 5.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "first_fight"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_1": {
+  "group": "Act 1: The Wild Lands",
+  "title": "Main Quests",
+  "goal": "Follow the illagers and wake the beast in the snow. Armor to wear: iron.",
+  "start": "small_dungeon",
+  "labels": [],
+  "missions": [
+   {
+    "id": "small_dungeon",
+    "title": "Something under the grass",
+    "x": 0,
+    "y": 0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "campsite",
+    "title": "Smoke on the horizon",
+    "x": 4,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "small_dungeon"
+    ]
+   },
+   {
+    "id": "windmill",
+    "title": "The stolen windmill",
+    "x": 8,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "campsite"
+    ]
+   },
+   {
+    "id": "umvuthi",
+    "title": "The Sunbird's throne",
+    "x": 12,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "windmill"
+    ]
+   },
+   {
+    "id": "colossus",
+    "title": "The beast in the moss",
+    "x": 12,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "windmill"
+    ]
+   },
+   {
+    "id": "crab",
+    "title": "Claws in the crystal cave",
+    "x": 12,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "windmill"
+    ]
+   },
+   {
+    "id": "frostmaw",
+    "title": "Frostmaw",
+    "x": 16,
+    "y": 0,
+    "size": 2.5,
+    "shape": "gear",
+    "needs": [
+     "umvuthi",
+     "colossus",
+     "crab"
+    ]
+   },
+   {
+    "id": "mineshaft",
+    "title": "Forgotten rails",
+    "x": 0,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "small_dungeon"
+    ]
+   },
+   {
+    "id": "spider_dungeon",
+    "title": "Eight legs too many",
+    "x": 0,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mineshaft"
+    ]
+   },
+   {
+    "id": "deep_cabin",
+    "title": "A cabin with no sky",
+    "x": -2,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mineshaft"
+    ]
+   },
+   {
+    "id": "mining_outpost",
+    "title": "The last miners",
+    "x": -2,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "spider_dungeon"
+    ]
+   },
+   {
+    "id": "pub",
+    "title": "One for the road",
+    "x": 4,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "campsite"
+    ]
+   },
+   {
+    "id": "druid_camp",
+    "title": "Friends of the forest",
+    "x": 4,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "pub"
+    ]
+   },
+   {
+    "id": "preacher",
+    "title": "The preacher",
+    "x": 6,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "pub"
+    ]
+   },
+   {
+    "id": "geyser",
+    "title": "Where the ground boils",
+    "x": 6,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "preacher"
+    ]
+   },
+   {
+    "id": "lighthouse",
+    "title": "Light on the shore",
+    "x": 4,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "druid_camp"
+    ]
+   },
+   {
+    "id": "fishing_hut",
+    "title": "Gone fishing",
+    "x": 2,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "lighthouse"
+    ]
+   },
+   {
+    "id": "bathhouse",
+    "title": "A bath full of ghosts",
+    "x": 8,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "merchant"
+    ]
+   },
+   {
+    "id": "blimp",
+    "title": "Up in the air",
+    "x": 8,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "bathhouse"
+    ]
+   },
+   {
+    "id": "merchant",
+    "title": "Travelling merchants",
+    "x": 8,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "windmill"
+    ]
+   },
+   {
+    "id": "mushroom_house",
+    "title": "The house with the red roof",
+    "x": 10,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "blimp"
+    ]
+   },
+   {
+    "id": "tree_house",
+    "title": "Branches and bones",
+    "x": 10,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "bathhouse"
+    ]
+   },
+   {
+    "id": "wishing_well",
+    "title": "Make a wish",
+    "x": 10,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "merchant"
+    ]
+   },
+   {
+    "id": "valley_lodge",
+    "title": "Lodge in the valley",
+    "x": 12,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mushroom_house"
+    ]
+   },
+   {
+    "id": "desert_outpost",
+    "title": "Shade in the desert",
+    "x": 14,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "valley_lodge"
+    ]
+   },
+   {
+    "id": "witch_hut",
+    "title": "Something is cooking",
+    "x": 16,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "desert_outpost"
+    ]
+   },
+   {
+    "id": "glacial_hut",
+    "title": "Cold comfort",
+    "x": 18,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "witch_hut"
+    ]
+   },
+   {
+    "id": "sea_cucumber",
+    "title": "What is that thing?",
+    "x": 0,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "fishing_hut"
+    ]
+   },
+   {
+    "id": "sorcerer_hut",
+    "title": "The sorcerer next door",
+    "x": 18,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "witch_hut"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_1_side": {
+  "group": "Act 1: The Wild Lands",
+  "title": "Side Quests",
+  "goal": "Backpacks, a home, better gear and your first dragon.",
+  "start": "backpack",
+  "labels": [
+   {
+    "text": "Bags and storage",
+    "y": 0.0
+   },
+   {
+    "text": "Home",
+    "y": 2.5
+   },
+   {
+    "text": "Gear and magic",
+    "y": 5.0
+   },
+   {
+    "text": "Dragons and friends",
+    "y": 7.5
+   },
+   {
+    "text": "New things to try",
+    "y": 10.0
+   },
+   {
+    "text": "Challenges",
+    "y": 12.5
+   }
+  ],
+  "missions": [
+   {
+    "id": "backpack",
+    "title": "Room for treasure",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "iron_backpack",
+    "title": "A bigger bag",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "backpack"
+    ]
+   },
+   {
+    "id": "bed_roll",
+    "title": "Sleep anywhere",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "cook",
+    "title": "A proper meal",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "bed_roll"
+    ]
+   },
+   {
+    "id": "villager_care",
+    "title": "Carry a villager home",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "wayfarer",
+    "title": "Wayfarer",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "lava_bucket",
+    "title": "Hot stuff",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "diamond",
+    "title": "Shine bright",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "lava_bucket"
+    ]
+   },
+   {
+    "id": "obsidian",
+    "title": "Fire meets water",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "diamond"
+    ]
+   },
+   {
+    "id": "enchant",
+    "title": "First enchantments",
+    "x": 7.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "obsidian"
+    ]
+   },
+   {
+    "id": "enchant_item",
+    "title": "A touch of magic",
+    "x": 10.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "enchant"
+    ]
+   },
+   {
+    "id": "ivy",
+    "title": "The dragon keeper",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "dragon_first",
+    "title": "Dragons are real",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "ivy"
+    ]
+   },
+   {
+    "id": "forest_drake",
+    "title": "Wings between the birches",
+    "x": 5.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "mossy_golem",
+    "title": "A friend made of moss",
+    "x": 7.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "racial_seal",
+    "title": "A seal of your people",
+    "x": 0.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "tame_animal",
+    "title": "A loyal friend",
+    "x": 2.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "shield_block",
+    "title": "Not today",
+    "x": 5.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "jewelry",
+    "title": "Rings and things",
+    "x": 7.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "runes",
+    "title": "Runes for your spells",
+    "x": 10.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "looter_1",
+    "title": "Treasure hunter",
+    "x": 0.0,
+    "y": 12.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "wings",
+    "title": "Born to fly",
+    "x": 2.5,
+    "y": 12.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_2": {
+  "group": "Act 2: Castles and Crypts",
+  "title": "Main Quests",
+  "goal": "The old kingdom, three guardians and a dragon. Armor to wear: iron to diamond.",
+  "start": "zombie_dungeon",
+  "labels": [],
+  "missions": [
+   {
+    "id": "zombie_dungeon",
+    "title": "The restless crypt",
+    "x": 0,
+    "y": 0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "skeleton_dungeon",
+    "title": "Hall of bones",
+    "x": 4,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "zombie_dungeon"
+    ]
+   },
+   {
+    "id": "illager_fort",
+    "title": "The fort in the pines",
+    "x": 8,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "skeleton_dungeon"
+    ]
+   },
+   {
+    "id": "dune_sentinel",
+    "title": "Guardian of the sand",
+    "x": 12,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "illager_fort"
+    ]
+   },
+   {
+    "id": "cloud_golem",
+    "title": "Guardian of the sky",
+    "x": 12,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "illager_fort"
+    ]
+   },
+   {
+    "id": "frostbitten_golem",
+    "title": "Guardian of the frost",
+    "x": 12,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "illager_fort"
+    ]
+   },
+   {
+    "id": "infernal_dragon",
+    "title": "Ashlord, the Infernal Dragon",
+    "x": 16,
+    "y": 0,
+    "size": 2.5,
+    "shape": "gear",
+    "needs": [
+     "dune_sentinel",
+     "cloud_golem",
+     "frostbitten_golem"
+    ]
+   },
+   {
+    "id": "mage_tower",
+    "title": "A tower of colors",
+    "x": 0,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "zombie_dungeon"
+    ]
+   },
+   {
+    "id": "mage_complex",
+    "title": "School of the arcane",
+    "x": 0,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mage_tower"
+    ]
+   },
+   {
+    "id": "spire",
+    "title": "The spire in the ice",
+    "x": 0,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mage_complex"
+    ]
+   },
+   {
+    "id": "frosted_dungeon",
+    "title": "Blue fire",
+    "x": -2,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mage_tower"
+    ]
+   },
+   {
+    "id": "sunken_tower",
+    "title": "The tower that sank",
+    "x": -2,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "frosted_dungeon"
+    ]
+   },
+   {
+    "id": "old_refinery",
+    "title": "The old refinery",
+    "x": -2,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "sunken_tower"
+    ]
+   },
+   {
+    "id": "thornborn",
+    "title": "Towers of thorn",
+    "x": 4,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "skeleton_dungeon"
+    ]
+   },
+   {
+    "id": "asylum",
+    "title": "The plague asylum",
+    "x": 4,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "thornborn"
+    ]
+   },
+   {
+    "id": "mushroom_village",
+    "title": "Little red roofs",
+    "x": 4,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "asylum"
+    ]
+   },
+   {
+    "id": "mushroom_mines",
+    "title": "Below the red roofs",
+    "x": 6,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mushroom_village"
+    ]
+   },
+   {
+    "id": "bandit_village",
+    "title": "Wanted: dead or alive",
+    "x": 6,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "thornborn"
+    ]
+   },
+   {
+    "id": "bandit_towers",
+    "title": "The bandit king's towers",
+    "x": 6,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "bandit_village"
+    ]
+   },
+   {
+    "id": "coliseum",
+    "title": "Are you not entertained?",
+    "x": 8,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "illager_fort"
+    ]
+   },
+   {
+    "id": "foundry",
+    "title": "The burning foundry",
+    "x": 8,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "coliseum"
+    ]
+   },
+   {
+    "id": "mining_system",
+    "title": "The endless dig",
+    "x": 8,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "foundry"
+    ]
+   },
+   {
+    "id": "mansion",
+    "title": "The dark mansion",
+    "x": 8,
+    "y": -8,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mining_system"
+    ]
+   },
+   {
+    "id": "outpost",
+    "title": "Down with the banner",
+    "x": 10,
+    "y": -8,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mansion"
+    ]
+   },
+   {
+    "id": "abandoned_temple",
+    "title": "The empty temple",
+    "x": 10,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "coliseum"
+    ]
+   },
+   {
+    "id": "infested_temple",
+    "title": "The crawling temple",
+    "x": 10,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "abandoned_temple"
+    ]
+   },
+   {
+    "id": "wda_monastery",
+    "title": "Silence on the mountain",
+    "x": 10,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "infested_temple"
+    ]
+   },
+   {
+    "id": "scorched_mines",
+    "title": "Mines of ash",
+    "x": 12,
+    "y": -5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "dune_sentinel"
+    ]
+   },
+   {
+    "id": "sandworm",
+    "title": "Sirok, the Sandworm",
+    "x": 14.5,
+    "y": -5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "scorched_mines"
+    ]
+   },
+   {
+    "id": "desert_pyramid",
+    "title": "Do not press the plate",
+    "x": 12,
+    "y": -7,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "scorched_mines"
+    ]
+   },
+   {
+    "id": "hind",
+    "title": "The golden hind",
+    "x": 14,
+    "y": -7,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "desert_pyramid"
+    ]
+   },
+   {
+    "id": "jungle_pyramid",
+    "title": "Levers in the leaves",
+    "x": 16,
+    "y": -7,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "hind"
+    ]
+   },
+   {
+    "id": "yeti",
+    "title": "Skor, the Yeti",
+    "x": 12,
+    "y": 5.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "frostbitten_golem"
+    ]
+   },
+   {
+    "id": "wroughtnaut",
+    "title": "The iron giant",
+    "x": 8,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "illager_fort"
+    ]
+   },
+   {
+    "id": "sculptor",
+    "title": "The sculptor's test",
+    "x": 8,
+    "y": 5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "wroughtnaut"
+    ]
+   },
+   {
+    "id": "ignathos",
+    "title": "The walking furnace",
+    "x": 8,
+    "y": 7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "sculptor"
+    ]
+   },
+   {
+    "id": "corsair",
+    "title": "The corsair",
+    "x": -4,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "zombie_dungeon"
+    ]
+   },
+   {
+    "id": "galley",
+    "title": "Row, row, row",
+    "x": -4,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "corsair"
+    ]
+   },
+   {
+    "id": "typhon",
+    "title": "The sleeper of the sea",
+    "x": -6,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "galley"
+    ]
+   },
+   {
+    "id": "ghost_ship",
+    "title": "The ship of the dead",
+    "x": -4,
+    "y": 2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "corsair"
+    ]
+   },
+   {
+    "id": "ice_shipwreck",
+    "title": "Graveyard of ships",
+    "x": -6,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "corsair"
+    ]
+   },
+   {
+    "id": "ice_outpost",
+    "title": "Pirates on ice",
+    "x": -8,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "ice_shipwreck"
+    ]
+   },
+   {
+    "id": "ice_shelter",
+    "title": "The last shelter",
+    "x": -8,
+    "y": 2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "ice_outpost"
+    ]
+   },
+   {
+    "id": "ice_ship",
+    "title": "Frozen under sail",
+    "x": -8,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "ice_outpost"
+    ]
+   },
+   {
+    "id": "head_altar",
+    "title": "The altar in the pines",
+    "x": -2,
+    "y": 2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "zombie_dungeon"
+    ]
+   },
+   {
+    "id": "pipes",
+    "title": "Something below is breathing",
+    "x": -2,
+    "y": 4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "head_altar"
+    ]
+   },
+   {
+    "id": "worm_nest",
+    "title": "The hills that hiss",
+    "x": 17,
+    "y": -5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "sandworm"
+    ]
+   },
+   {
+    "id": "dracoscorpius",
+    "title": "Half dragon, half scorpion",
+    "x": 18,
+    "y": -7,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "jungle_pyramid"
+    ]
+   },
+   {
+    "id": "castylosaurus",
+    "title": "Something big in the dark",
+    "x": 6,
+    "y": -8,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mushroom_mines"
+    ]
+   },
+   {
+    "id": "zombie_warriors",
+    "title": "The dead still stand guard",
+    "x": 10,
+    "y": -10,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "outpost"
+    ]
+   },
+   {
+    "id": "firecaller",
+    "title": "Playing with fire",
+    "x": 8,
+    "y": -10,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mansion"
+    ]
+   },
+   {
+    "id": "illusioner",
+    "title": "Which one is real?",
+    "x": 2,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "mage_complex"
+    ]
+   },
+   {
+    "id": "snow_fort",
+    "title": "The bigger fort",
+    "x": 6,
+    "y": -10,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "firecaller"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_2_side": {
+  "group": "Act 2: Castles and Crypts",
+  "title": "Side Quests",
+  "goal": "Diamond gear, a dragon to ride and a busier village.",
+  "start": "diamond_backpack",
+  "labels": [
+   {
+    "text": "Home and storage",
+    "y": 0.0
+   },
+   {
+    "text": "Gear and magic",
+    "y": 2.5
+   },
+   {
+    "text": "Dragons",
+    "y": 5.0
+   },
+   {
+    "text": "New things to try",
+    "y": 7.5
+   },
+   {
+    "text": "Challenges",
+    "y": 10.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "diamond_backpack",
+    "title": "The bottomless bag",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "villager_breeder",
+    "title": "A town of your own",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "iron_farm",
+    "title": "Iron from thin air",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "villager_breeder"
+    ]
+   },
+   {
+    "id": "diamond_set",
+    "title": "Dressed for war",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "trim",
+    "title": "Dress to impress",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "diamond_set"
+    ]
+   },
+   {
+    "id": "infuser",
+    "title": "Choose your enchantment",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "jeweler",
+    "title": "The jeweler's trade",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "codex",
+    "title": "Know your dragon",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "saddle",
+    "title": "How to ride your dragon",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "codex"
+    ]
+   },
+   {
+    "id": "dragon_family",
+    "title": "A growing family",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "saddle"
+    ]
+   },
+   {
+    "id": "hakuguma",
+    "title": "Breath beneath the snow",
+    "x": 7.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "varasuchus",
+    "title": "Still waters",
+    "x": 10.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "hakuguma"
+    ]
+   },
+   {
+    "id": "raid_captain",
+    "title": "The one with the banner",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "hero",
+    "title": "Hero of the village",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": [
+     "raid_captain"
+    ]
+   },
+   {
+    "id": "totem",
+    "title": "Not dead yet",
+    "x": 5.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "looter_2",
+    "title": "Grave robber",
+    "x": 0.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "slayer",
+    "title": "Monster hunter",
+    "x": 2.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "goat",
+    "title": "Whatever floats your goat",
+    "x": 5.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_3": {
+  "group": "Act 3: Fire and Sky",
+  "title": "Main Quests",
+  "goal": "Bring fire, soul and sunlight to Helvar. Armor to wear: diamond.",
+  "start": "enter_nether",
+  "labels": [],
+  "missions": [
+   {
+    "id": "enter_nether",
+    "title": "Follow the fire",
+    "x": 0,
+    "y": 0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "nether_fortress",
+    "title": "The black fortress",
+    "x": 4,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "enter_nether"
+    ]
+   },
+   {
+    "id": "bastion",
+    "title": "The golden court",
+    "x": 8,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "nether_fortress"
+    ]
+   },
+   {
+    "id": "lava_eater",
+    "title": "Fire: the Lava Eater",
+    "x": 12,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "bastion"
+    ]
+   },
+   {
+    "id": "withered_abomination",
+    "title": "Soul: the Withered Abomination",
+    "x": 12,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "bastion"
+    ]
+   },
+   {
+    "id": "sun_spirit",
+    "title": "Sunlight: the Sun Spirit",
+    "x": 12,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "bastion",
+     "valkyrie_queen"
+    ]
+   },
+   {
+    "id": "underworld_knight",
+    "title": "Helvar, the Underworld Knight",
+    "x": 16,
+    "y": 0,
+    "size": 2.5,
+    "shape": "gear",
+    "needs": [
+     "lava_eater",
+     "withered_abomination",
+     "sun_spirit"
+    ]
+   },
+   {
+    "id": "gehen_statue",
+    "title": "The face of the preacher's god",
+    "x": 4,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "nether_fortress"
+    ]
+   },
+   {
+    "id": "eye_columns",
+    "title": "They are watching",
+    "x": 4,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "gehen_statue"
+    ]
+   },
+   {
+    "id": "nether_trap",
+    "title": "Free treasure, no catch",
+    "x": 2,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "eye_columns"
+    ]
+   },
+   {
+    "id": "ghast_chamber",
+    "title": "Bees of the Nether",
+    "x": 4,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "eye_columns"
+    ]
+   },
+   {
+    "id": "gilded_golem",
+    "title": "The mansion below",
+    "x": 6,
+    "y": -2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "gehen_statue"
+    ]
+   },
+   {
+    "id": "azazel_monument",
+    "title": "A stone with a keyhole",
+    "x": 6,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "gilded_golem"
+    ]
+   },
+   {
+    "id": "bloody_altar",
+    "title": "The upside-down pot",
+    "x": 6,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "azazel_monument"
+    ]
+   },
+   {
+    "id": "skeletosaurus",
+    "title": "Older than fire",
+    "x": 8,
+    "y": -2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "bastion"
+    ]
+   },
+   {
+    "id": "warped_fungussus",
+    "title": "It was behind you",
+    "x": 10,
+    "y": -2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "skeletosaurus"
+    ]
+   },
+   {
+    "id": "small_nether_dungeon",
+    "title": "Hot storage",
+    "x": 0,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "enter_nether"
+    ]
+   },
+   {
+    "id": "piglin_village",
+    "title": "Dinner with the piglins",
+    "x": 0,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "small_nether_dungeon"
+    ]
+   },
+   {
+    "id": "pipeline",
+    "title": "Pipe dream",
+    "x": -2,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "small_nether_dungeon"
+    ]
+   },
+   {
+    "id": "nether_reactor",
+    "title": "Do not touch the green stuff",
+    "x": -2,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "pipeline"
+    ]
+   },
+   {
+    "id": "ruined_lab",
+    "title": "Failed experiment",
+    "x": -4,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "nether_reactor"
+    ]
+   },
+   {
+    "id": "quartz_kitchen",
+    "title": "My compliments to the chef",
+    "x": -2,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "nether_reactor"
+    ]
+   },
+   {
+    "id": "quartz_tower",
+    "title": "Rescue in the white tower",
+    "x": 0,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "quartz_kitchen"
+    ]
+   },
+   {
+    "id": "wither",
+    "title": "Three heads are better than one",
+    "x": 10,
+    "y": -4,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "lava_eater"
+    ]
+   },
+   {
+    "id": "inferno_altar",
+    "title": "Run.",
+    "x": 8,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "wither"
+    ]
+   },
+   {
+    "id": "aether_portal",
+    "title": "A hostile paradise",
+    "x": 4,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "nether_fortress"
+    ]
+   },
+   {
+    "id": "slider",
+    "title": "The stone that moves",
+    "x": 6,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "aether_portal"
+    ]
+   },
+   {
+    "id": "valkyrie_queen",
+    "title": "Ten medals for the queen",
+    "x": 8,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "slider"
+    ]
+   },
+   {
+    "id": "zanite",
+    "title": "Purple is the new iron",
+    "x": 4,
+    "y": 4.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "aether_portal"
+    ]
+   },
+   {
+    "id": "aether_altar",
+    "title": "Do you believe in magic?",
+    "x": 4,
+    "y": 6.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "zanite"
+    ]
+   },
+   {
+    "id": "moa",
+    "title": "Don't count your moas",
+    "x": 6,
+    "y": 4.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "slider"
+    ]
+   },
+   {
+    "id": "phyg",
+    "title": "When pigs fly",
+    "x": 6,
+    "y": 6.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": [
+     "moa"
+    ]
+   },
+   {
+    "id": "aercloud",
+    "title": "To infinity",
+    "x": 8,
+    "y": 4.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "valkyrie_queen"
+    ]
+   },
+   {
+    "id": "ocean_monument",
+    "title": "Temple of the deep",
+    "x": -4,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "enter_nether"
+    ]
+   },
+   {
+    "id": "wadjet",
+    "title": "The snake in the sand",
+    "x": -6,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ocean_monument"
+    ]
+   },
+   {
+    "id": "occupied_village",
+    "title": "Give them their village back",
+    "x": -6,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "wadjet"
+    ]
+   },
+   {
+    "id": "heavenly_rider",
+    "title": "Ghost of the sky fleet",
+    "x": -6,
+    "y": 2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "wadjet"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_3_side": {
+  "group": "Act 3: Fire and Sky",
+  "title": "Side Quests",
+  "goal": "Netherite, potions, a beacon and a dragon of fire.",
+  "start": "storage",
+  "labels": [
+   {
+    "text": "Home and storage",
+    "y": 0.0
+   },
+   {
+    "text": "Gear and magic",
+    "y": 2.5
+   },
+   {
+    "text": "Dragons and friends",
+    "y": 5.0
+   },
+   {
+    "text": "New things to try",
+    "y": 7.5
+   },
+   {
+    "text": "Challenges",
+    "y": 10.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "storage",
+    "title": "Everything in one place",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "crafting_terminal",
+    "title": "Craft from every chest",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "storage"
+    ]
+   },
+   {
+    "id": "pocket_storage",
+    "title": "Storage in your pocket",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "crafting_terminal"
+    ]
+   },
+   {
+    "id": "stack_upgrade",
+    "title": "The bag that ate a mountain",
+    "x": 7.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "nether_waystone",
+    "title": "A foothold below",
+    "x": 10.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "ancient_debris",
+    "title": "Hidden in the depths",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "netherite",
+    "title": "Worth its weight",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "ancient_debris"
+    ]
+   },
+   {
+    "id": "blaze_rod",
+    "title": "Into the fire",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "brewing",
+    "title": "The witch's trade",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "blaze_rod"
+    ]
+   },
+   {
+    "id": "first_beacon",
+    "title": "A light for your home",
+    "x": 10.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "ignivorus",
+    "title": "Herald of the black dawn",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "ignivorus_tame",
+    "title": "Friend of the calamity",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": [
+     "ignivorus"
+    ]
+   },
+   {
+    "id": "skeloraptor",
+    "title": "Raise your own dinosaur",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "wither_skull",
+    "title": "Spooky scary skeleton",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "ghast_return",
+    "title": "Return to sender",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "respawn_anchor",
+    "title": "Another nine lives",
+    "x": 5.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "race_relic",
+    "title": "The blood remembers",
+    "x": 7.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "race_altar",
+    "title": "An altar for your people",
+    "x": 10.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "race_relic"
+    ]
+   },
+   {
+    "id": "race_evolve",
+    "title": "What you were meant to be",
+    "x": 12.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": [
+     "race_altar"
+    ]
+   },
+   {
+    "id": "looter_3",
+    "title": "Lootr of the lost ark",
+    "x": 0.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "uneasy_alliance",
+    "title": "Uneasy alliance",
+    "x": 2.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "strider",
+    "title": "Feels like home",
+    "x": 5.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "nether_tourist",
+    "title": "Hot tourist destinations",
+    "x": 7.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_4": {
+  "group": "Act 4: The Deep and the Fallen Kingdom",
+  "title": "Main Quests",
+  "goal": "Three relics open the city without light. Armor to wear: diamond to netherite.",
+  "start": "beheaded_knight",
+  "labels": [],
+  "missions": [
+   {
+    "id": "beheaded_knight",
+    "title": "The fallen kingdom",
+    "x": 0,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "resurrected_knight",
+    "title": "Loyal beyond the grave",
+    "x": 4,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "beheaded_knight"
+    ]
+   },
+   {
+    "id": "possessed_paladin",
+    "title": "The king's last paladin",
+    "x": 8,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "resurrected_knight"
+    ]
+   },
+   {
+    "id": "ancient_guardian",
+    "title": "Relic under the mountain",
+    "x": 12,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "kraken",
+    "title": "Relic under the sea",
+    "x": 12,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "relic_annihilator",
+    "title": "Relic in the deepest caves",
+    "x": 12,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "warden",
+    "title": "The city without light",
+    "x": 16,
+    "y": 0,
+    "size": 2.5,
+    "shape": "gear",
+    "needs": [
+     "ancient_guardian",
+     "kraken",
+     "relic_annihilator"
+    ]
+   },
+   {
+    "id": "otherside",
+    "title": "Below the bedrock",
+    "x": 16,
+    "y": 3,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "warden"
+    ]
+   },
+   {
+    "id": "ancient_temple",
+    "title": "Temple of the abyss",
+    "x": 16,
+    "y": 5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "otherside"
+    ]
+   },
+   {
+    "id": "stalker",
+    "title": "Do not break the vases",
+    "x": 16,
+    "y": 7,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ancient_temple"
+    ]
+   },
+   {
+    "id": "twisted_warden",
+    "title": "The twist ends here",
+    "x": 18,
+    "y": 3,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "warden"
+    ]
+   },
+   {
+    "id": "immortal",
+    "title": "The Immortal",
+    "x": 8,
+    "y": 2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "nameless_guardian",
+    "title": "The guardian without a name",
+    "x": 14,
+    "y": 4,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "relic_annihilator"
+    ]
+   },
+   {
+    "id": "forest_palace",
+    "title": "Trial of the forest",
+    "x": 4,
+    "y": -2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "resurrected_knight"
+    ]
+   },
+   {
+    "id": "flame_palace",
+    "title": "Trial of flame",
+    "x": 4,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "forest_palace"
+    ]
+   },
+   {
+    "id": "terradragon",
+    "title": "The walking volcano",
+    "x": 2,
+    "y": -4,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "flame_palace"
+    ]
+   },
+   {
+    "id": "ice_palace",
+    "title": "Trial of ice",
+    "x": 4,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "flame_palace"
+    ]
+   },
+   {
+    "id": "iceworm",
+    "title": "The blizzard's avatar",
+    "x": 2,
+    "y": -6,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ice_palace"
+    ]
+   },
+   {
+    "id": "inferno",
+    "title": "A visitor from purgatory",
+    "x": 6,
+    "y": -6,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ice_palace"
+    ]
+   },
+   {
+    "id": "keep_kayra",
+    "title": "The keep in the swamp",
+    "x": 8,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "shiraz_palace",
+    "title": "The sultan is not home",
+    "x": 8,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "mechanical_nest",
+    "title": "Welcome to the machine",
+    "x": 8,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "shiraz_palace"
+    ]
+   },
+   {
+    "id": "heavenly_challenger",
+    "title": "The sky fleet: Challenger",
+    "x": 10,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "shiraz_palace"
+    ]
+   },
+   {
+    "id": "heavenly_conqueror",
+    "title": "The sky fleet: Conqueror",
+    "x": 10,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "heavenly_challenger"
+    ]
+   },
+   {
+    "id": "labyrinth",
+    "title": "The illager labyrinth",
+    "x": 6,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "possessed_paladin"
+    ]
+   },
+   {
+    "id": "frozen_village",
+    "title": "Nobody shovelled the snow",
+    "x": 0,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "beheaded_knight"
+    ]
+   },
+   {
+    "id": "aptrgangr",
+    "title": "The jarl of the dead",
+    "x": 0,
+    "y": -4,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "frozen_village"
+    ]
+   },
+   {
+    "id": "frozen_spire",
+    "title": "The last watch",
+    "x": 0,
+    "y": -6,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "aptrgangr"
+    ]
+   },
+   {
+    "id": "forbidden_castle",
+    "title": "In the hall of the piglin king",
+    "x": -2,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "beheaded_knight"
+    ]
+   },
+   {
+    "id": "sanctum",
+    "title": "An illager refuge",
+    "x": -4,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "forbidden_castle"
+    ]
+   },
+   {
+    "id": "skrythe",
+    "title": "Skrythe, the voice of the storm",
+    "x": -2,
+    "y": 2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "beheaded_knight"
+    ]
+   },
+   {
+    "id": "rakoth",
+    "title": "Rakoth, the walking mountain",
+    "x": -4,
+    "y": 2,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "skrythe"
+    ]
+   },
+   {
+    "id": "stronghold",
+    "title": "The library under the hill",
+    "x": 14,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "ancient_guardian"
+    ]
+   },
+   {
+    "id": "wandering_soul",
+    "title": "Lost and found",
+    "x": 14,
+    "y": -6,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "stronghold"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_4_side": {
+  "group": "Act 4: The Deep and the Fallen Kingdom",
+  "title": "Side Quests",
+  "goal": "Netherite weapons, armor from monsters and guards for your village.",
+  "start": "auto_trader",
+  "labels": [
+   {
+    "text": "Home",
+    "y": 0.0
+   },
+   {
+    "text": "Gear and magic",
+    "y": 2.5
+   },
+   {
+    "text": "Friends",
+    "y": 5.0
+   },
+   {
+    "text": "New things to try",
+    "y": 7.5
+   },
+   {
+    "text": "Challenges",
+    "y": 10.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "auto_trader",
+    "title": "The shop that never closes",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "village_guards",
+    "title": "The town watch",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "netherite_weapon",
+    "title": "Black and gold",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "netherite_jewelry",
+    "title": "Crown jewels",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "netherite_weapon"
+    ]
+   },
+   {
+    "id": "advanced_infuser",
+    "title": "Enchantments without regret",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "monster_armor",
+    "title": "Wear what you hunt",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "warden_armor",
+    "title": "Dressed in darkness",
+    "x": 10.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "kobeko",
+    "title": "A small friend with a big hammer",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "knight_summoner",
+    "title": "At your service",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "quiet_steps",
+    "title": "Quiet steps",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "sculk_bloom",
+    "title": "It spreads",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "allay",
+    "title": "A friend in blue",
+    "x": 5.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "looter_4",
+    "title": "Dragon's hoard",
+    "x": 0.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "slayer_2",
+    "title": "One against two thousand",
+    "x": 2.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "wings_2",
+    "title": "Master of the sky",
+    "x": 5.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "sharpshooter",
+    "title": "Two birds, one arrow",
+    "x": 7.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "shut_down",
+    "title": "Shush",
+    "x": 10.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_5": {
+  "group": "Act 5: The End and the Old Powers",
+  "title": "Main Quests",
+  "goal": "Past the dragon to the three keepers of the seal. Armor to wear: netherite.",
+  "start": "ender_eyes",
+  "labels": [],
+  "missions": [
+   {
+    "id": "ender_eyes",
+    "title": "Twelve eyes",
+    "x": 0,
+    "y": 0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "enter_end",
+    "title": "The other side",
+    "x": 2,
+    "y": 0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "ender_eyes"
+    ]
+   },
+   {
+    "id": "ender_dragon",
+    "title": "The first gate",
+    "x": 4,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "enter_end"
+    ]
+   },
+   {
+    "id": "gateway",
+    "title": "A door the size of a pearl",
+    "x": 8,
+    "y": 0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "ender_dragon"
+    ]
+   },
+   {
+    "id": "shulker_mimic",
+    "title": "Keeper of the tower",
+    "x": 12,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "gateway"
+    ]
+   },
+   {
+    "id": "endersent",
+    "title": "Keeper of the ruins",
+    "x": 12,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "gateway"
+    ]
+   },
+   {
+    "id": "annihilation_pursuer",
+    "title": "Keeper of the station",
+    "x": 12,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "gateway"
+    ]
+   },
+   {
+    "id": "ender_guardian",
+    "title": "The Ender Guardian",
+    "x": 16,
+    "y": 0,
+    "size": 2.5,
+    "shape": "gear",
+    "needs": [
+     "shulker_mimic",
+     "endersent",
+     "annihilation_pursuer"
+    ]
+   },
+   {
+    "id": "ender_golem",
+    "title": "Watchman of the citadel",
+    "x": 16,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "shulker_mimic"
+    ]
+   },
+   {
+    "id": "end_city",
+    "title": "City at the edge",
+    "x": 8,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "gateway"
+    ]
+   },
+   {
+    "id": "elytra",
+    "title": "Wings of the End",
+    "x": 6,
+    "y": -2,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "end_city"
+    ]
+   },
+   {
+    "id": "dragon_skeleton",
+    "title": "Bones of a giant",
+    "x": 8,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "end_city"
+    ]
+   },
+   {
+    "id": "aviary",
+    "title": "The birdcage",
+    "x": 10,
+    "y": -4,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "dragon_skeleton"
+    ]
+   },
+   {
+    "id": "rhyza",
+    "title": "The dusk hunter",
+    "x": 10,
+    "y": -6,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "dragon_skeleton"
+    ]
+   },
+   {
+    "id": "ancient_factory",
+    "title": "The machine that prays",
+    "x": 0,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ender_eyes"
+    ]
+   },
+   {
+    "id": "netherite_monstrosity",
+    "title": "Forged in souls",
+    "x": 0,
+    "y": 5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ancient_factory"
+    ]
+   },
+   {
+    "id": "realm_warden",
+    "title": "The last order",
+    "x": 0,
+    "y": 7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "netherite_monstrosity"
+    ]
+   },
+   {
+    "id": "prowler",
+    "title": "Night shift",
+    "x": 2,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ancient_factory"
+    ]
+   },
+   {
+    "id": "leivekilth",
+    "title": "Winter's bone",
+    "x": 2,
+    "y": 5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "netherite_monstrosity"
+    ]
+   },
+   {
+    "id": "summon_stone",
+    "title": "An offering in stone",
+    "x": 4,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "ender_dragon"
+    ]
+   },
+   {
+    "id": "titan_altar",
+    "title": "Who is out there?",
+    "x": 4,
+    "y": 5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "summon_stone"
+    ]
+   },
+   {
+    "id": "underwater_altar",
+    "title": "Do not dangle your feet",
+    "x": 4,
+    "y": 7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "titan_altar"
+    ]
+   },
+   {
+    "id": "triple_eyes",
+    "title": "Three trials, three eyes",
+    "x": 6,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "summon_stone"
+    ]
+   },
+   {
+    "id": "distortion",
+    "title": "Into the distortion",
+    "x": 6,
+    "y": 5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "triple_eyes"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_5_side": {
+  "group": "Act 5: The End and the Old Powers",
+  "title": "Side Quests",
+  "goal": "Full netherite, the best bags and what the End leaves behind.",
+  "start": "netherite_backpack",
+  "labels": [
+   {
+    "text": "Travel and storage",
+    "y": 0.0
+   },
+   {
+    "text": "Gear and magic",
+    "y": 2.5
+   },
+   {
+    "text": "Dragons",
+    "y": 5.0
+   },
+   {
+    "text": "New things to try",
+    "y": 7.5
+   },
+   {
+    "text": "Challenges",
+    "y": 10.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "netherite_backpack",
+    "title": "The bag to end all bags",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "wireless_terminal",
+    "title": "Your base in your pocket",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "shulker_shell",
+    "title": "Hollow shells",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "shulker_box",
+    "title": "Chests that travel",
+    "x": 7.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "shulker_shell"
+    ]
+   },
+   {
+    "id": "end_waystone",
+    "title": "A way home from nowhere",
+    "x": 10.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "netherite_set",
+    "title": "Black as night",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "armor_upgrade",
+    "title": "Beyond netherite",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "netherite_set"
+    ]
+   },
+   {
+    "id": "dragon_breath",
+    "title": "Not a mint",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "draconian_nucleus",
+    "title": "Darkness has risen",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "nulljaw",
+    "title": "The gap between stars",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "ender_chest",
+    "title": "One chest, everywhere",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "chorus",
+    "title": "Fruit that moves you",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "looter_5",
+    "title": "Nothing left behind",
+    "x": 0.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "long_flight",
+    "title": "A hundred kilometers of sky",
+    "x": 2.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "levitate",
+    "title": "Great view from up here",
+    "x": 5.0,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "dragon_again",
+    "title": "The End... again",
+    "x": 7.5,
+    "y": 10.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_6": {
+  "group": "Act 6: The Last Hunt",
+  "title": "Main Quests",
+  "goal": "Five sworn lords, one mask, and the name at the end of the maze. Armor to wear: upgraded class sets.",
+  "start": "five_oaths",
+  "labels": [],
+  "missions": [
+   {
+    "id": "five_oaths",
+    "title": "Five oaths",
+    "x": 0,
+    "y": 0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "ancient_remnant",
+    "title": "The lord of sand",
+    "x": 4,
+    "y": -5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "maledictus",
+    "title": "The lord of ice",
+    "x": 4,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "leviathan",
+    "title": "The lord of the abyss",
+    "x": 4,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "scylla",
+    "title": "The lord of the storm",
+    "x": 4,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "ignis",
+    "title": "The lord of fire",
+    "x": 4,
+    "y": 5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "chariot",
+    "title": "The divine chariot",
+    "x": 8,
+    "y": 0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ancient_remnant",
+     "maledictus",
+     "leviathan",
+     "scylla",
+     "ignis"
+    ]
+   },
+   {
+    "id": "the_name",
+    "title": "Spell his name",
+    "x": 12,
+    "y": 0,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "chariot"
+    ]
+   },
+   {
+    "id": "true_azazel",
+    "title": "The True Azazel",
+    "x": 16,
+    "y": 0,
+    "size": 2.5,
+    "shape": "gear",
+    "needs": [
+     "the_name"
+    ]
+   },
+   {
+    "id": "the_last_page",
+    "title": "The last page",
+    "x": 20,
+    "y": 0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "true_azazel"
+    ]
+   },
+   {
+    "id": "preacher_again",
+    "title": "An empty house",
+    "x": 20,
+    "y": -2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "the_last_page"
+    ]
+   },
+   {
+    "id": "pub_again",
+    "title": "One more for the road",
+    "x": 20,
+    "y": 2,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "the_last_page"
+    ]
+   },
+   {
+    "id": "abyssal_sacrifice",
+    "title": "Food for a god",
+    "x": 0,
+    "y": -5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "coralssus"
+    ]
+   },
+   {
+    "id": "coralssus",
+    "title": "The reef that walks",
+    "x": 0,
+    "y": -2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "burning_ashes",
+    "title": "Four embers",
+    "x": 2,
+    "y": 5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "five_oaths"
+    ]
+   },
+   {
+    "id": "clawdian",
+    "title": "Claws of the empress",
+    "x": -2,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "coralssus"
+    ]
+   },
+   {
+    "id": "kobolediator",
+    "title": "Guard of the tomb",
+    "x": 4,
+    "y": -7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "ancient_remnant"
+    ]
+   },
+   {
+    "id": "bell_guardian",
+    "title": "For whom the bell tolls",
+    "x": 16,
+    "y": -2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "the_name"
+    ]
+   },
+   {
+    "id": "somber_key",
+    "title": "Two halves of a key",
+    "x": 8,
+    "y": -4,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "maledictus"
+    ]
+   },
+   {
+    "id": "obliterator",
+    "title": "Your doom approaches",
+    "x": 10,
+    "y": -4,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": [
+     "somber_key"
+    ]
+   },
+   {
+    "id": "saint_rune",
+    "title": "A rune for the white palace",
+    "x": 8,
+    "y": 5,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "ignis"
+    ]
+   },
+   {
+    "id": "saint",
+    "title": "The Hypocritical Saint",
+    "x": 10,
+    "y": 5,
+    "size": 1,
+    "shape": "circle",
+    "needs": [
+     "saint_rune"
+    ]
+   }
+  ],
+  "doors": []
+ },
+ "act_6_side": {
+  "group": "Act 6: The Last Hunt",
+  "title": "Side Quests",
+  "goal": "The greatest gear, and the last things worth bragging about.",
+  "start": "great_set",
+  "labels": [
+   {
+    "text": "Gear",
+    "y": 0.0
+   },
+   {
+    "text": "Challenges",
+    "y": 2.5
+   },
+   {
+    "text": "Silly ideas",
+    "y": 5.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "great_set",
+    "title": "Dressed for the end",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "legendary_weapon",
+    "title": "A weapon with a name",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": [
+     "great_set"
+    ]
+   },
+   {
+    "id": "ignitium",
+    "title": "Still warm",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "beacon",
+    "title": "A light you can see from anywhere",
+    "x": 7.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "rsquare",
+    "needs": []
+   },
+   {
+    "id": "slayer_6",
+    "title": "Legend of the hunt",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "cataclysmfarer",
+    "title": "The summit",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "adventuring_time",
+    "title": "Been everywhere",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "sky_dive",
+    "title": "Caves and cliffs",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "netherite_hoe",
+    "title": "Serious dedication",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "bullseye",
+    "title": "Dead center",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   },
+   {
+    "id": "portrait",
+    "title": "One for the wall",
+    "x": 7.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ }
+}

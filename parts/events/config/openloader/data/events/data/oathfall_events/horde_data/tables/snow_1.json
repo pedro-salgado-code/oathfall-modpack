@@ -1,0 +1,18 @@
+[
+ {
+  "entity": "minecraft:stray",
+  "weight": 180
+ },
+ {
+  "entity": "minecraft:zombie",
+  "weight": 240
+ },
+ {
+  "entity": "threateningly_mobs:snow_servent",
+  "weight": 400
+ },
+ {
+  "entity": "variantsandventures:gelid",
+  "weight": 180
+ }
+]

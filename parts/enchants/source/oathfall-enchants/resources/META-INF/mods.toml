@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_enchants"
+version="1.0.0"
+displayName="Oathfall Enchantments"
+description="Eight enchantments that change how a fight feels. Numbers are in config/oathfall_enchants-common.toml."
+[[dependencies.oathfall_enchants]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.oathfall_enchants]]
+modId="combatroll"
+mandatory=true
+versionRange="[1.3.3,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_enchants]]
+modId="bettercombat"
+mandatory=true
+versionRange="[1.9.0,)"
+ordering="AFTER"
+side="BOTH"

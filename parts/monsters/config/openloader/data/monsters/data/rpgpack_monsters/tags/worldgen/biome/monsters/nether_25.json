@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "incendium:toxic_heap",
+   "required": false
+  },
+  {
+   "id": "incendium:volcanic_deltas",
+   "required": false
+  },
+  {
+   "id": "incendium:weeping_valley",
+   "required": false
+  },
+  {
+   "id": "incendium:withered_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:basalt_deltas",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_sand_valley",
+   "required": false
+  }
+ ]
+}

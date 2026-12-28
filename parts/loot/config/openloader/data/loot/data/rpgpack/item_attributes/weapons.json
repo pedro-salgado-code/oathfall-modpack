@@ -1,0 +1,350 @@
+{
+ "aquamirae:terrible_blade": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1.2
+    }
+   ]
+  }
+ },
+ "aquamirae:dagger_of_greed": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.0
+    }
+   ]
+  }
+ },
+ "legendary_monsters:axe_of_lightning": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.4
+    }
+   ]
+  }
+ },
+ "legendary_monsters:wand_of_clouds": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -2.5
+    }
+   ]
+  }
+ },
+ "legendary_monsters:soul_great_sword": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.3
+    }
+   ]
+  }
+ },
+ "block_factorys_bosses:pirate_saber": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.6
+    }
+   ]
+  }
+ },
+ "eeeabsmobs:netherworld_katana": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.6
+    }
+   ]
+  }
+ },
+ "eeeabsmobs:skyfall_hammer": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.9
+    }
+   ]
+  }
+ },
+ "eeeabsmobs:chainsword": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.9
+    }
+   ]
+  }
+ },
+ "monsterexpansion:duskrend": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1.7
+    }
+   ]
+  }
+ },
+ "saintsdragons:blood_tempest_katana": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.5
+    }
+   ]
+  }
+ },
+ "saintsdragons:dragonlord_sword": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.9
+    }
+   ]
+  }
+ },
+ "cataclysm:gauntlet_of_guard": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1.0
+    }
+   ]
+  }
+ },
+ "aquamirae:tidepiercer": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -2.8
+    }
+   ]
+  }
+ },
+ "aquamirae:jawbreaker": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -4.4
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:ebonlord_blade": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -8.1
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:bettle_great_sword": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -2.8
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:earthpunch": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1.8
+    }
+   ]
+  }
+ },
+ "illagerinvasion:platinum_infused_hatchet": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1.8
+    }
+   ]
+  }
+ },
+ "gears_of_valor:harbringer": {
+  "equipment_slots": {
+   "mainhand": [
+    {
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3.5
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:ebonlord_armor_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.armor",
+     "operation": "addition",
+     "action": "add",
+     "amount": -4
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:ebonlord_armor_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.armor",
+     "operation": "addition",
+     "action": "add",
+     "amount": -5
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:ebonlord_armor_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.armor",
+     "operation": "addition",
+     "action": "add",
+     "amount": -3
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:ebonlord_armor_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.armor",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:desert_armor_helmet": {
+  "equipment_slots": {
+   "head": [
+    {
+     "attribute": "minecraft:generic.armor",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1
+    },
+    {
+     "attribute": "minecraft:generic.armor_toughness",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.5
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:desert_armor_chestplate": {
+  "equipment_slots": {
+   "chest": [
+    {
+     "attribute": "minecraft:generic.armor_toughness",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.5
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:desert_armor_leggings": {
+  "equipment_slots": {
+   "legs": [
+    {
+     "attribute": "minecraft:generic.armor_toughness",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.5
+    }
+   ]
+  }
+ },
+ "threateningly_mobs:desert_armor_boots": {
+  "equipment_slots": {
+   "feet": [
+    {
+     "attribute": "minecraft:generic.armor",
+     "operation": "addition",
+     "action": "add",
+     "amount": -1
+    },
+    {
+     "attribute": "minecraft:generic.armor_toughness",
+     "operation": "addition",
+     "action": "add",
+     "amount": -0.5
+    }
+   ]
+  }
+ }
+}

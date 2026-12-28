@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "threateningly_mobs:castylosaurus_nest",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 36,
+  "separation": 24,
+  "salt": 1301601394
+ }
+}

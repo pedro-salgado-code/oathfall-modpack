@@ -1,0 +1,88 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/shiraz_palace/shiraz_palace_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "illagerinvasion:chests/labyrinth_map"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/alchemist"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/food"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/food_low"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/generic"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/library_low"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/lumber"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/barrel/random"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:castle/tower_barrel"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:sanctum/brewery"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "incendium:sanctum/common_loot"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "rpgpack:chests/act_4_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:chests/flame_dungeon_normal_loot"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:chests/forest_dungeon_normal_loot"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:chests/ice_dungeon_normal_loot"
+    }
+   ]
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_4_chest_supply",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

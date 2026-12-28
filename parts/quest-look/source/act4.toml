@@ -1,0 +1,12 @@
+# Map of Act 4.
+number = "Act IV"
+title = "The Deep and the Fallen Kingdom"
+chapter = "act_4"
+nudge = true
+area = [-6.0, -10.0, 21.4, 8.8]
+heading = [7.6, -8.3]
+compass = [12.4, 6.4]
+labels = [["The Fallen Kingdom", 6, 1], ["The Frozen North", 1, -5], ["The Stormlands", -3, 3], ["The Sunken Deep", 10.6, 4.2], ["The City Without Light", 17.4, -2.6], ["The Trials", 5.4, -1.2]]
+marks = [["castle", 2, 1.5, 1.7], ["tentacles", 14.2, 1.6, 1.6], ["pyramid", 12, -6, 1.8], ["tower", -3.4, -5, 2.0]]
+regions = [["castle", 0, 0.4], ["castle", 4, 0.6], ["castle", 8, 0.6], ["crimson", -3, -0.4], ["snow", 0, -3], ["snow", 1, -6], ["snow", -4, -4], ["snow", -4, -8], ["forest", 4, -2], ["ash", 3.4, -4], ["snow", 4, -6.6], ["forest", 6, -4.4], ["swamp", 8, -2], ["desert", 9, -4.4], ["desert", 10, -7], ["desert", 12.6, -6],
+  ["mine", 12, -2.8], ["valley", 14.6, -5], ["valley", 18, -7], ["sea", 12.4, 0.2], ["sea", 14, -0.4], ["deep", 12, 3], ["deep", 13.6, 4.6], ["deep", 11, 7], ["sculk", 16.6, 0], ["sculk", 17, 4], ["sculk", 18, 7], ["sculk", 20, 1], ["deep", 19, -4], ["storm", -3, 2.4], ["storm", -4, 5], ["home", 2, 4], ["home", 5, 5], ["home", 1, 7.4], ["meadow", 8, 5]]

@@ -1,0 +1,1153 @@
+{
+  "human/": {
+    "spell": "last_breath",
+    "cooldown": 120,
+    "active": 4,
+    "values": [
+      2.0,
+      4.0,
+      0.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 9.0,
+    "target": {},
+    "healed": 4.0,
+    "allyHealed": 0.0
+  },
+  "human/pioneer": {
+    "spell": "pioneer_breath",
+    "cooldown": 120,
+    "active": 10,
+    "values": [
+      5.0,
+      10.0,
+      10.0
+    ],
+    "cast": true,
+    "self": {
+      "speed": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 9.0,
+    "target": {},
+    "healed": 8.0,
+    "allyHealed": 0.0
+  },
+  "human/tireless_hero": {
+    "spell": "unyielding_breath",
+    "cooldown": 120,
+    "active": 10,
+    "values": [
+      3.0,
+      6.0,
+      10.0
+    ],
+    "cast": true,
+    "self": {
+      "resistance": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 9.0,
+    "target": {},
+    "healed": 6.0,
+    "allyHealed": 0.0
+  },
+  "human/human_standard": {
+    "spell": "shared_breath",
+    "cooldown": 120,
+    "active": 6,
+    "values": [
+      2.0,
+      6.0,
+      6.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {
+      "regeneration": "1 x 6.0s"
+    },
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 6.0,
+    "target": {},
+    "healed": 3.999999,
+    "allyHealed": 3.999999
+  },
+  "human/eldarian": {
+    "cast": true,
+    "cooldown": 240.0,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "human/terran": {
+    "cast": true,
+    "cooldown": 240.0,
+    "self": {
+      "resistance": "2 x 15.0s",
+      "absorption": "2 x 15.0s"
+    },
+    "ally": {
+      "resistance": "1 x 30.0s"
+    },
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "elf/": {
+    "spell": "forest_step",
+    "cooldown": 45,
+    "active": 4,
+    "values": [
+      4.0
+    ],
+    "cast": true,
+    "self": {
+      "speed": "1 x 4.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "elf/ancestral_eye": {
+    "spell": "ancestral_eye",
+    "cooldown": 90,
+    "active": 15,
+    "values": [
+      4.0,
+      20.0,
+      15.0,
+      3.0,
+      15.0
+    ],
+    "cast": true,
+    "self": {
+      "speed": "1 x 4.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "elf/forest_veil": {
+    "spell": "forest_veil",
+    "cooldown": 90,
+    "active": 10,
+    "values": [
+      6.0,
+      6.0,
+      10.0,
+      20.0
+    ],
+    "cast": true,
+    "self": {
+      "jump_boost": "1 x 6.0s",
+      "speed": "1 x 6.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "elf/ancestral_shelter": {
+    "spell": "ancestral_shelter",
+    "cooldown": 90,
+    "active": 15,
+    "values": [
+      4.0,
+      10.0,
+      15.0
+    ],
+    "cast": true,
+    "self": {
+      "speed": "1 x 4.0s",
+      "resistance": "1 x 10.0s",
+      "absorption": "1 x 15.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "elf/lunar": {
+    "cast": true,
+    "cooldown": 90.0,
+    "self": {
+      "night_vision": "1 x 30.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "elf/primordial": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "resistance": "1 x 12.0s",
+      "absorption": "2 x 12.0s"
+    },
+    "ally": {
+      "resistance": "1 x 12.0s",
+      "absorption": "1 x 12.0s"
+    },
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {
+      "slowness": "2 x 3.8s"
+    }
+  },
+  "dwarf/": {
+    "spell": "stone_skin",
+    "cooldown": 60,
+    "active": 5,
+    "values": [
+      5.0
+    ],
+    "cast": true,
+    "self": {
+      "resistance": "1 x 5.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "dwarf/mountain_heart": {
+    "spell": "mountain_heart",
+    "cooldown": 90,
+    "active": 15,
+    "values": [
+      5.0,
+      15.0,
+      5.0
+    ],
+    "cast": true,
+    "self": {
+      "haste": "2 x 15.0s",
+      "resistance": "1 x 5.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "dwarf/ancestral_shatter": {
+    "spell": "ancestral_shatter",
+    "cooldown": 90,
+    "active": 5,
+    "values": [
+      5.0,
+      5.0,
+      4.0,
+      3.0,
+      0.6
+    ],
+    "cast": true,
+    "self": {
+      "resistance": "1 x 5.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 4.0,
+    "target": {}
+  },
+  "dwarf/ancestral_fortress": {
+    "spell": "ancestral_fortress",
+    "cooldown": 110,
+    "active": 8,
+    "values": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "cast": true,
+    "self": {
+      "slowness": "1 x 8.0s",
+      "resistance": "2 x 8.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "dwarf/deep_dwarf": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "resistance": "3 x 8.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "dwarf/runic_dwarf": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "resistance": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "orc/": {
+    "spell": "war_cry",
+    "cooldown": 80,
+    "active": 4,
+    "values": [
+      4.0,
+      10.0
+    ],
+    "cast": true,
+    "self": {
+      "strength": "1 x 4.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "orc/ancestral_fury": {
+    "spell": "ancestral_fury",
+    "cooldown": 120,
+    "active": 6,
+    "values": [
+      6.0,
+      6.0,
+      6.0,
+      15.0
+    ],
+    "cast": true,
+    "self": {
+      "strength": "2 x 6.0s",
+      "speed": "1 x 6.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "orc/unbreakable_roar": {
+    "spell": "unbreakable_roar",
+    "cooldown": 120,
+    "active": 10,
+    "values": [
+      4.0,
+      10.0,
+      10.0,
+      20.0
+    ],
+    "cast": true,
+    "self": {
+      "strength": "1 x 4.0s",
+      "resistance": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "orc/horde_call": {
+    "spell": "horde_call",
+    "cooldown": 120,
+    "active": 6,
+    "values": [
+      6.0,
+      8.0,
+      6.0,
+      15.0,
+      8.0
+    ],
+    "cast": true,
+    "self": {
+      "strength": "1 x 6.0s"
+    },
+    "ally": {
+      "strength": "1 x 8.0s",
+      "speed": "1 x 8.0s"
+    },
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "orc/mountain_orc": {
+    "cast": true,
+    "cooldown": 120.0,
+    "self": {
+      "strength": "2 x 8.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "orc/ancestral_orc": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "jump_boost": "1 x 10.0s",
+      "absorption": "2 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "giant/": {
+    "spell": "stomp",
+    "cooldown": 70,
+    "active": 0,
+    "values": [
+      4.0,
+      0.6,
+      2.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {
+      "slowness": "1 x 1.8s"
+    }
+  },
+  "giant/devastating_stomp": {
+    "spell": "devastating_stomp",
+    "cooldown": 100,
+    "active": 0,
+    "values": [
+      5.0,
+      0.9,
+      3.0,
+      2.0,
+      4.0,
+      0.0,
+      1.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 4.0,
+    "target": {
+      "slowness": "2 x 2.8s"
+    }
+  },
+  "giant/monolith_awake": {
+    "spell": "monolith_awake",
+    "cooldown": 100,
+    "active": 12,
+    "values": [
+      4.0,
+      0.6,
+      2.0,
+      1.0,
+      0.0,
+      12.0,
+      1.8
+    ],
+    "cast": true,
+    "self": {
+      "slowness": "2 x 12.0s",
+      "resistance": "2 x 12.0s",
+      "absorption": "1 x 12.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {
+      "slowness": "1 x 1.8s"
+    }
+  },
+  "giant/titan_march": {
+    "spell": "titan_march",
+    "cooldown": 100,
+    "active": 10,
+    "values": [
+      4.0,
+      0.6,
+      2.0,
+      1.0,
+      0.0,
+      10.0,
+      1.0
+    ],
+    "cast": true,
+    "self": {
+      "jump_boost": "2 x 10.0s",
+      "speed": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {
+      "slowness": "1 x 1.8s"
+    }
+  },
+  "giant/stone_giant": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "resistance": "2 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "giant/storm_giant": {
+    "cast": true,
+    "cooldown": 120.0,
+    "self": {},
+    "ally": {},
+    "speed": 1.42,
+    "up": 0.95,
+    "lost": 1.0,
+    "target": {}
+  },
+  "tiefling/": {
+    "spell": "flame",
+    "cooldown": 60,
+    "active": 0,
+    "values": [
+      4.0,
+      4.0,
+      3.0,
+      0.0,
+      0.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 4.0,
+    "target": {}
+  },
+  "tiefling/unleashed_inferno": {
+    "spell": "unleashed_inferno",
+    "cooldown": 90,
+    "active": 0,
+    "values": [
+      5.0,
+      6.0,
+      6.0,
+      0.0,
+      0.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 6.0,
+    "target": {}
+  },
+  "tiefling/infernal_doom": {
+    "spell": "infernal_doom",
+    "cooldown": 90,
+    "active": 0,
+    "values": [
+      4.0,
+      4.0,
+      3.0,
+      6.0,
+      0.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 4.0,
+    "target": {
+      "weakness": "1 x 5.8s",
+      "slowness": "1 x 5.8s"
+    }
+  },
+  "tiefling/infernal_awakening": {
+    "spell": "infernal_awakening",
+    "cooldown": 90,
+    "active": 10,
+    "values": [
+      4.0,
+      4.0,
+      3.0,
+      0.0,
+      10.0
+    ],
+    "cast": true,
+    "self": {
+      "fire_resistance": "1 x 10.0s",
+      "absorption": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 4.0,
+    "target": {}
+  },
+  "tiefling/infernal": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "strength": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 6.0,
+    "target": {}
+  },
+  "tiefling/abyssal": {
+    "cast": true,
+    "cooldown": 240.0,
+    "self": {
+      "jump_boost": "1 x 15.0s",
+      "resistance": "1 x 15.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "fairy/": {
+    "spell": "fairy_flutter",
+    "cooldown": 120,
+    "active": 6,
+    "values": [
+      6.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      5.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.18,
+    "up": 0.18,
+    "lost": 0.0,
+    "target": {}
+  },
+  "fairy/gale_wings": {
+    "spell": "gale_wings",
+    "cooldown": 200,
+    "active": 10,
+    "values": [
+      10.0,
+      20.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      5.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.18,
+    "up": 0.18,
+    "lost": 0.0,
+    "target": {}
+  },
+  "fairy/grove_blessing": {
+    "spell": "grove_blessing",
+    "cooldown": 180,
+    "active": 6,
+    "values": [
+      6.0,
+      0.0,
+      10.0,
+      6.0,
+      1.0,
+      0.0,
+      5.0
+    ],
+    "cast": true,
+    "self": {
+      "regeneration": "1 x 10.0s"
+    },
+    "ally": {
+      "regeneration": "1 x 10.0s"
+    },
+    "speed": 0.18,
+    "up": 0.18,
+    "lost": 0.0,
+    "target": {}
+  },
+  "fairy/fairy_form": {
+    "spell": "fairy_form",
+    "cooldown": 180,
+    "active": 8,
+    "values": [
+      8.0,
+      0.0,
+      0.0,
+      0.0,
+      0.7,
+      2.0,
+      5.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.8,
+    "up": 0.8,
+    "lost": 0.0,
+    "target": {}
+  },
+  "fairy/woodland": {
+    "cast": true,
+    "cooldown": 120.0,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "fairy/blossom": {
+    "cast": true,
+    "cooldown": 90.0,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "triton/": {
+    "spell": "marine_impulse",
+    "cooldown": 25,
+    "active": 0,
+    "values": [
+      0.8,
+      1.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "cast": false,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "triton/tidal_wake": {
+    "spell": "tidal_wake",
+    "cooldown": 40,
+    "active": 5,
+    "values": [
+      1.2000000000000002,
+      1.9500000000000002,
+      20.0,
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      1.5
+    ],
+    "cast": false,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "triton/ocean_carapace": {
+    "spell": "ocean_carapace",
+    "cooldown": 45,
+    "active": 8,
+    "values": [
+      0.8,
+      1.3,
+      0.0,
+      8.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "cast": true,
+    "self": {
+      "resistance": "1 x 8.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "triton/abyssal_charge": {
+    "spell": "abyssal_charge",
+    "cooldown": 45,
+    "active": 1,
+    "values": [
+      0.8,
+      1.3,
+      0.0,
+      1.0,
+      3.0,
+      4.0,
+      10.0,
+      1.0
+    ],
+    "cast": false,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "triton/reef_triton": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "resistance": "2 x 8.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "triton/deep_triton": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "strength": "1 x 8.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 4.0,
+    "target": {
+      "slowness": "1 x 2.8s"
+    }
+  },
+  "lupine/": {
+    "spell": "hunter_howl",
+    "cooldown": 45,
+    "active": 5,
+    "values": [
+      16.0,
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      8.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "lupine/ancestral_instinct": {
+    "spell": "ancestral_instinct",
+    "cooldown": 70,
+    "active": 10,
+    "values": [
+      24.0,
+      10.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      8.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "lupine/predator_fury": {
+    "spell": "predator_fury",
+    "cooldown": 75,
+    "active": 8,
+    "values": [
+      16.0,
+      8.0,
+      1.0,
+      15.0,
+      6.0,
+      0.0,
+      0.0,
+      5.0,
+      8.0
+    ],
+    "cast": true,
+    "self": {
+      "speed": "1 x 6.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "lupine/pack_howl": {
+    "spell": "pack_howl",
+    "cooldown": 90,
+    "active": 10,
+    "values": [
+      16.0,
+      5.0,
+      0.0,
+      0.0,
+      6.0,
+      10.0,
+      8.0,
+      5.0,
+      8.0
+    ],
+    "cast": true,
+    "self": {
+      "speed": "2 x 6.0s",
+      "absorption": "1 x 10.0s"
+    },
+    "ally": {
+      "speed": "2 x 6.0s",
+      "absorption": "1 x 10.0s"
+    },
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "lupine/wood_lupine": {
+    "cast": true,
+    "cooldown": 90.0,
+    "self": {},
+    "ally": {},
+    "speed": 0.93,
+    "up": 0.55,
+    "lost": 0.0,
+    "target": {}
+  },
+  "lupine/boreal_lupine": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "jump_boost": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "faun/": {
+    "spell": "forest_leap",
+    "cooldown": 25,
+    "active": 0,
+    "values": [
+      0.85,
+      0.52,
+      0.0,
+      0.0,
+      120.0,
+      6.0,
+      0.8,
+      10.0,
+      8.0,
+      5.0,
+      5.0,
+      20.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 1.0,
+    "up": 0.52,
+    "lost": 0.0,
+    "target": {}
+  },
+  "faun/adventurer_leap": {
+    "spell": "adventurer_leap",
+    "cooldown": 40,
+    "active": 6,
+    "values": [
+      1.4819469117855675,
+      0.6518156436477494,
+      90.0,
+      50.0,
+      120.0,
+      6.0,
+      0.8,
+      10.0,
+      8.0,
+      5.0,
+      5.0,
+      20.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 1.62,
+    "up": 0.65,
+    "lost": 0.0,
+    "target": {}
+  },
+  "faun/savage_charge": {
+    "spell": "savage_charge",
+    "cooldown": 45,
+    "active": 2,
+    "values": [
+      0.85,
+      0.52,
+      0.0,
+      0.0,
+      120.0,
+      6.0,
+      0.8,
+      10.0,
+      8.0,
+      5.0,
+      5.0,
+      20.0
+    ],
+    "cast": true,
+    "self": {},
+    "ally": {},
+    "speed": 1.0,
+    "up": 0.52,
+    "lost": 6.0,
+    "target": {}
+  },
+  "faun/forest_dance": {
+    "spell": "forest_dance",
+    "cooldown": 60,
+    "active": 10,
+    "values": [
+      0.85,
+      0.52,
+      0.0,
+      0.0,
+      120.0,
+      6.0,
+      0.8,
+      10.0,
+      8.0,
+      5.0,
+      5.0,
+      20.0
+    ],
+    "cast": true,
+    "self": {
+      "regeneration": "1 x 7.0s"
+    },
+    "ally": {
+      "jump_boost": "1 x 5.0s",
+      "regeneration": "1 x 5.0s",
+      "speed": "1 x 5.0s"
+    },
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "faun/mountain_faun": {
+    "cast": true,
+    "cooldown": 180.0,
+    "self": {
+      "jump_boost": "2 x 10.0s",
+      "strength": "1 x 10.0s",
+      "resistance": "1 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 1.0,
+    "target": {}
+  },
+  "faun/sylvan_faun": {
+    "cast": true,
+    "cooldown": 120.0,
+    "self": {
+      "jump_boost": "2 x 10.0s"
+    },
+    "ally": {},
+    "speed": 0.0,
+    "up": 0.0,
+    "lost": 0.0,
+    "target": {}
+  },
+  "types": {
+    "giant_stomp": 4.0,
+    "dwarf_shockwave": 4.0,
+    "faun_charge": 4.0,
+    "triton_abyssal_impact": 4.0,
+    "giant_thunder": 4.0,
+    "lupine_hunting_leap": 4.0,
+    "triton_abyss_call": 4.0,
+    "runic_strike": 4.0,
+    "fire": 4.0,
+    "fire_block": 4.0
+  },
+  "done": true
+}

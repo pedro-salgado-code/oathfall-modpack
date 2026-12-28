@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/claymore"
+ },
+ "result": "arsenal:unique_claymore_1",
+ "count": 1
+}

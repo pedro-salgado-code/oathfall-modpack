@@ -1,0 +1,120 @@
+# The shop. build_shop.py turns this into the quest book tab, the coin loot and the price board picture.
+#
+# unit: what one ordinary mission of that act pays. Everything else that pays is a multiple of it (see [pay]).
+# opens: the mission that opens the shelf. The boss that ends the act before it.
+# A good: id (never change it, saved progress hangs on it), title, price, and one of
+#   get    = [[item, count]]              the buyer gets all of it
+#   pick   = [[item, count]] or "tag"     the buyer chooses one
+#   random = [[item, count]] or "tag"     one at random
+#   seal   = [entity, mission, egg]       fight a boss again, once that mission is done
+# "tag" is an RPG Series list in ../loot/source/rpg_series/tag_cache.json. Special items: { book, level }, { potion }.
+
+[pay]
+mission = 1        # units for an ordinary mission or side quest
+boss = 3
+gate = 8
+chest_common = [0.05, 0.5, 1.0]    # chance, fewest and most units. Keep these low: one big place holds 50 to 120 chests, and every player opens each chest for themselves (Lootr)
+chest_supply = [0.05, 0.5, 1.0]
+chest_treasure = [0.2, 0.5, 1.0]
+drop_boss = [1.0, 1.5, 2.5]
+
+[[act]]
+name = "The Wild Lands"
+unit = 2
+goods = [
+ { id = "iron_8", title = "8 iron ingots", price = 4, get = [["minecraft:iron_ingot", 8]] },
+ { id = "gold_8", title = "8 gold ingots", price = 5, get = [["minecraft:gold_ingot", 8]] },
+ { id = "arrows", title = "64 arrows", price = 3, get = [["minecraft:arrow", 64]] },
+ { id = "runes_1", title = "32 runes of your choice", price = 4, icon = "runes:arcane_stone", pick = "runes:32" },
+ { id = "healing", title = "3 healing potions", price = 6, get = [{ potion = "minecraft:healing" }, { potion = "minecraft:healing" }, { potion = "minecraft:healing" }] },
+ { id = "golden_apple", title = "2 golden apples", price = 12, get = [["minecraft:golden_apple", 2]] },
+ { id = "diamond_2", title = "2 diamonds", price = 16, get = [["minecraft:diamond", 2]] },
+ { id = "weapon_1", title = "Iron class weapon", price = 30, icon = "rogues:iron_double_axe", big = true, pick = "rpg_series:loot_tier/tier_1_weapons" },
+ { id = "seal_colossus", title = "Seal of the Overgrown Colossus", price = 35, seal = ["legendary_monsters:overgrown_colossus", "colossus", "legendary_monsters:overgrown_colossus_spawn_egg"] },
+ { id = "seal_frostmaw", title = "Seal of Frostmaw", price = 50, seal = ["mowziesmobs:frostmaw", "frostmaw", "mowziesmobs:frostmaw_spawn_egg"] },
+]
+
+[[act]]
+name = "Castles and Crypts"
+unit = 3
+opens = "frostmaw"
+goods = [
+ { id = "lapis", title = "32 lapis lazuli", price = 5, get = [["minecraft:lapis_lazuli", 32]] },
+ { id = "pearls", title = "8 ender pearls", price = 12, get = [["minecraft:ender_pearl", 8]] },
+ { id = "xp_16", title = "16 bottles o' enchanting", price = 16, get = [["minecraft:experience_bottle", 16]] },
+ { id = "gems", title = "2 gems of your choice", price = 16, icon = "jewelry:ruby", pick = [["jewelry:ruby", 2], ["jewelry:topaz", 2], ["jewelry:citrine", 2], ["jewelry:jade", 2], ["jewelry:sapphire", 2], ["jewelry:tanzanite", 2]] },
+ { id = "diamond_4", title = "4 diamonds", price = 30, get = [["minecraft:diamond", 4]] },
+ { id = "oblivion", title = "Orb of Oblivion", price = 40, get = [["skill_tree_rpgs:orb_of_oblivion", 1]], note = "Gives your skill points back, so you can spend them again." },
+ { id = "armor_2", title = "Surprise armor, diamond class", price = 60, icon = "rogues:berserker_armor_chest", random = "rpg_series:loot_tier/tier_2_armors" },
+ { id = "weapon_2", title = "Diamond class weapon", price = 120, icon = "rogues:diamond_double_axe", big = true, pick = "rpg_series:loot_tier/tier_2_weapons" },
+ { id = "seal_yeti", title = "Seal of the Yeti", price = 60, seal = ["block_factorys_bosses:yeti", "yeti", "block_factorys_bosses:yeti_spawn_egg"] },
+ { id = "seal_infernal_dragon", title = "Seal of the Infernal Dragon", price = 90, seal = ["block_factorys_bosses:infernal_dragon", "infernal_dragon", "block_factorys_bosses:infernal_dragon_spawn_egg"] },
+]
+
+[[act]]
+name = "Fire and Sky"
+unit = 4
+opens = "infernal_dragon"
+goods = [
+ { id = "runes_3", title = "64 runes of your choice", price = 8, icon = "runes:fire_stone", pick = "runes:64" },
+ { id = "blaze_rods", title = "8 blaze rods", price = 16, get = [["minecraft:blaze_rod", 8]] },
+ { id = "scrap", title = "2 netherite scrap", price = 80, get = [["minecraft:netherite_scrap", 2]] },
+ { id = "diamond_8", title = "8 diamonds", price = 56, get = [["minecraft:diamond", 8]] },
+ { id = "books", title = "Rare enchanted book", price = 75, icon = "minecraft:enchanted_book", pick = [{ book = "minecraft:mending", level = 1 }, { book = "minecraft:unbreaking", level = 3 }, { book = "minecraft:protection", level = 4 }, { book = "minecraft:sharpness", level = 4 }, { book = "minecraft:power", level = 4 }, { book = "minecraft:looting", level = 3 }, { book = "minecraft:fortune", level = 3 }, { book = "minecraft:feather_falling", level = 4 }] },
+ { id = "jewelry_2", title = "Gem ring or necklace", price = 95, icon = "jewelry:ruby_ring", pick = "rpg_series:loot_tier/tier_2_accessories" },
+ { id = "totem", title = "Totem of Undying", price = 110, get = [["minecraft:totem_of_undying", 1]] },
+ { id = "wither", title = "The Wither, ready to build", price = 140, big = true, icon = "minecraft:wither_skeleton_skull", get = [["minecraft:wither_skeleton_skull", 3], ["minecraft:soul_sand", 4]], note = "Three skulls and the soul sand. Build it far from home." },
+ { id = "seal_skeletosaurus", title = "Seal of the Skeletosaurus", price = 90, seal = ["legendary_monsters:skeletosaurus", "skeletosaurus", "legendary_monsters:skeletosaurus_spawn_egg"] },
+ { id = "seal_underworld_knight", title = "Seal of the Underworld Knight", price = 130, seal = ["block_factorys_bosses:underworld_knight", "underworld_knight", "block_factorys_bosses:underworld_knight_spawn_egg"] },
+]
+
+[[act]]
+name = "The Fallen Kingdom"
+unit = 5
+opens = "underworld_knight"
+goods = [
+ { id = "xp_48", title = "48 bottles o' enchanting", price = 45, get = [["minecraft:experience_bottle", 48]] },
+ { id = "template", title = "Netherite upgrade template", price = 80, get = [["minecraft:netherite_upgrade_smithing_template", 1]] },
+ { id = "netherite_1", title = "Netherite ingot", price = 160, get = [["minecraft:netherite_ingot", 1]] },
+ { id = "notch_apple", title = "Enchanted golden apple", price = 180, get = [["minecraft:enchanted_golden_apple", 1]] },
+ { id = "armor_3", title = "Surprise armor, netherite class", price = 240, icon = "rogues:netherite_berserker_armor_chest", random = "rpg_series:loot_tier/tier_3_armors" },
+ { id = "relic_2", title = "Medium relic", price = 220, icon = "relics_rpgs:medium_proc_attack_damage", pick = "rpg_series:loot_tier/tier_2_relics" },
+ { id = "jewelry_3", title = "Netherite ring or necklace", price = 300, icon = "jewelry:netherite_ruby_ring", pick = "rpg_series:loot_tier/tier_3_accessories" },
+ { id = "weapon_3", title = "Netherite class weapon", price = 450, icon = "rogues:netherite_double_axe", big = true, pick = "rpg_series:loot_tier/tier_3_weapons" },
+ { id = "seal_relic_annihilator", title = "Seal of the Relic Annihilator", price = 160, seal = ["eeeabsmobs:relic_annihilator", "relic_annihilator", "eeeabsmobs:relic_annihilator_egg"] },
+ { id = "seal_paladin", title = "Seal of the Possessed Paladin", price = 190, seal = ["legendary_monsters:posessed_paladin", "possessed_paladin", "legendary_monsters:posessed_paladin_spawn_egg"] },
+]
+
+[[act]]
+name = "The End and the Old Powers"
+unit = 6
+opens = "warden"
+goods = [
+ { id = "rockets", title = "64 firework rockets", price = 16, get = [{ item = "minecraft:firework_rocket", count = 64, nbt = { Fireworks = { Flight = 3 } } }] },
+ { id = "shells", title = "2 shulker shells", price = 70, get = [["minecraft:shulker_shell", 2]] },
+ { id = "totem_2", title = "2 Totems of Undying", price = 210, get = [["minecraft:totem_of_undying", 1], ["minecraft:totem_of_undying", 1]] },
+ { id = "netherite_2", title = "2 netherite ingots", price = 310, get = [["minecraft:netherite_ingot", 2]] },
+ { id = "elytra", title = "Elytra", price = 350, get = [["minecraft:elytra", 1]] },
+ { id = "relic_3", title = "Greater relic", price = 420, icon = "relics_rpgs:greater_perk_melee_stun", pick = "rpg_series:loot_tier/tier_3_relics" },
+ { id = "armor_upgrade", title = "Epic armor upgrade", price = 550, big = true, get = [["armory_rpgs:epic_armor_upgrade", 1]] },
+ { id = "unique_sword", title = "Surprise named weapon", price = 550, icon = "simplyswords:emberblade", big = true, random = "simplyswords" },
+ { id = "seal_monstrosity", title = "Seal of the Netherite Monstrosity", price = 280, seal = ["cataclysm:netherite_monstrosity", "netherite_monstrosity", "cataclysm:netherite_monstrosity_spawn_egg"] },
+ { id = "seal_ender_guardian", title = "Seal of the Ender Guardian", price = 300, seal = ["cataclysm:ender_guardian", "ender_guardian", "cataclysm:ender_guardian_spawn_egg"] },
+]
+
+[[act]]
+name = "The Last Hunt"
+unit = 8
+opens = "ender_guardian"
+goods = [
+ { id = "xp_64", title = "64 bottles o' enchanting", price = 60, get = [["minecraft:experience_bottle", 64]] },
+ { id = "star", title = "Nether star", price = 260, get = [["minecraft:nether_star", 1]] },
+ { id = "crystal", title = "Armor upgrade crystal", price = 750, icon = "armory_rpgs:champion_upgrade_crystal", pick = "rpg_series:loot_tier/tier_5_armors" },
+ { id = "jewelry_4", title = "Legendary ring or necklace", price = 800, icon = "jewelry:unique_attack_ring", pick = "rpg_series:loot_tier/tier_4_accessories" },
+ { id = "relic_4", title = "Superior relic", price = 850, icon = "relics_rpgs:superior_use_area_attack_damage", pick = "rpg_series:loot_tier/tier_4_relics" },
+ { id = "legendary_random", title = "Surprise legendary weapon", price = 950, icon = "arsenal:unique_sickle_1", big = true, random = "rpg_series:loot_tier/tier_5_weapons" },
+ { id = "legendary_pick", title = "The legendary weapon you want", price = 1500, icon = "arsenal:unique_claymore_1", big = true, pick = "rpg_series:loot_tier/tier_5_weapons" },
+ { id = "seal_maledictus", title = "Seal of Maledictus", price = 550, seal = ["cataclysm:maledictus", "maledictus", "cataclysm:maledictus_spawn_egg"] },
+ { id = "seal_ignis", title = "Seal of Ignis", price = 550, seal = ["cataclysm:ignis", "ignis", "cataclysm:ignis_spawn_egg"] },
+ { id = "seal_remnant", title = "Seal of the Ancient Remnant", price = 550, seal = ["cataclysm:ancient_remnant", "ancient_remnant", "cataclysm:ancient_remnant_spawn_egg"] },
+]

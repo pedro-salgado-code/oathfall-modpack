@@ -1,0 +1,738 @@
+file = "act_3"
+act = 3
+title = "Act 3: Fire and Sky"
+subtitle = ["Down into the Nether, up into the Aether.", "Armor to wear: diamond"]
+icon = "minecraft:blaze_powder"
+
+# ---------- Main path ----------
+[[quest]]
+id = "enter_nether"
+title = "Follow the fire"
+icon = "minecraft:obsidian"
+at = [0, 0]
+needs = ["infernal_dragon"]
+advancement = ["minecraft:story/enter_the_nether", "Enter the Nether"]
+rewards = [["minecraft:golden_carrot", 16], ["minecraft:fire_charge", 8]]
+levels = 5
+text = """
+Ashlord's fire did not come from this world. Build a portal of obsidian, light it, and follow the trail down.
+
+The &cNether&r is much larger and stranger here than you remember: forests of quartz, dunes that burn, valleys full of poison. Bring blocks, food and one piece of golden armor for the piglins."""
+
+[[quest]]
+id = "nether_fortress"
+title = "The black fortress"
+icon = "minecraft:blaze_rod"
+at = [4, 0]
+needs = ["enter_nether"]
+place = "betterfortresses:fortress"
+place_name = "a Nether fortress"
+dim = "minecraft:the_nether"
+kill = [["minecraft:blaze", 10, "blazes"], ["minecraft:wither_skeleton", 10, "wither skeletons"]]
+text = """
+Halls, bridges, a prison and a keep: this fortress is a city of its own. The skeletons in it still serve a knight they call &dHelvar&r.
+
+They say that his gate opens for nobody. Collect blaze rods while you are here, you will want potions."""
+
+[[quest]]
+id = "bastion"
+title = "The golden court"
+icon = "minecraft:gilded_blackstone"
+at = [8, 0]
+needs = ["nether_fortress"]
+place = "minecraft:bastion_remnant"
+place_name = "a bastion"
+dim = "minecraft:the_nether"
+kill = [["minecraft:piglin_brute", 3, "piglin brutes"]]
+text = """
+The piglins remember the war against Helvar. The walls of their bastion show how it ended: he fell only when &cfire&r, &dsoul&r and &esunlight&r were turned on him together.
+
+Gold armor calms the piglins, but not the brutes. The vault is worth the trouble."""
+
+[[quest]]
+id = "lava_eater"
+title = "Fire: the Lava Eater"
+icon = "legendary_monsters:lava_eaters_skin"
+at = [12, -2.5]
+needs = ["bastion"]
+place = "legendary_monsters:lava_eater_spawn"
+place_name = "the Lava Eater's nest"
+dim = "minecraft:the_nether"
+boss = "legendary_monsters:lava_eater"
+boss_name = "the Lava Eater"
+text = """
+In the burning wastes something drinks from the lava lakes. The &cLava Eater&r breathes out what it swallows, so carry fire resistance and stay off the shore.
+
+Its skin makes a jaw that breathes fire for you."""
+
+[[quest]]
+id = "withered_abomination"
+title = "Soul: the Withered Abomination"
+icon = "legendary_monsters:withered_bone"
+at = [12, 0]
+needs = ["bastion"]
+place = "legendary_monsters:soul_fortress_remains"
+place_name = "the remains of the soul fortress"
+dim = "minecraft:the_nether"
+boss = "legendary_monsters:withered_abomination"
+boss_name = "the Withered Abomination"
+text = """
+Helvar's first fortress broke apart, and the souls in it grew together again. The &dWithered Abomination&r eats what is left of them.
+
+Drink milk when the wither effect takes hold, and do not fight it among the skeletons."""
+
+[[quest]]
+id = "sun_spirit"
+title = "Sunlight: the Sun Spirit"
+icon = "aether:sun_altar"
+at = [12, 2.5]
+needs = ["bastion", "valkyrie_queen"]
+place = "aether:gold_dungeon"
+place_name = "a gold dungeon"
+dim = "aether:the_aether"
+boss = "aether:sun_spirit"
+boss_name = "the Sun Spirit"
+levels = 8
+text = """
+The last dungeon of the Aether burns like a second sun. You need the &6Gold Key&r of the Valkyrie Queen for its treasure.
+
+Your weapons do nothing to the &6Sun Spirit&r. It throws balls of fire and balls of &bice&r. Hit the ice back at it. Fire resistance makes the rest much easier.
+
+The weapons in its chest are as strong as netherite."""
+
+[[quest]]
+id = "underworld_knight"
+title = "Helvar, the Underworld Knight"
+subtitle = "Gate boss of Act 3"
+icon = "block_factorys_bosses:underworld_arena_key"
+at = [16, 0]
+needs = ["lava_eater", "withered_abomination", "sun_spirit"]
+place = "block_factorys_bosses:underworld_arena"
+place_name = "the underworld arena"
+dim = "minecraft:the_nether"
+boss = "block_factorys_bosses:underworld_knight"
+boss_name = "Helvar"
+gate = true
+levels = 20
+text = """
+Fire, soul and sunlight are yours. Now the gate can open.
+
+Search the arena's halls for an &6Underworld Arena Key&r. The soul skeletons and wither knights carry them, and some chests hold one too. Use it on the great door.
+
+&dHelvar&r fights with a sword as long as you are tall. Roll through the swing and strike when it is over.
+
+With his last breath he names the king he served, whose kingdom fell long before the dragon came. Defeat him to open &6Act 4&r."""
+
+# ---------- The cult of Azazel ----------
+[[quest]]
+id = "gehen_statue"
+title = "The face of the preacher's god"
+icon = "netherman:statue_stand"
+at = [4, -2]
+needs = ["nether_fortress"]
+place = "netherman:gehen_statue"
+place_name = "a statue of Azazel"
+dim = "minecraft:the_nether"
+text = """
+You know this name. The preacher said it, and the altar in the pines was built for it. Here the believers carved &cAzazel&r out of the rock itself.
+
+It does not look finished. It looks as if it is waiting."""
+
+[[quest]]
+id = "eye_columns"
+title = "They are watching"
+icon = "netherman:eye_block"
+at = [4, -4]
+needs = ["gehen_statue"]
+optional = true
+place = "netherman:eye_columns"
+place_name = "the pillars with eyes"
+dim = "minecraft:the_nether"
+text = """
+Stone pillars with eyes in them. Try to walk past without feeling stared at."""
+
+[[quest]]
+id = "nether_trap"
+title = "Free treasure, no catch"
+icon = "minecraft:tripwire_hook"
+at = [2, -4]
+needs = ["eye_columns"]
+optional = true
+place = "netherman:trap"
+place_name = "a suspicious treasure"
+dim = "minecraft:the_nether"
+text = """
+A chest, all alone, in the middle of the Nether. What could go wrong?"""
+
+[[quest]]
+id = "ghast_chamber"
+title = "Bees of the Nether"
+icon = "netherman:ghastly_nest"
+at = [4, -6]
+needs = ["eye_columns"]
+optional = true
+place = "netherman:gast_chamber"
+place_name = "a ghastly chamber"
+dim = "minecraft:the_nether"
+advancement = ["netherman:tame_ghastly", "Make friends with a Ghastly"]
+rewards = [["netherman:crimson_honey_bottle", 4]]
+levels = 4
+text = """
+Tiny ghasts live in the red forests and make honey. They are called &cGhastlies&r, they are very soft, and you can win one over."""
+
+[[quest]]
+id = "gilded_golem"
+title = "The mansion below"
+icon = "netherman:totemus"
+at = [6, -2]
+needs = ["gehen_statue"]
+place = "netherman:mansion_nether"
+place_name = "the mansion of the cult"
+dim = "minecraft:the_nether"
+boss = "netherman:gilded_golem"
+boss_name = "a Gilded Golem"
+text = """
+The cult lives in a mansion as large as a town. Its first halls are quarries where villagers work as slaves under the &cManipulators&r. Defeat those and the villagers go free.
+
+&6Gilded Golems&r guard the city behind it. Look around for traders and a blacksmith, and leave the guard called Gehinnom alone if you can.
+
+What you learn here: Azazel is not dead, only locked away. The cult is looking for the lock."""
+
+[[quest]]
+id = "azazel_monument"
+title = "A stone with a keyhole"
+icon = "netherman:samsonit_key"
+at = [6, -4]
+needs = ["gilded_golem"]
+place = "netherman:monument"
+place_name = "a cult monument"
+text = """
+The cult's maps show stones in our own world, above the ground, with a keyhole and no door. Find one of these monuments.
+
+No key you own fits. Remember this place for the last hunt."""
+
+[[quest]]
+id = "bloody_altar"
+title = "The upside-down pot"
+icon = "eeeabsmobs:bloody_altar_eye"
+at = [6, -6]
+needs = ["azazel_monument"]
+place = "eeeabsmobs:bloody_altar"
+place_name = "the bloody altar"
+dim = "minecraft:the_nether"
+kill = [["eeeabsmobs:corpse_warlock", 1, "corpse warlock"]]
+text = """
+Not everybody in the Nether prays to Azazel. The &ccorpse warlock&r of this altar has made himself his own god and raises the dead to clap for him.
+
+Stop his ritual early, because every corpse he calls makes him bolder."""
+
+# ---------- Beasts of the Nether ----------
+[[quest]]
+id = "skeletosaurus"
+title = "Older than fire"
+icon = "legendary_monsters:dinosaur_bone"
+at = [8, -2]
+needs = ["bastion"]
+place = "legendary_monsters:skeletosaurus_nest"
+place_name = "a Skeletosaurus nest"
+dim = "minecraft:the_nether"
+boss = "legendary_monsters:skeletosaurus"
+boss_name = "the Skeletosaurus"
+text = """
+Something with very large teeth died in the soul sand a very long time ago. It got up again.
+
+Bring its bones home. You can do something wonderful with them."""
+
+[[quest]]
+id = "skeloraptor"
+title = "Raise your own dinosaur"
+icon = "legendary_monsters:skeletosaurus_egg"
+at = [8, -4]
+needs = ["skeletosaurus"]
+items = [["legendary_monsters:skeletosaurus_egg", 1]]
+rewards = [["minecraft:beef", 32], ["minecraft:soul_sand", 16]]
+levels = 5
+text = """
+Build a &eSkeletosaurus Egg&r from dinosaur bones, bone blocks and basalt. Place it, best on soul sand, and wait.
+
+Tame the grown &eSkeloraptor&r with raw meat and ride it. Press &eR&r to roar."""
+
+[[quest]]
+id = "warped_fungussus"
+title = "It was behind you"
+icon = "legendary_monsters:warped_mushroom_cap_part"
+at = [10, -2]
+needs = ["skeletosaurus"]
+place = "legendary_monsters:warped_fungussus_nest"
+place_name = "a Warped Fungussus nest"
+dim = "minecraft:the_nether"
+boss = "legendary_monsters:warped_fungussus"
+boss_name = "the Warped Fungussus"
+text = """
+In the blue forest stands a mushroom that was not there a moment ago. The &3Warped Fungussus&r teleports, so keep your back to a wall and hit it when it lands."""
+
+# ---------- The strange Nether ----------
+[[quest]]
+id = "small_nether_dungeon"
+title = "Hot storage"
+icon = "minecraft:nether_bricks"
+at = [0, -2]
+needs = ["enter_nether"]
+place = "betterdungeons:small_nether_dungeon"
+place_name = "a small Nether dungeon"
+dim = "minecraft:the_nether"
+text = """
+A small vault in the rock is a good first stop. Clear it, and you know how hard things hit down here."""
+
+[[quest]]
+id = "piglin_village"
+title = "Dinner with the piglins"
+icon = "minecraft:crimson_door"
+at = [0, -4]
+needs = ["small_nether_dungeon"]
+place = "incendium:piglin_village"
+place_name = "a piglin village"
+dim = "minecraft:the_nether"
+advancement = ["minecraft:nether/distract_piglin", "Distract a piglin with gold"]
+rewards = [["minecraft:gold_ingot", 16]]
+text = """
+Not all piglins live behind walls. In the forests they have villages with butchers, farmers and smiths.
+
+Dress in gold, throw them something shiny, and keep your hands off the chests while they look."""
+
+[[quest]]
+id = "pipeline"
+title = "Pipe dream"
+icon = "minecraft:cut_copper"
+at = [-2, -2]
+needs = ["small_nether_dungeon"]
+place = "incendium:pipeline"
+place_name = "a pipeline"
+dim = "minecraft:the_nether"
+text = """
+Copper pipes run under the dunes. Nobody knows what flowed through them, but the electric blazes on guard still take the job seriously. The best treasure is hidden."""
+
+[[quest]]
+id = "nether_reactor"
+title = "Do not touch the green stuff"
+icon = "minecraft:slime_ball"
+at = [-2, -4]
+needs = ["pipeline"]
+place = "incendium:nether_reactor"
+place_name = "a Nether reactor"
+dim = "minecraft:the_nether"
+text = """
+The pipes end in a reactor. It melted down, and now the slimes around it glow. Go in, take the good parts, and wash your hands."""
+
+[[quest]]
+id = "ruined_lab"
+title = "Failed experiment"
+icon = "minecraft:brewing_stand"
+at = [-4, -4]
+needs = ["nether_reactor"]
+optional = true
+place = "incendium:ruined_lab"
+place_name = "a ruined lab"
+dim = "minecraft:the_nether"
+text = """
+In the withered forest the piglins tried to make a cure. The notes stop in the middle of a word."""
+
+[[quest]]
+id = "quartz_kitchen"
+title = "My compliments to the chef"
+icon = "minecraft:cake"
+at = [-2, -6]
+needs = ["nether_reactor"]
+place = "incendium:quartz_kitchen"
+place_name = "the quartz kitchen"
+dim = "minecraft:the_nether"
+advancement = ["incendium:quartz_flats/torte/root", "Defeat the chef Torte"]
+rewards = [["minecraft:cake", 1], ["minecraft:pumpkin_pie", 8]]
+text = """
+On the white quartz flats a skeleton called &eTorte&r runs a kitchen. His knives are sharp, his temper is short, and the hidden pantry is excellent."""
+
+[[quest]]
+id = "quartz_tower"
+title = "Rescue in the white tower"
+icon = "minecraft:quartz_pillar"
+at = [0, -6]
+needs = ["quartz_kitchen"]
+optional = true
+place = "incendium:abandoned_tower"
+place_name = "the quartz tower"
+dim = "minecraft:the_nether"
+text = """
+Little ghasts are locked up in this tower. Let them out. They love fire charges and will follow whoever feeds them."""
+
+[[quest]]
+id = "wither"
+title = "Three heads are better than one"
+icon = "minecraft:wither_skeleton_skull"
+at = [10, -4]
+needs = ["lava_eater"]
+boss = "minecraft:wither"
+boss_name = "the Wither"
+text = """
+Three wither skeleton skulls on four blocks of soul sand. You know what happens next, but it hits harder here than you are used to.
+
+Call it deep under the ground, where it has no room to fly. The star it leaves is worth every scratch."""
+
+[[quest]]
+id = "first_beacon"
+title = "A light for your home"
+icon = "minecraft:beacon"
+at = [10, -6]
+needs = ["wither"]
+items = [["minecraft:beacon", 1]]
+rewards = [["minecraft:iron_block", 9]]
+levels = 8
+text = """
+Turn the Nether Star into a &bbeacon&r. Put it on a pyramid of metal blocks, and everyone at your base gets faster or stronger."""
+
+[[quest]]
+id = "inferno_altar"
+title = "Run."
+icon = "minecraft:nether_star"
+at = [8, -6]
+needs = ["first_beacon"]
+optional = true
+shape = "diamond"
+place = "incendium:infernal_altar"
+place_name = "the infernal altar"
+dim = "minecraft:the_nether"
+advancement = ["incendium:infernal_dunes/inferno/kill", "Survive the Hovering Inferno"]
+levels = 15
+text = """
+The altar in the infernal dunes asks for a second Nether Star. Pay it, and the &cHovering Inferno&r rises.
+
+You cannot kill it. You can only stay alive until its last spell is over."""
+
+# ---------- The Aether ----------
+[[quest]]
+id = "aether_portal"
+title = "A hostile paradise"
+icon = "minecraft:glowstone"
+at = [4, 2.5]
+needs = ["nether_fortress"]
+advancement = ["aether:enter_aether", "Enter the Aether"]
+rewards = [["aether:cold_parachute", 2], ["minecraft:bread", 16]]
+levels = 5
+text = """
+The sunlight you need shines above the clouds. Take glowstone from the Nether, build a portal frame out of it in the Overworld, and pour a bucket of &bwater&r inside.
+
+Welcome to the &bAether&r. A parachute opens by itself when you fall. Days are three times as long up here."""
+
+[[quest]]
+id = "slider"
+title = "The stone that moves"
+icon = "aether:bronze_dungeon_key"
+at = [6, 2.5]
+needs = ["aether_portal"]
+place = "aether:bronze_dungeon"
+place_name = "a bronze dungeon"
+dim = "aether:the_aether"
+boss = "aether:slider"
+boss_name = "the Slider"
+text = """
+Deep in a floating island lies a room with a single block of stone in it. That is the &7Slider&r.
+
+Swords and spells slide off. &eBring a good pickaxe.&r It opens the bronze treasure, and it is the first of three dungeons."""
+
+[[quest]]
+id = "valkyrie_queen"
+title = "Ten medals for the queen"
+icon = "aether:victory_medal"
+at = [8, 2.5]
+needs = ["slider"]
+place = "aether:silver_dungeon"
+place_name = "a silver dungeon"
+dim = "aether:the_aether"
+boss = "aether:valkyrie_queen"
+boss_name = "the Valkyrie Queen"
+text = """
+The silver temple is a school for warriors. Challenge the &fValkyries&r in its rooms and win &eten Victory Medals&r. Only then does the queen accept a duel.
+
+She fights fair. That does not make it easier."""
+
+[[quest]]
+id = "zanite"
+title = "Purple is the new iron"
+icon = "aether:zanite_gemstone"
+at = [4, 4.5]
+needs = ["aether_portal"]
+items = [["aether:zanite_gemstone", 8], ["aether:ambrosium_shard", 16]]
+rewards = [["aether:golden_amber", 8]]
+levels = 3
+text = """
+The Aether has its own ores. &eAmbrosium&r is fuel and light. &dZanite&r makes tools that get faster the more you wear them down."""
+
+[[quest]]
+id = "aether_altar"
+title = "Do you believe in magic?"
+icon = "aether:altar"
+at = [4, 6.5]
+needs = ["zanite"]
+optional = true
+items = [["aether:altar", 1]]
+rewards = [["aether:ambrosium_shard", 32]]
+levels = 3
+text = """
+Craft an &baltar&r. With ambrosium as fuel it repairs tools and turns gravitite, darts and even music discs into better versions of themselves."""
+
+[[quest]]
+id = "moa"
+title = "Don't count your moas"
+icon = "aether:blue_moa_egg"
+at = [6, 4.5]
+needs = ["slider"]
+advancement = ["aether:incubate_moa", "Hatch a moa"]
+rewards = [["aether:aechor_petal", 12], ["minecraft:saddle", 1]]
+levels = 6
+text = """
+&bMoas&r are large birds that jump again in mid-air. Find an egg in a nest, keep it warm in an incubator, and feed the chick aechor petals until it is big enough for a saddle."""
+
+[[quest]]
+id = "phyg"
+title = "When pigs fly"
+icon = "minecraft:porkchop"
+at = [6, 6.5]
+needs = ["moa"]
+optional = true
+shape = "diamond"
+advancement = ["aether:mount_phyg", "Ride a flying pig"]
+rewards = [["minecraft:carrot_on_a_stick", 1], ["minecraft:golden_carrot", 16]]
+levels = 5
+text = """
+Someone once told you that you would beat a Valkyrie when pigs fly. Put a saddle on one."""
+
+[[quest]]
+id = "aercloud"
+title = "To infinity"
+icon = "aether:blue_aercloud"
+at = [8, 4.5]
+needs = ["valkyrie_queen"]
+optional = true
+advancement = ["aether:blue_aercloud", "Bounce on a blue cloud"]
+rewards = [["aether:blue_aercloud", 16]]
+levels = 2
+text = """
+White clouds catch you. Blue clouds throw you. Take some home and surprise a friend."""
+
+# ---------- Under the sun of our own world ----------
+[[quest]]
+id = "ocean_monument"
+title = "Temple of the deep"
+icon = "minecraft:prismarine_bricks"
+at = [-4, 0]
+needs = ["enter_nether"]
+place = "betteroceanmonuments:ocean_monument"
+place_name = "an ocean monument"
+kill = [["minecraft:elder_guardian", 1, "elder guardian"]]
+text = """
+Now that you can brew, breathe under water. The great monument of the deep ocean is a maze of flooded halls, and its &3elder guardians&r tire your arms from far away.
+
+Potions, doors, or a lot of milk will help."""
+
+[[quest]]
+id = "wadjet"
+title = "The snake in the sand"
+icon = "cataclysm:ancient_metal_ingot"
+at = [-6, 0]
+needs = ["ocean_monument"]
+place = "cataclysm:desert_site"
+place_name = "a desert dig site"
+boss = "cataclysm:wadjet"
+boss_name = "Wadjet"
+text = """
+Somebody has been digging in the deepest desert, and somebody else objects. &6Wadjet&r guards the tombs with spear and scales, and the bone warriors around it obey every hiss.
+
+It protects something under the sand that is far worse. Leave that for now."""
+
+[[quest]]
+id = "occupied_village"
+title = "Give them their village back"
+icon = "minecraft:hay_block"
+at = [-6, -2]
+needs = ["wadjet"]
+place = "cataclysm:desert_occupied_village"
+place_name = "an occupied desert village"
+kill = [["cataclysm:koboleton", 10, "koboletons"]]
+text = """
+The bone warriors have taken a village and its well. Clear them out. They steal weapons right out of your hands, so carry a spare."""
+
+[[quest]]
+id = "heavenly_rider"
+title = "Ghost of the sky fleet"
+icon = "minecraft:phantom_membrane"
+at = [-6, 2]
+needs = ["wadjet"]
+place = "dungeons_arise:heavenly_rider"
+place_name = "the Heavenly Rider"
+text = """
+A warship hangs above the clouds of our own world. It is the smallest of the old sky fleet, and it is still huge.
+
+Bring wings, food and a way to land."""
+
+[[quest]]
+id = "ignivorus"
+title = "Herald of the black dawn"
+icon = "saintsdragons:ignivorus_scale"
+at = [-4, 2]
+needs = ["ocean_monument"]
+place = "saintsdragons:ignivorus_roost"
+place_name = "an Ignivorus nest"
+text = """
+Where the land is burnt and the mountains smoke, the &cIgnivorus&r makes its nest. The Draconic Codex calls it a living calamity.
+
+Visit the nest and get out again. Brave riders weaken it first and then offer raw beef or a hearty dragon meal. It takes many tries."""
+
+[[quest]]
+id = "ignivorus_tame"
+title = "Friend of the calamity"
+icon = "saintsdragons:hearty_dragon_meal"
+at = [-4, 4]
+needs = ["ignivorus"]
+optional = true
+shape = "diamond"
+advancement = ["saintsdragons:tame_ignivorus", "Tame an Ignivorus"]
+rewards = [["saintsdragons:hearty_dragon_meal", 4], ["minecraft:enchanted_golden_apple", 1]]
+levels = 15
+text = """
+Earn the trust of an Ignivorus. Very few people can say that they did, and most of those are lying."""
+
+# ---------- Home and gear ----------
+[[quest]]
+id = "brewing"
+title = "The witch's trade"
+icon = "minecraft:brewing_stand"
+at = [0, 2]
+needs = ["enter_nether"]
+advancement = ["minecraft:nether/brew_potion", "Brew a potion"]
+rewards = [["minecraft:nether_wart", 16], ["minecraft:magma_cream", 4], ["minecraft:glass_bottle", 12]]
+levels = 4
+text = """
+Blaze rods and nether wart give you a brewing stand. Awkward potion plus magma cream makes &6fire resistance&r, and that is the best friend you can have in this act."""
+
+[[quest]]
+id = "nether_waystone"
+title = "A foothold below"
+icon = "waystones:blackstone_waystone"
+at = [2, 2]
+needs = ["brewing"]
+items = [["waystones:warp_stone", 1]]
+rewards = [["waystones:blackstone_waystone", 1]]
+levels = 4
+text = """
+Craft a &dwarp stone&r. It takes you to any waystone you know, from wherever you stand, again and again.
+
+Put the waystone from the reward next to your portal in the Nether and you never have to walk back."""
+
+[[quest]]
+id = "pocket_storage"
+title = "Storage in your pocket"
+icon = "toms_storage:ts.wireless_terminal"
+at = [0, 4]
+needs = ["brewing"]
+items = [["toms_storage:ts.wireless_terminal", 1]]
+rewards = [["toms_storage:ts.inventory_cable", 16], ["toms_storage:ts.inventory_connector", 1]]
+levels = 4
+text = """
+The &bwireless terminal&r opens your storage from across the room. Aim it at a storage terminal and right click."""
+
+[[quest]]
+id = "netherite"
+title = "Worth its weight"
+icon = "minecraft:netherite_ingot"
+at = [2, 4]
+needs = ["nether_waystone"]
+items = [["minecraft:netherite_ingot", 1]]
+rewards = [["minecraft:netherite_upgrade_smithing_template", 1]]
+levels = 6
+text = """
+Every boss of this act leaves netherite scrap, and more lies deep in the Nether. Four scrap and four gold make one ingot.
+
+Do not spend it yet. In Act 4 it turns your class weapon into something special."""
+
+[[quest]]
+id = "stack_upgrade"
+title = "The bag that ate a mountain"
+icon = "sophisticatedbackpacks:stack_upgrade_tier_1"
+at = [2, 6]
+needs = ["netherite"]
+items = [["sophisticatedbackpacks:stack_upgrade_tier_1", 1]]
+rewards = [["sophisticatedbackpacks:upgrade_base", 2], ["minecraft:iron_block", 2]]
+levels = 4
+optional = true
+text = """
+A stack upgrade lets every slot of your backpack hold twice as much. All that quartz has to go somewhere."""
+
+[[quest]]
+id = "iron_farm"
+title = "Iron from thin air"
+icon = "easy_villagers:iron_farm"
+at = [0, 6]
+needs = ["pocket_storage"]
+items = [["easy_villagers:iron_farm", 1]]
+rewards = [["minecraft:hopper", 4], ["minecraft:emerald", 16]]
+levels = 4
+optional = true
+text = """
+One villager, one frightened zombie, all in one block. The &biron farm&r works while you are out fighting. Put a hopper below it."""
+
+# ---------- Challenges ----------
+[[quest]]
+id = "uneasy_alliance"
+title = "Uneasy alliance"
+icon = "minecraft:ghast_tear"
+at = [-2, 2]
+needs = ["brewing"]
+optional = true
+shape = "diamond"
+advancement = ["minecraft:nether/uneasy_alliance", "Bring a ghast to the Overworld and defeat it"]
+rewards = [["minecraft:ghast_tear", 4]]
+pool = true
+levels = 10
+text = """
+Take a ghast through a portal, show it the blue sky, and then be very rude to it."""
+
+[[quest]]
+id = "strider"
+title = "Feels like home"
+icon = "minecraft:warped_fungus_on_a_stick"
+at = [-2, 4]
+needs = ["uneasy_alliance"]
+optional = true
+shape = "diamond"
+stat = ["minecraft:strider_one_cm", 50000, "Ride a strider for 500 blocks"]
+rewards = [["minecraft:warped_fungus", 16]]
+levels = 6
+text = """
+Striders walk on lava, look sad about it, and are the best taxi in the Nether."""
+
+[[quest]]
+id = "nether_tourist"
+title = "Hot tourist destinations"
+icon = "minecraft:filled_map"
+at = [-2, 6]
+needs = ["strider"]
+optional = true
+shape = "diamond"
+advancement = ["incendium:misc/soul_searcher", "Visit every new Nether biome"]
+pool = true
+levels = 15
+text = """
+Quartz flats, toxic heap, ash barrens, weeping valley and more. Set foot in every one of the new lands of the Nether."""
+
+[[quest]]
+id = "looter_3"
+title = "Lootr of the lost ark"
+icon = "lootr:trophy"
+at = [-4, 6]
+needs = ["nether_tourist"]
+optional = true
+shape = "diamond"
+stat = ["lootr:looted_stat", 200, "Open 200 dungeon chests"]
+pool = true
+levels = 12
+text = """
+Open two hundred dungeon chests in total. Your storage at home is probably crying by now."""

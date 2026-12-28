@@ -1,0 +1,222 @@
+[[quest]]
+id = "welcome"
+title = "Welcome, adventurer"
+icon = "explorerscompass:explorerscompass"
+text = """
+Your story runs through six acts. Each act has &6places to explore&r, &cbosses to beat&r and one gate boss that opens the next act.
+
+In the list on the left, every act has two tabs. &6Main Quests&r is the adventure: places and bosses. &bSide Quests&r has everything else you can do in that act: backpacks, your home, gear, magic, dragons and challenges. In every tab, the &6largest mission&r is where to start.
+
+Missions about a place have a blue line you can click. It points your &bExplorer's Compass&r straight at that place, so you never have to search for it.
+
+Anything you do counts right away, even if you do it before the book sends you there.
+
+Tick the task above, then click the rewards next to it to take your compass.
+
+You can open this book from the button at the top left of your inventory too."""
+read = "I am ready"
+rewards = [["explorerscompass:explorerscompass", 1], ["minecraft:bread", 16]]
+
+[[quest]]
+id = "race"
+title = "Who are you?"
+subtitle = "Your race and its powers"
+icon = "minecraft:player_head"
+rewards = [["minecraft:name_tag", 1], ["minecraft:cake", 1]]
+optional = true
+text = """
+You chose a race when you first joined. It comes with its own strengths and weaknesses.
+
+Press &eN&r to use the power of your race. Some races have a subrace with a second power on the &ecomma&r key.
+
+If a key does nothing, look for it under Options, Controls, Key Binds."""
+read = "I know my powers"
+
+[[quest]]
+id = "party"
+title = "Better together"
+icon = "minecraft:white_banner"
+rewards = [["minecraft:cooked_beef", 8], ["minecraft:campfire", 2]]
+optional = true
+text = """
+Playing with a friend? Open the teams screen with the button at the top left of your inventory, create a party and invite them.
+
+A party shares all mission progress. Each of you still gets your own rewards.
+
+If your friend goes down in a fight, stand next to them and hold right click to bring them back. You have 60 seconds."""
+read = "Got it"
+
+[[quest]]
+id = "class"
+title = "Choose your path"
+subtitle = "Warrior, wizard, archer, healer or something wilder"
+icon = "spell_engine:spell_binding"
+text = """
+Craft a &dSpell Binding Table&r from a book, two amethyst shards, a gold ingot and three polished diorite. It lets you create the spell book of your class. Amethyst grows in glittering caves underground. Your first treasure chest mission gives you some, and gold too.
+
+Put the book in its slot, hold a weapon of your class, and your spells appear next to your hotbar. Surround the table with bookshelves to learn stronger ones.
+
+As you gain experience you also earn points for the skill tree."""
+advancement = ["rpg_series:classes", "Open a Spell Binding Table"]
+rewards = [["runes:arcane_stone", 16], ["runes:healing_stone", 16], ["runes:fire_stone", 16], ["runes:frost_stone", 16]]
+levels = 3
+
+[[quest]]
+id = "runes"
+title = "Runes for your spells"
+icon = "runes:crafting_altar"
+optional = true
+text = """
+Many spells use up runes. The &dRune Crafting Altar&r makes twice as many of them from the same materials."""
+items = [["runes:crafting_altar", 1]]
+rewards = [["runes:small_rune_pouch", 1]]
+
+[[quest]]
+id = "waystone"
+title = "The way home"
+icon = "waystones:waystone"
+text = """
+Build a &bwaystone&r at your base from six stone bricks and one iron ingot, then right click it.
+
+Every waystone you have touched can take you to all the others. Villages often have one too."""
+stat = ["waystones:waystone_activated", 1, "Activate a waystone"]
+rewards = [["waystones:return_scroll", 3]]
+
+[[quest]]
+id = "backpack"
+title = "Room for treasure"
+icon = "sophisticatedbackpacks:backpack"
+optional = true
+text = """
+Craft a backpack. You can wear it in a back slot together with your wings."""
+items = [["sophisticatedbackpacks:backpack", 1]]
+rewards = [["minecraft:leather", 8]]
+
+[[quest]]
+id = "iron"
+title = "Ready for the wild"
+icon = "minecraft:iron_chestplate"
+text = """
+The monsters of Act 1 expect you to wear iron. Bring a shield or a good roll as well.
+
+When you are dressed for it, open the &6Main Quests&r of &6Act 1&r in the list on the left."""
+read = "Let's go"
+rewards = [["minecraft:iron_ingot", 8], ["minecraft:cooked_beef", 16]]
+
+[[quest]]
+id = "wood"
+title = "The first tree"
+icon = "minecraft:oak_log"
+text = """
+Every legend starts by punching a tree. Collect some logs and make a crafting table."""
+advancement = ["minecraft:recipes/misc/charcoal", "Collect a log"]
+rewards = [["minecraft:torch", 16], ["minecraft:apple", 4]]
+levels = 1
+
+[[quest]]
+id = "stone_tools"
+title = "Better than wood"
+icon = "minecraft:stone_pickaxe"
+text = """
+Dig up some stone and craft a &estone pickaxe&r. Make a stone sword and axe too, because the first night is close."""
+advancement = ["minecraft:story/upgrade_tools", "Make a stone pickaxe"]
+rewards = [["minecraft:coal", 12]]
+levels = 1
+
+[[quest]]
+id = "smelt_iron"
+title = "The first iron"
+icon = "minecraft:iron_ingot"
+text = """
+Look for iron in caves and mountains. Melt it in a furnace."""
+advancement = ["minecraft:story/smelt_iron", "Smelt an iron ingot"]
+rewards = [["minecraft:iron_ingot", 4]]
+levels = 1
+
+[[quest]]
+id = "iron_tools"
+title = "Tools that last"
+icon = "minecraft:iron_pickaxe"
+text = """
+With an &eiron pickaxe&r you can mine gold, redstone and diamonds. Gold is worth picking up: you need an ingot for your spell table."""
+advancement = ["minecraft:story/iron_tools", "Make an iron pickaxe"]
+rewards = [["minecraft:bucket", 1], ["minecraft:redstone", 12]]
+levels = 1
+
+[[quest]]
+id = "iron_armor"
+title = "Suit up"
+icon = "minecraft:iron_boots"
+text = """
+Put on your first piece of iron armor. Your class armor counts for the fights ahead too, but any iron will do for now."""
+advancement = ["minecraft:story/obtain_armor", "Get a piece of iron armor"]
+rewards = [["minecraft:shield", 1], ["minecraft:iron_ingot", 4]]
+levels = 1
+
+[[quest]]
+id = "first_meal"
+title = "A full stomach"
+icon = "minecraft:cooked_beef"
+text = """
+You heal only while you are well fed. Eat something, and carry more food than you think you need."""
+advancement = ["minecraft:husbandry/root", "Eat something"]
+rewards = [["minecraft:cooked_chicken", 8]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "field"
+title = "A field of your own"
+icon = "minecraft:wheat"
+text = """
+Make a hoe, work some soil next to water and plant seeds. A small field feeds you through the first act."""
+advancement = ["minecraft:husbandry/plant_seed", "Plant a seed"]
+rewards = [["minecraft:bone_meal", 16], ["minecraft:carrot", 4], ["minecraft:potato", 4]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "village"
+title = "Smoke over the roofs"
+icon = "minecraft:bell"
+text = """
+Find a &6village&r and talk to somebody. Villages have beds, food, traders and often a waystone. Many people settle right next to one."""
+stat = ["minecraft:talked_to_villager", 1, "Talk to a villager"]
+rewards = [["minecraft:emerald", 6], ["minecraft:bread", 6]]
+levels = 1
+place = ["minecraft:village_plains", "minecraft:village_desert", "minecraft:village_savanna", "minecraft:village_snowy", "minecraft:village_taiga"]
+place_name = "a village"
+visit = false
+
+[[quest]]
+id = "first_fight"
+title = "Something in the dark"
+icon = "minecraft:iron_sword"
+text = """
+Defeat your first monster. Block, roll out of the way and strike when it misses. Some monsters out here are not from the world you know."""
+advancement = ["minecraft:adventure/kill_a_mob", "Defeat a monster"]
+rewards = [["minecraft:arrow", 24], ["minecraft:bow", 1]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "first_chest"
+title = "Finders keepers"
+icon = "minecraft:chest"
+text = """
+Open a treasure chest in a dungeon, a ruin or a village. Every player gets their own loot from the same chest, so nobody has to share."""
+stat = ["lootr:looted_stat", 1, "Open a treasure chest"]
+rewards = [["minecraft:gold_ingot", 2], ["minecraft:amethyst_shard", 2]]
+levels = 1
+optional = true
+
+[[quest]]
+id = "skills"
+title = "Your first skill point"
+icon = "minecraft:experience_bottle"
+text = """
+Press &eK&r to open the skill trees. You earn points as you gain experience. Spend the first one on something you do in every fight."""
+read = "I spent a point"
+rewards = [["minecraft:experience_bottle", 8]]
+levels = 1
+optional = true

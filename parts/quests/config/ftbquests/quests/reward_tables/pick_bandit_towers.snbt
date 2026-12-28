@@ -1,0 +1,21 @@
+{
+	id: "04164880AF180EEA"
+	order_index: 9
+	title: "Choose one"
+	icon: "minecraft:gold_block"
+	loot_size: 1
+	rewards: [
+		{
+			item: "minecraft:diamond"
+			count: 2
+		}
+		{
+			item: "minecraft:gold_ingot"
+			count: 24
+		}
+		{
+			item: "minecraft:emerald"
+			count: 32
+		}
+	]
+}

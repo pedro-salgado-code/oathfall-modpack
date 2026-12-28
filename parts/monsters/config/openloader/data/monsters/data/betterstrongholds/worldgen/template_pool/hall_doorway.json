@@ -1,0 +1,985 @@
+{
+ "name": "betterstrongholds:hall_doorway",
+ "fallback": "betterstrongholds:terminators",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "name": "portal_room",
+    "location": "betterstrongholds:portal_rooms/portal_room",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "max_count": 1,
+    "min_required_depth": 8,
+    "is_priority": true,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 1100,
+   "element": {
+    "location": "betterstrongholds:hall_doorways/hall_doorway",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:hall_doorways/hall_doorway_2torch",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:hall_doorways/hall_doorway_banner",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 200,
+   "element": {
+    "location": "betterstrongholds:hall_doorways/hall_doorway_small",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 250,
+   "element": {
+    "location": "betterstrongholds:hall_doorways/hall_door_wood",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 40,
+   "element": {
+    "location": "betterstrongholds:hall_doorways/hall_door_iron",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:stairs/stairs_straight",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 30,
+   "element": {
+    "location": "betterstrongholds:stairs/spiral_stairs_2floor_0",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 30,
+   "element": {
+    "location": "betterstrongholds:stairs/spiral_stairs_2floor_1",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 30,
+   "element": {
+    "location": "betterstrongholds:stairs/spiral_stairs_3floor_0",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 30,
+   "element": {
+    "location": "betterstrongholds:stairs/spiral_stairs_3floor_1",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "name": "grand_library",
+    "location": "betterstrongholds:rooms/grand_library",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "betterstrongholds:air_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:cobweb_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:torch_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:lantern_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:banner_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:rare_block_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:redstone_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:leg_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:waterlogged_processor"
+      },
+      {
+       "rules": [
+        {
+         "output_state": {
+          "Name": "minecraft:mossy_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.3,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:cracked_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.2,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:infested_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.05,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:chest",
+          "probability": 0.4,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:spawner",
+          "probability": 0.75,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        }
+       ],
+       "processor_type": "minecraft:rule"
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 5,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:cave_spider"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "max_count": 1,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "name": "armoury_sm",
+    "location": "betterstrongholds:rooms/armoury_sm",
+    "processors": "betterstrongholds:rooms/armoury",
+    "projection": "rigid",
+    "max_count": 2,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "name": "armoury_md",
+    "location": "betterstrongholds:rooms/armoury_md",
+    "processors": "betterstrongholds:rooms/armoury",
+    "projection": "rigid",
+    "max_count": 2,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:rooms/bunks_md",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:rooms/crypt_sm",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "betterstrongholds:air_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:cobweb_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:torch_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:lantern_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:banner_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:ore_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:armorstand_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:itemframe_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:rare_block_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:redstone_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:leg_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:end_portal_frame_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:waterlogged_processor"
+      },
+      {
+       "rules": [
+        {
+         "output_state": {
+          "Name": "minecraft:tnt",
+          "Properties": {
+           "unstable": "false"
+          }
+         },
+         "input_predicate": {
+          "block": "minecraft:red_stained_glass",
+          "predicate_type": "minecraft:block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:mossy_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.3,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:cracked_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.2,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:infested_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.05,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        }
+       ],
+       "processor_type": "minecraft:rule"
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:verdant"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 3,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:surrendered"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:stray"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:elite_zombie_warrior"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 1,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:necromancer"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "name": "library_md",
+    "location": "betterstrongholds:rooms/library_md",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "betterstrongholds:air_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:cobweb_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:torch_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:lantern_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:banner_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:redstone_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:leg_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:waterlogged_processor"
+      },
+      {
+       "rules": [
+        {
+         "output_state": {
+          "Name": "minecraft:mossy_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.3,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:cracked_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.2,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:infested_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.05,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:chest",
+          "probability": 0.4,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        }
+       ],
+       "processor_type": "minecraft:rule"
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 5,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:mega_aphid"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:cave_spider"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "max_count": 2,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:rooms/mess",
+    "processors": "betterstrongholds:rooms/mess",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "name": "prison_lg",
+    "location": "betterstrongholds:rooms/prison_lg",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "betterstrongholds:air_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:cobweb_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:torch_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:lantern_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:banner_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:redstone_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:leg_processor"
+      },
+      {
+       "processor_type": "betterstrongholds:waterlogged_processor"
+      },
+      {
+       "rules": [
+        {
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:spawner",
+          "probability": 0.7,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:mossy_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.3,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:cracked_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.2,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:infested_stone_bricks"
+         },
+         "input_predicate": {
+          "block": "minecraft:stone_bricks",
+          "probability": 0.05,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        },
+        {
+         "output_state": {
+          "Name": "minecraft:air"
+         },
+         "input_predicate": {
+          "block": "minecraft:chest",
+          "probability": 0.5,
+          "predicate_type": "minecraft:random_block_match"
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         }
+        }
+       ],
+       "processor_type": "minecraft:rule"
+      },
+      {
+       "processor_type": "minecraft:rule",
+       "rules": [
+        {
+         "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:spawner",
+          "probability": 0.45
+         },
+         "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+         },
+         "output_state": {
+          "Name": "minecraft:spawner"
+         },
+         "block_entity_modifier": {
+          "type": "minecraft:append_static",
+          "data": {
+           "SpawnPotentials": [
+            {
+             "weight": 4,
+             "data": {
+              "entity": {
+               "id": "variantsandventures:thicket"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "minecraft:husk"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "illagerinvasion:surrendered"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            },
+            {
+             "weight": 2,
+             "data": {
+              "entity": {
+               "id": "threateningly_mobs:elite_zombie_warrior"
+              },
+              "custom_spawn_rules": {
+               "block_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 11
+               },
+               "sky_light_limit": {
+                "min_inclusive": 0,
+                "max_inclusive": 15
+               }
+              }
+             }
+            }
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid",
+    "max_count": 2,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:rooms/storeroom",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "location": "betterstrongholds:rooms/junction_md",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "name": "cmd_acarii",
+    "location": "betterstrongholds:rooms/cmd_acarii",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "max_count": 1,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "name": "cmd_yung",
+    "location": "betterstrongholds:rooms/cmd_yung",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "max_count": 1,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  },
+  {
+   "weight": 80,
+   "element": {
+    "location": "betterstrongholds:rooms/sealed_cell",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 80,
+   "element": {
+    "location": "betterstrongholds:rooms/sealed_collapse",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "element_type": "minecraft:single_pool_element"
+   }
+  },
+  {
+   "weight": 100,
+   "element": {
+    "name": "treasure_room_lg",
+    "location": "betterstrongholds:rooms/treasure_room_lg",
+    "processors": "betterstrongholds:main",
+    "projection": "rigid",
+    "max_count": 2,
+    "element_type": "yungsapi:yung_single_element"
+   }
+  }
+ ]
+}

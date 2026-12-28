@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/staff_heal"
+ },
+ "result": "arsenal:unique_staff_heal_1",
+ "count": 1
+}

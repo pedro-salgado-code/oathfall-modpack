@@ -1,0 +1,183 @@
+{
+	id: "11B6B71F5050A8DD"
+	order_index: 1017
+	title: "Surprise legendary weapon"
+	icon: "arsenal:unique_sickle_1"
+	loot_size: 1
+	rewards: [
+		{
+			item: "bards_rpg:unique_rapier_0"
+		}
+		{
+			item: "bards_rpg:unique_rapier_1"
+		}
+		{
+			item: "bards_rpg:unique_lute_0"
+		}
+		{
+			item: "bards_rpg:unique_lute_1"
+		}
+		{
+			item: "bards_rpg:unique_lyre_0"
+		}
+		{
+			item: "bards_rpg:unique_lyre_1"
+		}
+		{
+			item: "bards_rpg:unique_harp_crossbow_0"
+		}
+		{
+			item: "bards_rpg:unique_harp_crossbow_1"
+		}
+		{
+			item: "berserker_rpg:unique_berserker_axe_1"
+		}
+		{
+			item: "berserker_rpg:unique_berserker_axe_2"
+		}
+		{
+			item: "berserker_rpg:unique_sword_1"
+		}
+		{
+			item: "elemental_wizards_rpg:unique_staff_1"
+		}
+		{
+			item: "arsenal:unique_claymore_1"
+		}
+		{
+			item: "arsenal:unique_claymore_2"
+		}
+		{
+			item: "arsenal:unique_claymore_sw"
+		}
+		{
+			item: "arsenal:unique_staff_damage_1"
+		}
+		{
+			item: "arsenal:unique_staff_damage_2"
+		}
+		{
+			item: "arsenal:unique_staff_damage_3"
+		}
+		{
+			item: "arsenal:unique_staff_damage_4"
+		}
+		{
+			item: "arsenal:unique_staff_damage_5"
+		}
+		{
+			item: "arsenal:unique_staff_damage_6"
+		}
+		{
+			item: "arsenal:unique_staff_damage_sw"
+		}
+		{
+			item: "arsenal:unique_staff_heal_1"
+		}
+		{
+			item: "arsenal:unique_staff_heal_2"
+		}
+		{
+			item: "arsenal:unique_staff_heal_sw"
+		}
+		{
+			item: "arsenal:unique_spear_1"
+		}
+		{
+			item: "arsenal:unique_spear_2"
+		}
+		{
+			item: "arsenal:unique_spear_sw"
+		}
+		{
+			item: "arsenal:unique_dagger_1"
+		}
+		{
+			item: "arsenal:unique_dagger_2"
+		}
+		{
+			item: "arsenal:unique_dagger_sw"
+		}
+		{
+			item: "arsenal:unique_sickle_1"
+		}
+		{
+			item: "arsenal:unique_sickle_2"
+		}
+		{
+			item: "arsenal:unique_sickle_sw"
+		}
+		{
+			item: "arsenal:unique_longsword_sw"
+		}
+		{
+			item: "arsenal:unique_double_axe_1"
+		}
+		{
+			item: "arsenal:unique_double_axe_2"
+		}
+		{
+			item: "arsenal:unique_double_axe_sw"
+		}
+		{
+			item: "arsenal:unique_glaive_1"
+		}
+		{
+			item: "arsenal:unique_glaive_2"
+		}
+		{
+			item: "arsenal:unique_glaive_sw"
+		}
+		{
+			item: "arsenal:unique_hammer_1"
+		}
+		{
+			item: "arsenal:unique_hammer_2"
+		}
+		{
+			item: "arsenal:unique_hammer_sw"
+		}
+		{
+			item: "arsenal:unique_mace_1"
+		}
+		{
+			item: "arsenal:unique_mace_2"
+		}
+		{
+			item: "arsenal:unique_mace_sw"
+		}
+		{
+			item: "arsenal:unique_longbow_sw"
+		}
+		{
+			item: "arsenal:unique_longbow_2"
+		}
+		{
+			item: "arsenal:unique_longbow_1"
+		}
+		{
+			item: "arsenal:unique_heavy_crossbow_2"
+		}
+		{
+			item: "arsenal:unique_heavy_crossbow_1"
+		}
+		{
+			item: "arsenal:unique_heavy_crossbow_sw"
+		}
+		{
+			item: "arsenal:unique_shield_2"
+		}
+		{
+			item: "arsenal:unique_shield_sw"
+		}
+		{
+			item: "arsenal:unique_shield_1"
+		}
+		{
+			item: "forcemaster_rpg:unique_knuckle_0"
+		}
+		{
+			item: "forcemaster_rpg:unique_knuckle_1"
+		}
+	]
+}

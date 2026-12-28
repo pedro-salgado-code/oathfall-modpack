@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "terralith:cave/deep_caves",
+   "required": false
+  },
+  {
+   "id": "terralith:cave/diorite_caves",
+   "required": false
+  },
+  {
+   "id": "terralith:cave/andesite_caves",
+   "required": false
+  },
+  {
+   "id": "minecraft:lush_caves",
+   "required": false
+  }
+ ]
+}

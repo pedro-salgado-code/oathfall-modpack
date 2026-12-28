@@ -1,0 +1,33 @@
+{
+	id: "48BA8AF27ABAE6B0"
+	order_index: 1002
+	title: "2 gems of your choice"
+	icon: "jewelry:ruby"
+	loot_size: 1
+	rewards: [
+		{
+			item: "jewelry:ruby"
+			count: 2
+		}
+		{
+			item: "jewelry:topaz"
+			count: 2
+		}
+		{
+			item: "jewelry:citrine"
+			count: 2
+		}
+		{
+			item: "jewelry:jade"
+			count: 2
+		}
+		{
+			item: "jewelry:sapphire"
+			count: 2
+		}
+		{
+			item: "jewelry:tanzanite"
+			count: 2
+		}
+	]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "entity": "illagerinvasion:basher",
+  "weight": 42
+ },
+ {
+  "entity": "illagerinvasion:marauder",
+  "weight": 64
+ },
+ {
+  "entity": "minecraft:husk",
+  "weight": 150
+ },
+ {
+  "entity": "minecraft:pillager",
+  "weight": 64
+ },
+ {
+  "entity": "minecraft:skeleton",
+  "weight": 50
+ },
+ {
+  "entity": "threateningly_mobs:dracoscorpius",
+  "weight": 150
+ },
+ {
+  "entity": "threateningly_mobs:elite_zombie_warrior",
+  "weight": 100
+ },
+ {
+  "entity": "threateningly_mobs:fire_lizard",
+  "weight": 100
+ },
+ {
+  "entity": "threateningly_mobs:nibbler",
+  "weight": 112
+ },
+ {
+  "entity": "threateningly_mobs:sandworm",
+  "weight": 168
+ }
+]

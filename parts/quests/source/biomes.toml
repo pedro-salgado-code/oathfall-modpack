@@ -1,0 +1,9 @@
+# Biomes added to structures that hardly ever, or never, generated in this pack. Nothing moves closer together.
+# The underground ones check the biome deep below the surface, where Terralith puts cave biomes the structure mod does not know.
+"dungeons_arise:has_structure/foundry_biomes" = ["terralith:cave/andesite_caves", "terralith:cave/granite_caves", "terralith:cave/thermal_caves", "terralith:cave/mantle_caves"]
+"dungeons_arise:has_structure/mining_system_biomes" = ["terralith:cave/deep_caves", "terralith:cave/diorite_caves", "terralith:cave/andesite_caves", "minecraft:lush_caves"]
+"dungeons_arise:has_structure/plague_asylum_biomes" = ["terralith:cave/infested_caves", "terralith:cave/fungal_caves", "terralith:cave/underground_jungle", "minecraft:lush_caves"]
+"dungeons_arise:has_structure/coliseum_biomes" = ["terralith:highlands", "terralith:steppe", "terralith:brushland", "terralith:arid_highlands"]
+"dungeons_arise:has_structure/illager_windmill_biomes" = ["terralith:highlands", "terralith:steppe", "terralith:brushland"]
+"terralith:has_structure/valley_lodge" = ["terralith:forested_highlands", "terralith:highlands"]
+"dungeons_arise:has_structure/keep_kayra_biomes" = ["terralith:orchid_swamp", "terralith:ice_marsh"]

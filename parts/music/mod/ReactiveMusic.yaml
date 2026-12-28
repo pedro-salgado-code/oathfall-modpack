@@ -1,0 +1,142 @@
+name: "Oathfall"
+description: "The Oathfall soundtrack: medieval, celtic and fantasy music."
+version: "1.0"
+credits: "Music from Vindsvept, Adrian von Ziegler, Mufaya and Alexander Nakarada."
+
+# SHORT: a new place takes over after about 12 seconds. NORMAL: about 45 seconds of nature sounds between songs.
+musicSwitchSpeed: SHORT
+musicDelayLength: NORMAL
+
+# The first entry that fits wins.
+entries:
+
+  - events: ["MAIN_MENU"]
+    forceStopMusicOnChanged: true
+    forceStartMusicOnValid: true
+    songs: ["TheShapersRealm", "Mirrormere", "FrozenInTime", "Reverie", "BeyondTheHorizon"]
+
+  # Any boss bar. Bosses with music of their own mute these songs, see config/ReactiveMusic.json5.
+  - events: ["BOSS"]
+    forceStopMusicOnChanged: true
+    forceStartMusicOnValid: true
+    songs: ["Battlefield", "EchoesOfValor", "TheFall", "Dragonsong", "LastStand", "Ruthless"]
+
+  # Other worlds
+  - events: ["DIM=deeperdarker:otherside"]   # has its own music, started by our mod
+    forceStopMusicOnChanged: true
+    songs: []
+
+  - events: ["DIM=aether:the_aether"]
+    forceStopMusicOnChanged: true
+    songs: ["Enchantment", "RealmOfEternalLegends", "Clarity", "MufayaSong1", "BeautifulDreams", "CastleInTheSky", "CircleOfLife"]
+
+  - events: ["DIM=the_nether"]
+    forceStopMusicOnChanged: true
+    songs: ["Grundar", "Borgar", "Stodvar", "Daudir", "Mufaya-DarkAscension", "TheShapersRealm", "Storm", "CrannNaBeatha", "WorldUnbound"]
+
+  - events: ["DIM=the_end"]
+    forceStopMusicOnChanged: true
+    songs: ["Mufaya-DarkAscension", "Storm", "TheShapersRealm", "Daudir", "WorldUnbound", "IntoSilenceP1"]
+
+  # Ancient cities: silence, so you hear the Warden.
+  - events: ["BIOME=deep_dark"]
+    forceStopMusicOnChanged: true
+    songs: []
+
+  - events: ["UNDERGROUND"]
+    forceStopMusicOnChanged: true
+    songs: ["Necromancer", "TheRatKing", "IntoSilenceP1", "WorldUnbound", "Storm", "Sleeper", "Daudir"]
+
+  - events: ["UNDERWATER || BIOME=ocean || BIOME=beach"]
+    allowFallback: true
+    songs: ["Eventide", "CliffsOfMoher", "ShimmeringInTheShallows"]
+
+  - events: ["VILLAGE", "DAY"]
+    allowFallback: true
+    forceStartMusicOnValid: true
+    songs: ["Blacksmith", "RoamingTwo", "KingdomOfBards", "NightAtTheEolian"]
+
+  - events: ["VILLAGE", "NIGHT"]
+    allowFallback: true
+    forceStartMusicOnValid: true
+    songs: ["MagicTavern", "NightAtTheEolian"]
+
+  # Within 45 blocks of the last bed
+  - events: ["HOME", "NIGHT"]
+    allowFallback: true
+    songs: ["WintersNight", "KeeperOfTheForest"]
+
+  - events: ["HOME", "DAY"]
+    allowFallback: true
+    songs: ["KeeperOfTheForest", "CastleInTheSky", "CircleOfLife"]
+
+  - events: ["RAIN || STORM"]
+    songs: ["WorldUnbound", "Storm", "Mufaya-DarkAscension", "Moonsong", "KeeperOfTheForest", "IntoSilenceP1", "CrystalForest", "FrozenInTime"]
+
+  - events: ["SUNSET || SUNRISE"]
+    forceChance: 0.5
+    forceStopMusicOnValid: true
+    forceStartMusicOnValid: true
+    songs: ["Alvae", "SiochainShuthain", "Sombre", "FallOfTheLeaf"]
+
+  # Snow and mountains
+  - events: ["SNOW || BIOMETAG=IS_SNOWY || BIOME=snow || BIOME=frozen || BIOME=ice"]
+    allowFallback: true
+    songs: ["ColdJourney", "Frost", "FrozenInTime", "WintersNight"]
+
+  - events: ["DAY", "BIOMETAG=IS_MOUNTAIN || BIOMETAG=IS_PEAK || BIOME=mountain || BIOME=peak"]
+    allowFallback: true
+    songs: ["ForTheKing", "Freedom", "BreathOfTheForest", "IntoTheUnknown", "Mourning", "Myth"]
+
+  - events: ["DAY"]
+    songs:
+      - "Adventure"
+      - "Dragonquest"
+      - "CelticWhispers"
+      - "BeyondTheHorizon"
+      - "ACelticTale"
+      - "Alpha"
+      - "ASongFromTheDeep"
+      - "BeautifulDreams"
+      - "CelticLore"
+      - "Deliverance"
+      - "FairyTale"
+      - "IntoTheUnknown"
+      - "KeeperOfTheForest"
+      - "KingdomOfBards"
+      - "LastLight"
+      - "Mirrormere"
+      - "Mourning"
+      - "NeverToReturn"
+      - "NightAtTheEolian"
+      - "OdeToTheFallen"
+      - "Reverie"
+      - "SacredEarth"
+      - "SpringMorning"
+      - "TheGateToAvalon"
+      - "UnsungHeroes"
+      - "Wanderer"
+      - "WandererP2"
+      - "WhatLiesBeyond"
+      - "WhereIBelong"
+      - "WildfireP1"
+      - "WildfireP2"
+      - "WoodlandTales"
+
+  - events: ["NIGHT"]
+    songs:
+      - "Alvae"
+      - "CelticLore"
+      - "CrystalForest"
+      - "FallOfTheLeaf"
+      - "FrozenInTime"
+      - "IntoSilenceP1"
+      - "IntoSilenceP2"
+      - "Moonsong"
+      - "OdeToTheFallen"
+      - "QuestsEnd"
+      - "ShimmeringInTheShallows"
+      - "Sleeper"
+      - "Sombre"
+      - "Storm"
+      - "TheShapersRealm"

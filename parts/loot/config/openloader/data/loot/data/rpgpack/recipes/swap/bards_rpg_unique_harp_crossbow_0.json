@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/harp_crossbow"
+ },
+ "result": "bards_rpg:unique_harp_crossbow_0",
+ "count": 1
+}

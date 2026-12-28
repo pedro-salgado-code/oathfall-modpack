@@ -1,0 +1,20 @@
+{
+	id: "07A2326B5A30D991"
+	order_index: 2
+	title: "Choose one"
+	icon: "minecraft:oak_leaves"
+	loot_size: 1
+	rewards: [
+		{
+			item: "runes:healing_stone"
+			count: 24
+		}
+		{
+			item: "minecraft:flowering_azalea"
+			count: 8
+		}
+		{
+			item: "minecraft:bee_nest"
+		}
+	]
+}

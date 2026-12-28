@@ -1,0 +1,1 @@
+{"required": true, "package": "oathfall.speed.mixin", "compatibilityLevel": "JAVA_17", "minVersion": "0.8", "mixins": ["RestWhileWaitingMixin"], "client": ["SkipEffectsOnMacMixin"], "injectors": {"defaultRequire": 1}}

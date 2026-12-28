@@ -1,0 +1,663 @@
+file = "act_4"
+act = 4
+title = "Act 4: The Deep and the Fallen Kingdom"
+subtitle = ["A dead king, a drowned ship and a city without light.", "Armor to wear: diamond to netherite"]
+icon = "minecraft:sculk_shrieker"
+
+# ---------- Main path ----------
+[[quest]]
+id = "beheaded_knight"
+title = "The fallen kingdom"
+icon = "legendary_monsters:somber_key_blade"
+at = [0, 0]
+needs = ["underworld_knight"]
+place = "legendary_monsters:collapsed_kingdom"
+place_name = "the collapsed kingdom"
+boss = "legendary_monsters:beheaded_knight"
+boss_name = "the Beheaded Knight"
+text = """
+Helvar's king ruled here, and nothing is left of his kingdom but walls and echoes. His knights still walk their rounds.
+
+One of them lost his head and never noticed. Defeat the &7Beheaded Knight&r in the ruins and take the first half of a key from him."""
+
+[[quest]]
+id = "resurrected_knight"
+title = "Loyal beyond the grave"
+icon = "legendary_monsters:somber_key_ring"
+at = [4, 0]
+needs = ["beheaded_knight"]
+boss = "legendary_monsters:resurrected_knight"
+boss_name = "the Resurrected Knight"
+text = """
+His brother in arms died too, and somebody called him back. The &dResurrected Knight&r guards another hall of the same ruins and carries the other half of the key."""
+
+[[quest]]
+id = "possessed_paladin"
+title = "The king's last paladin"
+icon = "legendary_monsters:somber_key"
+at = [8, 0]
+needs = ["resurrected_knight"]
+items = [["legendary_monsters:somber_key", 1]]
+boss = "legendary_monsters:posessed_paladin"
+boss_name = "the Possessed Paladin"
+levels = 10
+rewards = [{ item = "eeeabsmobs:immortal_boss_egg", nbt = { display = { Name = '{"text":"Seal of the Immortal","color":"dark_purple","italic":false}' } } }]
+text = """
+Join the two halves into a &7Somber Key&r, find the sealed trapdoor in the ruins and use the key in the middle of it.
+
+Below waits the best man this kingdom ever had, and something else that is wearing him. Free the &6Possessed Paladin&r. Arrows and high ledges do not help against him, and he heals when nobody fights him.
+
+Listen to what he says: &7A shadow will cover the stars once again.&r Three relics of the king can still light the way down to it: one under the mountains, one under the sea, one in the deepest caves."""
+
+[[quest]]
+id = "ancient_guardian"
+title = "Relic under the mountain"
+icon = "legendary_monsters:anchor_handle"
+at = [12, -2.5]
+needs = ["possessed_paladin"]
+place = "legendary_monsters:ancient_stronghold"
+place_name = "the ancient stronghold"
+boss = "legendary_monsters:ancient_guardian"
+boss_name = "the Ancient Guardian"
+text = """
+Below the dark pines lies a stronghold overgrown with dripstone. Hit the pillars before you walk past them, because some of them are not pillars.
+
+The &6Ancient Guardian&r has one arm and an anchor in it. One arm is enough."""
+
+[[quest]]
+id = "kraken"
+title = "Relic under the sea"
+icon = "block_factorys_bosses:kraken_tooth"
+at = [12, 0]
+needs = ["possessed_paladin"]
+place = "block_factorys_bosses:kraken_ship"
+place_name = "the kraken's ship"
+boss = "block_factorys_bosses:kraken"
+boss_name = "Nerakyss"
+text = """
+The king's treasure ship never came home. It is still out there on the deep ocean, held up by eight arms.
+
+&3Nerakyss, the Kraken&r wakes when you come aboard. Stay on deck, cut the tentacles that hold the ship, and use the cannons. They still work."""
+
+[[quest]]
+id = "relic_annihilator"
+title = "Relic in the deepest caves"
+icon = "eeeabsmobs:chain_gear"
+at = [12, 2.5]
+needs = ["possessed_paladin"]
+place = "eeeabsmobs:coreforge_ruins"
+place_name = "the coreforge ruins"
+boss = "eeeabsmobs:relic_annihilator"
+boss_name = "the Relic Annihilator"
+rewards = [{ item = "eeeabsmobs:nameless_guardian_egg", nbt = { display = { Name = '{"text":"Seal of the Nameless Guardian","color":"gold","italic":false}' } } }]
+text = """
+Machines built the king's weapons. When the kingdom fell, nobody told the machines.
+
+The &cRelic Annihilator&r defends the forge with saws and missiles. The &6Chain Gear Core&r it drops opens the next door. Behind that door sleeps something from the old powers. You do not have to wake it in this act."""
+
+[[quest]]
+id = "warden"
+title = "The city without light"
+subtitle = "Gate boss of Act 4"
+icon = "deeperdarker:heart_of_the_deep"
+at = [16, 0]
+needs = ["ancient_guardian", "kraken", "relic_annihilator"]
+place = "minecraft:ancient_city"
+place_name = "an ancient city"
+boss = "minecraft:warden"
+boss_name = "the Warden"
+gate = true
+levels = 25
+text = """
+The three relics point to the same place, straight down. This was the first capital, and its people did not flee. They listened to the dark until it listened back.
+
+Sneak, and put wool under your feet. Every sculk shrieker you set off brings the &3Warden&r closer. When you are ready, let it come. A shield does not stop its scream, but a wall does. Keep the &bheart&r it drops.
+
+On the great gate the last king carved a map of the stars with one of them missing. The line below it reads: &7What we locked away waits at the End.&r
+
+Defeat the Warden to open &6Act 5&r."""
+
+# ---------- The Otherside ----------
+[[quest]]
+id = "otherside"
+title = "Below the bedrock"
+icon = "minecraft:reinforced_deepslate"
+at = [16, 3]
+needs = ["warden"]
+advancement = ["deeperdarker:main/enter_otherside", "Enter the Otherside"]
+rewards = [["minecraft:golden_carrot", 32], ["minecraft:white_wool", 32]]
+levels = 10
+text = """
+The great frame in the middle of the city is a door. Use the &bHeart of the Deep&r on it.
+
+The &3Otherside&r has no sun and no silence. Almost everything there hunts by sound."""
+
+[[quest]]
+id = "ancient_temple"
+title = "Temple of the abyss"
+icon = "deeperdarker:sculk_stone_bricks"
+at = [16, 5]
+needs = ["otherside"]
+place = "deeperdarker:ancient_temple"
+place_name = "an ancient temple"
+dim = "deeperdarker:otherside"
+levels = 5
+text = """
+The people of the city came here to pray. The secret room holds a smithing template that turns netherite into the armor of the Warden."""
+
+[[quest]]
+id = "stalker"
+title = "Do not break the vases"
+icon = "deeperdarker:ancient_vase"
+at = [16, 7]
+needs = ["ancient_temple"]
+optional = true
+boss = "deeperdarker:stalker"
+boss_name = "a Stalker"
+text = """
+Break the vases. Most hold treasure, a few hold leeches, and now and then a &3Stalker&r climbs out of one.
+
+It waits until you look away."""
+
+[[quest]]
+id = "warden_armor"
+title = "Dressed in darkness"
+icon = "deeperdarker:warden_chestplate"
+at = [18, 5]
+needs = ["ancient_temple"]
+optional = true
+items = [["deeperdarker:reinforced_echo_shard", 1]]
+rewards = [["minecraft:echo_shard", 4], ["minecraft:phantom_membrane", 4]]
+levels = 10
+text = """
+Four plates of Warden carapace, an echo shard and some phantom membrane make a &breinforced echo shard&r. With the template from the temple it upgrades a piece of netherite gear."""
+
+[[quest]]
+id = "twisted_warden"
+title = "The twist ends here"
+icon = "ydtwo:wraithlight_lantern"
+at = [18, 3]
+needs = ["warden"]
+optional = true
+place = "minecraft:ancient_city"
+place_name = "an ancient city"
+boss = "ydtwo:twisted_warden"
+boss_name = "the Twisted Warden"
+levels = 20
+text = """
+In the arena at the heart of an ancient city stands a &dTwisted Shrieker&r. It is hungry.
+
+Craft a &bWraithlight Lantern&r and catch five wandering souls with it, then feed them to the shrieker. The &dTwisted Warden&r is far stronger than the one you know, and it does not come alone."""
+
+# ---------- What the seals hold ----------
+[[quest]]
+id = "immortal"
+title = "The Immortal"
+icon = "eeeabsmobs:immortal_bone"
+at = [8, 2]
+needs = ["possessed_paladin"]
+boss = "eeeabsmobs:immortal"
+boss_name = "the Immortal"
+text = """
+The paladin was not the king's strongest servant. That one was locked into a &dseal&r, and you have just been given it as a reward.
+
+Take the seal to a wide, empty field, far from your home, and use it on the ground. One seal is enough for the whole party."""
+
+[[quest]]
+id = "nameless_guardian"
+title = "The guardian without a name"
+icon = "eeeabsmobs:guardian_core"
+at = [14, 4]
+needs = ["relic_annihilator"]
+boss = "eeeabsmobs:nameless_guardian"
+boss_name = "the Nameless Guardian"
+text = """
+The best machine of the coreforge never got a name, only an order: let nobody pass. The &6seal&r from the last mission calls it.
+
+Use it in the open and walk up to it, because it only wakes when you are close. When its core glows, get out from in front of it, because that is a laser. Its axe and its core can both be yours."""
+
+# ---------- Trials of the saint ----------
+[[quest]]
+id = "forest_palace"
+title = "Trial of the forest"
+icon = "minecraft:mossy_cobblestone"
+at = [4, -2]
+needs = ["resurrected_knight"]
+place = "threateningly_mobs:forestpalace"
+place_name = "the forest palace"
+boss = "threateningly_mobs:the_earthloong"
+boss_name = "the Earthloong"
+text = """
+Long ago a saint fought evil alone and won, and it changed him. He left three trials behind for whoever would have to stop him one day.
+
+The first palace is in the woods. The &aEarthloong&r strikes like lightning between trees, so fight it where you can see it coming."""
+
+[[quest]]
+id = "flame_palace"
+title = "Trial of flame"
+icon = "minecraft:red_sandstone"
+at = [4, -4]
+needs = ["forest_palace"]
+place = "threateningly_mobs:flamepalace"
+place_name = "the flame palace"
+text = """
+The second palace burns in the desert. Two champions share it: in some palaces it is a dragon as large as a volcano, in others a giant beetle of the sun.
+
+Reaching the palace counts as the trial. Beating its champion is up to you."""
+
+[[quest]]
+id = "terradragon"
+title = "The walking volcano"
+icon = "minecraft:magma_block"
+at = [2, -4]
+needs = ["flame_palace"]
+optional = true
+boss = "threateningly_mobs:terra_dragon_re"
+boss_name = "the Terradragon"
+text = """
+The &cTerradragon&r rules about half of the flame palaces. If yours held the beetle, ask your compass for a different one."""
+
+[[quest]]
+id = "ice_palace"
+title = "Trial of ice"
+icon = "minecraft:packed_ice"
+at = [4, -6]
+needs = ["flame_palace"]
+place = "threateningly_mobs:icepalace"
+place_name = "the ice palace"
+text = """
+The last palace stands in the snow. Here the saint wrote down the end of his story: when he came home, he was no longer a saint.
+
+Whoever passes all three trials will meet him, much later."""
+
+[[quest]]
+id = "iceworm"
+title = "The blizzard's avatar"
+icon = "minecraft:blue_ice"
+at = [2, -6]
+needs = ["ice_palace"]
+optional = true
+boss = "threateningly_mobs:ferox_iceworm"
+boss_name = "the Ferox Iceworm"
+text = """
+A worm as thick as a tower digs through the ice below the palace. The &bFerox Iceworm&r shows itself only for a moment. Use it."""
+
+[[quest]]
+id = "inferno"
+title = "A visitor from purgatory"
+icon = "minecraft:fire_charge"
+at = [6, -6]
+needs = ["ice_palace"]
+optional = true
+shape = "diamond"
+boss = "threateningly_mobs:the_inferno"
+boss_name = "the Inferno"
+text = """
+In some ice palaces the throne room is warm. Something came up from below and stayed. The &cInferno&r hits harder than anything else in this act."""
+
+# ---------- Castles of the living ----------
+[[quest]]
+id = "keep_kayra"
+title = "The keep in the swamp"
+icon = "minecraft:mud_bricks"
+at = [8, -2]
+needs = ["possessed_paladin"]
+optional = true
+place = "dungeons_arise:keep_kayra"
+place_name = "Keep Kayra"
+text = """
+When the kingdom fell, its nobles moved to a castle in the swamp and closed the gates. The illagers opened them again. This is one of the largest fortresses in the world, so mark your way with torches."""
+
+[[quest]]
+id = "shiraz_palace"
+title = "The sultan is not home"
+icon = "minecraft:smooth_sandstone"
+at = [8, -4]
+needs = ["possessed_paladin"]
+place = "dungeons_arise:shiraz_palace"
+place_name = "the Shiraz Palace"
+text = """
+Gardens, fountains, a throne room and guards on every balcony. The palace in the desert is the richest dungeon of this act. Take off your shoes, take everything else."""
+
+[[quest]]
+id = "mechanical_nest"
+title = "Welcome to the machine"
+icon = "minecraft:observer"
+at = [8, -6]
+needs = ["shiraz_palace"]
+place = "dungeons_arise:mechanical_nest"
+place_name = "the mechanical nest"
+text = """
+A flying workshop full of redstone and bad ideas. Follow the noise of the pistons, and do not press buttons that you did not place."""
+
+[[quest]]
+id = "heavenly_challenger"
+title = "The sky fleet: Challenger"
+icon = "minecraft:end_rod"
+at = [10, -4]
+needs = ["shiraz_palace"]
+place = "dungeons_arise:heavenly_challenger"
+place_name = "the Heavenly Challenger"
+text = """
+You have seen the smallest ship of the sky fleet. This is a bigger one. Board it from above, because they expect you from below."""
+
+[[quest]]
+id = "heavenly_conqueror"
+title = "The sky fleet: Conqueror"
+icon = "minecraft:dragon_head"
+at = [10, -6]
+needs = ["heavenly_challenger"]
+place = "dungeons_arise:heavenly_conqueror"
+place_name = "the Heavenly Conqueror"
+levels = 5
+text = """
+The flagship. When it is quiet, the sky belongs to you and your dragons."""
+
+[[quest]]
+id = "labyrinth"
+title = "The illager labyrinth"
+icon = "minecraft:cracked_deepslate_bricks"
+at = [6, -4]
+needs = ["possessed_paladin"]
+place = "illagerinvasion:labyrinth"
+place_name = "the illager labyrinth"
+text = """
+Four towers above the ground, a maze below. The illagers store their magic here. Keep one hand on the left wall and the other on your sword."""
+
+# ---------- The frozen north ----------
+[[quest]]
+id = "frozen_village"
+title = "Nobody shovelled the snow"
+icon = "minecraft:snow_block"
+at = [0, -2]
+needs = ["beheaded_knight"]
+place = "cataclysm:abandoned_village"
+place_name = "an abandoned northern village"
+kill = [["cataclysm:draugr", 10, "draugr"]]
+text = """
+In the far north even the dead wear furs. The &bdraugr&r took this village one winter ago, and dinner is still on the tables."""
+
+[[quest]]
+id = "aptrgangr"
+title = "The jarl of the dead"
+icon = "cataclysm:black_steel_ingot"
+at = [0, -4]
+needs = ["frozen_village"]
+place = "cataclysm:abandoned_temple"
+place_name = "an abandoned northern temple"
+boss = "cataclysm:aptrgangr"
+boss_name = "an Aptrgangr"
+text = """
+The draugr have a jarl. The &bAptrgangr&r is twice your size and fights with an axe that is bigger than you. Its black steel makes excellent tools."""
+
+[[quest]]
+id = "frozen_spire"
+title = "The last watch"
+icon = "minecraft:spruce_log"
+at = [0, -6]
+needs = ["aptrgangr"]
+optional = true
+place = "cataclysm:abandoned_spire"
+place_name = "an abandoned northern spire"
+text = """
+From this tower the north kept watch over a prison in the ice. The prison is still locked. You will hear about it again."""
+
+# ---------- Deeper into the Nether ----------
+[[quest]]
+id = "forbidden_castle"
+title = "In the hall of the piglin king"
+icon = "minecraft:golden_helmet"
+at = [-2, 0]
+needs = ["beheaded_knight"]
+place = "incendium:forbidden_castle"
+place_name = "the forbidden castle"
+dim = "minecraft:the_nether"
+levels = 5
+text = """
+Our king was not the only one who fell. In the ash barrens stands the castle of the last piglin king, betrayed and cursed by his own court.
+
+It has a library, a greenhouse, an armory and very many guards."""
+
+[[quest]]
+id = "sanctum"
+title = "An illager refuge"
+icon = "minecraft:chiseled_quartz_block"
+at = [-4, 0]
+needs = ["forbidden_castle"]
+place = "incendium:sanctum"
+place_name = "the sanctum"
+dim = "minecraft:the_nether"
+levels = 5
+text = """
+The illagers fled from something and built a holy place on the quartz flats. You feel tired as soon as you enter. Silence the guards of the vault and the feeling goes away."""
+
+# ---------- The great hunts ----------
+[[quest]]
+id = "skrythe"
+title = "Skrythe, the voice of the storm"
+icon = "monsterexpansion:skrythe_frill"
+at = [-2, 2]
+needs = ["beheaded_knight"]
+place = "monsterexpansion:skrythe_structure"
+place_name = "the hunting ground of the Skrythe"
+boss = "monsterexpansion:skrythe"
+boss_name = "the Skrythe"
+text = """
+The &bSkrythe&r is a wyvern that kills with its roar. Hunt it like Ignathos: tire it, bring it down, and go for the tail.
+
+Its armor turns a long fall into a shockwave."""
+
+[[quest]]
+id = "rakoth"
+title = "Rakoth, the walking mountain"
+icon = "monsterexpansion:rakoth_horn"
+at = [-4, 2]
+needs = ["skrythe"]
+place = "monsterexpansion:rakoth_structure"
+place_name = "the hunting ground of the Rakoth"
+boss = "monsterexpansion:rakoth"
+boss_name = "the Rakoth"
+text = """
+In the red badlands a hill gets up and walks away. The &6Rakoth&r wears stone and charges in a straight line. Let it run into something harder than itself."""
+
+[[quest]]
+id = "monster_armor"
+title = "Wear what you hunt"
+icon = "monsterexpansion:skrythe_chestplate"
+at = [-4, 4]
+needs = ["rakoth"]
+advancement = ["monsterexpansion:craft_monster_armor", "Craft a piece of monster armor"]
+rewards = [["monsterexpansion:monster_hardbone", 8]]
+levels = 6
+text = """
+Fangs, plates and horns are no use in a chest. Make a piece of armor from one of your great hunts. Every set has its own power."""
+
+[[quest]]
+id = "kobeko"
+title = "A small friend with a big hammer"
+icon = "monsterexpansion:kobeko_locator"
+at = [-2, 4]
+needs = ["skrythe"]
+read = "We are friends now"
+rewards = [["monsterexpansion:kobeko_iron_helmet", 1], ["monsterexpansion:kobeko_iron_chestplate", 1]]
+levels = 4
+text = """
+&eKobekos&r are little hunters who roam the wild. Give one a &6golden apple&r and it fights at your side. You can dress it in armor made from the monsters you beat together."""
+
+# ---------- Home and gear ----------
+[[quest]]
+id = "netherite_weapon"
+title = "Black and gold"
+icon = "minecraft:netherite_sword"
+at = [4, 2]
+needs = ["resurrected_knight"]
+read = "My weapon is netherite level"
+rewards = [["minecraft:netherite_scrap", 4], ["minecraft:experience_bottle", 32]]
+levels = 8
+text = """
+You have saved netherite scrap since the Nether. Spend the first ingot on the weapon of your class, because these knights have thick armor.
+
+The first &6unique swords&r with powers of their own also hide in the chests of this act."""
+
+[[quest]]
+id = "advanced_infuser"
+title = "Enchantments without regret"
+icon = "enchantinginfuser:advanced_enchanting_infuser"
+at = [2, 2]
+needs = ["netherite_weapon"]
+items = [["enchantinginfuser:advanced_enchanting_infuser", 1]]
+rewards = [["minecraft:lapis_lazuli", 64], ["minecraft:experience_bottle", 32]]
+levels = 8
+text = """
+Two netherite ingots turn your infuser into an advanced one. It changes and removes enchantments that are already on an item, so nothing you find is wasted."""
+
+[[quest]]
+id = "auto_trader"
+title = "The shop that never closes"
+icon = "easy_villagers:auto_trader"
+at = [2, 4]
+needs = ["advanced_infuser"]
+items = [["easy_villagers:auto_trader", 1]]
+rewards = [["minecraft:emerald_block", 4], ["minecraft:hopper", 4]]
+levels = 6
+optional = true
+text = """
+Put a villager into an &bauto trader&r, pick one trade, and it goes on trading while you are at sea with a kraken. Hoppers bring the goods in and take the emeralds out."""
+
+[[quest]]
+id = "knight_summoner"
+title = "At your service"
+icon = "legendary_monsters:knight_summoner"
+at = [6, 2]
+needs = ["possessed_paladin"]
+items = [["legendary_monsters:knight_summoner", 1]]
+rewards = [["minecraft:iron_ingot", 32]]
+levels = 6
+text = """
+The paladin left a &dcorrupted soul&r behind, and it wants to do some good. With iron and a Knight's Sword it becomes a &7Knight Summoner&r.
+
+Your own knight blocks, fights and follows you. If he falls, a few ingots bring him back. A golden halberd in place of the sword gives you a guard with a wider swing."""
+
+[[quest]]
+id = "village_guards"
+title = "The town watch"
+icon = "minecraft:iron_sword"
+at = [6, 4]
+needs = ["knight_summoner"]
+optional = true
+stat = ["guardvillagers:guards_made", 3, "Turn 3 villagers into guards"]
+rewards = [["minecraft:emerald", 32], ["minecraft:crossbow", 2]]
+levels = 6
+text = """
+Not every kingdom has to fall. Sneak and right click a villager without a job with a sword or a crossbow in your hand, and they join the guard. Give them better gear when you can."""
+
+[[quest]]
+id = "netherite_jewelry"
+title = "Crown jewels"
+icon = "jewelry:netherite_ruby_ring"
+at = [4, 4]
+needs = ["netherite_weapon"]
+read = "I wear netherite jewelry"
+rewards = [["minecraft:gold_ingot", 24], ["minecraft:netherite_scrap", 2]]
+levels = 5
+optional = true
+text = """
+Rings and necklaces go up to netherite as well. Match the gem to your class. The tooltip tells you what it makes stronger."""
+
+# ---------- Side ways ----------
+[[quest]]
+id = "stronghold"
+title = "The library under the hill"
+icon = "minecraft:ender_eye"
+at = [14, -4]
+needs = ["ancient_guardian"]
+place = "betterstrongholds:stronghold"
+place_name = "a stronghold"
+text = """
+The king had scholars, and they built halls under the hills to study one door. The library explains a lot about it. The door itself stands in the lowest room with empty sockets around it.
+
+Do not open it yet. First find out who closed it."""
+
+[[quest]]
+id = "wandering_soul"
+title = "Lost and found"
+icon = "ydtwo:soul_deepslate_brazier"
+at = [14, -6]
+needs = ["stronghold"]
+optional = true
+advancement = ["ydtwo:soul_searcher", "Catch a wandering soul"]
+rewards = [["minecraft:soul_lantern", 8]]
+levels = 6
+text = """
+Souls drift through the ancient cities. A &bWraithlight Lantern&r, made from a soul lantern, iron and soul soil, gives them a home for a while."""
+
+# ---------- Challenges ----------
+[[quest]]
+id = "shut_down"
+title = "Shush"
+icon = "minecraft:sculk_sensor"
+at = [18, 0]
+needs = ["warden"]
+optional = true
+shape = "diamond"
+advancement = ["ydtwo:shut_down", "Stun a Warden during its sonic boom"]
+pool = true
+levels = 15
+text = """
+When the Warden takes a deep breath for its scream, hit it hard enough to make it swallow it again."""
+
+[[quest]]
+id = "looter_4"
+title = "Dragon's hoard"
+icon = "minecraft:ender_chest"
+at = [6, 6]
+needs = ["village_guards"]
+optional = true
+shape = "diamond"
+stat = ["lootr:looted_stat", 350, "Open 350 dungeon chests"]
+pool = true
+levels = 15
+text = """
+Open three hundred and fifty dungeon chests in total. Dragons sleep on smaller piles than yours."""
+
+[[quest]]
+id = "slayer_2"
+title = "One against two thousand"
+icon = "minecraft:netherite_sword"
+at = [8, 4]
+needs = ["immortal"]
+optional = true
+shape = "diamond"
+stat = ["minecraft:mob_kills", 2000, "Defeat 2,000 creatures"]
+pool = true
+levels = 15
+text = """
+Defeat two thousand creatures in total. The zombies have started to tell each other stories about you."""
+
+[[quest]]
+id = "wings_2"
+title = "Master of the sky"
+icon = "icarus:black_dragon_wings"
+at = [8, 6]
+needs = ["slayer_2"]
+optional = true
+shape = "diamond"
+stat = ["minecraft:aviate_one_cm", 10000000, "Glide 100,000 blocks"]
+rewards = [["minecraft:firework_rocket", 64]]
+levels = 15
+text = """
+Glide one hundred thousand blocks in total. By now the birds move out of your way."""
+
+[[quest]]
+id = "sharpshooter"
+title = "Two birds, one arrow"
+icon = "minecraft:crossbow"
+at = [10, 6]
+needs = ["wings_2"]
+optional = true
+shape = "diamond"
+advancement = ["minecraft:adventure/two_birds_one_arrow", "Hit two phantoms with one arrow"]
+rewards = [["minecraft:spectral_arrow", 32]]
+levels = 8
+text = """
+Stay up for three nights, wait for the phantoms, and take down two of them with a single piercing arrow. Then please go to bed."""

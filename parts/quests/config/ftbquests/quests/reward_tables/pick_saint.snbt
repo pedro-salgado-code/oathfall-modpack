@@ -1,0 +1,21 @@
+{
+	id: "46B97DC3360261C5"
+	order_index: 33
+	title: "Choose one"
+	icon: "threateningly_mobs:saintpalace_golden_pillar"
+	loot_size: 1
+	rewards: [
+		{
+			item: "minecraft:enchanted_golden_apple"
+			count: 2
+		}
+		{
+			item: "minecraft:totem_of_undying"
+			count: 2
+		}
+		{
+			item: "minecraft:netherite_ingot"
+			count: 2
+		}
+	]
+}

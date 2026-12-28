@@ -1,0 +1,124 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/abandoned_temple/abandoned_temple_map"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/bandit_towers/bandit_towers_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/bandit_towers/bandit_towers_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/bandit_village/bandit_village_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/bandit_village/bandit_village_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/foundry/foundry_chains"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/illager_corsair/illager_corsair_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/illager_corsair/illager_corsair_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/illager_fort/illager_fort_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/illager_galley/illager_galley_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/illager_galley/illager_galley_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/infested_temple/infested_temple_room_bookshelf"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/infested_temple/infested_temple_room_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mining_system/mining_system_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/monastery/monastery_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/monastery/monastery_map"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mushroom_mines/mushroom_mines_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mushroom_mines/mushroom_mines_ores"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mushroom_mines/mushroom_mines_tools"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/mushroom_village/mushroom_village_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/plague_asylum/plague_asylum_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/plague_asylum/plague_asylum_potions"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/plague_asylum/plague_asylum_storage"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/scorched_mines/scorched_mines_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/thornborn_towers/thornborn_towers_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_barrels"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/undead_pirate_ship/undead_pirate_ship_supply"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "rpgpack:chests/act_2_supply"
+    }
+   ]
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_2_chest_supply",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

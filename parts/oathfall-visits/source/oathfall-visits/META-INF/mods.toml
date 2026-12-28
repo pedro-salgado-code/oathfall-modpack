@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_visits"
+version="1.2.0"
+displayName="Oathfall Visits"
+description="Places under the ground are only named, and their missions only counted, when you are down there, not on the ground above. Places on the ground count when you come close."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_visits]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.oathfall_visits]]
+modId="ftbquests"
+mandatory=true
+versionRange="[2001.4.22,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_visits]]
+modId="dungeon_difficulty"
+mandatory=true
+versionRange="[3.8.0,)"
+ordering="AFTER"
+side="BOTH"

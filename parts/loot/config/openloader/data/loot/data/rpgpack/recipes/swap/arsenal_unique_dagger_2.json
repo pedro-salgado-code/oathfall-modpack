@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "rpgpack:legendary/dagger"
+ },
+ "result": "arsenal:unique_dagger_2",
+ "count": 1
+}

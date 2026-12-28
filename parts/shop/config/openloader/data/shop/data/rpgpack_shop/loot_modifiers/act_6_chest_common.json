@@ -1,0 +1,28 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/clawdian"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "netherman:chests/azazel_barrel"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "netherman:chests/azazel_human_barrel"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "netherman:entities/bell_guardian"
+    }
+   ]
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_6_chest_common",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

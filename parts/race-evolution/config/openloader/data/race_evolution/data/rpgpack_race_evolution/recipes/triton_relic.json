@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BTB",
+  "TAT",
+  "BTB"
+ ],
+ "key": {
+  "B": {
+   "item": "block_factorys_bosses:dragon_bone"
+  },
+  "T": {
+   "item": "minecraft:prismarine_shard"
+  },
+  "A": {
+   "item": "minecraft:amethyst_block"
+  }
+ },
+ "result": {
+  "item": "elementary_races:triton_relic"
+ }
+}

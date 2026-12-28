@@ -1,0 +1,44 @@
+{
+ "values": [
+  {
+   "id": "legendary_monsters:shulker_tower",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_tower_remains",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:space_station",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:rhyza_structure",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:leivekilth_structure",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ruined_citadel",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_factory",
+   "required": false
+  },
+  {
+   "id": "cataclysm:soul_black_smith",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:titan_summon_altar",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:underwater_altar",
+   "required": false
+  }
+ ]
+}

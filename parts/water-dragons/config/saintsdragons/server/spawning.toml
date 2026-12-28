@@ -1,0 +1,306 @@
+
+[spawning]
+	#Entity spawn configuration - control how often Saint's Dragons creatures spawn
+	#Spawn weights determine relative selection among eligible species.
+	#Final spawn frequency also depends on each entity's spawn predicate and placement checks.
+	#Natural wild dragon spawns are also filtered by shared density rules to stop creature-category dragons from piling up.
+	#Each species has an automatic spawning toggle. Disabling it does not remove existing entities or block spawn eggs, commands, or breeding.
+	#Disabling Ignivorus, Varasuchus, or Ivy also stops their structures in newly generated chunks. Existing structures are not modified.
+	#Restart the client for singleplayer, or the server for multiplayer, after changing a spawning toggle.
+	#Ignivorus structure spawn settings
+	ignivorusSpawningEnabled = true
+	#Varasuchus structure spawn settings
+	varasuchusSpawningEnabled = true
+	#Nulljaw spawn settings (End-floating dragon)
+	nulljawSpawningEnabled = true
+	#Range: 0 ~ 5000
+	nulljawSpawnWeight = 4
+	#Range: 1 ~ 10
+	nulljawMinGroupSize = 4
+	#Range: 1 ~ 10
+	nulljawMaxGroupSize = 4
+	#Moop spawn settings
+	moopSpawningEnabled = true
+	#Range: 0 ~ 5000
+	moopSpawnWeight = 4
+	#Range: 1 ~ 10
+	moopMinGroupSize = 1
+	#Range: 1 ~ 10
+	moopMaxGroupSize = 1
+	#Barbed Pagif spawn settings
+	barbedPagifSpawningEnabled = true
+	#Range: 0 ~ 5000
+	barbedPagifSpawnWeight = 4
+	#Range: 1 ~ 10
+	barbedPagifMinGroupSize = 1
+	#Range: 1 ~ 10
+	barbedPagifMaxGroupSize = 4
+	#Mossback spawn settings
+	mossbackSpawningEnabled = true
+	#Range: 0 ~ 5000
+	mossbackSpawnWeight = 10
+	#Range: 1 ~ 10
+	mossbackMinGroupSize = 1
+	#Range: 1 ~ 10
+	mossbackMaxGroupSize = 2
+
+[cindervane]
+	#Enable natural encounters for this species.
+	spawningEnabled = true
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = false
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 25
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 8
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 2
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 3
+	#Limit for wild dragons of this species within 128 blocks of the player. Zero prevents new spawns. All species also share a fixed limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 3
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 45
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 16
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 40
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 96
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+
+[hakuguma]
+	#Enable roaming male Hakugumas.
+	spawningEnabled = true
+	#Generate snow roosts with females and their young in new chunks independently of roaming males.
+	roostEnabled = true
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = true
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 25
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 6
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 1
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 1
+	#Limit for wild male Hakugumas within 128 blocks. Females still count toward the shared limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 1
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 45
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 16
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 40
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 96
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+
+[atroxiia]
+	#Enable natural encounters for this species.
+	spawningEnabled = true
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = true
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 25
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 6
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 1
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 1
+	#Limit for wild dragons of this species within 128 blocks of the player. Zero prevents new spawns. All species also share a fixed limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 1
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 45
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 16
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 40
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 96
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+
+[sylvestria]
+	#Enable natural encounters for this species.
+	spawningEnabled = true
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = true
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 25
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 6
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 1
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 1
+	#Limit for wild dragons of this species within 128 blocks of the player. Zero prevents new spawns. All species also share a fixed limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 2
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 30
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 16
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 40
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 96
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+
+[raevyx]
+	#Enable natural encounters for this species.
+	spawningEnabled = true
+	#Only spawn during natural thunderstorms. When disabled, Raevyx spawns on open ground in its biomes in any weather.
+	stormsOnly = false
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = true
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 10
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 6
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 1
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 1
+	#Limit for wild dragons of this species within 128 blocks of the player. Zero prevents new spawns. All species also share a fixed limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 1
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 45
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 16
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 40
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 96
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+
+[stegonaut]
+	#Enable natural encounters for this species.
+	spawningEnabled = true
+	#Only spawn on cave floors in lush caves. When disabled, Stegonauts spawn on dry ground in jungles and plains.
+	cavesOnly = false
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = true
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 15
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 7
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 1
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 2
+	#Limit for wild dragons of this species within 128 blocks of the player. Zero prevents new spawns. All species also share a fixed limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 2
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 45
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 16
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 24
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 48
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+
+[volitans]
+	#Enable natural encounters for this species.
+	spawningEnabled = true
+	#Only spawn underwater in oceans at least three blocks deep. When disabled, Volitans spawns on dry ground along beaches, shores, swamps and plains.
+	underwaterOnly = true
+	#Allow natural encounters at night as well as during the day.
+	allowNightSpawning = true
+	#Percent chance per eligible site. Pack members share the leader's roll.
+	#Range: 0 ~ 100
+	spawnChance = 20
+	#Relative weight for which species goes first when several are due together and room is short. Zero stops this species from spawning.
+	#Range: 0 ~ 5000
+	selectionWeight = 6
+	#Minimum intended group size, subject to space and population limits.
+	#Range: 1 ~ 10
+	minGroupSize = 1
+	#Maximum intended group size.
+	#Range: 1 ~ 10
+	maxGroupSize = 1
+	#Limit for wild dragons of this species within 128 blocks of the player. Zero prevents new spawns. All species also share a fixed limit of 10 wild dragons within 192 blocks.
+	#Range: 0 ~ 32
+	populationCap = 1
+	#Seconds between spawn passes for this species.
+	#Range: 5 ~ 600
+	spawnIntervalSeconds = 300
+	#Maximum sites checked per player per pass.
+	#Range: 1 ~ 64
+	attemptsPerPlayer = 1
+	#Minimum distance from any player in blocks.
+	#Range: 1 ~ 128
+	minimumSpawnDistance = 64
+	#Maximum search distance in blocks. Raised to the minimum if smaller.
+	#Range: 1 ~ 128
+	maximumSpawnDistance = 112
+	#Keep this many blocks away from online players' respawn points. Zero disables this check.
+	#Range: 0 ~ 512
+	homeProtectionRadius = 64
+

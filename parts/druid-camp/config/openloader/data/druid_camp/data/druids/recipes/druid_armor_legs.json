@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "W": {
+   "tag": "c:leathers"
+  }
+ },
+ "pattern": [
+  "GGG",
+  "W W",
+  "W W"
+ ],
+ "result": {
+  "item": "druids:druid_armor_legs",
+  "count": 1
+ }
+}

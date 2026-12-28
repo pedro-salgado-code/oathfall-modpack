@@ -1,0 +1,108 @@
+{
+	id: "6D1C5A170052C89E"
+	order_index: 1004
+	title: "Diamond class weapon"
+	icon: "rogues:diamond_double_axe"
+	loot_size: 1
+	rewards: [
+		{
+			item: "rogues:diamond_dagger"
+		}
+		{
+			item: "rogues:diamond_sickle"
+		}
+		{
+			item: "rogues:diamond_double_axe"
+		}
+		{
+			item: "rogues:diamond_glaive"
+		}
+		{
+			item: "bards_rpg:diamond_rapier"
+		}
+		{
+			item: "bards_rpg:diamond_lute"
+		}
+		{
+			item: "bards_rpg:diamond_lyre"
+		}
+		{
+			item: "bards_rpg:diamond_harp_crossbow"
+		}
+		{
+			item: "berserker_rpg:diamond_berserker_axe"
+		}
+		{
+			item: "wizards:wand_arcane"
+		}
+		{
+			item: "wizards:wand_fire"
+		}
+		{
+			item: "wizards:wand_frost"
+		}
+		{
+			item: "wizards:staff_arcane"
+		}
+		{
+			item: "wizards:staff_fire"
+		}
+		{
+			item: "wizards:staff_frost"
+		}
+		{
+			item: "elemental_wizards_rpg:wand_aqua"
+		}
+		{
+			item: "elemental_wizards_rpg:wand_terra"
+		}
+		{
+			item: "elemental_wizards_rpg:wand_wind"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_aqua"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_terra"
+		}
+		{
+			item: "elemental_wizards_rpg:staff_wind"
+		}
+		{
+			item: "paladins:diamond_claymore"
+		}
+		{
+			item: "paladins:diamond_great_hammer"
+		}
+		{
+			item: "paladins:diamond_mace"
+		}
+		{
+			item: "paladins:diamond_holy_wand"
+		}
+		{
+			item: "paladins:diamond_holy_staff"
+		}
+		{
+			item: "paladins:diamond_kite_shield"
+		}
+		{
+			item: "archers:diamond_spear"
+		}
+		{
+			item: "archers:royal_longbow"
+		}
+		{
+			item: "archers:heavy_crossbow"
+		}
+		{
+			item: "archers:mechanic_shortbow"
+		}
+		{
+			item: "archers:rapid_crossbow"
+		}
+		{
+			item: "forcemaster_rpg:diamond_knuckle"
+		}
+	]
+}

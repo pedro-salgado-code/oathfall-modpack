@@ -1,0 +1,2854 @@
+{
+	id: "56C249433B00D750"
+	group: ""
+	order_index: 1
+	filename: "shop"
+	title: "The Oath Market"
+	icon: "kubejs:oath_coin"
+	subtitle: [
+		"Spend the coins you earn. Every act opens a new shelf."
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: true
+	disable_toast: true
+	autofocus_id: "326F4766F52B907E"
+	images: [
+		{
+			rotation: 0.0d
+			hover: [ ]
+			click: ""
+			dev: false
+			corner: false
+			image: "rpgpack_shop:textures/market_2.png"
+			x: 9.2d
+			y: 5.825d
+			width: 37.8d
+			height: 22.342d
+		}
+	]
+	quests: [
+		{
+			id: "326F4766F52B907E"
+			title: "8 iron ingots"
+			subtitle: "4 coins"
+			icon: "minecraft:iron_ingot"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "1F8ACB8C8B650459"
+					type: "item"
+					title: "Pay 4 coins"
+					item: "kubejs:oath_coin"
+					count: 4L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "689877D20AED7D25"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 8
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "683C08508A1A3EC7"
+			title: "8 gold ingots"
+			subtitle: "5 coins"
+			icon: "minecraft:gold_ingot"
+			x: 2.4d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "775DF96AC111A63D"
+					type: "item"
+					title: "Pay 5 coins"
+					item: "kubejs:oath_coin"
+					count: 5L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "0C2F8DFA9FBB5076"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 8
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "366D0FBF7651745C"
+			title: "64 arrows"
+			subtitle: "3 coins"
+			icon: "minecraft:arrow"
+			x: 4.8d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "2804223DDECE4C1E"
+					type: "item"
+					title: "Pay 3 coins"
+					item: "kubejs:oath_coin"
+					count: 3L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "5FCDA854D5E285DA"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 64
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "569068D25E9A815C"
+			title: "32 runes of your choice"
+			subtitle: "4 coins"
+			icon: "runes:arcane_stone"
+			x: 7.2d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 10."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "6A47F13564A9D6F9"
+					type: "item"
+					title: "Pay 4 coins"
+					item: "kubejs:oath_coin"
+					count: 4L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "42CF1B1B27B24FB2"
+					type: "choice"
+					title: "Choose one"
+					table_id: 1086958579630152408L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2003F2FE10671BDF"
+			title: "3 healing potions"
+			subtitle: "6 coins"
+			icon: "minecraft:potion"
+			x: 9.6d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "2131A77750C2CDC8"
+					type: "item"
+					title: "Pay 6 coins"
+					item: "kubejs:oath_coin"
+					count: 6L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "29D75F022DEAC3C0"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+				{
+					id: "6BD3ABB8B6B6F512"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+				{
+					id: "7111FB3342981CED"
+					type: "item"
+					item: {
+						id: "minecraft:potion"
+						Count: 1
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "77F0D525BF6D44D5"
+			title: "2 golden apples"
+			subtitle: "12 coins"
+			icon: "minecraft:golden_apple"
+			x: 12.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "4614E5143791837C"
+					type: "item"
+					title: "Pay 12 coins"
+					item: "kubejs:oath_coin"
+					count: 12L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "6E535192CCC39FAB"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 2
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2F13506CAA6C1382"
+			title: "2 diamonds"
+			subtitle: "16 coins"
+			icon: "minecraft:diamond"
+			x: 14.4d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "44D9021F1DE3DCF2"
+					type: "item"
+					title: "Pay 16 coins"
+					item: "kubejs:oath_coin"
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "65AF0DD68E8BD508"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 2
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2394BA038CE61659"
+			title: "Iron class weapon"
+			subtitle: "30 coins"
+			icon: "rogues:iron_double_axe"
+			x: 16.8d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"You choose one of 19."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			tasks: [
+				{
+					id: "2F55BC1AEADD35F6"
+					type: "item"
+					title: "Pay 30 coins"
+					item: "kubejs:oath_coin"
+					count: 30L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "379FFB1F7A18ED9C"
+					type: "choice"
+					title: "Choose one"
+					table_id: 7463987231634405297L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "52077DD2ADAA8AC7"
+			title: "Seal of the Overgrown Colossus"
+			subtitle: "35 coins"
+			icon: "legendary_monsters:overgrown_colossus_spawn_egg"
+			x: 19.2d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The beast in the moss\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"2103AEF4696FC4F4"
+			]
+			tasks: [
+				{
+					id: "6DB02AE7FC93E406"
+					type: "item"
+					title: "Pay 35 coins"
+					item: "kubejs:oath_coin"
+					count: 35L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "2E9925D1A66AA34E"
+					type: "item"
+					item: {
+						id: "legendary_monsters:overgrown_colossus_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "legendary_monsters:overgrown_colossus"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Overgrown Colossus\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "27D1362B885F7158"
+			title: "Seal of Frostmaw"
+			subtitle: "50 coins"
+			icon: "mowziesmobs:frostmaw_spawn_egg"
+			x: 21.6d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "45D4C02FADD4A071"
+					type: "item"
+					title: "Pay 50 coins"
+					item: "kubejs:oath_coin"
+					count: 50L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1489D3205EC2ECC8"
+					type: "item"
+					item: {
+						id: "mowziesmobs:frostmaw_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "mowziesmobs:frostmaw"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of Frostmaw\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "492FD669C23775BC"
+			title: "32 lapis lazuli"
+			subtitle: "5 coins"
+			icon: "minecraft:lapis_lazuli"
+			x: 0.0d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "4BE4C1A7C40F809E"
+					type: "item"
+					title: "Pay 5 coins"
+					item: "kubejs:oath_coin"
+					count: 5L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "331AC199B366A627"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 32
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "57F7938B455F99F4"
+			title: "8 ender pearls"
+			subtitle: "12 coins"
+			icon: "minecraft:ender_pearl"
+			x: 2.4d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "7A79799B88D7E6CC"
+					type: "item"
+					title: "Pay 12 coins"
+					item: "kubejs:oath_coin"
+					count: 12L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "210F7E976A59F380"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 8
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "24AA836F0FAAAFC4"
+			title: "16 bottles o' enchanting"
+			subtitle: "16 coins"
+			icon: "minecraft:experience_bottle"
+			x: 4.8d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "5FF11A293CE56642"
+					type: "item"
+					title: "Pay 16 coins"
+					item: "kubejs:oath_coin"
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "59AFAF212574A17B"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 16
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "6A2D4CA990B77C9A"
+			title: "2 gems of your choice"
+			subtitle: "16 coins"
+			icon: "jewelry:ruby"
+			x: 7.2d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 6."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "6C13906EC3589E61"
+					type: "item"
+					title: "Pay 16 coins"
+					item: "kubejs:oath_coin"
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "20BEEC09597D436F"
+					type: "choice"
+					title: "Choose one"
+					table_id: 5240653890444781232L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "20B14F7D41C7F2DB"
+			title: "4 diamonds"
+			subtitle: "30 coins"
+			icon: "minecraft:diamond"
+			x: 9.6d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "4366E05F9FD9E3D8"
+					type: "item"
+					title: "Pay 30 coins"
+					item: "kubejs:oath_coin"
+					count: 30L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "4C52539050F0954A"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "421C979CC585E587"
+			title: "Orb of Oblivion"
+			subtitle: "40 coins"
+			icon: "skill_tree_rpgs:orb_of_oblivion"
+			x: 12.0d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"Gives your skill points back, so you can spend them again."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "628CE39B27BA3145"
+					type: "item"
+					title: "Pay 40 coins"
+					item: "kubejs:oath_coin"
+					count: 40L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "15A1C2A9C21DEF24"
+					type: "item"
+					item: "skill_tree_rpgs:orb_of_oblivion"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "7B5B485E9E676C39"
+			title: "Surprise armor, diamond class"
+			subtitle: "60 coins"
+			icon: "rogues:berserker_armor_chest"
+			x: 14.4d
+			y: 2.55d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"One of 68, picked by luck."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "0184CB7185BC7722"
+					type: "item"
+					title: "Pay 60 coins"
+					item: "kubejs:oath_coin"
+					count: 60L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "33E2723AD17253D2"
+					type: "random"
+					title: "Surprise"
+					table_id: 2502824899739888560L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "1CBC71114E1AAED8"
+			title: "Diamond class weapon"
+			subtitle: "120 coins"
+			icon: "rogues:diamond_double_axe"
+			x: 16.8d
+			y: 2.55d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"You choose one of 33."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Frostmaw\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "12DC8E70929CD6C2"
+					type: "item"
+					title: "Pay 120 coins"
+					item: "kubejs:oath_coin"
+					count: 120L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "49216FE3D31D8819"
+					type: "choice"
+					title: "Choose one"
+					table_id: 7862258104318216350L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "1B960F0CBD122AB1"
+			title: "Seal of the Yeti"
+			subtitle: "60 coins"
+			icon: "block_factorys_bosses:yeti_spawn_egg"
+			x: 19.2d
+			y: 2.55d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Skor, the Yeti\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"7092670242A37D43"
+			]
+			tasks: [
+				{
+					id: "7C86E3FBC1913DE7"
+					type: "item"
+					title: "Pay 60 coins"
+					item: "kubejs:oath_coin"
+					count: 60L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "72851005981BE13A"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:yeti_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "block_factorys_bosses:yeti"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Yeti\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "4D32883C9A68103E"
+			title: "Seal of the Infernal Dragon"
+			subtitle: "90 coins"
+			icon: "block_factorys_bosses:infernal_dragon_spawn_egg"
+			x: 21.6d
+			y: 2.55d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "610B8937364AE03F"
+					type: "item"
+					title: "Pay 90 coins"
+					item: "kubejs:oath_coin"
+					count: 90L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "4F29DF781B19699E"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:infernal_dragon_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "block_factorys_bosses:infernal_dragon"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Infernal Dragon\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "18F76BABBF4F79C2"
+			title: "64 runes of your choice"
+			subtitle: "8 coins"
+			icon: "runes:fire_stone"
+			x: 0.0d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 10."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "21F5C0F77B635619"
+					type: "item"
+					title: "Pay 8 coins"
+					item: "kubejs:oath_coin"
+					count: 8L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "59D55C594B2100A5"
+					type: "choice"
+					title: "Choose one"
+					table_id: 7412852382191201396L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "66FED7D2A91FF557"
+			title: "8 blaze rods"
+			subtitle: "16 coins"
+			icon: "minecraft:blaze_rod"
+			x: 2.4d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "7DB0E4D24960A764"
+					type: "item"
+					title: "Pay 16 coins"
+					item: "kubejs:oath_coin"
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "0D7A3361FA7F86A2"
+					type: "item"
+					item: "minecraft:blaze_rod"
+					count: 8
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "14479E15BE1EF606"
+			title: "2 netherite scrap"
+			subtitle: "80 coins"
+			icon: "minecraft:netherite_scrap"
+			x: 4.8d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "6811DA983483C1AE"
+					type: "item"
+					title: "Pay 80 coins"
+					item: "kubejs:oath_coin"
+					count: 80L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "6D327AFABBA92D4E"
+					type: "item"
+					item: "minecraft:netherite_scrap"
+					count: 2
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "4EBF0E2224819998"
+			title: "8 diamonds"
+			subtitle: "56 coins"
+			icon: "minecraft:diamond"
+			x: 7.2d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "0295244409633B21"
+					type: "item"
+					title: "Pay 56 coins"
+					item: "kubejs:oath_coin"
+					count: 56L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "004B2B3656709B1A"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 8
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "47434AF3BD42F281"
+			title: "Rare enchanted book"
+			subtitle: "75 coins"
+			icon: "minecraft:enchanted_book"
+			x: 9.6d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 8."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "152987949907D026"
+					type: "item"
+					title: "Pay 75 coins"
+					item: "kubejs:oath_coin"
+					count: 75L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "5920CCCC48183BC3"
+					type: "choice"
+					title: "Choose one"
+					table_id: 8358186431592151563L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "5F5FCF39684485E4"
+			title: "Gem ring or necklace"
+			subtitle: "95 coins"
+			icon: "jewelry:ruby_ring"
+			x: 12.0d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 12."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "32EAB3349FC74AA8"
+					type: "item"
+					title: "Pay 95 coins"
+					item: "kubejs:oath_coin"
+					count: 95L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "78E1719AA2243D62"
+					type: "choice"
+					title: "Choose one"
+					table_id: 8203396057012337488L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "1D5E7A6C71E4D392"
+			title: "Totem of Undying"
+			subtitle: "110 coins"
+			icon: "minecraft:totem_of_undying"
+			x: 14.4d
+			y: 5.1d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "24CEB1A0FFDA6BBC"
+					type: "item"
+					title: "Pay 110 coins"
+					item: "kubejs:oath_coin"
+					count: 110L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "699A55EEE757BA53"
+					type: "item"
+					item: "minecraft:totem_of_undying"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "760FF2B8E8804296"
+			title: "The Wither, ready to build"
+			subtitle: "140 coins"
+			icon: "minecraft:wither_skeleton_skull"
+			x: 16.8d
+			y: 5.1d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"Three skulls and the soul sand. Build it far from home."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Ashlord, the Infernal Dragon\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "272A62EEEAF5C3FC"
+					type: "item"
+					title: "Pay 140 coins"
+					item: "kubejs:oath_coin"
+					count: 140L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "4D0B2A6548EAB26F"
+					type: "item"
+					item: "minecraft:wither_skeleton_skull"
+					count: 3
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+				{
+					id: "01674EEF33F88050"
+					type: "item"
+					item: "minecraft:soul_sand"
+					count: 4
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "4BF275B7EA09B9DD"
+			title: "Seal of the Skeletosaurus"
+			subtitle: "90 coins"
+			icon: "legendary_monsters:skeletosaurus_spawn_egg"
+			x: 19.2d
+			y: 5.1d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Older than fire\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"246BD08D1D9BD955"
+			]
+			tasks: [
+				{
+					id: "595C287BE0BCD27B"
+					type: "item"
+					title: "Pay 90 coins"
+					item: "kubejs:oath_coin"
+					count: 90L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "639B2D79B1609037"
+					type: "item"
+					item: {
+						id: "legendary_monsters:skeletosaurus_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "legendary_monsters:skeletosaurus"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Skeletosaurus\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "6E7B48E3E5BA2034"
+			title: "Seal of the Underworld Knight"
+			subtitle: "130 coins"
+			icon: "block_factorys_bosses:underworld_knight_spawn_egg"
+			x: 21.6d
+			y: 5.1d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "5F9FA9C295BDF109"
+					type: "item"
+					title: "Pay 130 coins"
+					item: "kubejs:oath_coin"
+					count: 130L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "2166B8FC26D1CA35"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:underworld_knight_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "block_factorys_bosses:underworld_knight"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Underworld Knight\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "3CBDD6FFFEAE2514"
+			title: "48 bottles o' enchanting"
+			subtitle: "45 coins"
+			icon: "minecraft:experience_bottle"
+			x: 0.0d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "4BCCE457C2766290"
+					type: "item"
+					title: "Pay 45 coins"
+					item: "kubejs:oath_coin"
+					count: 45L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "27E6232A68BAE000"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 48
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "0149B96394ADCB50"
+			title: "Netherite upgrade template"
+			subtitle: "80 coins"
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			x: 2.4d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "71FF0EFE4C037215"
+					type: "item"
+					title: "Pay 80 coins"
+					item: "kubejs:oath_coin"
+					count: 80L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "667CF573B5F22AB4"
+					type: "item"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "600CC3CE86827817"
+			title: "Netherite ingot"
+			subtitle: "160 coins"
+			icon: "minecraft:netherite_ingot"
+			x: 4.8d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "2075FD9214447EF7"
+					type: "item"
+					title: "Pay 160 coins"
+					item: "kubejs:oath_coin"
+					count: 160L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1376F10BBD701CB5"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "612D14EB183C6B91"
+			title: "Enchanted golden apple"
+			subtitle: "180 coins"
+			icon: "minecraft:enchanted_golden_apple"
+			x: 7.2d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "43CEB35498BB9F8D"
+					type: "item"
+					title: "Pay 180 coins"
+					item: "kubejs:oath_coin"
+					count: 180L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "2D4E818378514F6C"
+					type: "item"
+					item: "minecraft:enchanted_golden_apple"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "518E412B0972EC66"
+			title: "Surprise armor, netherite class"
+			subtitle: "240 coins"
+			icon: "rogues:netherite_berserker_armor_chest"
+			x: 9.6d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"One of 68, picked by luck."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "04DA84260A4F2AEF"
+					type: "item"
+					title: "Pay 240 coins"
+					item: "kubejs:oath_coin"
+					count: 240L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "2E6639FD12F5DEDB"
+					type: "random"
+					title: "Surprise"
+					table_id: 799995668539028218L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "3D6B914AE4B889D9"
+			title: "Medium relic"
+			subtitle: "220 coins"
+			icon: "relics_rpgs:medium_proc_attack_damage"
+			x: 12.0d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 11."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "7D6FE2B1BCA54FBC"
+					type: "item"
+					title: "Pay 220 coins"
+					item: "kubejs:oath_coin"
+					count: 220L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "4758AC9820E627FB"
+					type: "choice"
+					title: "Choose one"
+					table_id: 5730096813327713113L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2F43A7109C4ACE8A"
+			title: "Netherite ring or necklace"
+			subtitle: "300 coins"
+			icon: "jewelry:netherite_ruby_ring"
+			x: 14.4d
+			y: 7.65d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 12."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "6E01CC27DDA3117D"
+					type: "item"
+					title: "Pay 300 coins"
+					item: "kubejs:oath_coin"
+					count: 300L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "23985F6C7FBF7358"
+					type: "choice"
+					title: "Choose one"
+					table_id: 2809961171034928116L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "76A1C514E1492FA6"
+			title: "Netherite class weapon"
+			subtitle: "450 coins"
+			icon: "rogues:netherite_double_axe"
+			x: 16.8d
+			y: 7.65d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"You choose one of 33."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Helvar, the Underworld Knight\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "756B29B39ED4C5D2"
+					type: "item"
+					title: "Pay 450 coins"
+					item: "kubejs:oath_coin"
+					count: 450L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "0351FB9459EA7570"
+					type: "choice"
+					title: "Choose one"
+					table_id: 8879785348744030589L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "6B9F89E10BE4C826"
+			title: "Seal of the Relic Annihilator"
+			subtitle: "160 coins"
+			icon: "eeeabsmobs:relic_annihilator_egg"
+			x: 19.2d
+			y: 7.65d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Relic in the deepest caves\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A937DB6FC0C913D"
+			]
+			tasks: [
+				{
+					id: "37D368BBEA93F2D2"
+					type: "item"
+					title: "Pay 160 coins"
+					item: "kubejs:oath_coin"
+					count: 160L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "63D682B496FBDD1D"
+					type: "item"
+					item: {
+						id: "eeeabsmobs:relic_annihilator_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "eeeabsmobs:relic_annihilator"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Relic Annihilator\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "0D24F443B07EFBBA"
+			title: "Seal of the Possessed Paladin"
+			subtitle: "190 coins"
+			icon: "legendary_monsters:posessed_paladin_spawn_egg"
+			x: 21.6d
+			y: 7.65d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The king's last paladin\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"2D92523466E09D99"
+			]
+			tasks: [
+				{
+					id: "174CD0DF3B6F8B03"
+					type: "item"
+					title: "Pay 190 coins"
+					item: "kubejs:oath_coin"
+					count: 190L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "6C42C2AAECBC1AC3"
+					type: "item"
+					item: {
+						id: "legendary_monsters:posessed_paladin_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "legendary_monsters:posessed_paladin"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Possessed Paladin\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "7075171C27B0DC5A"
+			title: "64 firework rockets"
+			subtitle: "16 coins"
+			icon: "minecraft:firework_rocket"
+			x: 0.0d
+			y: 10.2d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "78B28C378F7A24C3"
+					type: "item"
+					title: "Pay 16 coins"
+					item: "kubejs:oath_coin"
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "7ABBCB0171E8C550"
+					type: "item"
+					item: {
+						id: "minecraft:firework_rocket"
+						Count: 1
+						tag: {
+							Fireworks: {
+								Flight: 3
+							}
+						}
+					}
+					count: 64
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "6B621F7185AF0548"
+			title: "2 shulker shells"
+			subtitle: "70 coins"
+			icon: "minecraft:shulker_shell"
+			x: 2.4d
+			y: 10.2d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "65E6AC67328F46F9"
+					type: "item"
+					title: "Pay 70 coins"
+					item: "kubejs:oath_coin"
+					count: 70L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "760FB9450BC3B996"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 2
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "7D7FF7E6A0D03CC5"
+			title: "2 Totems of Undying"
+			subtitle: "210 coins"
+			icon: "minecraft:totem_of_undying"
+			x: 4.8d
+			y: 10.2d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "60131FB374E89437"
+					type: "item"
+					title: "Pay 210 coins"
+					item: "kubejs:oath_coin"
+					count: 210L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "0AE25182F9BE1499"
+					type: "item"
+					item: "minecraft:totem_of_undying"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+				{
+					id: "4DB3884D3AA0A202"
+					type: "item"
+					item: "minecraft:totem_of_undying"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "6480923490743E2D"
+			title: "2 netherite ingots"
+			subtitle: "310 coins"
+			icon: "minecraft:netherite_ingot"
+			x: 7.2d
+			y: 10.2d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "381FA772B827B39A"
+					type: "item"
+					title: "Pay 310 coins"
+					item: "kubejs:oath_coin"
+					count: 310L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "4A91E557535FD9F9"
+					type: "item"
+					item: "minecraft:netherite_ingot"
+					count: 2
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "5046B89B90E27D21"
+			title: "Elytra"
+			subtitle: "350 coins"
+			icon: "minecraft:elytra"
+			x: 9.6d
+			y: 10.2d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "3640DD876E4296B0"
+					type: "item"
+					title: "Pay 350 coins"
+					item: "kubejs:oath_coin"
+					count: 350L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "425A93B34DF101F2"
+					type: "item"
+					item: "minecraft:elytra"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2C18A04246DCD250"
+			title: "Greater relic"
+			subtitle: "420 coins"
+			icon: "relics_rpgs:greater_perk_melee_stun"
+			x: 12.0d
+			y: 10.2d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 13."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "2D1C998A5C0B9576"
+					type: "item"
+					title: "Pay 420 coins"
+					item: "kubejs:oath_coin"
+					count: 420L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "02A0664BA4220D22"
+					type: "choice"
+					title: "Choose one"
+					table_id: 4076553854730698770L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "03F94306E305CE7E"
+			title: "Epic armor upgrade"
+			subtitle: "550 coins"
+			icon: "armory_rpgs:epic_armor_upgrade"
+			x: 14.4d
+			y: 10.2d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "3C6F13888BFF16CA"
+					type: "item"
+					title: "Pay 550 coins"
+					item: "kubejs:oath_coin"
+					count: 550L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "0BEC2BDCBB00207F"
+					type: "item"
+					item: "armory_rpgs:epic_armor_upgrade"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "49462F135AEB5E80"
+			title: "Surprise named weapon"
+			subtitle: "550 coins"
+			icon: "simplyswords:emberblade"
+			x: 16.8d
+			y: 10.2d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"One of 40, picked by luck."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The city without light\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "663E124576830B05"
+					type: "item"
+					title: "Pay 550 coins"
+					item: "kubejs:oath_coin"
+					count: 550L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "40AE8D8C3DAB1865"
+					type: "random"
+					title: "Surprise"
+					table_id: 8091507649078829575L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2785D2905CD6C7A5"
+			title: "Seal of the Netherite Monstrosity"
+			subtitle: "280 coins"
+			icon: "cataclysm:netherite_monstrosity_spawn_egg"
+			x: 19.2d
+			y: 10.2d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"Forged in souls\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"300AAC7554858FA3"
+			]
+			tasks: [
+				{
+					id: "47C07F122254E5A4"
+					type: "item"
+					title: "Pay 280 coins"
+					item: "kubejs:oath_coin"
+					count: 280L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "53E03E6BF0E0A290"
+					type: "item"
+					item: {
+						id: "cataclysm:netherite_monstrosity_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "cataclysm:netherite_monstrosity"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Netherite Monstrosity\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "417304796C5B9A49"
+			title: "Seal of the Ender Guardian"
+			subtitle: "300 coins"
+			icon: "cataclysm:ender_guardian_spawn_egg"
+			x: 21.6d
+			y: 10.2d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "18AB92BC5D112465"
+					type: "item"
+					title: "Pay 300 coins"
+					item: "kubejs:oath_coin"
+					count: 300L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "757F41F9F25B3108"
+					type: "item"
+					item: {
+						id: "cataclysm:ender_guardian_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "cataclysm:ender_guardian"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Ender Guardian\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "793771355CD70134"
+			title: "64 bottles o' enchanting"
+			subtitle: "60 coins"
+			icon: "minecraft:experience_bottle"
+			x: 0.0d
+			y: 12.75d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "52C77142C47BC308"
+					type: "item"
+					title: "Pay 60 coins"
+					item: "kubejs:oath_coin"
+					count: 60L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "593AD4267EF5E431"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 64
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "6EFA9838D4AE949F"
+			title: "Nether star"
+			subtitle: "260 coins"
+			icon: "minecraft:nether_star"
+			x: 2.4d
+			y: 12.75d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "7C57CD73FE1D76A5"
+					type: "item"
+					title: "Pay 260 coins"
+					item: "kubejs:oath_coin"
+					count: 260L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "435B9C51B1795D19"
+					type: "item"
+					item: "minecraft:nether_star"
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "7BBBEB4FE960B2AF"
+			title: "Armor upgrade crystal"
+			subtitle: "750 coins"
+			icon: "armory_rpgs:champion_upgrade_crystal"
+			x: 4.8d
+			y: 12.75d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 14."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "48FACB12C00FF5BF"
+					type: "item"
+					title: "Pay 750 coins"
+					item: "kubejs:oath_coin"
+					count: 750L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "55044004908AC133"
+					type: "choice"
+					title: "Choose one"
+					table_id: 6849967707428625448L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "3021CA918BB5786D"
+			title: "Legendary ring or necklace"
+			subtitle: "800 coins"
+			icon: "jewelry:unique_attack_ring"
+			x: 7.2d
+			y: 12.75d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 20."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "03CE1F6FF8D57DA7"
+					type: "item"
+					title: "Pay 800 coins"
+					item: "kubejs:oath_coin"
+					count: 800L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "64F44C3C62F8A623"
+					type: "choice"
+					title: "Choose one"
+					table_id: 5328856889006020504L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "03FD8C3C434C74E5"
+			title: "Superior relic"
+			subtitle: "850 coins"
+			icon: "relics_rpgs:superior_use_area_attack_damage"
+			x: 9.6d
+			y: 12.75d
+			shape: "rsquare"
+			size: 1.1d
+			description: [
+				"You choose one of 4."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "0E00E42E6E54DA99"
+					type: "item"
+					title: "Pay 850 coins"
+					item: "kubejs:oath_coin"
+					count: 850L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "532C6ACFF4E9058D"
+					type: "choice"
+					title: "Choose one"
+					table_id: 5418071878701761328L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "2F4AA40FDE1073A4"
+			title: "Surprise legendary weapon"
+			subtitle: "950 coins"
+			icon: "arsenal:unique_sickle_1"
+			x: 12.0d
+			y: 12.75d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"One of 58, picked by luck."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "1ECF38A689872B1D"
+					type: "item"
+					title: "Pay 950 coins"
+					item: "kubejs:oath_coin"
+					count: 950L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1DE1EEFB18507FC3"
+					type: "random"
+					title: "Surprise"
+					table_id: 1276408889525446877L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "7B4337BA90D772EB"
+			title: "The legendary weapon you want"
+			subtitle: "1500 coins"
+			icon: "arsenal:unique_claymore_1"
+			x: 14.4d
+			y: 12.75d
+			shape: "octagon"
+			size: 1.4d
+			description: [
+				"You choose one of 58."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The Ender Guardian\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "2C7F5DF82438A764"
+					type: "item"
+					title: "Pay 1500 coins"
+					item: "kubejs:oath_coin"
+					count: 1500L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "4BBBD9D29E9684CC"
+					type: "choice"
+					title: "Choose one"
+					table_id: 3585965545632760028L
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "187320664D892086"
+			title: "Seal of Maledictus"
+			subtitle: "550 coins"
+			icon: "cataclysm:maledictus_spawn_egg"
+			x: 16.8d
+			y: 12.75d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The lord of ice\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"1D7A80BD5D8110F0"
+			]
+			tasks: [
+				{
+					id: "7E3994D0B683E511"
+					type: "item"
+					title: "Pay 550 coins"
+					item: "kubejs:oath_coin"
+					count: 550L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "613078CC48B84EDB"
+					type: "item"
+					item: {
+						id: "cataclysm:maledictus_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "cataclysm:maledictus"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of Maledictus\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "4D137FDADA4EE5F7"
+			title: "Seal of Ignis"
+			subtitle: "550 coins"
+			icon: "cataclysm:ignis_spawn_egg"
+			x: 19.2d
+			y: 12.75d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The lord of fire\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"702FCE0CD2FE3203"
+			]
+			tasks: [
+				{
+					id: "460404FE61390B22"
+					type: "item"
+					title: "Pay 550 coins"
+					item: "kubejs:oath_coin"
+					count: 550L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "21BEEAA237050DB6"
+					type: "item"
+					item: {
+						id: "cataclysm:ignis_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "cataclysm:ignis"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of Ignis\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+		{
+			id: "36685919F7567B01"
+			title: "Seal of the Ancient Remnant"
+			subtitle: "550 coins"
+			icon: "cataclysm:ancient_remnant_spawn_egg"
+			x: 21.6d
+			y: 12.75d
+			shape: "hexagon"
+			size: 1.5d
+			description: [
+				"Fight this boss again. Works like the first time: it drops its loot, and it hits just as hard."
+				""
+				"&6Click the coins&r to pay, then &6click the reward&r to take it."
+				"&7Opens with the mission \"The lord of sand\"."
+			]
+			can_repeat: true
+			optional: true
+			disable_toast: true
+			progression_mode: "linear"
+			hide_dependency_lines: true
+			dependencies: [
+				"23126D8A82760D82"
+			]
+			tasks: [
+				{
+					id: "21CE521803427ECF"
+					type: "item"
+					title: "Pay 550 coins"
+					item: "kubejs:oath_coin"
+					count: 550L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "2113DE91587F862D"
+					type: "item"
+					item: {
+						id: "cataclysm:ancient_remnant_spawn_egg"
+						Count: 1
+						tag: {
+							oathfall_seal: "cataclysm:ancient_remnant"
+							Enchantments: [
+								{
+
+								}
+							]
+							display: {
+								Name: "{\"text\": \"Seal of the Ancient Remnant\", \"color\": \"gold\", \"italic\": false}"
+								Lore: [
+									"{\"text\": \"Use it on open ground, far from your home.\", \"color\": \"gray\", \"italic\": false}"
+									"{\"text\": \"The boss appears right there. Be ready first.\", \"color\": \"red\", \"italic\": false}"
+								]
+							}
+						}
+					}
+					team_reward: true
+					exclude_from_claim_all: true
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

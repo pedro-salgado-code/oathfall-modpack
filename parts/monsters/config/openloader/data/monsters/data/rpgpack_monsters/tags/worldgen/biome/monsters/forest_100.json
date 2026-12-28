@@ -1,0 +1,109 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:birch_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:flower_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_birch_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_pine_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_spruce_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:taiga",
+   "required": false
+  },
+  {
+   "id": "terralith:birch_taiga",
+   "required": false
+  },
+  {
+   "id": "terralith:cloud_forest",
+   "required": false
+  },
+  {
+   "id": "terralith:forested_highlands",
+   "required": false
+  },
+  {
+   "id": "terralith:lavender_forest",
+   "required": false
+  },
+  {
+   "id": "terralith:lavender_valley",
+   "required": false
+  },
+  {
+   "id": "terralith:lush_valley",
+   "required": false
+  },
+  {
+   "id": "terralith:moonlight_grove",
+   "required": false
+  },
+  {
+   "id": "terralith:moonlight_valley",
+   "required": false
+  },
+  {
+   "id": "terralith:sakura_grove",
+   "required": false
+  },
+  {
+   "id": "terralith:sakura_valley",
+   "required": false
+  },
+  {
+   "id": "terralith:shield",
+   "required": false
+  },
+  {
+   "id": "terralith:skylands",
+   "required": false
+  },
+  {
+   "id": "terralith:skylands_autumn",
+   "required": false
+  },
+  {
+   "id": "terralith:skylands_spring",
+   "required": false
+  },
+  {
+   "id": "terralith:temperate_highlands",
+   "required": false
+  },
+  {
+   "id": "terralith:white_cliffs",
+   "required": false
+  },
+  {
+   "id": "terralith:yellowstone",
+   "required": false
+  },
+  {
+   "id": "terralith:yosemite_lowlands",
+   "required": false
+  }
+ ]
+}

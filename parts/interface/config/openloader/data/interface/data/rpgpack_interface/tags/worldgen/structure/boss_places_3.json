@@ -1,0 +1,48 @@
+{
+ "values": [
+  {
+   "id": "legendary_monsters:lava_eater_spawn",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:skeletosaurus_nest",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:warped_fungussus_nest",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:soul_fortress_remains",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:underworld_arena",
+   "required": false
+  },
+  {
+   "id": "netherman:mansion_nether",
+   "required": false
+  },
+  {
+   "id": "netherman:gast_chamber",
+   "required": false
+  },
+  {
+   "id": "aether:bronze_dungeon",
+   "required": false
+  },
+  {
+   "id": "aether:silver_dungeon",
+   "required": false
+  },
+  {
+   "id": "aether:gold_dungeon",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_site",
+   "required": false
+  }
+ ]
+}

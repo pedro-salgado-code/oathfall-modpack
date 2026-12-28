@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": {
+  "item": "epicpaladins:arclight_template"
+ },
+ "base": {
+  "item": "epicpaladins:arclight_boots"
+ },
+ "addition": {
+  "item": "cataclysm:ignitium_ingot"
+ },
+ "result": {
+  "item": "epicpaladins:angel_boots"
+ }
+}

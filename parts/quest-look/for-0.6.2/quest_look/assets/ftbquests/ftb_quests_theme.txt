@@ -1,0 +1,24 @@
+[*]
+background: rpgpack_quests:textures/table.png; tile_size=256
+widget_border: #FF9A6A34
+widget_background: #C80E0A0E
+selected_chapter_highlight_1: #C07A2A1C
+selected_chapter_highlight_2: #604A1810
+text_color: #F0DCB4
+hover_text_color: #FFFFFF
+disabled_text_color: #A89880
+context_menu: hollow_rectangle:#FF9A6A34 + color:#F0140E12; padding=1
+quest_view_background: hollow_rectangle:#FF9A6A34 + color:#F4171015
+quest_view_border: #FF9A6A34
+quest_view_title: #FFD48A
+tasks_text_color: #E8A860
+rewards_text_color: #FFC850
+quest_completed_color: #FF6CE070
+quest_started_color: #FF6CC8FF
+quest_not_started_color: #FFFFC45C
+quest_locked_color: #FFB08A62
+dependency_line_uncompleted_color: #E65A2A1C
+dependency_line_completed_color: #E62E7A34
+dependency_line_requires_color: #E62878B4
+dependency_line_required_for_color: #E6C88A14
+dependency_line_thickness: 0.2

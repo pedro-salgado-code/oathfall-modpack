@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "jewelry:unique_water_ring",
+  "jewelry:unique_water_necklace",
+  "jewelry:unique_air_ring",
+  "jewelry:unique_air_necklace",
+  "jewelry:unique_earth_ring",
+  "jewelry:unique_earth_necklace",
+  "jewelry:unique_nature_ring",
+  "jewelry:unique_nature_necklace"
+ ]
+}

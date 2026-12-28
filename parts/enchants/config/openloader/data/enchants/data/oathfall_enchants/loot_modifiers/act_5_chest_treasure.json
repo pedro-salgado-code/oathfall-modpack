@@ -1,0 +1,36 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/the_prowler"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "dungeons_arise:chests/aviary/aviary_treasure"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:chests/space_station_loot_table_luxury"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "minecraft:chests/end_city_treasure"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "rpgpack:chests/act_5_treasure"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:chests/distortion_tower_boss_loot"
+    }
+   ]
+  }
+ ],
+ "loot_table": "oathfall_enchants:books/act_5_chest_treasure",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

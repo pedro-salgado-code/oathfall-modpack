@@ -1,0 +1,16 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "rpgpack:bosses/ender_dragon"
+    }
+   ]
+  }
+ ],
+ "loot_table": "oathfall_enchants:books/act_5_drop_boss",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

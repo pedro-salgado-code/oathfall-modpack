@@ -1,0 +1,18 @@
+{
+	id: "66DF58A939879F2B"
+	order_index: 19
+	title: "Choose one"
+	icon: "legendary_monsters:somber_key_ring"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:medium_proc_defense"
+		}
+		{
+			item: "relics_rpgs:medium_proc_attack_speed"
+		}
+		{
+			item: "relics_rpgs:medium_proc_healing_power"
+		}
+	]
+}

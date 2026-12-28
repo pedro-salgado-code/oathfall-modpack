@@ -1,0 +1,19 @@
+{
+	id: "792E407F9E0D1EFC"
+	order_index: 14
+	title: "Choose one"
+	icon: "minecraft:chest"
+	loot_size: 1
+	rewards: [
+		{
+			item: "minecraft:netherite_ingot"
+			count: 2
+		}
+		{
+			item: "minecraft:netherite_upgrade_smithing_template"
+		}
+		{
+			item: "runes:large_rune_pouch"
+		}
+	]
+}

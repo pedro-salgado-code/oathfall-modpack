@@ -1,0 +1,63 @@
+{
+ "type": "sophisticatedbackpacks:inject_loot",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/ender_golem"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/ender_guardian"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/netherite_monstrosity"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "cataclysm:entities/the_harbinger"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "eeeabsmobs:entities/realm_warden"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/annihilation_pursuer"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/endersent"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "legendary_monsters:entities/shulker_mimic"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "monsterexpansion:entities/leivekilth"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "monsterexpansion:entities/rhyza"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:entities/abyss_fang"
+    },
+    {
+     "condition": "forge:loot_table_id",
+     "loot_table_id": "threateningly_mobs:entities/titan_rabbit_re"
+    }
+   ]
+  },
+  {
+   "condition": "minecraft:killed_by_player"
+  }
+ ],
+ "loot_table": "rpgpack_shop:coins/act_5_drop_boss",
+ "loot_table_to_inject_into": "minecraft:empty"
+}

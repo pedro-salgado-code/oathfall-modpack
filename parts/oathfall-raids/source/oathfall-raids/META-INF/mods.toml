@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_raids"
+version="1.0.0"
+displayName="Oathfall Raids"
+description="A raid only starts where villagers really live, not at a house that keeps them in Easy Villagers blocks."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_raids]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.oathfall_raids]]
+modId="easy_villagers"
+mandatory=true
+versionRange="[1.20.1-1.1.39,)"
+ordering="NONE"
+side="BOTH"

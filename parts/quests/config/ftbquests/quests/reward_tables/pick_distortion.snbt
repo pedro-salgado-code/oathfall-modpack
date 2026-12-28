@@ -1,0 +1,18 @@
+{
+	id: "5A7BB6DAB52B7C42"
+	order_index: 30
+	title: "Choose one"
+	icon: "minecraft:crying_obsidian"
+	loot_size: 1
+	rewards: [
+		{
+			item: "relics_rpgs:greater_perk_roll_damage"
+		}
+		{
+			item: "relics_rpgs:greater_healing_taken"
+		}
+		{
+			item: "relics_rpgs:greater_perk_defense_block"
+		}
+	]
+}
