@@ -9,6 +9,7 @@ import java.util.Set;
 import java.util.UUID;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.entity.OwnableEntity;
 import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
@@ -104,6 +105,13 @@ public class OathfallFruits {
   private void spare(LivingAttackEvent event) {
     boolean friend = event.getEntity() instanceof OwnableEntity pet && pet.getOwnerUUID() != null || event.getEntity() instanceof AbstractVillager;
     if (friend && fromFruit(event.getSource())) event.setCanceled(true);
+    // the burn and frost a move leaves behind have no attacker, so near a player they are put out instead
+    else if (friend && (event.getSource().is(DamageTypes.ON_FIRE) || event.getSource().is(DamageTypes.FREEZE))
+        && event.getEntity().level().getNearestPlayer(event.getEntity(), 48) != null) {
+      event.getEntity().clearFire();
+      event.getEntity().setTicksFrozen(0);
+      event.setCanceled(true);
+    }
   }
 
   private void scale(LivingHurtEvent event) {
