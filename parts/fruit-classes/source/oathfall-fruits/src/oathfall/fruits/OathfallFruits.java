@@ -14,6 +14,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.entity.OwnableEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -75,6 +76,8 @@ public class OathfallFruits {
     public Map<String, Double> fruitDamage = new LinkedHashMap<>(Map.ofEntries(Map.entry("NITA", 1.1), Map.entry("NEBU", 1.1),
         Map.entry("LECTRO", 1.5), Map.entry("ZYRA", 0.85), Map.entry("SONNA", 1.5), Map.entry("DARKY", 1.3), Map.entry("VITA", 1.5), Map.entry("FRYDA", 1.5),
         Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 2.4)));
+    /** Whether moves can hit other players. Off: a partner is safe without making a party. */
+    public boolean friendlyFire = false;
     public boolean logHits = false;
   }
 
@@ -112,6 +115,10 @@ public class OathfallFruits {
 
   /** Moves hit everything around: tamed animals (cats, wolves, mounts) and villagers are left alone. */
   private void spare(LivingAttackEvent event) {
+    if (!settings().friendlyFire && event.getEntity() instanceof Player other && event.getSource().getEntity() != other && fromFruit(event.getSource())) {
+      event.setCanceled(true);
+      return;
+    }
     boolean friend = event.getEntity() instanceof OwnableEntity pet && pet.getOwnerUUID() != null || event.getEntity() instanceof AbstractVillager;
     if (friend && fromFruit(event.getSource())) event.setCanceled(true);
     // the burn and frost a move leaves behind have no attacker, so near a player they are put out instead

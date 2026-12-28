@@ -33,9 +33,8 @@ for section, moves in balance.items():
 for act, list_ in BOSSES.items():
     health, hit = TIER[act]
     for name, *_ in list_:
-        old = b[name + ".maxHealth"]
-        for k in (name + ".healthPerPlayer",):
-            if k in b: b[k] = round(b[k] * health / old)
+        # the pack already gives every boss 35% more health per extra player; the mod's own extra would come on top
+        b[name + ".healthPerPlayer"] = 0
         b[name + ".maxHealth"] = health
         hits = [k for k in b if k.startswith(name + ".") and k.endswith(".damage")]
         up = max(1, hit * 0.75 / max(b[k] for k in hits))

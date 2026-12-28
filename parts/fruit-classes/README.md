@@ -18,6 +18,8 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery", a tree of plain stats. First win over a fruit boss gives an artifact.
 - Moves spare tamed animals and villagers, including the burning and frost they leave.
 - Shoulder Surfing camera (coupled to the player, dynamic crosshair).
+- Moves do not hit other players (`friendlyFire`), with or without a party. Fruit bosses have no extra health of their own per
+  player: the pack's Dungeon Difficulty already adds 35% each, like for every boss.
 - A line above the hotbar says how each move works. Keys that collided with fruit keys are moved (list in TRY-IT.md).
 - Fruit damage x (1 + 0.12 per point of gear power above 6, plus 0.1 for any weapon in the main hand, at most 4).
   Gear power is the best of weapon damage x 1.4, best school spell power x 1.4, and bow or crossbow damage.
@@ -30,6 +32,8 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 
 Later the same day: a portal opened and led to the Nebula Leviathan (1000 health); every move of all 13 fruits cast with no
 errors or crashes; the crosshair lands where the move goes. No full boss fight.
+Two players on one server: both joined and chose fruits, a shared Glacial Stag kill counted for both (each got an artifact and
+quest progress), both went through one portal to the same Nebula Leviathan.
 
 ## Next
 1. Pedro plays it; tune damage, boss strength, unlock pace.
@@ -44,7 +48,7 @@ new quest tab showing. The boss takes at most about 50 damage from one hit (the 
 the first test still apply.
 
 ## Not tested
-Fights against most fruit bosses, two players, shaders, Apex, updating a world with progress, Mac.
+Fights against most fruit bosses, shaders, Apex, updating a world with progress, Mac.
 
 ## Weapons measured in game (factor on fruit damage, no armor unless said)
 | In hand | Factor | In hand | Factor |
