@@ -24,6 +24,8 @@ for act, list_ in BOSSES.items():
 (here.parent / "quests/source/07_fruit_bosses.toml").write_text("\n".join(toml) + "\n")
 
 balance = json.loads(Path(sys.argv[1]).read_text()); b = balance["bosses"]
+# the changes below multiply, so they must start from the file the mod writes by itself
+if balance.get("gachaFragmentChance") == 0: sys.exit("gen.py needs the mod's default spmovesets_balance.json, not one it wrote")
 # The mod's moves wait 30 to 150 seconds, too long for the class a player is built on: fruit moves wait half that.
 # The input is the mod's default file, so this is applied once.
 COOLDOWN = 0.5
@@ -40,6 +42,10 @@ for act, list_ in BOSSES.items():
         up = max(1, hit * 0.75 / max(b[k] for k in hits))
         for k in hits: b[k] = round(b[k] * up, 1)
 (here / "config").mkdir(exist_ok=True)
+# The village altars always give a fruit: the mod's rarity weights (3, 1.5, 0.25), scaled to add up to 100
+balance["gacha"] = {"LECTRO": 12.28, "NEBU": 12.24, "ZYRA": 12.24, "ATSU": 12.24, "VITA": 12.24,
+                    "NOWY": 6.12, "PYRO": 6.12, "DARKY": 6.12, "SONNA": 6.12, "OPE": 6.12, "FRYDA": 6.12, "NITA": 1.02, "GODDY": 1.02}
+balance["gachaFragmentChance"] = 0.0
 (here / "config/spmovesets_balance.json").write_text(json.dumps(balance, indent=2) + "\n")
 
 js = here / "kubejs/server_scripts/oathfall_fruits.js"

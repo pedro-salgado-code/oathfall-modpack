@@ -23,8 +23,9 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+import spmovesets.spmovesets.Spmovesets;
 
-/** The rare chest find that lets a player give up their fruit and choose again. Earned moves stay. */
+/** Lets a player give up their fruit and choose again from the menu. Only an operator hands it out: in play, the village altars swap fruits. */
 public class ResetFruit extends Item {
   private static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, "oathfall_fruits");
   private static final RegistryObject<Item> ITEM =
@@ -40,9 +41,9 @@ public class ResetFruit extends Item {
 
   static void intoChests(LootTableLoadEvent event) {
     if (!event.getName().getPath().contains("chest")) return;
-    event.getTable().addPool(LootPool.lootPool().name("oathfall_reset_fruit").setRolls(ConstantValue.exactly(1))
-        .when(LootItemRandomChanceCondition.randomChance((float) OathfallFruits.settings().resetFruitChance))
-        .add(LootItem.lootTableItem(ITEM.get())).build());
+    event.getTable().addPool(LootPool.lootPool().name("oathfall_altar_key").setRolls(ConstantValue.exactly(1))
+        .when(LootItemRandomChanceCondition.randomChance((float) OathfallFruits.settings().altarKeyChance))
+        .add(LootItem.lootTableItem(Spmovesets.GACHA_FRUTA_KEY.get())).build());
   }
 
   @Override

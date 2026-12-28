@@ -5,7 +5,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 ## Files
 - `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <out.jar>`
 - The add-on jar has the choice menu (`FruitMenu`, `FruitScreen`): it opens for a player without a fruit, F6 reopens it.
-- `ResetFruit`: the Fruit of Rebirth, a 1.5% find in any chest (`resetFruitChance`); it runs `/fruit reset` and reopens the menu.
+- Village altars (mod shrines, half of villages, `ArenaStructureMixin`) always give a random fruit for a key; eating it swaps yours (`SwapOnEatingMixin`). Keys: shrine chests, and 1.5% of other chests (`altarKeyChance`). `ResetFruit` (Fruit of Rebirth, menu again) is operator-only.
 - `kubejs/server_scripts/oathfall_fruits.js`: `/fruit choose` (the menu sends it), moves earned from act and fruit bosses
 - `gen.py`: fruit boss list, their quest source and their numbers (`config/spmovesets_balance.json`)
 - `make_files.py`: makes the overlay on a release (quest changes, datapack, jar). Its output zipped is `fruit-full.zip`

@@ -79,8 +79,8 @@ public class OathfallFruits {
         Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 2.4)));
     /** Whether moves can hit other players. Off: a partner is safe without making a party. */
     public boolean friendlyFire = false;
-    /** The chance that a chest holds a fruit that lets you choose again. */
-    public double resetFruitChance = 0.015;
+    /** The chance that a chest holds a key for the village altars. */
+    public double altarKeyChance = 0.015;
     public boolean logHits = false;
   }
 
