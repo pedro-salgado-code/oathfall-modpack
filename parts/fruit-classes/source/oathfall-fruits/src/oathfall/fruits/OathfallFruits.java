@@ -11,6 +11,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.entity.OwnableEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -66,6 +67,8 @@ public class OathfallFruits {
     public double weaponBonus = 0.1;
     /** Extra attack damage on the fruit's own weapon, the reward for having every move. */
     public double fruitWeaponBonus = 6;
+    /** Whether moves can hit other players. Off: a partner is safe without making a party. */
+    public boolean friendlyFire = false;
     public boolean logHits = false;
   }
 
@@ -103,6 +106,10 @@ public class OathfallFruits {
 
   /** Moves hit everything around: tamed animals (cats, wolves, mounts) and villagers are left alone. */
   private void spare(LivingAttackEvent event) {
+    if (!settings().friendlyFire && event.getEntity() instanceof Player other && event.getSource().getEntity() != other && fromFruit(event.getSource())) {
+      event.setCanceled(true);
+      return;
+    }
     boolean friend = event.getEntity() instanceof OwnableEntity pet && pet.getOwnerUUID() != null || event.getEntity() instanceof AbstractVillager;
     if (friend && fromFruit(event.getSource())) event.setCanceled(true);
     // the burn and frost a move leaves behind have no attacker, so near a player they are put out instead

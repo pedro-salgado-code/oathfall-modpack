@@ -25,7 +25,7 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 - Four fruit bosses (Ophanim, Fallen Seraph, Nebula Leviathan, Star Weaver) wait behind a portal: right click its lock.
 - The first win over each fruit boss gives a fruit artifact (put it on from the fruit menu).
 - Skill points now go into "Fruit Mastery": damage, hearts, armor, speed.
-- Moves no longer hurt tamed animals or villagers. To keep them off each other, two players make a party: `/spmovesets party create`, then `/spmovesets party join <name>`.
+- Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. A party (`/spmovesets party create`, `join <name>`, `accept <name>`) is only needed for healing moves and the party panel. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
 - Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are at least 500 blocks from the middle of the world and only in land nobody has visited.
 
 ## Keys that moved
