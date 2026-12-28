@@ -47,7 +47,7 @@ public class FruitScreen extends Screen {
   }
 
   private Component label() {
-    return Component.literal(sure ? "Click again: this is for keeps" : "Choose this fruit");
+    return Component.literal(sure ? "Click again to confirm" : "Choose this fruit");
   }
 
   private void take() {
@@ -110,7 +110,7 @@ public class FruitScreen extends Screen {
     g.renderItem(fruit.icon(), px, y + 22);
     g.drawString(font, fruit.name(), px + 22, y + 22, 0xFFFFFFFF);
     g.drawString(font, fruit.kind(), px + 22, y + 33, GOLD);
-    g.drawString(font, "You start with the first two moves:", px, y + 52, GREY);
+    g.drawString(font, "Moves every new player starts with:", px, y + 52, GREY);
     FruitMenu.Move shown = null;
     int line = y + 66;
     for (int i = 0; i < fruit.moves().size(); i++) {

@@ -87,5 +87,6 @@
  "oathfall_fruits.weapon": "Fruit moves: +%s%% with this in hand",
  "oathfall_fruits.lock": "  [%s: lock]",
  "key.oathfall_fruits.choose": "Choose your fruit",
- "key.categories.oathfall_fruits": "Fruit classes"
+ "key.categories.oathfall_fruits": "Fruit classes",
+ "item.oathfall_fruits.reset_fruit": "Fruit of Rebirth"
 }

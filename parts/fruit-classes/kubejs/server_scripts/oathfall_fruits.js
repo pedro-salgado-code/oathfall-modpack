@@ -43,8 +43,9 @@ function fruitApply(player) {
   run('advancement grant ' + who + ' only spmovesets:' + fruit)
   for (let i = 1; i <= moves; i++) run('advancement grant ' + who + ' only spmovesets:' + fruit + '_ab' + i)
   run('advancement grant ' + who + ' only oathfall:fruit_chosen')
-  if (moves >= FRUITS[fruit].moves && player.persistentData.getString('fruit_weapon') != fruit) {
-    player.persistentData.putString('fruit_weapon', fruit)
+  const armed = String(player.persistentData.getString('fruit_weapon')).split(' ')
+  if (moves >= FRUITS[fruit].moves && armed.indexOf(fruit) < 0) {
+    player.persistentData.putString('fruit_weapon', armed.concat(fruit).join(' ').trim())
     player.give(FRUITS[fruit].weapon)
     player.tell(Text.gold('Your fruit is complete. Its weapon is yours.'))
   }
@@ -77,6 +78,14 @@ EntityEvents.death(event => {
 ServerEvents.commandRegistry(event => {
   const C = event.commands, A = event.arguments
   event.register(C.literal('fruit')
+    // the reset fruit runs this; fruit bosses beaten stay counted, so the next fruit has as many moves
+    .then(C.literal('reset').requires(s => s.hasPermission(2)).executes(ctx => {
+      const player = ctx.source.playerOrException
+      player.persistentData.putString('fruit', '')
+      fruitApply(player)
+      player.server.runCommandSilent('advancement revoke ' + player.username + ' only oathfall:fruit_chosen')
+      return 1
+    }))
     .then(C.literal('choose').then(C.argument('fruit', A.WORD.create(event)).executes(ctx => {
       const player = ctx.source.playerOrException
       const fruit = String(A.WORD.getResult(ctx, 'fruit'))

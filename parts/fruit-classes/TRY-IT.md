@@ -2,12 +2,14 @@
 
 It is the released 0.9.3 with the files of `fruit-full.zip` on top. Your live server and world are not touched.
 
-## On your PC, in the test copy you already have (single player)
-1. Close the game.
-2. Open the "Oathfall Fruits test" folder (CurseForge, the three dots, Open Folder).
-3. In `mods`, delete `oathfall-fruits-0.1.0.jar` if it is there. With two copies the game does not start.
-4. Put `fruit-full.zip` in the folder itself, right click, Extract All, and choose to replace files.
-5. Start the game. Make a new world if you want to see the fruit boss arenas near you.
+## On your PC, in a fresh copy of Oathfall 0.9.3 (single player)
+1. In CurseForge, make a new copy of the released Oathfall 0.9.3 (no fruit files in it). Do not use your live one.
+2. Open its folder (the three dots, Open Folder).
+3. Put `fruit-profile.zip` in that folder, right click, Extract All, and choose to replace files. It holds everything, SPMovesets included.
+4. Start the game and make a new world.
+
+To update the "Oathfall Fruits test" copy you already have, extract it there the same way; delete `mods/oathfall-fruits-0.1.0.jar`
+first if it is there, because two copies stop the game from starting.
 
 ## On a test server
 Do the same in a copy of the server folder, never the live one. If you use the live server instead, stop it, move
@@ -16,7 +18,7 @@ Do the same in a copy of the server folder, never the live one. If you use the l
 SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/spmovesets/files/9975065
 
 ## In the game
-- A menu with the 13 fruits opens by itself after you pick your race. Click one to see its moves, then **Choose this fruit** twice. If you closed it, press F6 (on a Mac, fn + F6). An operator can change it later with `/fruit choose <name>`.
+- A menu with the 13 fruits opens by itself after you pick your race. Click one to see its moves, then **Choose this fruit** twice. If you closed it, press F6 (on a Mac, fn + F6). To change it, find a **Fruit of Rebirth** (rare, in chests) and right click it: the menu opens again and the moves you earned stay. For testing: `/give @s oathfall_fruits:reset_fruit`.
 - The fruit is on as soon as you choose it (X switches it off for your hotbar, and on again). Number keys are the moves, hold I to charge energy, Z locks on to an enemy, \ opens the fruit menu.
 - A line above the hotbar says for each move whether you press, hold, or press again.
 - You start with 2 moves and get 1 more for every 2 different bosses. A complete fruit gives you its weapon.

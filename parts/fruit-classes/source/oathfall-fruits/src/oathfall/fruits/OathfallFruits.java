@@ -39,6 +39,7 @@ import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLPaths;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.slf4j.Logger;
@@ -78,6 +79,8 @@ public class OathfallFruits {
         Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 2.4)));
     /** Whether moves can hit other players. Off: a partner is safe without making a party. */
     public boolean friendlyFire = false;
+    /** The chance that a chest holds a fruit that lets you choose again. */
+    public double resetFruitChance = 0.015;
     public boolean logHits = false;
   }
 
@@ -102,6 +105,8 @@ public class OathfallFruits {
   public OathfallFruits() {
     settings();
     FruitMenu.register();
+    ResetFruit.register(FMLJavaModLoadingContext.get().getModEventBus());
+    MinecraftForge.EVENT_BUS.addListener(ResetFruit::intoChests);
     MinecraftForge.EVENT_BUS.addListener(FruitMenu::joined);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);

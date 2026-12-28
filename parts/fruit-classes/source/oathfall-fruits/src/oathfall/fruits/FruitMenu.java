@@ -74,13 +74,13 @@ public class FruitMenu {
     return player.server.getAdvancements().getAdvancement(new ResourceLocation(id));
   }
 
-  private static boolean chosen(ServerPlayer player) {
+  static boolean chosen(ServerPlayer player) {
     Advancement done = advancement(player, "oathfall:fruit_chosen");
     return done == null || player.getAdvancements().getOrStartProgress(done).isDone();
   }
 
   /** Names, icons and move texts come from the mod's own advancements. */
-  private static void send(ServerPlayer player) {
+  static void send(ServerPlayer player) {
     List<Fruit> fruits = new ArrayList<>();
     for (String[] fruit : FRUITS) {
       Advancement own = advancement(player, "spmovesets:" + fruit[0]);
