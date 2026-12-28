@@ -16,8 +16,11 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - 18 fruit bosses, one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
   while the world stays in SPMovesets' Server mode (mixins), closer together and in more biomes than the mod's own.
 - A line above the hotbar says how each move works. Keys that collided with fruit keys are moved (list in TRY-IT.md).
-- Fruit damage x (1 + 0.12 per point of gear power above 6, at most 4). Gear power is the higher of
-  weapon damage x 1.4 and the best school spell power.
+- Fruit damage x (1 + 0.12 per point of gear power above 6, plus 0.1 for any weapon in the main hand, at most 4).
+  Gear power is the best of weapon damage x 1.4, best school spell power x 1.4, and bow or crossbow damage.
+  A weapon is anything that hits or shoots except pickaxes, shovels and hoes. Each says its share on its tooltip.
+- Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
+- Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
 
 ## Next
 1. Pedro plays it; tune damage, boss strength, unlock pace.
@@ -33,3 +36,18 @@ the first test still apply.
 
 ## Not tested
 Ophanim, Fallen Seraph, Nebula Leviathan and Star Weaver (portal arenas, left out). Fights against most fruit bosses, two players, shaders, Apex, updating a world with progress, Mac.
+
+## Weapons measured in game (factor on fruit damage, no armor unless said)
+| In hand | Factor | In hand | Factor |
+|---|---|---|---|
+| nothing | 1.00 | iron pickaxe | 1.00 |
+| iron sai | 1.10 | iron chakram | 1.22 |
+| iron sword, frost wand | 1.39 | crossbow | 1.46 |
+| netherite lyre, netherite knuckle | 1.47 | netherite sword, netherite frost staff, holy staff | 1.72 |
+| netherite longbow | 1.82 | trident, arsenal unique staff | 1.89 |
+| netherite claymore, netherite axe | 2.06 | netherite heavy crossbow | 2.18 |
+| Ceraunus | 3.07 | fruit weapon (Shock Bracelets) | 2.23 |
+| frost robes + frost wand | 2.30 | frost robes + frost staff | 2.93 |
+| frost robes + netherite sword | 1.72 | vanilla bow | 1.10 |
+
+The test character had a race picked, which can add a little. Not measured: melee class armor, jewelry, skill points.
