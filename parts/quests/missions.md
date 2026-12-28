@@ -32,7 +32,6 @@ Follow the illagers and wake the beast in the snow. Armor to wear: iron.
 
 | Mission | What to do | Reward |
 |---|---|---|
-| Something under the grass | Find a small dungeon (underground); Defeat 10 zombies | 32 Torch, 1 enchanted book (Unbreaking 2), 2 levels, 2 oath coin |
 | Smoke on the horizon | Find an illager campsite; Defeat 5 pillagers | 1 Red Sleeping Bag, 2 Campfire, 8 Steak, 2 levels, 2 oath coin |
 | The stolen windmill | Find the illager windmill; Defeat 2 vindicators | 8 Hay Bale, 16 Bread, 1 weapon skill point, 2 levels, 2 oath coin |
 | The Sunbird's throne | Find an Umvuthana grove; Defeat Umvuthi, the Sunbird | 1 Gong, 8 Acacia Sapling, 2 Diamond, 5 levels, 6 oath coin |
@@ -41,25 +40,10 @@ Follow the illagers and wake the beast in the snow. Armor to wear: iron.
 | Frostmaw | Find Frostmaw's lair; Defeat Frostmaw | 1 racial seal, pick one big reward, random find, 10 levels, 16 oath coin |
 | Forgotten rails | Find a mineshaft (underground) | 32 Rail, 8 Powered Rail, 1 Minecart, 2 levels, 2 oath coin |
 | Eight legs too many | Find a spider dungeon (underground); Defeat 10 cave spiders | 1 enchanted book (Bane Of Arthropods 3), 1 Milk Bucket, 16 String, 2 levels, 2 oath coin |
-| A cabin with no sky (side) | Find an underground cabin | 6 Lantern, 3 Bookshelf, 2 levels, 2 oath coin |
-| The last miners (side) | Find a mining outpost (underground) | 12 Iron Ingot, 32 Coal, 4 TNT, 2 levels, 2 oath coin |
 | One for the road | Find the Greenwood pub | 4 Honey Bottle, 16 Baked Potato, 3 Painting, 2 levels, 2 oath coin |
-| Friends of the forest | Find a druid camp | 1 Map to Ivy's House, choose 24 Healing Rune / 8 Flowering Azalea / 1 Bee Nest, 2 levels, 2 oath coin |
-| The preacher | Find the preacher's house | 8 Candle, 6 Book, 2 levels, 2 oath coin |
-| Where the ground boils (side) | Find a Nether geyser (underground) | 16 Magma Block, 32 Blackstone, 2 levels, 2 oath coin |
-| Light on the shore | Find a lighthouse | 6 Sea Lantern, 1 Oak Boat, 1 Spyglass, 2 levels, 2 oath coin |
-| Gone fishing (side) | Find a fishing hut; Catch 10 fish | 1 enchanted book (Lure 2), 12 Cooked Salmon, 2 levels, 2 oath coin |
 | A bath full of ghosts | Find the bathhouse | 1 Potion of Regeneration, 4 Soul Lantern, 2 levels, 2 oath coin |
 | Up in the air | Find a small blimp | 24 Firework Rocket, 16 White Wool, 2 levels, 2 oath coin |
-| Travelling merchants (side) | Find a merchant campsite; Trade 5 times with villagers | 12 Emerald, 2 Lead, 2 levels, 2 oath coin |
 | The house with the red roof (side) | Find a mushroom house | 1 Mushroom Stew, 16 Red Mushroom Block, 8 Mushroom Stem, 2 levels, 2 oath coin |
-| Branches and bones (side) | Find a jungle tree house | 8 Jungle Sapling, 32 Scaffolding, 16 Cocoa Beans, 2 levels, 2 oath coin |
-| Make a wish (side) | Find the wishing well | choose 1 Lucky Coin / 12 Gold Ingot / 12 Bottle o' Enchanting, 2 levels, 2 oath coin |
-| Lodge in the valley (side) | Find a valley lodge | 32 Spruce Log, 1 Green Hammock Cloth, 8 Cooked Mutton, 2 levels, 2 oath coin |
-| Shade in the desert (side) | Find a desert outpost | 1 Yellow Hammock Cloth, 32 Terracotta, 8 Cactus, 2 levels, 2 oath coin |
-| Something is cooking (side) | Find a witch's hut; Defeat 1 witch | choose 1 Potion of Healing / 1 Potion of Swiftness / 1 Potion of Night Vision, 2 levels, 2 oath coin |
-| Cold comfort (side) | Find a glacial hut | 32 Packed Ice, 16 Sweet Berries, 1 Powder Snow Bucket, 2 levels, 2 oath coin |
-| What is that thing? (side) | Find a giant sea cucumber nest | 16 Sea Pickle, 8 Prismarine Shard, 1 Potion of Water Breathing, 2 levels, 2 oath coin |
 | The sorcerer next door (side) | Find a sorcerer's hut; Defeat 1 sorcerer | choose 24 Arcane Rune / 24 Fire Rune / 24 Frost Rune, 2 levels, 2 oath coin |
 
 ### Side Quests
@@ -90,6 +74,28 @@ Backpacks, a home, better gear and your first dragon.
 | Treasure hunter (side) | Open 25 dungeon chests | random find, 5 levels, 2 oath coin |
 | Born to fly (side) | Glide 10,000 blocks | 32 Firework Rocket, 5 levels, 2 oath coin |
 
+### Extras
+Small places. Nothing waits for them: visit if you pass by.
+
+| Mission | What to do | Reward |
+|---|---|---|
+| Something under the grass (side) | Find a small dungeon (underground); Defeat 10 zombies | 32 Torch, 1 enchanted book (Unbreaking 2), 2 levels, 2 oath coin |
+| A cabin with no sky (side) | Find an underground cabin | 6 Lantern, 3 Bookshelf, 2 levels, 2 oath coin |
+| The last miners (side) | Find a mining outpost (underground) | 12 Iron Ingot, 32 Coal, 4 TNT, 2 levels, 2 oath coin |
+| Lodge in the valley (side) | Find a valley lodge | 32 Spruce Log, 1 Green Hammock Cloth, 8 Cooked Mutton, 2 levels, 2 oath coin |
+| Shade in the desert (side) | Find a desert outpost | 1 Yellow Hammock Cloth, 32 Terracotta, 8 Cactus, 2 levels, 2 oath coin |
+| Something is cooking (side) | Find a witch's hut; Defeat 1 witch | choose 1 Potion of Healing / 1 Potion of Swiftness / 1 Potion of Night Vision, 2 levels, 2 oath coin |
+| Cold comfort (side) | Find a glacial hut | 32 Packed Ice, 16 Sweet Berries, 1 Powder Snow Bucket, 2 levels, 2 oath coin |
+| Branches and bones (side) | Find a jungle tree house | 8 Jungle Sapling, 32 Scaffolding, 16 Cocoa Beans, 2 levels, 2 oath coin |
+| Travelling merchants (side) | Find a merchant campsite; Trade 5 times with villagers | 12 Emerald, 2 Lead, 2 levels, 2 oath coin |
+| Make a wish (side) | Find the wishing well | choose 1 Lucky Coin / 12 Gold Ingot / 12 Bottle o' Enchanting, 2 levels, 2 oath coin |
+| Friends of the forest (side) | Find a druid camp | 1 Map to Ivy's House, choose 24 Healing Rune / 8 Flowering Azalea / 1 Bee Nest, 2 levels, 2 oath coin |
+| The preacher (side) | Find the preacher's house | 8 Candle, 6 Book, 2 levels, 2 oath coin |
+| Where the ground boils (side) | Find a Nether geyser (underground) | 16 Magma Block, 32 Blackstone, 2 levels, 2 oath coin |
+| Light on the shore (side) | Find a lighthouse | 6 Sea Lantern, 1 Oak Boat, 1 Spyglass, 2 levels, 2 oath coin |
+| Gone fishing (side) | Find a fishing hut; Catch 10 fish | 1 enchanted book (Lure 2), 12 Cooked Salmon, 2 levels, 2 oath coin |
+| What is that thing? (side) | Find a giant sea cucumber nest | 16 Sea Pickle, 8 Prismarine Shard, 1 Potion of Water Breathing, 2 levels, 2 oath coin |
+
 ## Act 2: Castles and Crypts
 
 ### Main Quests
@@ -104,12 +110,8 @@ The old kingdom, three guardians and a dragon. Armor to wear: iron to diamond.
 | Guardian of the sky | Find a cloudy temple; Defeat the Cloud Golem | 32 Cloud Block, 1 Potion of Slow Falling (long), 3 Diamond, 1 racial seal, 5 levels, 9 oath coin |
 | Guardian of the frost | Find a frostbitten temple; Defeat the Frostbitten Golem | 3 Diamond, 1 racial seal, random find, 5 levels, 9 oath coin |
 | Ashlord, the Infernal Dragon | Find the dragon tower; Defeat Ashlord | 1 racial seal, pick one big reward, random find, 15 levels, 24 oath coin |
-| A tower of colors | Find a mage tower | choose 32 Fire Rune / 32 Frost Rune / 32 Arcane Rune, 2 levels, 3 oath coin |
 | School of the arcane | Find the mage complex | 8 Bookshelf, 4 Chiseled Bookshelf, 1 class skill point, 2 levels, 3 oath coin |
 | The spire in the ice (side) | Find the frozen spire | 16 Blue Ice, 1 Potion of Slow Falling (long), 1 enchanted book (Frost Walker 2), 2 levels, 3 oath coin |
-| Blue fire (side) | Find a frosted dungeon (underground) | 8 Soul Lantern, 32 Soul Torch, 16 Packed Ice, 2 levels, 3 oath coin |
-| The tower that sank (side) | Find a sunken tower (underground) | 1 Potion of Water Breathing (long), 1 enchanted book (Respiration 2), 2 levels, 3 oath coin |
-| The old refinery (side) | Find an old refinery (underground) | 8 Block of Copper, 32 Redstone Dust, 2 Blast Furnace, 2 levels, 3 oath coin |
 | Towers of thorn | Find the thornborn towers | 32 Moss Block, 16 Vines, 2 Golden Apple, 2 levels, 3 oath coin |
 | The plague asylum | Find the plague asylum (underground) | 1 Potion of Healing (strong), 1 Milk Bucket, 2 Golden Apple, 2 levels, 3 oath coin |
 | Little red roofs (side) | Find a mushroom village | 1 Mooshroom Spawn Egg, 16 Red Mushroom, 2 levels, 3 oath coin |
@@ -120,36 +122,25 @@ The old kingdom, three guardians and a dragon. Armor to wear: iron to diamond.
 | The burning foundry | Find the foundry (underground) | 1 Anvil, 3 Block of Iron, 1 enchanted book (Unbreaking 3), 2 levels, 3 oath coin |
 | The endless dig | Find the great mining system | 1 enchanted book (Fortune 2), 16 TNT, 2 Diamond, 2 levels, 3 oath coin |
 | The dark mansion (side) | Find a woodland mansion; Get 1 Totem of Undying | 6 Painting, 32 Red Carpet, 1 enchanted book (Looting 2), 2 levels, 3 oath coin |
-| Down with the banner (side) | Find a pillager outpost | 1 Bell, 1 enchanted book (Quick Charge 2), 2 levels, 3 oath coin |
 | The empty temple | Find an abandoned temple | 1 Block of Gold, 32 Chiseled Sandstone, 2 levels, 3 oath coin |
 | The crawling temple | Find the infested temple | 1 enchanted book (Bane Of Arthropods 4), 32 Mossy Stone Bricks, 1 Golden Apple, 2 levels, 3 oath coin |
-| Silence on the mountain (side) | Find a mountain monastery | 1 Bell, 8 Cherry Sapling, 1 class skill point, 2 levels, 3 oath coin |
 | Mines of ash | Find the scorched mines | 1 Potion of Fire Resistance (long), 32 Basalt, 1 Diamond, 2 levels, 3 oath coin |
 | Sirok, the Sandworm | Find a sandworm nest; Defeat Sirok | 3 Diamond, random find, 5 levels, 9 oath coin |
-| Do not press the plate (side) | Find a desert pyramid | 9 TNT, 1 Brush, 2 Decorated Pot, 2 levels, 3 oath coin |
-| The golden hind (side) | Find the Ceryneian hind | 16 Golden Carrot, 1 Saddle, 1 Golden Horse Armor, 2 levels, 3 oath coin |
-| Levers in the leaves (side) | Find a jungle temple | 2 Dispenser, 8 Lever, 4 Sticky Piston, 4 Tripwire Hook, 2 levels, 3 oath coin |
 | Skor, the Yeti | Find the yeti's hideout; Defeat Skor | 16 Blue Ice, 32 White Wool, 16 Cooked Mutton, 3 Diamond, 5 levels, 9 oath coin |
 | The iron giant | Find a wrought chamber (underground); Defeat the Ferrous Wroughtnaut | 3 Diamond, random find, 5 levels, 9 oath coin |
 | The sculptor's test | Find the Sculptor's monastery; Pass the Sculptor's test | choose 64 Chiseled Stone Bricks / 32 Block of Quartz / 64 Polished Andesite, 5 levels, 3 oath coin |
 | The walking furnace | Find the hunting ground of Ignathos; Defeat Ignathos | 3 Diamond, choose 32 Fire Rune / 1 Potion of Fire Resistance (long) / 1 enchanted book (Flame 1), 5 levels, 9 oath coin |
 | The corsair | Find an illager corsair | 4 Ship Lantern, 2 Coin Pile, 2 levels, 3 oath coin |
-| Row, row, row (side) | Find an illager galley | 1 Dark Oak Boat, 8 Barrel, 2 Rope Roll, 2 levels, 3 oath coin |
 | The sleeper of the sea (side) | Find the Typhon | 1 Heart of the Sea, 4 Nautilus Shell, 2 levels, 3 oath coin |
 | The ship of the dead | Find the undead pirate ship | choose 1 Everflowing Vial / 1 Meteorite Whetstone / 1 Silver Crescent, 2 levels, 3 oath coin |
-| Graveyard of ships | Find a wreck in the ice maze | 2 Luminescent Lamp, 2 Sea Stew, 2 levels, 3 oath coin |
 | Pirates on ice | Find a frozen pirate outpost | 1 Pirate Pouch, 2 Sea Casserole, 2 levels, 3 oath coin |
 | The last shelter (side) | Find a pirate shelter | 1 Blue Sleeping Bag, 2 Campfire, 1 Rabbit Stew, 2 levels, 3 oath coin |
 | Frozen under sail | Find a frozen pirate ship | 1 Treasure Pouch, 2 levels, 3 oath coin |
-| The altar in the pines | Find an altar of Azazel | 8 Jack o'Lantern, 8 Candle, 1 Skeleton Skull, 2 levels, 3 oath coin |
-| Something below is breathing (side) | Find the strange pipes | 32 Iron Bars, 1 Cauldron, 16 Slimeball, 2 levels, 3 oath coin |
 | The hills that hiss | Find a worm nest | 16 Glowstone, 64 Sandstone, 1 Diamond, 2 levels, 3 oath coin |
 | Half dragon, half scorpion (side) | Find a Dracoscorpius nest | 1 Potion of Poison (strong), 16 Cactus, 1 enchanted book (Protection 3), 2 levels, 3 oath coin |
 | Something big in the dark (side) | Find a Castylosaurus nest (underground) | 16 Glow Berries, 16 Pointed Dripstone, 1 enchanted book (Efficiency 3), 2 levels, 3 oath coin |
 | The dead still stand guard | Find a zombie warrior outpost; Defeat 1 elite zombie warrior | 2 Block of Iron, 1 enchanted book (Smite 4), 2 levels, 3 oath coin |
-| Playing with fire (side) | Find a firecaller's hut; Defeat 1 firecaller | 1 Potion of Fire Resistance (long), 1 Lava Bucket, 1 enchanted book (Fire Aspect 1), 2 levels, 3 oath coin |
 | Which one is real? | Find an illusioner's tower; Defeat 1 illusioner | 1 Potion of Invisibility (long), 1 Bow, 1 enchanted book (Power 4), 2 levels, 3 oath coin |
-| The bigger fort (side) | Find a great illager fort | 64 Spruce Log, 1 enchanted book (Piercing 3), 16 Emerald, 2 levels, 3 oath coin |
 
 ### Side Quests
 Diamond gear, a dragon to ride and a busier village.
@@ -175,6 +166,27 @@ Diamond gear, a dragon to ride and a busier village.
 | Monster hunter (side) | Defeat 500 creatures | random find, 10 levels, 3 oath coin |
 | Whatever floats your goat (side) | Take a goat on a boat trip | 1 Cake, 5 levels, 3 oath coin |
 
+### Extras
+Small places. Nothing waits for them: visit if you pass by.
+
+| Mission | What to do | Reward |
+|---|---|---|
+| A tower of colors (side) | Find a mage tower | choose 32 Fire Rune / 32 Frost Rune / 32 Arcane Rune, 2 levels, 3 oath coin |
+| Blue fire (side) | Find a frosted dungeon (underground) | 8 Soul Lantern, 32 Soul Torch, 16 Packed Ice, 2 levels, 3 oath coin |
+| The tower that sank (side) | Find a sunken tower (underground) | 1 Potion of Water Breathing (long), 1 enchanted book (Respiration 2), 2 levels, 3 oath coin |
+| The old refinery (side) | Find an old refinery (underground) | 8 Block of Copper, 32 Redstone Dust, 2 Blast Furnace, 2 levels, 3 oath coin |
+| Silence on the mountain (side) | Find a mountain monastery | 1 Bell, 8 Cherry Sapling, 1 class skill point, 2 levels, 3 oath coin |
+| Down with the banner (side) | Find a pillager outpost | 1 Bell, 1 enchanted book (Quick Charge 2), 2 levels, 3 oath coin |
+| The golden hind (side) | Find the Ceryneian hind | 16 Golden Carrot, 1 Saddle, 1 Golden Horse Armor, 2 levels, 3 oath coin |
+| Do not press the plate (side) | Find a desert pyramid | 9 TNT, 1 Brush, 2 Decorated Pot, 2 levels, 3 oath coin |
+| Levers in the leaves (side) | Find a jungle temple | 2 Dispenser, 8 Lever, 4 Sticky Piston, 4 Tripwire Hook, 2 levels, 3 oath coin |
+| The altar in the pines (side) | Find an altar of Azazel | 8 Jack o'Lantern, 8 Candle, 1 Skeleton Skull, 2 levels, 3 oath coin |
+| Row, row, row (side) | Find an illager galley | 1 Dark Oak Boat, 8 Barrel, 2 Rope Roll, 2 levels, 3 oath coin |
+| Graveyard of ships (side) | Find a wreck in the ice maze | 2 Luminescent Lamp, 2 Sea Stew, 2 levels, 3 oath coin |
+| Something below is breathing (side) | Find the strange pipes | 32 Iron Bars, 1 Cauldron, 16 Slimeball, 2 levels, 3 oath coin |
+| Playing with fire (side) | Find a firecaller's hut; Defeat 1 firecaller | 1 Potion of Fire Resistance (long), 1 Lava Bucket, 1 enchanted book (Fire Aspect 1), 2 levels, 3 oath coin |
+| The bigger fort (side) | Find a great illager fort | 64 Spruce Log, 1 enchanted book (Piercing 3), 16 Emerald, 2 levels, 3 oath coin |
+
 ## Act 3: Fire and Sky
 
 ### Main Quests
@@ -189,12 +201,7 @@ Bring fire, soul and sunlight to Helvar. Armor to wear: diamond.
 | Soul: the Withered Abomination | Find the remains of the soul fortress; Defeat the Withered Abomination | 2 Netherite Scrap, random find, 5 levels, 12 oath coin |
 | Sunlight: the Sun Spirit | Find a gold dungeon; Defeat the Sun Spirit | 1 music disc ascending dawn, 8 Golden Amber, 2 Netherite Scrap, 8 levels, 12 oath coin |
 | Helvar, the Underworld Knight | Find the underworld arena; Defeat Helvar | pick one big reward, random find, 20 levels, 32 oath coin |
-| The face of the preacher's god | Find a statue of Azazel | 16 Chiseled Polished Blackstone, 6 Soul Lantern, 2 levels, 4 oath coin |
-| They are watching (side) | Find the pillars with eyes | 2 Eye block, 6 Ender Pearl, 2 levels, 4 oath coin |
-| Free treasure, no catch (side) | Find a suspicious treasure | 8 TNT, 2 Trapped Chest, 2 levels, 4 oath coin |
-| Bees of the Nether (side) | Find a ghastly chamber; Make friends with a Ghastly | 4 Crimson Honey Bottle, 4 Honey Block, 4 levels, 4 oath coin |
 | The mansion below | Find the mansion of the cult; Defeat a Gilded Golem | 16 Gilded Blackstone, 2 Block of Gold, 2 Netherite Scrap, 5 levels, 12 oath coin |
-| A stone with a keyhole | Find a cult monument | 8 Crying Obsidian, 8 Candle, 2 levels, 4 oath coin |
 | The upside-down pot | Find the bloody altar; Defeat 1 corpse warlock | choose 1 Potion of Strength (strong) / 1 Potion of Healing (strong) / 1 Potion of Swiftness (strong), 2 levels, 4 oath coin |
 | Older than fire | Find a Skeletosaurus nest; Defeat the Skeletosaurus | 6 Dinosaur Bone, 16 Bone Block, 2 Netherite Scrap, 5 levels, 12 oath coin |
 | It was behind you | Find a Warped Fungussus nest; Defeat the Warped Fungussus | 32 Warped Stem, 8 Warped Fungus, 8 Shroomlight, 2 Netherite Scrap, 5 levels, 12 oath coin |
@@ -248,6 +255,17 @@ Netherite, potions, a beacon and a dragon of fire.
 | Uneasy alliance (side) | Bring a ghast to the Overworld and defeat it | 4 Ghast Tear, random find, 10 levels, 4 oath coin |
 | Feels like home (side) | Ride a strider for 500 blocks | 16 Warped Fungus, 6 levels, 4 oath coin |
 | Hot tourist destinations (side) | Visit every new Nether biome | random find, 15 levels, 4 oath coin |
+
+### Extras
+Small places. Nothing waits for them: visit if you pass by.
+
+| Mission | What to do | Reward |
+|---|---|---|
+| The face of the preacher's god (side) | Find a statue of Azazel | 16 Chiseled Polished Blackstone, 6 Soul Lantern, 2 levels, 4 oath coin |
+| They are watching (side) | Find the pillars with eyes | 2 Eye block, 6 Ender Pearl, 2 levels, 4 oath coin |
+| Free treasure, no catch (side) | Find a suspicious treasure | 8 TNT, 2 Trapped Chest, 2 levels, 4 oath coin |
+| Bees of the Nether (side) | Find a ghastly chamber; Make friends with a Ghastly | 4 Crimson Honey Bottle, 4 Honey Block, 4 levels, 4 oath coin |
+| A stone with a keyhole (side) | Find a cult monument | 8 Crying Obsidian, 8 Candle, 2 levels, 4 oath coin |
 
 ## Act 4: The Deep and the Fallen Kingdom
 
@@ -332,7 +350,6 @@ Past the dragon to the three keepers of the seal. Armor to wear: netherite.
 | Watchman of the citadel (side) | Find the ruined citadel; Defeat an Ender Golem | 64 Obsidian Bricks, 16 End Rod, 1 Netherite Ingot, 5 levels, 18 oath coin |
 | City at the edge | Find an End city | 64 Purpur Block, 16 End Rod, 2 Shulker Shell, 2 levels, 6 oath coin |
 | Wings of the End (side) | Get 1 Elytra | 64 Firework Rocket, 8 Phantom Membrane, 5 levels, 6 oath coin |
-| Bones of a giant | Find a dragon's skeleton | 64 Bone Block, 1 Dragon Head, 2 levels, 6 oath coin |
 | The birdcage | Find the aviary | 8 Phantom Membrane, 32 Feather, 1 class skill point, 2 levels, 6 oath coin |
 | The dusk hunter | Find the hunting ground of Rhyza; Defeat Rhyza | 1 Netherite Ingot, choose 1 Captain's Hook / 1 Blackjack / 1 Malevolent Gaze, 5 levels, 18 oath coin |
 | The machine that prays | Find the ancient factory (underground); Defeat the Harbinger | 1 music disc the harbinger, 16 Block of Redstone, 1 Netherite Ingot, 5 levels, 18 oath coin |
@@ -368,6 +385,13 @@ Full netherite, the best bags and what the End leaves behind.
 | Great view from up here (side) | Float up 50 blocks from a shulker's attack | 4 Shulker Shell, 8 levels, 6 oath coin |
 | The End... again (side) | Bring the Ender Dragon back | random find, 10 levels, 6 oath coin |
 
+### Extras
+Small places. Nothing waits for them: visit if you pass by.
+
+| Mission | What to do | Reward |
+|---|---|---|
+| Bones of a giant (side) | Find a dragon's skeleton | 64 Bone Block, 1 Dragon Head, 2 levels, 6 oath coin |
+
 ## Act 6: The Last Hunt
 
 ### Main Quests
@@ -385,7 +409,6 @@ Five sworn lords, one mask, and the name at the end of the maze. Armor to wear: 
 | Spell his name | Find an altar in the pines; Get 1 §4Azazel Mask | 1 Netherite Ingot, 16 Candle, 2 levels, 8 oath coin |
 | The True Azazel | Enter the maze of Azazel (underground); Defeat the True Azazel | 1 §4Azazel Mask, pick one big reward, random find, 30 levels, 64 oath coin |
 | The last page | Close the book | 64 Firework Rocket, 2 Cake, 2 Enchanted Golden Apple, 1 music disc the cataclysmfarer, 30 levels, 8 oath coin |
-| An empty house (side) | Find the preacher's house | 4 Wither Rose, 1 enchanted book (Soul Speed 3), 2 levels, 8 oath coin |
 | One more for the road (side) | Find the Greenwood pub | 8 Honey Bottle, 32 Steak, 1 Jukebox, 1 music disc pigstep, 2 levels, 8 oath coin |
 | Food for a god | Get 1 Abyssal Sacrifice | 16 Prismarine Crystals, 8 levels, 8 oath coin |
 | The reef that walks | Find the sunken city; Defeat 1 Coralssus; Defeat 10 Deeplings | 16 Tube Coral Block, 16 Brain Coral Block, 1 Conduit, 6 levels, 8 oath coin |
@@ -414,3 +437,10 @@ The greatest gear, and the last things worth bragging about.
 | Serious dedication (side) | Upgrade a hoe to netherite | 64 Wheat Seeds, 1 Netherite Ingot, 10 levels, 8 oath coin |
 | Dead center (side) | Hit a bullseye from 30 blocks | 32 Spectral Arrow, 1 level, 8 oath coin |
 | One for the wall (side) | We look great | 4 Painting, 16 Firework Rocket, 1 level, 8 oath coin |
+
+### Extras
+Small places. Nothing waits for them: visit if you pass by.
+
+| Mission | What to do | Reward |
+|---|---|---|
+| An empty house (side) | Find the preacher's house | 4 Wither Rose, 1 enchanted book (Soul Speed 3), 2 levels, 8 oath coin |

@@ -12,13 +12,6 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
- "small_dungeon": {
-  "name": "a small dungeon",
-  "ids": [
-   "betterdungeons:small_dungeon"
-  ],
-  "dim": "minecraft:overworld"
- },
  "campsite": {
   "name": "an illager campsite",
   "ids": [
@@ -87,6 +80,55 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
+ "pub": {
+  "name": "the Greenwood pub",
+  "ids": [
+   "dungeons_arise:greenwood_pub"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "bathhouse": {
+  "name": "the bathhouse",
+  "ids": [
+   "dungeons_arise:bathhouse"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "blimp": {
+  "name": "a small blimp",
+  "ids": [
+   "dungeons_arise:small_blimp"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "mushroom_house": {
+  "name": "a mushroom house",
+  "ids": [
+   "dungeons_arise:mushroom_house"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "sorcerer_hut": {
+  "name": "a sorcerer's hut",
+  "ids": [
+   "illagerinvasion:sorcerer_hut"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "forest_drake": {
+  "name": "a forest drake nest",
+  "ids": [
+   "threateningly_mobs:forestdrake_nest"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "small_dungeon": {
+  "name": "a small dungeon",
+  "ids": [
+   "betterdungeons:small_dungeon"
+  ],
+  "dim": "minecraft:overworld"
+ },
  "deep_cabin": {
   "name": "an underground cabin",
   "ids": [
@@ -101,10 +143,52 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
- "pub": {
-  "name": "the Greenwood pub",
+ "valley_lodge": {
+  "name": "a valley lodge",
   "ids": [
-   "dungeons_arise:greenwood_pub"
+   "terralith:valley_lodge"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "desert_outpost": {
+  "name": "a desert outpost",
+  "ids": [
+   "terralith:desert_outpost"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "witch_hut": {
+  "name": "a witch's hut",
+  "ids": [
+   "terralith:witch_hut"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "glacial_hut": {
+  "name": "a glacial hut",
+  "ids": [
+   "terralith:glacial_hut"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "tree_house": {
+  "name": "a jungle tree house",
+  "ids": [
+   "dungeons_arise:jungle_tree_house"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "merchant": {
+  "name": "a merchant campsite",
+  "ids": [
+   "dungeons_arise:merchant_campsite"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "wishing_well": {
+  "name": "the wishing well",
+  "ids": [
+   "dungeons_arise:wishing_well"
   ],
   "dim": "minecraft:overworld"
  },
@@ -143,94 +227,10 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
- "bathhouse": {
-  "name": "the bathhouse",
-  "ids": [
-   "dungeons_arise:bathhouse"
-  ],
-  "dim": "minecraft:overworld"
- },
- "blimp": {
-  "name": "a small blimp",
-  "ids": [
-   "dungeons_arise:small_blimp"
-  ],
-  "dim": "minecraft:overworld"
- },
- "merchant": {
-  "name": "a merchant campsite",
-  "ids": [
-   "dungeons_arise:merchant_campsite"
-  ],
-  "dim": "minecraft:overworld"
- },
- "mushroom_house": {
-  "name": "a mushroom house",
-  "ids": [
-   "dungeons_arise:mushroom_house"
-  ],
-  "dim": "minecraft:overworld"
- },
- "tree_house": {
-  "name": "a jungle tree house",
-  "ids": [
-   "dungeons_arise:jungle_tree_house"
-  ],
-  "dim": "minecraft:overworld"
- },
- "wishing_well": {
-  "name": "the wishing well",
-  "ids": [
-   "dungeons_arise:wishing_well"
-  ],
-  "dim": "minecraft:overworld"
- },
- "valley_lodge": {
-  "name": "a valley lodge",
-  "ids": [
-   "terralith:valley_lodge"
-  ],
-  "dim": "minecraft:overworld"
- },
- "desert_outpost": {
-  "name": "a desert outpost",
-  "ids": [
-   "terralith:desert_outpost"
-  ],
-  "dim": "minecraft:overworld"
- },
- "witch_hut": {
-  "name": "a witch's hut",
-  "ids": [
-   "terralith:witch_hut"
-  ],
-  "dim": "minecraft:overworld"
- },
- "glacial_hut": {
-  "name": "a glacial hut",
-  "ids": [
-   "terralith:glacial_hut"
-  ],
-  "dim": "minecraft:overworld"
- },
  "sea_cucumber": {
   "name": "a giant sea cucumber nest",
   "ids": [
    "threateningly_mobs:sea_cucumber_nest"
-  ],
-  "dim": "minecraft:overworld"
- },
- "sorcerer_hut": {
-  "name": "a sorcerer's hut",
-  "ids": [
-   "illagerinvasion:sorcerer_hut"
-  ],
-  "dim": "minecraft:overworld"
- },
- "forest_drake": {
-  "name": "a forest drake nest",
-  "ids": [
-   "threateningly_mobs:forestdrake_nest"
   ],
   "dim": "minecraft:overworld"
  },
@@ -287,17 +287,6 @@ const QUEST_PLACES = {
   "dim": "minecraft:overworld",
   "min": 800
  },
- "mage_tower": {
-  "name": "a mage tower",
-  "ids": [
-   "terralith:mage_tower",
-   "terralith:mage_tower_spring",
-   "terralith:mage_tower_summer",
-   "terralith:mage_tower_autumn",
-   "terralith:mage_tower_winter"
-  ],
-  "dim": "minecraft:overworld"
- },
  "mage_complex": {
   "name": "the mage complex",
   "ids": [
@@ -309,27 +298,6 @@ const QUEST_PLACES = {
   "name": "the frozen spire",
   "ids": [
    "terralith:spire"
-  ],
-  "dim": "minecraft:overworld"
- },
- "frosted_dungeon": {
-  "name": "a frosted dungeon",
-  "ids": [
-   "terralith:underground/frosted_dungeon"
-  ],
-  "dim": "minecraft:overworld"
- },
- "sunken_tower": {
-  "name": "a sunken tower",
-  "ids": [
-   "terralith:underground/sunken_tower"
-  ],
-  "dim": "minecraft:overworld"
- },
- "old_refinery": {
-  "name": "an old refinery",
-  "ids": [
-   "terralith:underground/old_refinery"
   ],
   "dim": "minecraft:overworld"
  },
@@ -403,13 +371,6 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
- "outpost": {
-  "name": "a pillager outpost",
-  "ids": [
-   "minecraft:pillager_outpost"
-  ],
-  "dim": "minecraft:overworld"
- },
  "abandoned_temple": {
   "name": "an abandoned temple",
   "ids": [
@@ -421,13 +382,6 @@ const QUEST_PLACES = {
   "name": "the infested temple",
   "ids": [
    "dungeons_arise:infested_temple"
-  ],
-  "dim": "minecraft:overworld"
- },
- "wda_monastery": {
-  "name": "a mountain monastery",
-  "ids": [
-   "dungeons_arise:monastery"
   ],
   "dim": "minecraft:overworld"
  },
@@ -445,27 +399,6 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld",
   "min": 800
- },
- "desert_pyramid": {
-  "name": "a desert pyramid",
-  "ids": [
-   "minecraft:desert_pyramid"
-  ],
-  "dim": "minecraft:overworld"
- },
- "hind": {
-  "name": "the Ceryneian hind",
-  "ids": [
-   "dungeons_arise:ceryneian_hind"
-  ],
-  "dim": "minecraft:overworld"
- },
- "jungle_pyramid": {
-  "name": "a jungle temple",
-  "ids": [
-   "minecraft:jungle_pyramid"
-  ],
-  "dim": "minecraft:overworld"
  },
  "yeti": {
   "name": "the yeti's hideout",
@@ -506,13 +439,6 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
- "galley": {
-  "name": "an illager galley",
-  "ids": [
-   "dungeons_arise:illager_galley"
-  ],
-  "dim": "minecraft:overworld"
- },
  "typhon": {
   "name": "the Typhon",
   "ids": [
@@ -524,13 +450,6 @@ const QUEST_PLACES = {
   "name": "the undead pirate ship",
   "ids": [
    "dungeons_arise:undead_pirate_ship"
-  ],
-  "dim": "minecraft:overworld"
- },
- "ice_shipwreck": {
-  "name": "a wreck in the ice maze",
-  "ids": [
-   "aquamirae:shipwreck"
   ],
   "dim": "minecraft:overworld"
  },
@@ -552,20 +471,6 @@ const QUEST_PLACES = {
   "name": "a frozen pirate ship",
   "ids": [
    "aquamirae:pirate_ship"
-  ],
-  "dim": "minecraft:overworld"
- },
- "head_altar": {
-  "name": "an altar of Azazel",
-  "ids": [
-   "netherman:head_altar"
-  ],
-  "dim": "minecraft:overworld"
- },
- "pipes": {
-  "name": "the strange pipes",
-  "ids": [
-   "netherman:pipes"
   ],
   "dim": "minecraft:overworld"
  },
@@ -597,24 +502,10 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:overworld"
  },
- "firecaller": {
-  "name": "a firecaller's hut",
-  "ids": [
-   "illagerinvasion:firecaller_hut"
-  ],
-  "dim": "minecraft:overworld"
- },
  "illusioner": {
   "name": "an illusioner's tower",
   "ids": [
    "illagerinvasion:illusioner_tower"
-  ],
-  "dim": "minecraft:overworld"
- },
- "snow_fort": {
-  "name": "a great illager fort",
-  "ids": [
-   "illagerinvasion:illager_fort"
   ],
   "dim": "minecraft:overworld"
  },
@@ -629,6 +520,115 @@ const QUEST_PLACES = {
   "name": "a Varasuchus nest",
   "ids": [
    "saintsdragons:varasuchus_roost"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "mage_tower": {
+  "name": "a mage tower",
+  "ids": [
+   "terralith:mage_tower",
+   "terralith:mage_tower_spring",
+   "terralith:mage_tower_summer",
+   "terralith:mage_tower_autumn",
+   "terralith:mage_tower_winter"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "frosted_dungeon": {
+  "name": "a frosted dungeon",
+  "ids": [
+   "terralith:underground/frosted_dungeon"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "sunken_tower": {
+  "name": "a sunken tower",
+  "ids": [
+   "terralith:underground/sunken_tower"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "old_refinery": {
+  "name": "an old refinery",
+  "ids": [
+   "terralith:underground/old_refinery"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "wda_monastery": {
+  "name": "a mountain monastery",
+  "ids": [
+   "dungeons_arise:monastery"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "outpost": {
+  "name": "a pillager outpost",
+  "ids": [
+   "minecraft:pillager_outpost"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "hind": {
+  "name": "the Ceryneian hind",
+  "ids": [
+   "dungeons_arise:ceryneian_hind"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "desert_pyramid": {
+  "name": "a desert pyramid",
+  "ids": [
+   "minecraft:desert_pyramid"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "jungle_pyramid": {
+  "name": "a jungle temple",
+  "ids": [
+   "minecraft:jungle_pyramid"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "head_altar": {
+  "name": "an altar of Azazel",
+  "ids": [
+   "netherman:head_altar"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "galley": {
+  "name": "an illager galley",
+  "ids": [
+   "dungeons_arise:illager_galley"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "ice_shipwreck": {
+  "name": "a wreck in the ice maze",
+  "ids": [
+   "aquamirae:shipwreck"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "pipes": {
+  "name": "the strange pipes",
+  "ids": [
+   "netherman:pipes"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "firecaller": {
+  "name": "a firecaller's hut",
+  "ids": [
+   "illagerinvasion:firecaller_hut"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "snow_fort": {
+  "name": "a great illager fort",
+  "ids": [
+   "illagerinvasion:illager_fort"
   ],
   "dim": "minecraft:overworld"
  },
@@ -674,47 +674,12 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:the_nether"
  },
- "gehen_statue": {
-  "name": "a statue of Azazel",
-  "ids": [
-   "netherman:gehen_statue"
-  ],
-  "dim": "minecraft:the_nether"
- },
- "eye_columns": {
-  "name": "the pillars with eyes",
-  "ids": [
-   "netherman:eye_columns"
-  ],
-  "dim": "minecraft:the_nether"
- },
- "nether_trap": {
-  "name": "a suspicious treasure",
-  "ids": [
-   "netherman:trap"
-  ],
-  "dim": "minecraft:the_nether"
- },
- "ghast_chamber": {
-  "name": "a ghastly chamber",
-  "ids": [
-   "netherman:gast_chamber"
-  ],
-  "dim": "minecraft:the_nether"
- },
  "gilded_golem": {
   "name": "the mansion of the cult",
   "ids": [
    "netherman:mansion_nether"
   ],
   "dim": "minecraft:the_nether"
- },
- "azazel_monument": {
-  "name": "a cult monument",
-  "ids": [
-   "netherman:monument"
-  ],
-  "dim": "minecraft:overworld"
  },
  "bloody_altar": {
   "name": "the bloody altar",
@@ -840,6 +805,41 @@ const QUEST_PLACES = {
   "name": "an Ignivorus nest",
   "ids": [
    "saintsdragons:ignivorus_roost"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "gehen_statue": {
+  "name": "a statue of Azazel",
+  "ids": [
+   "netherman:gehen_statue"
+  ],
+  "dim": "minecraft:the_nether"
+ },
+ "eye_columns": {
+  "name": "the pillars with eyes",
+  "ids": [
+   "netherman:eye_columns"
+  ],
+  "dim": "minecraft:the_nether"
+ },
+ "nether_trap": {
+  "name": "a suspicious treasure",
+  "ids": [
+   "netherman:trap"
+  ],
+  "dim": "minecraft:the_nether"
+ },
+ "ghast_chamber": {
+  "name": "a ghastly chamber",
+  "ids": [
+   "netherman:gast_chamber"
+  ],
+  "dim": "minecraft:the_nether"
+ },
+ "azazel_monument": {
+  "name": "a cult monument",
+  "ids": [
+   "netherman:monument"
   ],
   "dim": "minecraft:overworld"
  },
@@ -1065,13 +1065,6 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:the_end"
  },
- "dragon_skeleton": {
-  "name": "a dragon's skeleton",
-  "ids": [
-   "nullscape:dragon_skeleton"
-  ],
-  "dim": "minecraft:the_end"
- },
  "aviary": {
   "name": "the aviary",
   "ids": [
@@ -1145,6 +1138,13 @@ const QUEST_PLACES = {
   ],
   "dim": "minecraft:the_end"
  },
+ "dragon_skeleton": {
+  "name": "a dragon's skeleton",
+  "ids": [
+   "nullscape:dragon_skeleton"
+  ],
+  "dim": "minecraft:the_end"
+ },
  "ancient_remnant": {
   "name": "the cursed pyramid",
   "ids": [
@@ -1206,13 +1206,6 @@ const QUEST_PLACES = {
   "dim": "minecraft:overworld",
   "min": 3500
  },
- "preacher_again": {
-  "name": "the preacher's house",
-  "ids": [
-   "netherman:believer_house"
-  ],
-  "dim": "minecraft:overworld"
- },
  "pub_again": {
   "name": "the Greenwood pub",
   "ids": [
@@ -1265,6 +1258,13 @@ const QUEST_PLACES = {
    "threateningly_mobs:saintpalace"
   ],
   "dim": "threateningly_mobs:distortion_dimension"
+ },
+ "preacher_again": {
+  "name": "the preacher's house",
+  "ids": [
+   "netherman:believer_house"
+  ],
+  "dim": "minecraft:overworld"
  }
 }
 

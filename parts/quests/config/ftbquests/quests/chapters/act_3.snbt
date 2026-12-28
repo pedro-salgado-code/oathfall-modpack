@@ -1,7 +1,7 @@
 {
 	id: "14561E56B898B906"
 	group: "5BA9196E871116E7"
-	order_index: 6
+	order_index: 8
 	filename: "act_3"
 	title: "Main Quests"
 	icon: "minecraft:blaze_powder"
@@ -488,219 +488,6 @@
 			]
 		}
 		{
-			id: "33632558C16B6FC3"
-			title: "The face of the preacher's god"
-			icon: "netherman:statue_stand"
-			x: 4.0d
-			y: -2.0d
-			description: [
-				"You know this name. The preacher said it, and the altar in the pines was built for it. Here the believers carved &cAzazel&r out of the rock itself."
-				""
-				"It does not look finished. It looks as if it is waiting."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass gehen_statue\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass gehen_statue next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"7657B54BF1DBCF76"
-			]
-			tasks: [
-				{
-					id: "7E8B827D996E7909"
-					type: "structure"
-					title: "Find a statue of Azazel"
-					icon: "minecraft:filled_map"
-					structure: "netherman:gehen_statue"
-				}
-			]
-			rewards: [
-				{
-					id: "7A5E6B24215F841A"
-					type: "item"
-					item: "minecraft:chiseled_polished_blackstone"
-					count: 16
-				}
-				{
-					id: "7A152860C2CE125A"
-					type: "item"
-					item: "minecraft:soul_lantern"
-					count: 6
-				}
-				{
-					id: "17956B259028476D"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "509F446B4345A19D"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 4
-				}
-			]
-		}
-		{
-			id: "721B1CF4B4229B93"
-			title: "They are watching"
-			icon: "netherman:eye_block"
-			x: 4.0d
-			y: -4.0d
-			description: [
-				"Stone pillars with eyes in them. Try to walk past without feeling stared at."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass eye_columns\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass eye_columns next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"33632558C16B6FC3"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "10EDF46DADE112A3"
-					type: "structure"
-					title: "Find the pillars with eyes"
-					icon: "minecraft:filled_map"
-					structure: "netherman:eye_columns"
-				}
-			]
-			rewards: [
-				{
-					id: "25A4D498A90AA71A"
-					type: "item"
-					item: "netherman:eye_block"
-					count: 2
-				}
-				{
-					id: "531F93A994EC042A"
-					type: "item"
-					item: "minecraft:ender_pearl"
-					count: 6
-				}
-				{
-					id: "3B0E75B9C228B7CF"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2F30A6BC9709E489"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 4
-				}
-			]
-		}
-		{
-			id: "0CB4871F9D469A66"
-			title: "Free treasure, no catch"
-			icon: "minecraft:tripwire_hook"
-			x: 2.0d
-			y: -4.0d
-			description: [
-				"A chest, all alone, in the middle of the Nether. What could go wrong?"
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass nether_trap\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass nether_trap next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"721B1CF4B4229B93"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "0ED7EB541E9515C0"
-					type: "structure"
-					title: "Find a suspicious treasure"
-					icon: "minecraft:filled_map"
-					structure: "netherman:trap"
-				}
-			]
-			rewards: [
-				{
-					id: "1F4EB079B1D07506"
-					type: "item"
-					item: "minecraft:tnt"
-					count: 8
-				}
-				{
-					id: "78981C1AE04EB1B8"
-					type: "item"
-					item: "minecraft:trapped_chest"
-					count: 2
-				}
-				{
-					id: "78A9492E8C678D74"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2D3FAF0633BF2A41"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 4
-				}
-			]
-		}
-		{
-			id: "49CC209DBDB2CFD5"
-			title: "Bees of the Nether"
-			icon: "netherman:ghastly_nest"
-			x: 4.0d
-			y: -6.0d
-			description: [
-				"Tiny ghasts live in the red forests and make honey. They are called &cGhastlies&r, they are very soft, and you can win one over."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ghast_chamber\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ghast_chamber next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"721B1CF4B4229B93"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "6E2AD56F9B2120E0"
-					type: "structure"
-					title: "Find a ghastly chamber"
-					icon: "minecraft:filled_map"
-					structure: "netherman:gast_chamber"
-				}
-				{
-					id: "3A6A3C03F47700FB"
-					type: "advancement"
-					title: "Make friends with a Ghastly"
-					icon: "netherman:ghastly_nest"
-					advancement: "netherman:tame_ghastly"
-					criterion: ""
-				}
-			]
-			rewards: [
-				{
-					id: "6EC7BE6A56F26D6B"
-					type: "item"
-					item: "netherman:crimson_honey_bottle"
-					count: 4
-				}
-				{
-					id: "4338A5ECE246ACAA"
-					type: "item"
-					item: "minecraft:honey_block"
-					count: 4
-				}
-				{
-					id: "6AB21C59E52CBD77"
-					type: "xp_levels"
-					xp_levels: 4
-				}
-				{
-					id: "49B7911DDFE58FB7"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 4
-				}
-			]
-		}
-		{
 			id: "214CCB77E5A8BA08"
 			title: "The mansion below"
 			icon: "netherman:totemus"
@@ -719,7 +506,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass gilded_golem next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"33632558C16B6FC3"
+				"7657B54BF1DBCF76"
 			]
 			tasks: [
 				{
@@ -770,58 +557,6 @@
 			]
 		}
 		{
-			id: "3BA772626C20DD6B"
-			title: "A stone with a keyhole"
-			icon: "netherman:samsonit_key"
-			x: 6.0d
-			y: -4.0d
-			description: [
-				"The cult's maps show stones in our own world, above the ground, with a keyhole and no door. Find one of these monuments."
-				""
-				"No key you own fits. Remember this place for the last hunt."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass azazel_monument\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass azazel_monument next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"214CCB77E5A8BA08"
-			]
-			tasks: [
-				{
-					id: "1DF7AEC8DB9FC6CD"
-					type: "structure"
-					title: "Find a cult monument"
-					icon: "minecraft:filled_map"
-					structure: "netherman:monument"
-				}
-			]
-			rewards: [
-				{
-					id: "7C511116297B5393"
-					type: "item"
-					item: "minecraft:crying_obsidian"
-					count: 8
-				}
-				{
-					id: "2FAAFDCBE5917893"
-					type: "item"
-					item: "minecraft:candle"
-					count: 8
-				}
-				{
-					id: "4AEA44B34962539A"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "0619FDAA662D588C"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 4
-				}
-			]
-		}
-		{
 			id: "351AFE0541E9299B"
 			title: "The upside-down pot"
 			icon: "eeeabsmobs:bloody_altar_eye"
@@ -836,7 +571,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass bloody_altar next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"3BA772626C20DD6B"
+				"214CCB77E5A8BA08"
 			]
 			tasks: [
 				{

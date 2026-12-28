@@ -1,7 +1,7 @@
 {
 	id: "64BE2A4FCE59B979"
 	group: "09B66B23EFECC330"
-	order_index: 11
+	order_index: 14
 	filename: "act_5_side"
 	title: "Side Quests"
 	icon: "minecraft:shulker_box"
@@ -392,7 +392,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass draconian_nucleus next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"5E7F1FFE5E8E354E"
+				"12455A5D0D0BB2C8"
 			]
 			tasks: [
 				{
@@ -450,7 +450,7 @@
 				"Look one up in the Draconic Codex and win it over. Please do not fight it. It did nothing wrong."
 			]
 			dependencies: [
-				"5E7F1FFE5E8E354E"
+				"12455A5D0D0BB2C8"
 			]
 			tasks: [
 				{

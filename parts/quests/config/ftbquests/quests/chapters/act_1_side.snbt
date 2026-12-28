@@ -542,7 +542,7 @@
 				"The druids gave you a map in the mission before this one. Hold it and right click in the Overworld, and it marks her house. See what she trades before you go looking for a dragon of your own."
 			]
 			dependencies: [
-				"44665F5E98851B8D"
+				"0017DEA7770F7ECF"
 			]
 			tasks: [
 				{

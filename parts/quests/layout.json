@@ -215,28 +215,17 @@
   "group": "Act 1: The Wild Lands",
   "title": "Main Quests",
   "goal": "Follow the illagers and wake the beast in the snow. Armor to wear: iron.",
-  "start": "small_dungeon",
+  "start": "campsite",
   "labels": [],
   "missions": [
-   {
-    "id": "small_dungeon",
-    "title": "Something under the grass",
-    "x": 0,
-    "y": 0,
-    "size": 1.5,
-    "shape": "octagon",
-    "needs": []
-   },
    {
     "id": "campsite",
     "title": "Smoke on the horizon",
     "x": 4,
     "y": 0,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "small_dungeon"
-    ]
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
    },
    {
     "id": "windmill",
@@ -302,9 +291,7 @@
     "y": -2,
     "size": 1,
     "shape": "circle",
-    "needs": [
-     "small_dungeon"
-    ]
+    "needs": []
    },
    {
     "id": "spider_dungeon",
@@ -315,28 +302,6 @@
     "shape": "circle",
     "needs": [
      "mineshaft"
-    ]
-   },
-   {
-    "id": "deep_cabin",
-    "title": "A cabin with no sky",
-    "x": -2,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "mineshaft"
-    ]
-   },
-   {
-    "id": "mining_outpost",
-    "title": "The last miners",
-    "x": -2,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "spider_dungeon"
     ]
    },
    {
@@ -351,61 +316,6 @@
     ]
    },
    {
-    "id": "druid_camp",
-    "title": "Friends of the forest",
-    "x": 4,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "pub"
-    ]
-   },
-   {
-    "id": "preacher",
-    "title": "The preacher",
-    "x": 6,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "pub"
-    ]
-   },
-   {
-    "id": "geyser",
-    "title": "Where the ground boils",
-    "x": 6,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "preacher"
-    ]
-   },
-   {
-    "id": "lighthouse",
-    "title": "Light on the shore",
-    "x": 4,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "druid_camp"
-    ]
-   },
-   {
-    "id": "fishing_hut",
-    "title": "Gone fishing",
-    "x": 2,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "lighthouse"
-    ]
-   },
-   {
     "id": "bathhouse",
     "title": "A bath full of ghosts",
     "x": 8,
@@ -413,7 +323,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "merchant"
+     "windmill"
     ]
    },
    {
@@ -428,17 +338,6 @@
     ]
    },
    {
-    "id": "merchant",
-    "title": "Travelling merchants",
-    "x": 8,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "windmill"
-    ]
-   },
-   {
     "id": "mushroom_house",
     "title": "The house with the red roof",
     "x": 10,
@@ -450,83 +349,6 @@
     ]
    },
    {
-    "id": "tree_house",
-    "title": "Branches and bones",
-    "x": 10,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "bathhouse"
-    ]
-   },
-   {
-    "id": "wishing_well",
-    "title": "Make a wish",
-    "x": 10,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "merchant"
-    ]
-   },
-   {
-    "id": "valley_lodge",
-    "title": "Lodge in the valley",
-    "x": 12,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "mushroom_house"
-    ]
-   },
-   {
-    "id": "desert_outpost",
-    "title": "Shade in the desert",
-    "x": 14,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "valley_lodge"
-    ]
-   },
-   {
-    "id": "witch_hut",
-    "title": "Something is cooking",
-    "x": 16,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "desert_outpost"
-    ]
-   },
-   {
-    "id": "glacial_hut",
-    "title": "Cold comfort",
-    "x": 18,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "witch_hut"
-    ]
-   },
-   {
-    "id": "sea_cucumber",
-    "title": "What is that thing?",
-    "x": 0,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "fishing_hut"
-    ]
-   },
-   {
     "id": "sorcerer_hut",
     "title": "The sorcerer next door",
     "x": 18,
@@ -534,7 +356,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "witch_hut"
+     "mushroom_house"
     ]
    }
   ],
@@ -787,6 +609,173 @@
   ],
   "doors": []
  },
+ "act_1_extra": {
+  "group": "Act 1: The Wild Lands",
+  "title": "Extras",
+  "goal": "Small places. Nothing waits for them: visit if you pass by.",
+  "start": "small_dungeon",
+  "labels": [
+   {
+    "text": "Underground and lodges",
+    "y": 0.0
+   },
+   {
+    "text": "Huts and camps",
+    "y": 2.5
+   },
+   {
+    "text": "Odd places",
+    "y": 5.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "small_dungeon",
+    "title": "Something under the grass",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "deep_cabin",
+    "title": "A cabin with no sky",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "mining_outpost",
+    "title": "The last miners",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "valley_lodge",
+    "title": "Lodge in the valley",
+    "x": 7.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "desert_outpost",
+    "title": "Shade in the desert",
+    "x": 10.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "witch_hut",
+    "title": "Something is cooking",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "glacial_hut",
+    "title": "Cold comfort",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "tree_house",
+    "title": "Branches and bones",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "merchant",
+    "title": "Travelling merchants",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "wishing_well",
+    "title": "Make a wish",
+    "x": 10.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "druid_camp",
+    "title": "Friends of the forest",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "preacher",
+    "title": "The preacher",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "geyser",
+    "title": "Where the ground boils",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "lighthouse",
+    "title": "Light on the shore",
+    "x": 7.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "fishing_hut",
+    "title": "Gone fishing",
+    "x": 10.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "sea_cucumber",
+    "title": "What is that thing?",
+    "x": 12.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
  "act_2": {
   "group": "Act 2: Castles and Crypts",
   "title": "Main Quests",
@@ -872,17 +861,6 @@
     ]
    },
    {
-    "id": "mage_tower",
-    "title": "A tower of colors",
-    "x": 0,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "zombie_dungeon"
-    ]
-   },
-   {
     "id": "mage_complex",
     "title": "School of the arcane",
     "x": 0,
@@ -890,7 +868,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "mage_tower"
+     "zombie_dungeon"
     ]
    },
    {
@@ -902,39 +880,6 @@
     "shape": "circle",
     "needs": [
      "mage_complex"
-    ]
-   },
-   {
-    "id": "frosted_dungeon",
-    "title": "Blue fire",
-    "x": -2,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "mage_tower"
-    ]
-   },
-   {
-    "id": "sunken_tower",
-    "title": "The tower that sank",
-    "x": -2,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "frosted_dungeon"
-    ]
-   },
-   {
-    "id": "old_refinery",
-    "title": "The old refinery",
-    "x": -2,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "sunken_tower"
     ]
    },
    {
@@ -1048,17 +993,6 @@
     ]
    },
    {
-    "id": "outpost",
-    "title": "Down with the banner",
-    "x": 10,
-    "y": -8,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "mansion"
-    ]
-   },
-   {
     "id": "abandoned_temple",
     "title": "The empty temple",
     "x": 10,
@@ -1081,17 +1015,6 @@
     ]
    },
    {
-    "id": "wda_monastery",
-    "title": "Silence on the mountain",
-    "x": 10,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "infested_temple"
-    ]
-   },
-   {
     "id": "scorched_mines",
     "title": "Mines of ash",
     "x": 12,
@@ -1111,39 +1034,6 @@
     "shape": "hexagon",
     "needs": [
      "scorched_mines"
-    ]
-   },
-   {
-    "id": "desert_pyramid",
-    "title": "Do not press the plate",
-    "x": 12,
-    "y": -7,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "scorched_mines"
-    ]
-   },
-   {
-    "id": "hind",
-    "title": "The golden hind",
-    "x": 14,
-    "y": -7,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "desert_pyramid"
-    ]
-   },
-   {
-    "id": "jungle_pyramid",
-    "title": "Levers in the leaves",
-    "x": 16,
-    "y": -7,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "hind"
     ]
    },
    {
@@ -1202,17 +1092,6 @@
     ]
    },
    {
-    "id": "galley",
-    "title": "Row, row, row",
-    "x": -4,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "corsair"
-    ]
-   },
-   {
     "id": "typhon",
     "title": "The sleeper of the sea",
     "x": -6,
@@ -1220,7 +1099,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "galley"
+     "corsair"
     ]
    },
    {
@@ -1235,17 +1114,6 @@
     ]
    },
    {
-    "id": "ice_shipwreck",
-    "title": "Graveyard of ships",
-    "x": -6,
-    "y": 0,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "corsair"
-    ]
-   },
-   {
     "id": "ice_outpost",
     "title": "Pirates on ice",
     "x": -8,
@@ -1253,7 +1121,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "ice_shipwreck"
+     "corsair"
     ]
    },
    {
@@ -1279,28 +1147,6 @@
     ]
    },
    {
-    "id": "head_altar",
-    "title": "The altar in the pines",
-    "x": -2,
-    "y": 2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "zombie_dungeon"
-    ]
-   },
-   {
-    "id": "pipes",
-    "title": "Something below is breathing",
-    "x": -2,
-    "y": 4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "head_altar"
-    ]
-   },
-   {
     "id": "worm_nest",
     "title": "The hills that hiss",
     "x": 17,
@@ -1319,7 +1165,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "jungle_pyramid"
+     "scorched_mines"
     ]
    },
    {
@@ -1341,17 +1187,6 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "outpost"
-    ]
-   },
-   {
-    "id": "firecaller",
-    "title": "Playing with fire",
-    "x": 8,
-    "y": -10,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
      "mansion"
     ]
    },
@@ -1364,17 +1199,6 @@
     "shape": "circle",
     "needs": [
      "mage_complex"
-    ]
-   },
-   {
-    "id": "snow_fort",
-    "title": "The bigger fort",
-    "x": 6,
-    "y": -10,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "firecaller"
     ]
    }
   ],
@@ -1585,6 +1409,164 @@
   ],
   "doors": []
  },
+ "act_2_extra": {
+  "group": "Act 2: Castles and Crypts",
+  "title": "Extras",
+  "goal": "Small places. Nothing waits for them: visit if you pass by.",
+  "start": "mage_tower",
+  "labels": [
+   {
+    "text": "Towers and halls",
+    "y": 0.0
+   },
+   {
+    "text": "Ruins and shrines",
+    "y": 2.5
+   },
+   {
+    "text": "Odd places",
+    "y": 5.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "mage_tower",
+    "title": "A tower of colors",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "frosted_dungeon",
+    "title": "Blue fire",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "sunken_tower",
+    "title": "The tower that sank",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "old_refinery",
+    "title": "The old refinery",
+    "x": 7.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "wda_monastery",
+    "title": "Silence on the mountain",
+    "x": 10.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "outpost",
+    "title": "Down with the banner",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "hind",
+    "title": "The golden hind",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "desert_pyramid",
+    "title": "Do not press the plate",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "jungle_pyramid",
+    "title": "Levers in the leaves",
+    "x": 7.5,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "head_altar",
+    "title": "The altar in the pines",
+    "x": 10.0,
+    "y": 2.5,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "galley",
+    "title": "Row, row, row",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "ice_shipwreck",
+    "title": "Graveyard of ships",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "pipes",
+    "title": "Something below is breathing",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "firecaller",
+    "title": "Playing with fire",
+    "x": 7.5,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "snow_fort",
+    "title": "The bigger fort",
+    "x": 10.0,
+    "y": 5.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
  "act_3": {
   "group": "Act 3: Fire and Sky",
   "title": "Main Quests",
@@ -1671,50 +1653,6 @@
     ]
    },
    {
-    "id": "gehen_statue",
-    "title": "The face of the preacher's god",
-    "x": 4,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "nether_fortress"
-    ]
-   },
-   {
-    "id": "eye_columns",
-    "title": "They are watching",
-    "x": 4,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "gehen_statue"
-    ]
-   },
-   {
-    "id": "nether_trap",
-    "title": "Free treasure, no catch",
-    "x": 2,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "eye_columns"
-    ]
-   },
-   {
-    "id": "ghast_chamber",
-    "title": "Bees of the Nether",
-    "x": 4,
-    "y": -6,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "eye_columns"
-    ]
-   },
-   {
     "id": "gilded_golem",
     "title": "The mansion below",
     "x": 6,
@@ -1722,18 +1660,7 @@
     "size": 1.75,
     "shape": "hexagon",
     "needs": [
-     "gehen_statue"
-    ]
-   },
-   {
-    "id": "azazel_monument",
-    "title": "A stone with a keyhole",
-    "x": 6,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "gilded_golem"
+     "nether_fortress"
     ]
    },
    {
@@ -1744,7 +1671,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "azazel_monument"
+     "gilded_golem"
     ]
    },
    {
@@ -2250,6 +2177,66 @@
     "y": 10.0,
     "size": 1,
     "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_3_extra": {
+  "group": "Act 3: Fire and Sky",
+  "title": "Extras",
+  "goal": "Small places. Nothing waits for them: visit if you pass by.",
+  "start": "gehen_statue",
+  "labels": [
+   {
+    "text": "The preacher's marks",
+    "y": 0.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "gehen_statue",
+    "title": "The face of the preacher's god",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   },
+   {
+    "id": "eye_columns",
+    "title": "They are watching",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "nether_trap",
+    "title": "Free treasure, no catch",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "ghast_chamber",
+    "title": "Bees of the Nether",
+    "x": 7.5,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
+    "needs": []
+   },
+   {
+    "id": "azazel_monument",
+    "title": "A stone with a keyhole",
+    "x": 10.0,
+    "y": 0.0,
+    "size": 1,
+    "shape": "circle",
     "needs": []
    }
   ],
@@ -2954,17 +2941,6 @@
     ]
    },
    {
-    "id": "dragon_skeleton",
-    "title": "Bones of a giant",
-    "x": 8,
-    "y": -4,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "end_city"
-    ]
-   },
-   {
     "id": "aviary",
     "title": "The birdcage",
     "x": 10,
@@ -2972,7 +2948,7 @@
     "size": 1,
     "shape": "circle",
     "needs": [
-     "dragon_skeleton"
+     "end_city"
     ]
    },
    {
@@ -2983,7 +2959,7 @@
     "size": 1.75,
     "shape": "hexagon",
     "needs": [
-     "dragon_skeleton"
+     "end_city"
     ]
    },
    {
@@ -3278,6 +3254,30 @@
   ],
   "doors": []
  },
+ "act_5_extra": {
+  "group": "Act 5: The End and the Old Powers",
+  "title": "Extras",
+  "goal": "Small places. Nothing waits for them: visit if you pass by.",
+  "start": "dragon_skeleton",
+  "labels": [
+   {
+    "text": "Old bones",
+    "y": 0.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "dragon_skeleton",
+    "title": "Bones of a giant",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
  "act_6": {
   "group": "Act 6: The Last Hunt",
   "title": "Main Quests",
@@ -3395,17 +3395,6 @@
     "shape": "rsquare",
     "needs": [
      "true_azazel"
-    ]
-   },
-   {
-    "id": "preacher_again",
-    "title": "An empty house",
-    "x": 20,
-    "y": -2,
-    "size": 1,
-    "shape": "circle",
-    "needs": [
-     "the_last_page"
     ]
    },
    {
@@ -3651,6 +3640,30 @@
     "y": 5.0,
     "size": 1,
     "shape": "diamond",
+    "needs": []
+   }
+  ],
+  "doors": []
+ },
+ "act_6_extra": {
+  "group": "Act 6: The Last Hunt",
+  "title": "Extras",
+  "goal": "Small places. Nothing waits for them: visit if you pass by.",
+  "start": "preacher_again",
+  "labels": [
+   {
+    "text": "Old friends",
+    "y": 0.0
+   }
+  ],
+  "missions": [
+   {
+    "id": "preacher_again",
+    "title": "An empty house",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.5,
+    "shape": "octagon",
     "needs": []
    }
   ],

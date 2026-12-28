@@ -1,7 +1,7 @@
 {
 	id: "26D4A6DB196E1DF2"
 	group: "09B66B23EFECC330"
-	order_index: 10
+	order_index: 13
 	filename: "act_5"
 	title: "Main Quests"
 	icon: "minecraft:ender_eye"
@@ -659,57 +659,6 @@
 			]
 		}
 		{
-			id: "5E7F1FFE5E8E354E"
-			title: "Bones of a giant"
-			icon: "minecraft:bone_block"
-			x: 8.0d
-			y: -4.0d
-			description: [
-				"In the shadowlands lies a dragon larger than the one you killed. Something ate the rest of it."
-				""
-				"There is no treasure here. Just stand next to a rib for a moment and feel small."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass dragon_skeleton\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass dragon_skeleton next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"12455A5D0D0BB2C8"
-			]
-			tasks: [
-				{
-					id: "584775FC33DAD6F5"
-					type: "structure"
-					title: "Find a dragon's skeleton"
-					icon: "minecraft:filled_map"
-					structure: "nullscape:dragon_skeleton"
-				}
-			]
-			rewards: [
-				{
-					id: "5742396B37DFEA23"
-					type: "item"
-					item: "minecraft:bone_block"
-					count: 64
-				}
-				{
-					id: "789C43AE3A9317A1"
-					type: "item"
-					item: "minecraft:dragon_head"
-				}
-				{
-					id: "66BCDAAC2784F377"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "62FFC459C91D2F90"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 6
-				}
-			]
-		}
-		{
 			id: "3B5E92EBEE29E670"
 			title: "The birdcage"
 			icon: "minecraft:phantom_membrane"
@@ -724,7 +673,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass aviary next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"5E7F1FFE5E8E354E"
+				"12455A5D0D0BB2C8"
 			]
 			tasks: [
 				{
@@ -787,7 +736,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass rhyza next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"5E7F1FFE5E8E354E"
+				"12455A5D0D0BB2C8"
 			]
 			tasks: [
 				{

@@ -1,7 +1,7 @@
 {
 	id: "4944C990801DFBA0"
 	group: "62D91F3944B2379A"
-	order_index: 4
+	order_index: 5
 	filename: "act_2"
 	title: "Main Quests"
 	icon: "minecraft:chiseled_stone_bricks"
@@ -516,50 +516,6 @@
 			]
 		}
 		{
-			id: "77A68D87AFA3E136"
-			title: "A tower of colors"
-			icon: "minecraft:amethyst_shard"
-			x: 0.0d
-			y: -2.0d
-			description: [
-				"The mages built in the strangest places: violet valleys and islands in the sky, one for every season. Find any of their towers."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mage_tower\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mage_tower next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"5EC359DE13B9C895"
-			]
-			tasks: [
-				{
-					id: "5D199490A256D6E3"
-					type: "structure"
-					title: "Find a mage tower"
-					icon: "minecraft:filled_map"
-					structure: "#quests:mage_tower"
-				}
-			]
-			rewards: [
-				{
-					id: "645816E3D9FD0C45"
-					type: "choice"
-					title: "Choose one"
-					table_id: 2545228328460899416L
-				}
-				{
-					id: "4539B8AF93AD85B3"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "3401F611CD5C7BE4"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
 			id: "7E5B797B1B95536F"
 			title: "School of the arcane"
 			icon: "minecraft:enchanted_book"
@@ -572,7 +528,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass mage_complex next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"77A68D87AFA3E136"
+				"5EC359DE13B9C895"
 			]
 			tasks: [
 				{
@@ -684,192 +640,6 @@
 				}
 				{
 					id: "2970701DA08702BF"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "79E6B4F8F537BDA4"
-			title: "Blue fire"
-			icon: "minecraft:soul_lantern"
-			x: -2.0d
-			y: -2.0d
-			description: [
-				"In the frostfire caves the flames are cold. Somebody kept prisoners there."
-				""
-				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass frosted_dungeon\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass frosted_dungeon next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"77A68D87AFA3E136"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "66882643FF5543E9"
-					type: "structure"
-					title: "Find a frosted dungeon (underground)"
-					icon: "minecraft:filled_map"
-					structure: "terralith:underground/frosted_dungeon"
-				}
-			]
-			rewards: [
-				{
-					id: "6DB1E19556BCE370"
-					type: "item"
-					item: "minecraft:soul_lantern"
-					count: 8
-				}
-				{
-					id: "62E9A9DFF7610729"
-					type: "item"
-					item: "minecraft:soul_torch"
-					count: 32
-				}
-				{
-					id: "7AEAD8667FA52868"
-					type: "item"
-					item: "minecraft:packed_ice"
-					count: 16
-				}
-				{
-					id: "6E163751D2974DE4"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "561D4FA18697D281"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "5ED513536314DC9F"
-			title: "The tower that sank"
-			icon: "minecraft:mossy_stone_bricks"
-			x: -2.0d
-			y: -4.0d
-			description: [
-				"It used to stand in the sun. Now moss and vines hold it up, deep in the lush caves."
-				""
-				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass sunken_tower\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass sunken_tower next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"79E6B4F8F537BDA4"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "36BB9D314415D90E"
-					type: "structure"
-					title: "Find a sunken tower (underground)"
-					icon: "minecraft:filled_map"
-					structure: "terralith:underground/sunken_tower"
-				}
-			]
-			rewards: [
-				{
-					id: "6176C8D85E2ABE46"
-					type: "item"
-					item: {
-						id: "minecraft:potion"
-						Count: 1
-						tag: {
-							Potion: "minecraft:long_water_breathing"
-						}
-					}
-				}
-				{
-					id: "09AC9475BC454A5F"
-					type: "item"
-					item: {
-						id: "minecraft:enchanted_book"
-						Count: 1
-						tag: {
-							StoredEnchantments: [
-								{
-									id: "minecraft:respiration"
-									lvl: 2
-								}
-							]
-						}
-					}
-				}
-				{
-					id: "72C3B1F82CB22E8F"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4DB630AC9435C1F1"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "02DCAF147F82A7A2"
-			title: "The old refinery"
-			icon: "minecraft:blast_furnace"
-			x: -2.0d
-			y: -6.0d
-			description: [
-				"The miners of the deep melted their ore right where they dug it. The fires are out, but something is still at work."
-				""
-				"&bThis place is under the ground.&r Go where the needle points and dig down in steps. Hold the compass to see how deep it is."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass old_refinery\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass old_refinery next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"5ED513536314DC9F"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "0CB806381AF520BD"
-					type: "structure"
-					title: "Find an old refinery (underground)"
-					icon: "minecraft:filled_map"
-					structure: "terralith:underground/old_refinery"
-				}
-			]
-			rewards: [
-				{
-					id: "309E339943CEFCCF"
-					type: "item"
-					item: "minecraft:copper_block"
-					count: 8
-				}
-				{
-					id: "3EC23E7F20DBA771"
-					type: "item"
-					item: "minecraft:redstone"
-					count: 32
-				}
-				{
-					id: "059D1F59389CA22F"
-					type: "item"
-					item: "minecraft:blast_furnace"
-					count: 2
-				}
-				{
-					id: "7A09F88D5F4E6FFD"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4579D43A38538B65"
 					type: "item"
 					item: "kubejs:oath_coin"
 					count: 3
@@ -1470,66 +1240,6 @@
 			]
 		}
 		{
-			id: "7DAF48F924F246F4"
-			title: "Down with the banner"
-			icon: "minecraft:white_banner"
-			x: 10.0d
-			y: -8.0d
-			description: [
-				"Tear down a pillager outpost. Check the cages: there may be an allay or an iron golem waiting for someone to open the door."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass outpost\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass outpost next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"30DE4F96DCFFA3C0"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "39945022E00DCF7F"
-					type: "structure"
-					title: "Find a pillager outpost"
-					icon: "minecraft:filled_map"
-					structure: "minecraft:pillager_outpost"
-				}
-			]
-			rewards: [
-				{
-					id: "52E1526715D7FA53"
-					type: "item"
-					item: "minecraft:bell"
-				}
-				{
-					id: "779DC4C1EAB1DE5E"
-					type: "item"
-					item: {
-						id: "minecraft:enchanted_book"
-						Count: 1
-						tag: {
-							StoredEnchantments: [
-								{
-									id: "minecraft:quick_charge"
-									lvl: 2
-								}
-							]
-						}
-					}
-				}
-				{
-					id: "3E6A88155203C672"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4B92272A8C3207A0"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
 			id: "2B738503632D328E"
 			title: "The empty temple"
 			icon: "minecraft:chiseled_stone_bricks"
@@ -1637,65 +1347,6 @@
 				}
 				{
 					id: "6E437B4A0AAD9A7F"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "2A16F6A408264108"
-			title: "Silence on the mountain"
-			icon: "minecraft:bell"
-			x: 10.0d
-			y: -6.0d
-			description: [
-				"At last a friendly door. The monks let travellers rest here. Be polite to their golem."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass wda_monastery\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass wda_monastery next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"5CE70598E209D4FB"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "1E62BC5C47659171"
-					type: "structure"
-					title: "Find a mountain monastery"
-					icon: "minecraft:filled_map"
-					structure: "dungeons_arise:monastery"
-				}
-			]
-			rewards: [
-				{
-					id: "6F45337A633ACCB2"
-					type: "item"
-					item: "minecraft:bell"
-				}
-				{
-					id: "4037766C62A41DC9"
-					type: "item"
-					item: "minecraft:cherry_sapling"
-					count: 8
-				}
-				{
-					id: "2CE17AF39B258FC2"
-					type: "command"
-					title: "1 class skill point"
-					icon: "minecraft:nether_star"
-					command: "/puffish_skills points add {p} skill_tree_rpgs:class_skills 1"
-					elevate_perms: true
-					silent: true
-				}
-				{
-					id: "64990147BE700DA3"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "1391D494E68DB726"
 					type: "item"
 					item: "kubejs:oath_coin"
 					count: 3
@@ -1819,180 +1470,6 @@
 					type: "item"
 					item: "kubejs:oath_coin"
 					count: 9
-				}
-			]
-		}
-		{
-			id: "56AF6F9F08151F9E"
-			title: "Do not press the plate"
-			icon: "minecraft:tnt"
-			x: 12.0d
-			y: -7.0d
-			description: [
-				"The classic. Four chests, one pressure plate, and a story about somebody who was in a hurry."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass desert_pyramid\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass desert_pyramid next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"2FD1B2911EC198D0"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "7C0592DEAE50D24A"
-					type: "structure"
-					title: "Find a desert pyramid"
-					icon: "minecraft:filled_map"
-					structure: "minecraft:desert_pyramid"
-				}
-			]
-			rewards: [
-				{
-					id: "572CC949C98374DA"
-					type: "item"
-					item: "minecraft:tnt"
-					count: 9
-				}
-				{
-					id: "1C3788BD95A6B3FB"
-					type: "item"
-					item: "minecraft:brush"
-				}
-				{
-					id: "277F544314A1AF5A"
-					type: "item"
-					item: "minecraft:decorated_pot"
-					count: 2
-				}
-				{
-					id: "5046D3A5B7FB2D91"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4FB1243F3CB266DC"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "145933E16CF2BB0E"
-			title: "The golden hind"
-			icon: "minecraft:gold_ingot"
-			x: 14.0d
-			y: -7.0d
-			description: [
-				"A statue so large that caravans use it to find their way."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass hind\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass hind next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"56AF6F9F08151F9E"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "30CC3E01A5237FA6"
-					type: "structure"
-					title: "Find the Ceryneian hind"
-					icon: "minecraft:filled_map"
-					structure: "dungeons_arise:ceryneian_hind"
-				}
-			]
-			rewards: [
-				{
-					id: "4026BAABAABFEEBD"
-					type: "item"
-					item: "minecraft:golden_carrot"
-					count: 16
-				}
-				{
-					id: "2DCC2B13D793F20A"
-					type: "item"
-					item: "minecraft:saddle"
-				}
-				{
-					id: "6F175267C0CFC666"
-					type: "item"
-					item: "minecraft:golden_horse_armor"
-				}
-				{
-					id: "56454B24E0B666FC"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "3BC6C19550C5217D"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "32CB74D6C4281139"
-			title: "Levers in the leaves"
-			icon: "minecraft:lever"
-			x: 16.0d
-			y: -7.0d
-			description: [
-				"A small temple with three levers and two traps. The right order opens a door."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass jungle_pyramid\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass jungle_pyramid next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"145933E16CF2BB0E"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "5F4FE7BB335E27BD"
-					type: "structure"
-					title: "Find a jungle temple"
-					icon: "minecraft:filled_map"
-					structure: "minecraft:jungle_pyramid"
-				}
-			]
-			rewards: [
-				{
-					id: "0A217BA48EB28621"
-					type: "item"
-					item: "minecraft:dispenser"
-					count: 2
-				}
-				{
-					id: "45FC7C0587029684"
-					type: "item"
-					item: "minecraft:lever"
-					count: 8
-				}
-				{
-					id: "291DC6AE451A51A8"
-					type: "item"
-					item: "minecraft:sticky_piston"
-					count: 4
-				}
-				{
-					id: "5EDC66251EC640A2"
-					type: "item"
-					item: "minecraft:tripwire_hook"
-					count: 4
-				}
-				{
-					id: "752386E04E3A3827"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "78FF662923C54EEB"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
 				}
 			]
 		}
@@ -2297,62 +1774,6 @@
 			]
 		}
 		{
-			id: "5D3458AE5FE653C9"
-			title: "Row, row, row"
-			icon: "minecraft:oak_boat"
-			x: -4.0d
-			y: -2.0d
-			description: [
-				"Where there is a corsair, there is a galley with the cargo."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass galley\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass galley next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"4FA64EC0F2F473FC"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "73C780E00F2BB979"
-					type: "structure"
-					title: "Find an illager galley"
-					icon: "minecraft:filled_map"
-					structure: "dungeons_arise:illager_galley"
-				}
-			]
-			rewards: [
-				{
-					id: "131AD952537C22F9"
-					type: "item"
-					item: "minecraft:dark_oak_boat"
-				}
-				{
-					id: "4980777068617B92"
-					type: "item"
-					item: "minecraft:barrel"
-					count: 8
-				}
-				{
-					id: "71213DADCC62D27A"
-					type: "item"
-					item: "block_factorys_bosses:rope_roll"
-					count: 2
-				}
-				{
-					id: "30AE098158E445F2"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "3831A04FE53B85DF"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
 			id: "31FC1C68A2813556"
 			title: "The sleeper of the sea"
 			icon: "minecraft:nautilus_shell"
@@ -2365,7 +1786,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass typhon next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"5D3458AE5FE653C9"
+				"4FA64EC0F2F473FC"
 			]
 			optional: true
 			tasks: [
@@ -2447,56 +1868,6 @@
 			]
 		}
 		{
-			id: "183C863F141C6696"
-			title: "Graveyard of ships"
-			icon: "aquamirae:ship_graveyard_echo"
-			x: -6.0d
-			y: 0.0d
-			description: [
-				"In the frozen deep ocean the ice eats ships. Search a wreck, and dress warmly. The water there is not empty."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ice_shipwreck\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ice_shipwreck next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"4FA64EC0F2F473FC"
-			]
-			tasks: [
-				{
-					id: "10AD2CFB2223FADF"
-					type: "structure"
-					title: "Find a wreck in the ice maze"
-					icon: "minecraft:filled_map"
-					structure: "aquamirae:shipwreck"
-				}
-			]
-			rewards: [
-				{
-					id: "7BED3BE7FDDC358E"
-					type: "item"
-					item: "aquamirae:luminescent_lamp"
-					count: 2
-				}
-				{
-					id: "3D478B2EB7626E9A"
-					type: "item"
-					item: "aquamirae:sea_stew"
-					count: 2
-				}
-				{
-					id: "19A96FDE38F81B35"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "10C469064BFF3A70"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
 			id: "0DF218323E869BB6"
 			title: "Pirates on ice"
 			icon: "aquamirae:frozen_key"
@@ -2509,7 +1880,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass ice_outpost next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"183C863F141C6696"
+				"4FA64EC0F2F473FC"
 			]
 			tasks: [
 				{
@@ -2644,117 +2015,6 @@
 			]
 		}
 		{
-			id: "678CD18ED653A9E9"
-			title: "The altar in the pines"
-			icon: "netherman:altar"
-			x: -2.0d
-			y: 2.0d
-			description: [
-				"The preacher's friends have been busy. In the cold forest they raised an altar to &4Azazel&r. Search it and take what they hid."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass head_altar\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass head_altar next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"5EC359DE13B9C895"
-			]
-			tasks: [
-				{
-					id: "0733E61726FEE0ED"
-					type: "structure"
-					title: "Find an altar of Azazel"
-					icon: "minecraft:filled_map"
-					structure: "netherman:head_altar"
-				}
-			]
-			rewards: [
-				{
-					id: "664097C0826CDA0D"
-					type: "item"
-					item: "minecraft:jack_o_lantern"
-					count: 8
-				}
-				{
-					id: "512C45FE0853CB45"
-					type: "item"
-					item: "minecraft:candle"
-					count: 8
-				}
-				{
-					id: "050685C7E2780C1F"
-					type: "item"
-					item: "minecraft:skeleton_skull"
-				}
-				{
-					id: "1A0B5BD3B1FA77A6"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "335C2C89C055413C"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "61D2F6B3A44F7B71"
-			title: "Something below is breathing"
-			icon: "minecraft:copper_block"
-			x: -2.0d
-			y: 4.0d
-			description: [
-				"Pipes come out of the ground in the middle of nowhere. Put your ear against one. Or better, do not."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass pipes\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass pipes next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"678CD18ED653A9E9"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "33647C12D9986B84"
-					type: "structure"
-					title: "Find the strange pipes"
-					icon: "minecraft:filled_map"
-					structure: "netherman:pipes"
-				}
-			]
-			rewards: [
-				{
-					id: "4E8EA5B0A9F8EAEF"
-					type: "item"
-					item: "minecraft:iron_bars"
-					count: 32
-				}
-				{
-					id: "7FFC06B1741B43F7"
-					type: "item"
-					item: "minecraft:cauldron"
-				}
-				{
-					id: "3D8B24B3B320FE35"
-					type: "item"
-					item: "minecraft:slime_ball"
-					count: 16
-				}
-				{
-					id: "53CDE956F4C167E6"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "6A57C72B352155C6"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
 			id: "6908CB2E5AB1A73F"
 			title: "The hills that hiss"
 			icon: "minecraft:sandstone"
@@ -2822,7 +2082,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass dracoscorpius next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"32CB74D6C4281139"
+				"2FD1B2911EC198D0"
 			]
 			optional: true
 			tasks: [
@@ -2963,7 +2223,7 @@
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass zombie_warriors next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 			]
 			dependencies: [
-				"7DAF48F924F246F4"
+				"30DE4F96DCFFA3C0"
 			]
 			tasks: [
 				{
@@ -3011,84 +2271,6 @@
 				}
 				{
 					id: "75CA8CB506EA3C12"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "4250245D7D1C6513"
-			title: "Playing with fire"
-			icon: "minecraft:fire_charge"
-			x: 8.0d
-			y: -10.0d
-			description: [
-				"A firecaller has settled in the badlands with a garden, a well and a very short temper. A fire resistance potion helps."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass firecaller\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass firecaller next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"30DE4F96DCFFA3C0"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "24C0BE7625F7ED1F"
-					type: "structure"
-					title: "Find a firecaller's hut"
-					icon: "minecraft:filled_map"
-					structure: "illagerinvasion:firecaller_hut"
-				}
-				{
-					id: "7034141181203CF6"
-					type: "kill"
-					title: "Defeat 1 firecaller"
-					entity: "illagerinvasion:firecaller"
-					value: 1L
-				}
-			]
-			rewards: [
-				{
-					id: "2434DB9378DD8282"
-					type: "item"
-					item: {
-						id: "minecraft:potion"
-						Count: 1
-						tag: {
-							Potion: "minecraft:long_fire_resistance"
-						}
-					}
-				}
-				{
-					id: "75651B6C18802B23"
-					type: "item"
-					item: "minecraft:lava_bucket"
-				}
-				{
-					id: "0ED17AFC80A6605E"
-					type: "item"
-					item: {
-						id: "minecraft:enchanted_book"
-						Count: 1
-						tag: {
-							StoredEnchantments: [
-								{
-									id: "minecraft:fire_aspect"
-									lvl: 1
-								}
-							]
-						}
-					}
-				}
-				{
-					id: "200F83FA1C4481F5"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "58F4FD7F7C3626C4"
 					type: "item"
 					item: "kubejs:oath_coin"
 					count: 3
@@ -3166,73 +2348,6 @@
 				}
 				{
 					id: "0990B605BC369E1E"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 3
-				}
-			]
-		}
-		{
-			id: "55DFD9BD647618E6"
-			title: "The bigger fort"
-			icon: "minecraft:spruce_log"
-			x: 6.0d
-			y: -10.0d
-			description: [
-				"You have seen one illager fort. This one stands in the cold forests of the north and is much better guarded. Bring your friend."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass snow_fort\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass snow_fort next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"4250245D7D1C6513"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "672681612345B6B5"
-					type: "structure"
-					title: "Find a great illager fort"
-					icon: "minecraft:filled_map"
-					structure: "illagerinvasion:illager_fort"
-				}
-			]
-			rewards: [
-				{
-					id: "0A6FB6CBFAC8425D"
-					type: "item"
-					item: "minecraft:spruce_log"
-					count: 64
-				}
-				{
-					id: "226E0E91F4129C3B"
-					type: "item"
-					item: {
-						id: "minecraft:enchanted_book"
-						Count: 1
-						tag: {
-							StoredEnchantments: [
-								{
-									id: "minecraft:piercing"
-									lvl: 3
-								}
-							]
-						}
-					}
-				}
-				{
-					id: "7E3C117042883D7C"
-					type: "item"
-					item: "minecraft:emerald"
-					count: 16
-				}
-				{
-					id: "05433207F6D722DE"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "7690DCD5ED58AB58"
 					type: "item"
 					item: "kubejs:oath_coin"
 					count: 3

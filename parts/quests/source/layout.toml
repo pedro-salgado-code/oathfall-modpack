@@ -10,6 +10,7 @@
 # needs.<mission> replaces what the rows say. doors: missions of other tabs to show as a shortcut under the rows.
 # A mission named in a side tab leaves its act's map; any mission named nowhere stays on it.
 # labels: a short name for each row, for the art.
+# extra = true: the Extras tab of an act. Small places and places with no fight. Only `.` between words; nothing ever needs them.
 
 [[group]]
 title = "Act 1: The Wild Lands"
@@ -54,6 +55,7 @@ group = "Act 1: The Wild Lands"
 title = "Main Quests"
 goal = "Follow the illagers and wake the beast in the snow. Armor to wear: iron."
 icon = "minecraft:oak_sapling"
+start = "campsite"
 
 [[tab]]
 file = "act_1_side"
@@ -64,6 +66,16 @@ icon = "sophisticatedbackpacks:backpack"
 rows = ["backpack > iron_backpack", "bed_roll > cook . villager_care . wayfarer", "lava_bucket > diamond > obsidian > enchant > enchant_item", "ivy > dragon_first . forest_drake . mossy_golem", "racial_seal . tame_animal . shield_block . jewelry . runes", "looter_1 . wings"]
 labels = ["Bags and storage", "Home", "Gear and magic", "Dragons and friends", "New things to try", "Challenges"]
 needs = { racial_seal = ["race"], runes = ["class"], ivy = ["druid_camp"], mossy_golem = ["colossus"] }
+
+[[tab]]
+file = "act_1_extra"
+group = "Act 1: The Wild Lands"
+title = "Extras"
+goal = "Small places. Nothing waits for them: visit if you pass by."
+icon = "minecraft:map"
+extra = true
+rows = ["small_dungeon . deep_cabin . mining_outpost . valley_lodge . desert_outpost", "witch_hut . glacial_hut . tree_house . merchant . wishing_well", "druid_camp . preacher . geyser . lighthouse . fishing_hut . sea_cucumber"]
+labels = ["Underground and lodges", "Huts and camps", "Odd places"]
 
 # Act 2
 
@@ -85,6 +97,16 @@ rows = ["diamond_backpack . villager_breeder > iron_farm", "diamond_set > trim .
 labels = ["Home and storage", "Gear and magic", "Dragons", "New things to try", "Challenges"]
 needs = { totem = ["mansion"] }
 
+[[tab]]
+file = "act_2_extra"
+group = "Act 2: Castles and Crypts"
+title = "Extras"
+goal = "Small places. Nothing waits for them: visit if you pass by."
+icon = "minecraft:map"
+extra = true
+rows = ["mage_tower . frosted_dungeon . sunken_tower . old_refinery . wda_monastery", "outpost . hind . desert_pyramid . jungle_pyramid . head_altar", "galley . ice_shipwreck . pipes . firecaller . snow_fort"]
+labels = ["Towers and halls", "Ruins and shrines", "Odd places"]
+
 # Act 3
 
 [[tab]]
@@ -104,6 +126,16 @@ icon = "minecraft:brewing_stand"
 rows = ["storage > crafting_terminal > pocket_storage . stack_upgrade . nether_waystone", "ancient_debris > netherite . blaze_rod > brewing . first_beacon", "ignivorus > ignivorus_tame . skeloraptor", "wither_skull . ghast_return . respawn_anchor . race_relic > race_altar > race_evolve", "looter_3 . uneasy_alliance . strider . nether_tourist"]
 labels = ["Home and storage", "Gear and magic", "Dragons and friends", "New things to try", "Challenges"]
 needs = { blaze_rod = ["nether_fortress"], ancient_debris = ["enter_nether"], wither_skull = ["nether_fortress"], ghast_return = ["enter_nether"], respawn_anchor = ["enter_nether"], nether_waystone = ["enter_nether"], storage = ["enter_nether"], first_beacon = ["wither"], uneasy_alliance = ["enter_nether"], strider = ["enter_nether"], nether_tourist = ["enter_nether"], skeloraptor = ["skeletosaurus"] }
+
+[[tab]]
+file = "act_3_extra"
+group = "Act 3: Fire and Sky"
+title = "Extras"
+goal = "Small places. Nothing waits for them: visit if you pass by."
+icon = "minecraft:map"
+extra = true
+rows = ["gehen_statue . eye_columns . nether_trap . ghast_chamber . azazel_monument"]
+labels = ["The preacher's marks"]
 
 # Act 4
 
@@ -145,6 +177,16 @@ rows = ["netherite_backpack . wireless_terminal . shulker_shell > shulker_box . 
 labels = ["Travel and storage", "Gear and magic", "Dragons", "New things to try", "Challenges"]
 needs = { chorus = ["end_city"], shulker_shell = ["end_city"], end_waystone = ["enter_end"], dragon_breath = ["ender_dragon"], draconian_nucleus = ["dragon_skeleton"], nulljaw = ["dragon_skeleton"], levitate = ["end_city"], dragon_again = ["ender_dragon"] }
 
+[[tab]]
+file = "act_5_extra"
+group = "Act 5: The End and the Old Powers"
+title = "Extras"
+goal = "Small places. Nothing waits for them: visit if you pass by."
+icon = "minecraft:map"
+extra = true
+rows = ["dragon_skeleton"]
+labels = ["Old bones"]
+
 # Act 6
 
 [[tab]]
@@ -164,3 +206,13 @@ icon = "minecraft:beacon"
 rows = ["great_set > legendary_weapon . ignitium . beacon", "slayer_6 . cataclysmfarer . adventuring_time", "sky_dive . netherite_hoe . bullseye . portrait"]
 labels = ["Gear", "Challenges", "Silly ideas"]
 needs = { ignitium = ["ignis"], cataclysmfarer = ["ignis"] }
+
+[[tab]]
+file = "act_6_extra"
+group = "Act 6: The Last Hunt"
+title = "Extras"
+goal = "Small places. Nothing waits for them: visit if you pass by."
+icon = "minecraft:map"
+extra = true
+rows = ["preacher_again"]
+labels = ["Old friends"]

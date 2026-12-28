@@ -1,7 +1,7 @@
 {
 	id: "4834E891D06A3CA2"
 	group: "5BD298D938C4DF27"
-	order_index: 12
+	order_index: 16
 	filename: "act_6"
 	title: "Main Quests"
 	icon: "netherman:azazel_trophy"
@@ -669,69 +669,6 @@
 				}
 				{
 					id: "4D806D42F374E0F9"
-					type: "item"
-					item: "kubejs:oath_coin"
-					count: 8
-				}
-			]
-		}
-		{
-			id: "083949A45AF720A6"
-			title: "An empty house"
-			icon: "minecraft:candle"
-			x: 20.0d
-			y: -2.0d
-			description: [
-				"Go back to where you first heard the name. Tell the preacher that it is over, if he is still there."
-				""
-				"He may not believe you. Leave the light on for him anyway."
-				""
-				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass preacher_again\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass preacher_again next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
-			]
-			dependencies: [
-				"2DDE16FFA4597482"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "223CA18F3C1D2534"
-					type: "structure"
-					title: "Find the preacher's house"
-					icon: "minecraft:filled_map"
-					structure: "netherman:believer_house"
-				}
-			]
-			rewards: [
-				{
-					id: "4B3649A3E69473D8"
-					type: "item"
-					item: "minecraft:wither_rose"
-					count: 4
-				}
-				{
-					id: "562DBAD6D1F1A187"
-					type: "item"
-					item: {
-						id: "minecraft:enchanted_book"
-						Count: 1
-						tag: {
-							StoredEnchantments: [
-								{
-									id: "minecraft:soul_speed"
-									lvl: 3
-								}
-							]
-						}
-					}
-				}
-				{
-					id: "72F59D37C1F3F506"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "480DAA20DEDF0FD5"
 					type: "item"
 					item: "kubejs:oath_coin"
 					count: 8

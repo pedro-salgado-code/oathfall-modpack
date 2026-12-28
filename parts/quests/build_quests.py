@@ -44,6 +44,9 @@ LAYOUT = tomllib.loads((here / "source/layout.toml").read_text())
 IMAGES = json.loads((here / "source/images.json").read_text()) if (here / "source/images.json").exists() else {}
 OPENS_ACT = {0: [], 1: ["iron"], 2: ["frostmaw"], 3: ["infernal_dragon"], 4: ["underworld_knight"], 5: ["warden"], 6: ["ender_guardian"]}
 STEP = 2.5
+# Places too small or too tame for a path: a tab with extra = true takes them off their map, and no mission waits for them.
+EXTRA = {w for t in LAYOUT["tab"] if t.get("extra") for r in t["rows"] for w in r.split() if w != "."}
+NEEDS = {k: list(q.get("needs", [])) for k, q in quests.items()}   # as written in the act files
 
 SIDE = {w.lstrip("^") for t in LAYOUT["tab"] for r in t.get("rows", []) for w in r.split()}
 
@@ -62,7 +65,7 @@ def place(tab):
                 if any(k == q["id"] for c in acts for q in c["quest"]): last, arrow = None, False; continue
                 raise SystemExit(f"{tab['file']}: no mission called {k}")
             q = quests[k]
-            if "at" in q: raise SystemExit(k + " is in the layout twice")
+            if "at" in q and not tab.get("extra"): raise SystemExit(k + " is in the layout twice")
             above = next((grid[x, n] for n in range(y - 1, -1, -1) if (x, n) in grid), None)
             q["at"] = [x * STEP, y * STEP]
             q["needs"] = tab.get("needs", {}).get(k) or ([above] if w[0] == "^" else [last] if arrow and last else tab.get("opens_with") or OPENS_ACT[ACT[k]])
@@ -74,6 +77,13 @@ def place(tab):
 
 tabs = [t | {"ids": place(t)} for t in LAYOUT["tab"]]
 tabs = [t for t in tabs if t["ids"]]
+def path(d):
+    """A needed mission, or what that one needed if it is now an extra."""
+    return [x for n in NEEDS[d] for x in path(n)] if d in EXTRA else [d]
+for k, q in quests.items():
+    if k in EXTRA: q["optional"] = True
+    elif set(q.get("needs", [])) & EXTRA:
+        q["needs"] = list(dict.fromkeys(x for d in q["needs"] for x in path(d))) or OPENS_ACT[ACT[k]]
 if lost := [k for k, q in quests.items() if "at" not in q]: raise SystemExit("not in the layout: " + ", ".join(lost))
 TAB_OF = {k: t for t in tabs for k in t["ids"]}
 PLAIN = tomllib.loads((here / "source/rewards.fallback").read_text())
@@ -178,7 +188,7 @@ where = {}
 for n, t in enumerate(tabs):
     f = t["file"]
     if n: n += 1  # 1 is the shop
-    start = t["start"] = t.get("start") or next(k for k in t["ids"] if quests[k]["at"][0] == 0)
+    start = t["start"] = t.get("start") or next((k for k in t["ids"] if quests[k]["at"][0] == 0), min(t["ids"], key=lambda k: quests[k]["at"][0]))
     t["ids"].sort(key=lambda k: k != start)
     body = [build(quests[k]) for k in t["ids"]]
     doors = [k for k in t.get("doors", []) if k in quests]
