@@ -414,3 +414,29 @@ The greatest gear, and the last things worth bragging about.
 | Serious dedication (side) | Upgrade a hoe to netherite | 64 Wheat Seeds, 1 Netherite Ingot, 10 levels, 8 oath coin |
 | Dead center (side) | Hit a bullseye from 30 blocks | 32 Spectral Arrow, 1 level, 8 oath coin |
 | One for the wall (side) | We look great | 4 Painting, 16 Firework Rocket, 1 level, 8 oath coin |
+
+## Fruit Bosses
+
+### Fruit Bosses
+Arenas of the fruit world, one row per act. Each new pair of bosses can give you a move.
+
+| Mission | What to do | Reward |
+|---|---|---|
+| The Mime | Find the arena of the Mime; Defeat The Mime | 1 weapon skill point, random find, 5 levels, 6 oath coin |
+| Pyrotechnic Jester | Find the arena of the Pyrotechnic Jester; Defeat Pyrotechnic Jester | 1 weapon skill point, random find, 5 levels, 6 oath coin |
+| Ancient Ent | Find the arena of the Ancient Ent; Defeat Ancient Ent | 1 weapon skill point, random find, 5 levels, 6 oath coin |
+| Glacial Stag | Find the arena of the Glacial Stag; Defeat Glacial Stag | 1 weapon skill point, random find, 5 levels, 9 oath coin |
+| Orchid Mantis | Find the arena of the Orchid Mantis; Defeat Orchid Mantis | 1 weapon skill point, random find, 5 levels, 9 oath coin |
+| Seismic Pangolin | Find the arena of the Seismic Pangolin; Defeat Seismic Pangolin | 1 weapon skill point, random find, 5 levels, 9 oath coin |
+| Magma Colossus | Find the arena of the Magma Colossus; Defeat Magma Colossus | 1 weapon skill point, random find, 5 levels, 12 oath coin |
+| Salamander Queen | Find the arena of the Salamander Queen; Defeat Salamander Queen | 1 weapon skill point, random find, 5 levels, 12 oath coin |
+| Storm Dragon | Find the arena of the Storm Dragon; Defeat Storm Dragon | 1 weapon skill point, random find, 5 levels, 12 oath coin |
+| Taiko Oni | Find the arena of the Taiko Oni; Defeat Taiko Oni | 1 weapon skill point, random find, 5 levels, 15 oath coin |
+| Mist Ronin | Find the arena of the Mist Ronin; Defeat Mist Ronin | 1 weapon skill point, random find, 5 levels, 15 oath coin |
+| Mist Kitsune | Find the arena of the Mist Kitsune; Defeat Mist Kitsune | 1 weapon skill point, random find, 5 levels, 15 oath coin |
+| Lich King | Find the arena of the Lich King; Defeat Lich King | 1 weapon skill point, random find, 5 levels, 18 oath coin |
+| Void Cube | Find the arena of the Void Cube; Defeat Void Cube | 1 weapon skill point, random find, 5 levels, 18 oath coin |
+| Still Custodian | Find the arena of the Still Custodian; Defeat Still Custodian | 1 weapon skill point, random find, 5 levels, 18 oath coin |
+| Void Monk | Find the arena of the Void Monk; Defeat Void Monk | 1 weapon skill point, random find, 5 levels, 18 oath coin |
+| Shock Asura | Find the arena of the Shock Asura; Defeat Shock Asura | 1 weapon skill point, random find, 5 levels, 24 oath coin |
+| Lady of the Blizzard | Find the arena of the Lady of the Blizzard; Defeat Lady of the Blizzard | 1 weapon skill point, random find, 5 levels, 24 oath coin |

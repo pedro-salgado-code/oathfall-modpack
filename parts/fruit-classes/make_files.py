@@ -1,0 +1,86 @@
+"""Makes the files of the fruit version, as an overlay on the released pack.
+Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder>
+Run gen.py and then parts/quests/build_quests.py first."""
+import json, re, shutil, sys, zipfile
+from pathlib import Path
+here = Path(__file__).parent.resolve()
+base, jar, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+quests = here.parent / "quests"
+BOOK = "config/ftbquests/quests"
+shutil.rmtree(out, ignore_errors=True)
+
+def put(rel, text):
+    f = out / rel; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(text)
+
+def block(text, title):
+    """Start and end of the mission with this title in a chapter."""
+    i = text.index(f'title: "{title}"')
+    return text.rindex("\n\t\t{\n", 0, i) + 1, text.index("\n\t\t}", i) + 4
+
+def mission(src, name, change):
+    a, b = block(src, name)
+    q = src[a:b]
+    for key in ("title", "icon", "subtitle"):
+        if key in change: q = re.sub(rf'^\t\t\t{key}: ".*"$', lambda m: f'\t\t\t{key}: {json.dumps(change[key])}', q, count=1, flags=re.M)
+    lines = "".join(f"\t\t\t\t{json.dumps(l)}\n" for l in change["text"])
+    q = re.sub(r"description: \[\n.*?\n\t\t\t\]", lambda m: f"description: [\n{lines}\t\t\t]", q, count=1, flags=re.S)
+    task_id = re.search(r'tasks: \[\n\t\t\t\t\{\n\t\t\t\t\tid: "(\w+)"', q)[1]   # saved progress hangs on this id
+    body = "".join(f"\t\t\t\t\t{k}: {json.dumps(v)}\n" for k, v in change["task"].items())
+    q = re.sub(r"tasks: \[\n.*?\n\t\t\t\]", lambda m: f'tasks: [\n\t\t\t\t{{\n\t\t\t\t\tid: "{task_id}"\n{body}\t\t\t\t}}\n\t\t\t]', q, count=1, flags=re.S)
+    return src[:a] + q + src[b:]
+
+SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottle"'),
+        (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
+        (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
+        (r"1 class skill point", "1 weapon skill point"),
+        (r"runes of your choice", "experience bottles"),
+        (r"for your spell table", "for better tools"),
+        (r"your spells, and your wings", "your fruit's moves, and your wings")]
+
+for f in sorted((base / BOOK).rglob("*.snbt")):
+    rel = f.relative_to(base); old = text = f.read_text()
+    for a, b in SWAP: text = re.sub(a, b, text)
+    if f.name == "getting_started.snbt":
+        text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="minecraft:golden_apple", subtitle="Your fruit is your class",
+            text=["Type &e/fruit&r in the chat and click one of the thirteen. It is your class for the whole journey.",
+                  "", "Press &eX&r to switch it on, then the number keys for your moves. Hold &eI&r to charge energy. &eZ&r locks on to an enemy.",
+                  "", "You start with two moves. Every two different bosses give you one more, and a complete fruit brings its own weapon."],
+            task={"type": "advancement", "title": "Choose a fruit", "icon": "minecraft:golden_apple", "advancement": "oathfall:fruit_chosen", "criterion": ""}))
+    if f.name == "act_1_side.snbt":
+        text = mission(text, "Runes for your spells", dict(title="Know your fruit", icon="minecraft:experience_bottle",
+            text=["When you press a move key, a line above the hotbar says how it works: press once, hold, or press again.",
+                  "", "Try each of your moves once on a zombie, then tick this."],
+            task={"type": "checkmark", "title": "I tried my moves"}))
+    if text != old: put(rel, text)
+
+# The new tab, its group and the compass places come from the quest sources
+for rel in (f"{BOOK}/chapters/fruit_bosses.snbt", f"{BOOK}/chapter_groups.snbt"): put(rel, (quests / rel).read_text())
+compass = (base / "kubejs/server_scripts/quest_compass.js").read_text()
+built = (quests / "kubejs/server_scripts/quest_compass.js").read_text()
+places = json.JSONDecoder().raw_decode(built[built.index("const QUEST_PLACES = ") + 21:])[0]
+extra = "".join(f"  {json.dumps(k)}: {json.dumps(v)},\n" for k, v in places.items() if k.startswith("fruit_"))
+put("kubejs/server_scripts/quest_compass.js", compass.replace("const QUEST_PLACES = {\n", "const QUEST_PLACES = {\n" + extra, 1))
+put("kubejs/server_scripts/oathfall_fruits.js", (here / "kubejs/server_scripts/oathfall_fruits.js").read_text())
+
+# The class skill tree and the spell scrolls go
+pack = "config/openloader/data/fruit_classes"
+put(f"{pack}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description": "Fruit classes"}}))
+put(f"{pack}/data/skill_tree_rpgs/puffish_skills/config.json", json.dumps({"version": 3, "categories": ["weapon_skills"]}))
+put(f"{pack}/data/oathfall/advancements/fruit_chosen.json", json.dumps({"criteria": {"chosen": {"trigger": "minecraft:impossible"}}}))
+scrolls = json.loads((base / "config/rpg_series/loot_scrolls_v2.json").read_text())
+scrolls["injectors"] = {}
+put("config/rpg_series/loot_scrolls_v2.json", json.dumps(scrolls, indent=1))
+# Arenas closer together and in more kinds of land, so a mission is not thousands of blocks away
+ARENAS = {"mimo": "swamp dark_forest forest", "oni_taiko": "flower_forest meadow plains", "ronin_bruma": "sparse_jungle mangrove_swamp", "kitsune_niebla": "taiga",
+          "rey_liche": "forest", "asura_choque": "savanna", "dama_ventisca": "snowy_plains snowy_taiga", "cubo_vacio": "sunflower_plains",
+          "monje_vacio": "windswept_hills forest plains"}
+mod = zipfile.ZipFile(next((base / "mods").glob("spmovesets*.jar")))
+for n in mod.namelist():
+    if not n.startswith("data/spmovesets/worldgen/structure_set/arena_"): continue
+    data = json.loads(mod.read(n)); data["placement"] |= {"spacing": 22, "separation": 8}
+    put(f"{pack}/{n}", json.dumps(data))
+for name, biomes in ARENAS.items():
+    put(f"{pack}/data/spmovesets/tags/worldgen/biome/has_structure/arena_{name}.json", json.dumps({"replace": False, "values": ["minecraft:" + b for b in biomes.split()]}))
+put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
+(out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
+print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))

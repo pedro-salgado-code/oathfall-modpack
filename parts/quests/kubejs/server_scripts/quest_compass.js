@@ -1265,6 +1265,132 @@ const QUEST_PLACES = {
    "threateningly_mobs:saintpalace"
   ],
   "dim": "threateningly_mobs:distortion_dimension"
+ },
+ "fruit_mimo": {
+  "name": "the arena of the Mime",
+  "ids": [
+   "spmovesets:arena_mimo"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_bufon_pirotecnico": {
+  "name": "the arena of the Pyrotechnic Jester",
+  "ids": [
+   "spmovesets:arena_bufon_pirotecnico"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_ent_ancestral": {
+  "name": "the arena of the Ancient Ent",
+  "ids": [
+   "spmovesets:arena_ent_ancestral"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_ciervo_glacial": {
+  "name": "the arena of the Glacial Stag",
+  "ids": [
+   "spmovesets:arena_ciervo_glacial"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_mantis_orquidea": {
+  "name": "the arena of the Orchid Mantis",
+  "ids": [
+   "spmovesets:arena_mantis_orquidea"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_pangolin_sismico": {
+  "name": "the arena of the Seismic Pangolin",
+  "ids": [
+   "spmovesets:arena_pangolin_sismico"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_coloso_magma": {
+  "name": "the arena of the Magma Colossus",
+  "ids": [
+   "spmovesets:arena_coloso_magma"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_salamandra_reina": {
+  "name": "the arena of the Salamander Queen",
+  "ids": [
+   "spmovesets:arena_salamandra_reina"
+  ],
+  "dim": "minecraft:the_nether"
+ },
+ "fruit_wyvern_tormenta": {
+  "name": "the arena of the Storm Dragon",
+  "ids": [
+   "spmovesets:arena_wyvern_tormenta"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_oni_taiko": {
+  "name": "the arena of the Taiko Oni",
+  "ids": [
+   "spmovesets:arena_oni_taiko"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_ronin_bruma": {
+  "name": "the arena of the Mist Ronin",
+  "ids": [
+   "spmovesets:arena_ronin_bruma"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_kitsune_niebla": {
+  "name": "the arena of the Mist Kitsune",
+  "ids": [
+   "spmovesets:arena_kitsune_niebla"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_rey_liche": {
+  "name": "the arena of the Lich King",
+  "ids": [
+   "spmovesets:arena_rey_liche"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_cubo_vacio": {
+  "name": "the arena of the Void Cube",
+  "ids": [
+   "spmovesets:arena_cubo_vacio"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_custodio_inmovil": {
+  "name": "the arena of the Still Custodian",
+  "ids": [
+   "spmovesets:arena_custodio_inmovil"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_monje_vacio": {
+  "name": "the arena of the Void Monk",
+  "ids": [
+   "spmovesets:arena_monje_vacio"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_asura_choque": {
+  "name": "the arena of the Shock Asura",
+  "ids": [
+   "spmovesets:arena_asura_choque"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_dama_ventisca": {
+  "name": "the arena of the Lady of the Blizzard",
+  "ids": [
+   "spmovesets:arena_dama_ventisca"
+  ],
+  "dim": "minecraft:overworld"
  }
 }
 

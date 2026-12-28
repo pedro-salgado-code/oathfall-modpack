@@ -1,0 +1,254 @@
+# Written by parts/fruit-classes/gen.py
+
+[[quest]]
+id = "fruit_mimo"
+act = 1
+title = "The Mime"
+icon = "minecraft:white_wool"
+place = "spmovesets:arena_mimo"
+place_name = "the arena of the Mime"
+boss = "spmovesets:mimo"
+boss_name = "The Mime"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_bufon_pirotecnico"
+act = 1
+title = "Pyrotechnic Jester"
+icon = "minecraft:firework_rocket"
+place = "spmovesets:arena_bufon_pirotecnico"
+place_name = "the arena of the Pyrotechnic Jester"
+boss = "spmovesets:bufon_pirotecnico"
+boss_name = "Pyrotechnic Jester"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_ent_ancestral"
+act = 1
+title = "Ancient Ent"
+icon = "minecraft:oak_log"
+place = "spmovesets:arena_ent_ancestral"
+place_name = "the arena of the Ancient Ent"
+boss = "spmovesets:ent_ancestral"
+boss_name = "Ancient Ent"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_ciervo_glacial"
+act = 2
+title = "Glacial Stag"
+icon = "minecraft:blue_ice"
+place = "spmovesets:arena_ciervo_glacial"
+place_name = "the arena of the Glacial Stag"
+boss = "spmovesets:ciervo_glacial"
+boss_name = "Glacial Stag"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_mantis_orquidea"
+act = 2
+title = "Orchid Mantis"
+icon = "minecraft:pink_tulip"
+place = "spmovesets:arena_mantis_orquidea"
+place_name = "the arena of the Orchid Mantis"
+boss = "spmovesets:mantis_orquidea"
+boss_name = "Orchid Mantis"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_pangolin_sismico"
+act = 2
+title = "Seismic Pangolin"
+icon = "minecraft:pointed_dripstone"
+place = "spmovesets:arena_pangolin_sismico"
+place_name = "the arena of the Seismic Pangolin"
+boss = "spmovesets:pangolin_sismico"
+boss_name = "Seismic Pangolin"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_coloso_magma"
+act = 3
+title = "Magma Colossus"
+icon = "minecraft:magma_block"
+place = "spmovesets:arena_coloso_magma"
+place_name = "the arena of the Magma Colossus"
+boss = "spmovesets:coloso_magma"
+boss_name = "Magma Colossus"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_salamandra_reina"
+act = 3
+title = "Salamander Queen"
+icon = "minecraft:blaze_powder"
+place = "spmovesets:arena_salamandra_reina"
+place_name = "the arena of the Salamander Queen"
+boss = "spmovesets:salamandra_reina"
+dim = "minecraft:the_nether"
+boss_name = "Salamander Queen"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_wyvern_tormenta"
+act = 3
+title = "Storm Dragon"
+icon = "minecraft:lightning_rod"
+place = "spmovesets:arena_wyvern_tormenta"
+place_name = "the arena of the Storm Dragon"
+boss = "spmovesets:dragon_tormenta"
+boss_name = "Storm Dragon"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_oni_taiko"
+act = 4
+title = "Taiko Oni"
+icon = "minecraft:note_block"
+place = "spmovesets:arena_oni_taiko"
+place_name = "the arena of the Taiko Oni"
+boss = "spmovesets:oni_taiko"
+boss_name = "Taiko Oni"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_ronin_bruma"
+act = 4
+title = "Mist Ronin"
+icon = "minecraft:iron_sword"
+place = "spmovesets:arena_ronin_bruma"
+place_name = "the arena of the Mist Ronin"
+boss = "spmovesets:ronin_bruma"
+boss_name = "Mist Ronin"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_kitsune_niebla"
+act = 4
+title = "Mist Kitsune"
+icon = "minecraft:sweet_berries"
+place = "spmovesets:arena_kitsune_niebla"
+place_name = "the arena of the Mist Kitsune"
+boss = "spmovesets:kitsune_niebla"
+boss_name = "Mist Kitsune"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_rey_liche"
+act = 5
+title = "Lich King"
+icon = "minecraft:wither_skeleton_skull"
+place = "spmovesets:arena_rey_liche"
+place_name = "the arena of the Lich King"
+boss = "spmovesets:rey_liche"
+boss_name = "Lich King"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_cubo_vacio"
+act = 5
+title = "Void Cube"
+icon = "minecraft:obsidian"
+place = "spmovesets:arena_cubo_vacio"
+place_name = "the arena of the Void Cube"
+boss = "spmovesets:cubo_vacio"
+boss_name = "Void Cube"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_custodio_inmovil"
+act = 5
+title = "Still Custodian"
+icon = "minecraft:lodestone"
+place = "spmovesets:arena_custodio_inmovil"
+place_name = "the arena of the Still Custodian"
+boss = "spmovesets:custodio_inmovil"
+boss_name = "Still Custodian"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_monje_vacio"
+act = 5
+title = "Void Monk"
+icon = "minecraft:ender_pearl"
+place = "spmovesets:arena_monje_vacio"
+place_name = "the arena of the Void Monk"
+boss = "spmovesets:monje_vacio"
+boss_name = "Void Monk"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_asura_choque"
+act = 6
+title = "Shock Asura"
+icon = "minecraft:copper_block"
+place = "spmovesets:arena_asura_choque"
+place_name = "the arena of the Shock Asura"
+boss = "spmovesets:asura_choque"
+boss_name = "Shock Asura"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_dama_ventisca"
+act = 6
+title = "Lady of the Blizzard"
+icon = "minecraft:snow_block"
+place = "spmovesets:arena_dama_ventisca"
+place_name = "the arena of the Lady of the Blizzard"
+boss = "spmovesets:dama_ventisca"
+boss_name = "Lady of the Blizzard"
+skill_point = "weapon"
+text = """
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+"""

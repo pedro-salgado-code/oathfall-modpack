@@ -37,7 +37,7 @@ quests, ACT = {}, {}
 for c in acts:
     for q in c["quest"]:
         if q["id"] in quests: raise SystemExit("two quests are called " + q["id"])
-        if c.get("act", 0) <= LAST: quests[q["id"]] = q; ACT[q["id"]] = c.get("act", 0)
+        if q.get("act", c.get("act", 0)) <= LAST: quests[q["id"]] = q; ACT[q["id"]] = q.get("act", c.get("act", 0))
 
 # source/layout.toml puts the missions into tabs. Its head explains the rows.
 LAYOUT = tomllib.loads((here / "source/layout.toml").read_text())

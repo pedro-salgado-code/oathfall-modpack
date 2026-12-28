@@ -164,3 +164,16 @@ icon = "minecraft:beacon"
 rows = ["great_set > legendary_weapon . ignitium . beacon", "slayer_6 . cataclysmfarer . adventuring_time", "sky_dive . netherite_hoe . bullseye . portrait"]
 labels = ["Gear", "Challenges", "Silly ideas"]
 needs = { ignitium = ["ignis"], cataclysmfarer = ["ignis"] }
+
+[[group]]
+title = "Fruit Bosses"
+icon = "minecraft:golden_apple"
+
+[[tab]]
+file = "fruit_bosses"
+group = "Fruit Bosses"
+title = "Fruit Bosses"
+goal = "Arenas of the fruit world, one row per act. Each new pair of bosses can give you a move."
+icon = "minecraft:golden_apple"
+rows = ["fruit_mimo . fruit_bufon_pirotecnico . fruit_ent_ancestral", "fruit_ciervo_glacial . fruit_mantis_orquidea . fruit_pangolin_sismico", "fruit_coloso_magma . fruit_salamandra_reina . fruit_wyvern_tormenta", "fruit_oni_taiko . fruit_ronin_bruma . fruit_kitsune_niebla", "fruit_rey_liche . fruit_cubo_vacio . fruit_custodio_inmovil . fruit_monje_vacio", "fruit_asura_choque . fruit_dama_ventisca"]
+labels = ["Act 1", "Act 2", "Act 3", "Act 4", "Act 5", "Act 6"]

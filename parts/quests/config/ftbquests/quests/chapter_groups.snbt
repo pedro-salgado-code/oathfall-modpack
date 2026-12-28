@@ -30,5 +30,10 @@
 			title: "Act 6: The Last Hunt"
 			icon: "netherman:azazel_trophy"
 		}
+		{
+			id: "2B17592E59120DEF"
+			title: "Fruit Bosses"
+			icon: "minecraft:golden_apple"
+		}
 	]
 }

@@ -1,9 +1,20 @@
 // Your fruit is your class. Pick one with /fruit, earn more moves by beating act bosses.
 const FRUITS = {
-  nowy: { name: 'Nowy (frost)', moves: 7 },
-  pyro: { name: 'Pyro (fire)', moves: 7 },
-  zyra: { name: 'Zyra (brawler)', moves: 6 }
+  nowy: { name: 'Nowy, frost', moves: 7, weapon: 'spmovesets:lanza_glacial' },
+  pyro: { name: 'Pyro, fire', moves: 7, weapon: 'spmovesets:colmillo_salamandra' },
+  lectro: { name: 'Lectro, lightning', moves: 6, weapon: 'spmovesets:baston_tesla' },
+  nebu: { name: 'Nebu, mist', moves: 6, weapon: 'spmovesets:katana_niebla' },
+  zyra: { name: 'Zyra, brawler', moves: 6, weapon: 'spmovesets:pulseras_choque' },
+  atsu: { name: 'Atsu, gravity', moves: 6, weapon: 'spmovesets:mazo_gravitatorio' },
+  ope: { name: 'Ope, space surgeon', moves: 7, weapon: 'spmovesets:nodachi_cirujano' },
+  sonna: { name: 'Sonna, rhythm blades', moves: 7, weapon: 'spmovesets:cuchillas_festival' },
+  nita: { name: 'Nita, stars', moves: 7, weapon: 'spmovesets:aro_zodiacal' },
+  vita: { name: 'Vita, nature summoner', moves: 6, weapon: 'spmovesets:baculo_arbol' },
+  fryda: { name: 'Fryda, film speedster', moves: 6, weapon: 'spmovesets:estoque_celuloide' },
+  goddy: { name: 'Goddy, light spears', moves: 7, weapon: 'spmovesets:lanza_serafin' },
+  darky: { name: 'Darky, shadow summoner', moves: 7, weapon: 'spmovesets:guadana_heraldo' },
 }
+const FRUIT_BOSSES = ["spmovesets:mimo", "spmovesets:bufon_pirotecnico", "spmovesets:ent_ancestral", "spmovesets:ciervo_glacial", "spmovesets:mantis_orquidea", "spmovesets:pangolin_sismico", "spmovesets:coloso_magma", "spmovesets:salamandra_reina", "spmovesets:dragon_tormenta", "spmovesets:oni_taiko", "spmovesets:ronin_bruma", "spmovesets:kitsune_niebla", "spmovesets:rey_liche", "spmovesets:cubo_vacio", "spmovesets:custodio_inmovil", "spmovesets:monje_vacio", "spmovesets:asura_choque", "spmovesets:dama_ventisca"]
 const START_MOVES = 2        // moves you have on choosing
 const BOSSES_PER_MOVE = 2    // different act bosses for each further move, so all are yours around the end of Act 2
 const ACT_BOSSES = ["mowziesmobs:umvuthi", "mowziesmobs:frostmaw", "cataclysm:amethyst_crab", "legendary_monsters:mossy_golem", "legendary_monsters:overgrown_colossus", "mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:sculptor", "legendary_monsters:dune_sentinel", "legendary_monsters:frostbitten_golem", "legendary_monsters:cloud_golem", "block_factorys_bosses:yeti", "block_factorys_bosses:sandworm", "monsterexpansion:ignathos", "cataclysm:coralssus", "block_factorys_bosses:infernal_dragon", "threateningly_mobs:ferox_death_worm", "legendary_monsters:lava_eater", "legendary_monsters:skeletosaurus", "legendary_monsters:warped_fungussus", "legendary_monsters:withered_abomination", "netherman:gilded_golem", "aether:slider", "aether:valkyrie_queen", "aether:sun_spirit", "minecraft:wither", "cataclysm:wadjet", "block_factorys_bosses:underworld_knight", "legendary_monsters:beheaded_knight", "legendary_monsters:resurrected_knight", "legendary_monsters:posessed_paladin", "legendary_monsters:ancient_guardian", "block_factorys_bosses:kraken", "monsterexpansion:skrythe", "monsterexpansion:rakoth", "eeeabsmobs:nameless_guardian", "eeeabsmobs:relic_annihilator", "eeeabsmobs:immortal", "cataclysm:aptrgangr", "deeperdarker:stalker", "minecraft:warden", "ydtwo:twisted_warden", "threateningly_mobs:terra_dragon_re", "threateningly_mobs:the_inferno", "threateningly_mobs:ferox_iceworm", "minecraft:ender_dragon", "legendary_monsters:shulker_mimic", "legendary_monsters:endersent", "legendary_monsters:annihilation_pursuer", "monsterexpansion:rhyza", "monsterexpansion:leivekilth", "cataclysm:ender_golem", "cataclysm:the_harbinger", "cataclysm:netherite_monstrosity", "eeeabsmobs:realm_warden", "cataclysm:ender_guardian", "threateningly_mobs:titan_rabbit_re", "threateningly_mobs:abyss_fang", "cataclysm:the_prowler", "cataclysm:kobolediator", "cataclysm:clawdian", "netherman:bell_guardian", "cataclysm:ancient_remnant", "cataclysm:maledictus", "cataclysm:the_leviathan", "cataclysm:scylla", "legendary_monsters:the_obliterator", "netherman:azazel", "netherman:azazel_human", "cataclysm:ignis", "threateningly_mobs:corrupted_heroicsoul", "threateningly_mobs:hypocritical_saint"]
@@ -29,6 +40,12 @@ function fruitApply(player) {
   const moves = fruitMoves(player, fruit)
   run('advancement grant ' + who + ' only spmovesets:' + fruit)
   for (let i = 1; i <= moves; i++) run('advancement grant ' + who + ' only spmovesets:' + fruit + '_ab' + i)
+  run('advancement grant ' + who + ' only oathfall:fruit_chosen')
+  if (moves >= FRUITS[fruit].moves && player.persistentData.getString('fruit_weapon') != fruit) {
+    player.persistentData.putString('fruit_weapon', fruit)
+    player.give(FRUITS[fruit].weapon)
+    player.tell(Text.gold('Your fruit is complete. Its weapon is yours.'))
+  }
   // energy level 3, then 4 (no more leaking) from the fifth move
   for (let i = 1; i <= (moves >= 5 ? 4 : 3); i++) run('advancement grant ' + who + ' only spmovesets:energylvl' + i)
 }
@@ -39,11 +56,12 @@ function fruitMenu(player) {
 
 PlayerEvents.loggedIn(event => {
   if (!String(event.player.persistentData.getString('fruit'))) fruitMenu(event.player)
+  else fruitApply(event.player)   // brings a fruit chosen in an earlier version up to date
 })
 
 EntityEvents.death(event => {
   const id = String(event.entity.type)
-  if (ACT_BOSSES.indexOf(id) < 0) return
+  if (ACT_BOSSES.indexOf(id) < 0 && FRUIT_BOSSES.indexOf(id) < 0) return
   event.server.players.filter(p => p.level.dimension == event.entity.level.dimension && p.distanceToEntitySqr(event.entity) < 4096).forEach(p => {
     const fruit = String(p.persistentData.getString('fruit'))
     const beaten = fruitBosses(p)
@@ -70,7 +88,7 @@ ServerEvents.commandRegistry(event => {
       if (old && !ctx.source.hasPermission(2)) { player.tell('You already have a fruit. An operator can change it.'); return 0 }
       player.persistentData.putString('fruit', fruit)
       fruitApply(player)
-      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. Press X to switch the fruit on, then 1 to ' + fruitMoves(player, fruit) + ' for your moves. Hold I to charge energy.'))
+      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. Press X to switch the fruit on, then 1 to ' + fruitMoves(player, fruit) + ' for your moves. Hold I to charge energy, Z locks on to an enemy.'))
       return 1
     })))
     // for testing: /fruit moves 7 gives that many moves; /fruit moves 0 goes back to what you earned

@@ -1,0 +1,1116 @@
+{
+	id: "14F37052FF4DCB2D"
+	group: "2B17592E59120DEF"
+	order_index: 14
+	filename: "fruit_bosses"
+	title: "Fruit Bosses"
+	icon: "minecraft:golden_apple"
+	subtitle: [
+		"Arenas of the fruit world, one row per act. Each new pair of bosses can give you a move."
+		"Start with: The Mime"
+	]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	autofocus_id: "7AE720E99A8B5117"
+	quests: [
+		{
+			id: "7AE720E99A8B5117"
+			title: "The Mime"
+			icon: "minecraft:white_wool"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mimo\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mimo next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "54387235E326C81A"
+					type: "structure"
+					title: "Find the arena of the Mime"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_mimo"
+				}
+				{
+					id: "4B3A338C8DC0A236"
+					type: "kill"
+					title: "Defeat The Mime"
+					entity: "spmovesets:mimo"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5DD1C15361CFCC1E"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "47089E08639CAC57"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "026C03C7ADAAC843"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1E244FC87AFC2F69"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "70BB31BFCED743E9"
+			title: "Pyrotechnic Jester"
+			icon: "minecraft:firework_rocket"
+			x: 2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_bufon_pirotecnico\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_bufon_pirotecnico next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "5DB864E93C12200E"
+					type: "structure"
+					title: "Find the arena of the Pyrotechnic Jester"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_bufon_pirotecnico"
+				}
+				{
+					id: "5F76E10BD61F728F"
+					type: "kill"
+					title: "Defeat Pyrotechnic Jester"
+					entity: "spmovesets:bufon_pirotecnico"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "76979B852A37063D"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "2FB79F79CD35E35C"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "316A6D04EDE928BD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "52170EA49982344D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3ECAAA985DA79F81"
+			title: "Ancient Ent"
+			icon: "minecraft:oak_log"
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ent_ancestral\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ent_ancestral next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"04E9C0DB87E7EEBB"
+			]
+			tasks: [
+				{
+					id: "34D1F19B5ECA7270"
+					type: "structure"
+					title: "Find the arena of the Ancient Ent"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_ent_ancestral"
+				}
+				{
+					id: "675507A179C013A5"
+					type: "kill"
+					title: "Defeat Ancient Ent"
+					entity: "spmovesets:ent_ancestral"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0A94B1B248FB3239"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "43DFEBC14CBF8CA2"
+					type: "random"
+					table_id: 4164088554368628548L
+				}
+				{
+					id: "230DADF856D1E93E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "25F296A21F160B0A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "1E16C5B2720E7D32"
+			title: "Glacial Stag"
+			icon: "minecraft:blue_ice"
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ciervo_glacial\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ciervo_glacial next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "41A497E36FAEB822"
+					type: "structure"
+					title: "Find the arena of the Glacial Stag"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_ciervo_glacial"
+				}
+				{
+					id: "7992ED621161E32D"
+					type: "kill"
+					title: "Defeat Glacial Stag"
+					entity: "spmovesets:ciervo_glacial"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7C7147B49A485F78"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "7AFD7D24F07CAE6B"
+					type: "random"
+					table_id: 7428213974533820673L
+				}
+				{
+					id: "0265DD140C1006CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "19A0E07B649BDCB6"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 9
+				}
+			]
+		}
+		{
+			id: "357B306A1574B9ED"
+			title: "Orchid Mantis"
+			icon: "minecraft:pink_tulip"
+			x: 2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mantis_orquidea\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mantis_orquidea next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "16A257C384F422B3"
+					type: "structure"
+					title: "Find the arena of the Orchid Mantis"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_mantis_orquidea"
+				}
+				{
+					id: "581F1E51EE4FDD5E"
+					type: "kill"
+					title: "Defeat Orchid Mantis"
+					entity: "spmovesets:mantis_orquidea"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "45120A63630441EE"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "02BB2629DF11894E"
+					type: "random"
+					table_id: 7428213974533820673L
+				}
+				{
+					id: "689F7C113E856D39"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "66AFE93D68CBBE24"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 9
+				}
+			]
+		}
+		{
+			id: "466E16DDFE5F3EC4"
+			title: "Seismic Pangolin"
+			icon: "minecraft:pointed_dripstone"
+			x: 5.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_pangolin_sismico\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_pangolin_sismico next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"5625B3A852FAB433"
+			]
+			tasks: [
+				{
+					id: "6737F28999C34573"
+					type: "structure"
+					title: "Find the arena of the Seismic Pangolin"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_pangolin_sismico"
+				}
+				{
+					id: "143A3074AF2ABDEA"
+					type: "kill"
+					title: "Defeat Seismic Pangolin"
+					entity: "spmovesets:pangolin_sismico"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "351261422B6E1D48"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "02ACFBDB4B5859BC"
+					type: "random"
+					table_id: 7428213974533820673L
+				}
+				{
+					id: "1A1C4A1592227784"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5CB9B8BEBDB1306C"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 9
+				}
+			]
+		}
+		{
+			id: "05613C6563224DDB"
+			title: "Magma Colossus"
+			icon: "minecraft:magma_block"
+			x: 0.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_coloso_magma\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_coloso_magma next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "47C69EE0CC786BBF"
+					type: "structure"
+					title: "Find the arena of the Magma Colossus"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_coloso_magma"
+				}
+				{
+					id: "1544DE6D069C468E"
+					type: "kill"
+					title: "Defeat Magma Colossus"
+					entity: "spmovesets:coloso_magma"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "71AD4FCE3D0A0F6A"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "3B7C38DD2B015FC0"
+					type: "random"
+					table_id: 7025026043269609404L
+				}
+				{
+					id: "635FF183F06C2134"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4460F35DA4DF6064"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "09CF491E2E1E99AC"
+			title: "Salamander Queen"
+			icon: "minecraft:blaze_powder"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_salamandra_reina\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_salamandra_reina next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "125A44D074CBF2CA"
+					type: "structure"
+					title: "Find the arena of the Salamander Queen"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_salamandra_reina"
+				}
+				{
+					id: "42422444E44D0BA0"
+					type: "kill"
+					title: "Defeat Salamander Queen"
+					entity: "spmovesets:salamandra_reina"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "21492BED381F41DC"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "4BC504E4E25A7BF5"
+					type: "random"
+					table_id: 7025026043269609404L
+				}
+				{
+					id: "2DCDABE42DC44C6B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "78914EF9A3D05564"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "229F1C9E8197ACE2"
+			title: "Storm Dragon"
+			icon: "minecraft:lightning_rod"
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_wyvern_tormenta\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_wyvern_tormenta next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"4B444E4978974855"
+			]
+			tasks: [
+				{
+					id: "324C856DEC30F322"
+					type: "structure"
+					title: "Find the arena of the Storm Dragon"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_wyvern_tormenta"
+				}
+				{
+					id: "23773A1BDFB14060"
+					type: "kill"
+					title: "Defeat Storm Dragon"
+					entity: "spmovesets:dragon_tormenta"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "21CA782C35D5EE2F"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "15ACEC921734CD88"
+					type: "random"
+					table_id: 7025026043269609404L
+				}
+				{
+					id: "0076676CD26F1506"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "465AFE5EC1402B2A"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "57DB65727D81DCAF"
+			title: "Taiko Oni"
+			icon: "minecraft:note_block"
+			x: 0.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_oni_taiko\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_oni_taiko next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "18FBD40EE1DD99AA"
+					type: "structure"
+					title: "Find the arena of the Taiko Oni"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_oni_taiko"
+				}
+				{
+					id: "3986D373126C0452"
+					type: "kill"
+					title: "Defeat Taiko Oni"
+					entity: "spmovesets:oni_taiko"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3A98C559DEEAE578"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "653B7E56FECE7B55"
+					type: "random"
+					table_id: 6930184015548432761L
+				}
+				{
+					id: "6DE122BD1788B4AF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2E03B5D797E2458D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 15
+				}
+			]
+		}
+		{
+			id: "093791203445E84F"
+			title: "Mist Ronin"
+			icon: "minecraft:iron_sword"
+			x: 2.5d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ronin_bruma\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ronin_bruma next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "028A2B1DE68095CB"
+					type: "structure"
+					title: "Find the arena of the Mist Ronin"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_ronin_bruma"
+				}
+				{
+					id: "7BABAFD1E1CFE217"
+					type: "kill"
+					title: "Defeat Mist Ronin"
+					entity: "spmovesets:ronin_bruma"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6D2FEB7B4D0392A5"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "7A02B6CBE8CE7AF5"
+					type: "random"
+					table_id: 6930184015548432761L
+				}
+				{
+					id: "44441546DF13D1C7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "477AD7A7DBA2731B"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 15
+				}
+			]
+		}
+		{
+			id: "60B1DDE4A10C6015"
+			title: "Mist Kitsune"
+			icon: "minecraft:sweet_berries"
+			x: 5.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_kitsune_niebla\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_kitsune_niebla next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0C612FB3A301557B"
+			]
+			tasks: [
+				{
+					id: "1DB3C05E798E9009"
+					type: "structure"
+					title: "Find the arena of the Mist Kitsune"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_kitsune_niebla"
+				}
+				{
+					id: "67C40946153E7766"
+					type: "kill"
+					title: "Defeat Mist Kitsune"
+					entity: "spmovesets:kitsune_niebla"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "589CF53DD7201A2C"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "40216E0695A94B77"
+					type: "random"
+					table_id: 6930184015548432761L
+				}
+				{
+					id: "1CA5B17508609B81"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "34A16FA9B636A719"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 15
+				}
+			]
+		}
+		{
+			id: "7B131B843EBE516E"
+			title: "Lich King"
+			icon: "minecraft:wither_skeleton_skull"
+			x: 0.0d
+			y: 10.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_rey_liche\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_rey_liche next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "6192EBFA2A8CC463"
+					type: "structure"
+					title: "Find the arena of the Lich King"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_rey_liche"
+				}
+				{
+					id: "0B67580CC1EB9E90"
+					type: "kill"
+					title: "Defeat Lich King"
+					entity: "spmovesets:rey_liche"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4F75D9FE54E2DBD2"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "071CA39C4811F0E0"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "4FE02EE254369E08"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6B5A8465FA3C2E4D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "1617E52A34FA87F9"
+			title: "Void Cube"
+			icon: "minecraft:obsidian"
+			x: 2.5d
+			y: 10.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_cubo_vacio\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_cubo_vacio next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "5A84BC84D60241C9"
+					type: "structure"
+					title: "Find the arena of the Void Cube"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_cubo_vacio"
+				}
+				{
+					id: "54DAC9CA7AD1BEB3"
+					type: "kill"
+					title: "Defeat Void Cube"
+					entity: "spmovesets:cubo_vacio"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "14A07ABEFC6D4B8C"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "5F99D48A94B6FBAB"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "32F899D43387E574"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "556F434114D0393D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "62D2611A3E9C5CC9"
+			title: "Still Custodian"
+			icon: "minecraft:lodestone"
+			x: 5.0d
+			y: 10.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_custodio_inmovil\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_custodio_inmovil next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "05B1F01096A0FC22"
+					type: "structure"
+					title: "Find the arena of the Still Custodian"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_custodio_inmovil"
+				}
+				{
+					id: "0314EDAAC7EBE6D5"
+					type: "kill"
+					title: "Defeat Still Custodian"
+					entity: "spmovesets:custodio_inmovil"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "26AEC5C34DAAC812"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "142F96DD3F85AC52"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "3A55FB219915C11F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "34A3BC977FFAB659"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "0DB68BBC756504A8"
+			title: "Void Monk"
+			icon: "minecraft:ender_pearl"
+			x: 7.5d
+			y: 10.0d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_monje_vacio\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_monje_vacio next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"0BDB247A2A76E166"
+			]
+			tasks: [
+				{
+					id: "244FAD69673D444A"
+					type: "structure"
+					title: "Find the arena of the Void Monk"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_monje_vacio"
+				}
+				{
+					id: "11C4A1C20E2B61EF"
+					type: "kill"
+					title: "Defeat Void Monk"
+					entity: "spmovesets:monje_vacio"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "05FF929730B02D10"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "44C8D238493A0DA6"
+					type: "random"
+					table_id: 5351629543122017781L
+				}
+				{
+					id: "542C6C9DB9366901"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3D4FE6B851752DD8"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 18
+				}
+			]
+		}
+		{
+			id: "5EFF1BD7948121DD"
+			title: "Shock Asura"
+			icon: "minecraft:copper_block"
+			x: 0.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_asura_choque\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_asura_choque next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "1650C595CD91FD8A"
+					type: "structure"
+					title: "Find the arena of the Shock Asura"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_asura_choque"
+				}
+				{
+					id: "65AD74AEA5864A48"
+					type: "kill"
+					title: "Defeat Shock Asura"
+					entity: "spmovesets:asura_choque"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "59464B72BE5C7D17"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "201D21B0B8B1AF79"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "51F9A38DD652907D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "69B819C46EF811DD"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "25893D1870C7F4E4"
+			title: "Lady of the Blizzard"
+			icon: "minecraft:snow_block"
+			x: 2.5d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_dama_ventisca\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_dama_ventisca next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "72F7ADA150530130"
+					type: "structure"
+					title: "Find the arena of the Lady of the Blizzard"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:arena_dama_ventisca"
+				}
+				{
+					id: "5D655FE4327604C8"
+					type: "kill"
+					title: "Defeat Lady of the Blizzard"
+					entity: "spmovesets:dama_ventisca"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7B497C7EC1D149E1"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "3DEB6456B7CEB2E2"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "2F8F5FE2CDE2152C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6A36AB00FAA14D68"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 24
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+}

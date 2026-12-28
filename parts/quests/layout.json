@@ -3655,5 +3655,202 @@
    }
   ],
   "doors": []
+ },
+ "fruit_bosses": {
+  "group": "Fruit Bosses",
+  "title": "Fruit Bosses",
+  "goal": "Arenas of the fruit world, one row per act. Each new pair of bosses can give you a move.",
+  "start": "fruit_mimo",
+  "labels": [
+   {
+    "text": "Act 1",
+    "y": 0.0
+   },
+   {
+    "text": "Act 2",
+    "y": 2.5
+   },
+   {
+    "text": "Act 3",
+    "y": 5.0
+   },
+   {
+    "text": "Act 4",
+    "y": 7.5
+   },
+   {
+    "text": "Act 5",
+    "y": 10.0
+   },
+   {
+    "text": "Act 6",
+    "y": 12.5
+   }
+  ],
+  "missions": [
+   {
+    "id": "fruit_mimo",
+    "title": "The Mime",
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_bufon_pirotecnico",
+    "title": "Pyrotechnic Jester",
+    "x": 2.5,
+    "y": 0.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_ent_ancestral",
+    "title": "Ancient Ent",
+    "x": 5.0,
+    "y": 0.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_ciervo_glacial",
+    "title": "Glacial Stag",
+    "x": 0.0,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_mantis_orquidea",
+    "title": "Orchid Mantis",
+    "x": 2.5,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_pangolin_sismico",
+    "title": "Seismic Pangolin",
+    "x": 5.0,
+    "y": 2.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_coloso_magma",
+    "title": "Magma Colossus",
+    "x": 0.0,
+    "y": 5.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_salamandra_reina",
+    "title": "Salamander Queen",
+    "x": 2.5,
+    "y": 5.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_wyvern_tormenta",
+    "title": "Storm Dragon",
+    "x": 5.0,
+    "y": 5.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_oni_taiko",
+    "title": "Taiko Oni",
+    "x": 0.0,
+    "y": 7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_ronin_bruma",
+    "title": "Mist Ronin",
+    "x": 2.5,
+    "y": 7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_kitsune_niebla",
+    "title": "Mist Kitsune",
+    "x": 5.0,
+    "y": 7.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_rey_liche",
+    "title": "Lich King",
+    "x": 0.0,
+    "y": 10.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_cubo_vacio",
+    "title": "Void Cube",
+    "x": 2.5,
+    "y": 10.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_custodio_inmovil",
+    "title": "Still Custodian",
+    "x": 5.0,
+    "y": 10.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_monje_vacio",
+    "title": "Void Monk",
+    "x": 7.5,
+    "y": 10.0,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_asura_choque",
+    "title": "Shock Asura",
+    "x": 0.0,
+    "y": 12.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_dama_ventisca",
+    "title": "Lady of the Blizzard",
+    "x": 2.5,
+    "y": 12.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   }
+  ],
+  "doors": []
  }
 }
