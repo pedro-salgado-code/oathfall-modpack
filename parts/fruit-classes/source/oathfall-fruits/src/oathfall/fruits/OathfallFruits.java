@@ -33,6 +33,7 @@ import net.minecraft.world.item.ProjectileWeaponItem;
 import net.minecraft.world.item.TridentItem;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.common.Mod;
@@ -98,6 +99,7 @@ public class OathfallFruits {
     settings();
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);
+    MinecraftForge.EVENT_BUS.addListener(this::oldOffers);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, this::spare);
   }
 
@@ -122,6 +124,11 @@ public class OathfallFruits {
         * s.moveDamage * s.fruitDamage.getOrDefault(FruitUtils.getPlayerFruitType(player), 1.0);
     if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power);
     event.setAmount((float) (event.getAmount() * factor));
+  }
+
+  /** A villager from before the mage gear went may still have it in its offers. */
+  private void oldOffers(PlayerInteractEvent.EntityInteract event) {
+    if (event.getTarget() instanceof AbstractVillager villager && !villager.level().isClientSide) villager.getOffers().removeIf(offer -> Removed.is(offer.getResult()));
   }
 
   private static final Set<String> WEAPONS = Set.of("colmillo_salamandra", "lanza_glacial", "pulseras_choque", "baston_tesla", "katana_niebla",
