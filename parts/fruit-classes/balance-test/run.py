@@ -14,9 +14,7 @@ MOVES = dict(nowy=7, pyro=7, lectro=6, nebu=6, zyra=6, atsu=6, ope=7, sonna=7, n
 ACT_MOVES = {1: 3, 2: 5, 3: 7, 4: 7, 5: 7, 6: 7}   # moves earned by the time of that act's bosses
 # armor set and weapon a player has when meeting that act's bosses
 KITS = {"melee": {1: ("paladins:paladin_armor", "paladins:iron_claymore"), 2: ("rogues:berserker_armor", "paladins:diamond_claymore"),
-                  4: ("rogues:netherite_berserker_armor", "paladins:netherite_claymore"), 6: ("armory_rpgs:destroyer_armor", "arsenal:unique_claymore_1")},
-        "mage": {1: ("wizards:wizard_robe", "wizards:staff_wizard"), 2: ("wizards:fire_robe", "wizards:staff_fire"),
-                 4: ("wizards:netherite_fire_robe", "wizards:staff_netherite_fire"), 6: ("armory_rpgs:scarlet_robe", "arsenal:unique_staff_damage_1")}}
+                  4: ("rogues:netherite_berserker_armor", "paladins:netherite_claymore"), 6: ("armory_rpgs:destroyer_armor", "arsenal:unique_claymore_1")}}
 LEVELS = {1: (2, 2), 2: (3, 3), 3: (4, 4), 4: (4, 5), 5: (4, 5), 6: (4, 5)}   # protection, sharpness
 NAME = "base"
 D = game.RUN / NAME
@@ -57,7 +55,7 @@ def gear(server, act, kit):
     for slot in ("head", "chest", "legs", "feet", "mainhand"):
         item = weapon if slot == "mainhand" else f"{armor}_{slot}"
         enchant, level = ("sharpness", sharpness) if slot == "mainhand" else ("protection", protection)
-        nbt = "" if slot == "mainhand" and kit == "mage" else f'{{Enchantments:[{{id:"minecraft:{enchant}",lvl:{level}s}}]}}'
+        nbt = f'{{Enchantments:[{{id:"minecraft:{enchant}",lvl:{level}s}}]}}'
         answer = server.do(f"scaled {act} {item}{nbt}").strip()
         if not answer.startswith(item.split(":")[0]):
             raise SystemExit(f"no such item {item}: {answer}")
@@ -94,7 +92,7 @@ def dummy(server, out, acts, fruits=None, batch=14, ticks=3600, plan_of=None):
     for act in acts:
         plan = [dict(fruit=None, kit="melee", swing=True)]
         for f in wanted:
-            plan += [dict(fruit=f, kit="melee", swing=False), dict(fruit=f, kit="melee", swing=True), dict(fruit=f, kit="mage", swing=False)]
+            plan += [dict(fruit=f, kit="melee", swing=False), dict(fruit=f, kit="melee", swing=True)]
         if plan_of:
             plan = plan_of(act)
         gears = {k: gear(server, act, k) for k in KITS}
@@ -133,7 +131,8 @@ def per_move(server, out, act=3, ticks=2400):
     dummy(server, out, [act], ticks=ticks, batch=14, plan_of=lambda a: [dict(fruit=f, kit="melee", swing=False, only=k) for f, n in MOVES.items() for k in range(1, n + 1)])
 
 
-def boss(server, out, plan, ticks=12000, batch=9):
+def boss(server, out, plan, ticks=6000, batch=1):
+    # one fight at a time: the pack gives bosses more health for every player online
     for start_at in range(0, len(plan), batch):
         part = plan[start_at:start_at + batch]
         server.do("wipe"); server.do("sprint 60"); time.sleep(1); server.do("sprint 0"); server.do("wipe")

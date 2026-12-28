@@ -72,8 +72,8 @@ public class OathfallFruits {
     public double moveDamage = 1.8;
     /** And per fruit on top, to even out the thirteen. A fruit that is not listed has 1. */
     public Map<String, Double> fruitDamage = new LinkedHashMap<>(Map.ofEntries(Map.entry("NITA", 1.1), Map.entry("NEBU", 1.1),
-        Map.entry("LECTRO", 1.2), Map.entry("ZYRA", 1.2), Map.entry("SONNA", 1.3), Map.entry("DARKY", 1.3), Map.entry("VITA", 1.5), Map.entry("FRYDA", 1.5),
-        Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 1.8)));
+        Map.entry("LECTRO", 1.5), Map.entry("ZYRA", 0.85), Map.entry("SONNA", 1.5), Map.entry("DARKY", 1.3), Map.entry("VITA", 1.5), Map.entry("FRYDA", 1.5),
+        Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 2.4)));
     public boolean logHits = false;
   }
 
