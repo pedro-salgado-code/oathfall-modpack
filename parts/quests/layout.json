@@ -3849,6 +3849,42 @@
     "size": 1.75,
     "shape": "hexagon",
     "needs": []
+   },
+   {
+    "id": "fruit_ofanim",
+    "title": "Ophanim",
+    "x": 5.0,
+    "y": 12.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_serafin_caido",
+    "title": "Fallen Seraph",
+    "x": 7.5,
+    "y": 12.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_leviatan",
+    "title": "Nebula Leviathan",
+    "x": 10.0,
+    "y": 12.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
+   },
+   {
+    "id": "fruit_tejedora_estrellas",
+    "title": "Star Weaver",
+    "x": 12.5,
+    "y": 12.5,
+    "size": 1.75,
+    "shape": "hexagon",
+    "needs": []
    }
   ],
   "doors": []

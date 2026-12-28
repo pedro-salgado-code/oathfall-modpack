@@ -1,2 +1,2 @@
 {"required":true,"minVersion":"0.8","package":"oathfall.fruits.mixin","compatibilityLevel":"JAVA_17",
- "mixins":["SpellsOffMixin","OwnedDamageMixin","ArenaWorldMixin","ArenaStructureMixin"],"injectors":{"defaultRequire":1}}
+ "mixins":["SpellsOffMixin","OwnedDamageMixin","ArenaWorldMixin","ArenaStructureMixin","FreePortalMixin"],"injectors":{"defaultRequire":1}}

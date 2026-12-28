@@ -1111,6 +1111,254 @@
 				}
 			]
 		}
+		{
+			id: "0FF2BE639B276D0A"
+			title: "Ophanim"
+			icon: "minecraft:glowstone"
+			x: 5.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ofanim\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ofanim next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "49C85DF7E5BB1FC4"
+					type: "structure"
+					title: "Find the portal to the Ophanim"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:portal_ofanim"
+				}
+				{
+					id: "0DEA1B5ADE0025B6"
+					type: "kill"
+					title: "Defeat Ophanim"
+					entity: "spmovesets:ofanim"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "30351C818CC5931C"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "4368E5EF53E6C895"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "16F51DD53BDF0736"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "70A8C944C1DC70C0"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "46C0481A5C0EE940"
+			title: "Fallen Seraph"
+			icon: "minecraft:feather"
+			x: 7.5d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_serafin_caido\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_serafin_caido next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "1E73C9FD670E8B52"
+					type: "structure"
+					title: "Find the portal to the Fallen Seraph"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:portal_serafin_caido"
+				}
+				{
+					id: "4D4BC76EED163664"
+					type: "kill"
+					title: "Defeat Fallen Seraph"
+					entity: "spmovesets:serafin_caido"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7C29DEC23AF97DB3"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "60CDA5C74F45259F"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "63854BD712E294A7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "0BF350521C6A7FBC"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "2B4E0990473EBBA4"
+			title: "Nebula Leviathan"
+			icon: "minecraft:nautilus_shell"
+			x: 10.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_leviatan\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_leviatan next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "3E03DA636A39F624"
+					type: "structure"
+					title: "Find the portal to the Nebula Leviathan"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:portal_leviatan"
+				}
+				{
+					id: "7ECB42427F1A4CC2"
+					type: "kill"
+					title: "Defeat Nebula Leviathan"
+					entity: "spmovesets:leviatan"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "08F132A6979474CD"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "4BDEECC2E94BB130"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "3420AC1D5AD4B88F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "6FAAE529CADA8DDB"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "2793D9FD95535740"
+			title: "Star Weaver"
+			icon: "minecraft:nether_star"
+			x: 12.5d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.75d
+			description: [
+				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				""
+				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_tejedora_estrellas\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_tejedora_estrellas next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
+			]
+			dependencies: [
+				"6A288E541DCF757C"
+			]
+			tasks: [
+				{
+					id: "7C8C9354C625C97B"
+					type: "structure"
+					title: "Find the portal to the Star Weaver"
+					icon: "minecraft:filled_map"
+					structure: "spmovesets:portal_tejedora_estrellas"
+				}
+				{
+					id: "1BBE1E786087BBC8"
+					type: "kill"
+					title: "Defeat Star Weaver"
+					entity: "spmovesets:tejedora_estrellas"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "54D9621E129AC3BC"
+					type: "command"
+					title: "1 weapon skill point"
+					icon: "minecraft:iron_sword"
+					command: "/puffish_skills points add {p} skill_tree_rpgs:weapon_skills 1"
+					elevate_perms: true
+					silent: true
+				}
+				{
+					id: "50BD2463A5120010"
+					type: "random"
+					table_id: 8214540462011117160L
+				}
+				{
+					id: "7F37317644FA6FFA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "29CE42809401833D"
+					type: "item"
+					item: "kubejs:oath_coin"
+					count: 24
+				}
+			]
+		}
 	]
 	quest_links: [ ]
 }

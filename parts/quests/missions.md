@@ -440,3 +440,7 @@ Arenas of the fruit world, one row per act. Each new pair of bosses can give you
 | Void Monk | Find the arena of the Void Monk; Defeat Void Monk | 1 weapon skill point, random find, 5 levels, 18 oath coin |
 | Shock Asura | Find the arena of the Shock Asura; Defeat Shock Asura | 1 weapon skill point, random find, 5 levels, 24 oath coin |
 | Lady of the Blizzard | Find the arena of the Lady of the Blizzard; Defeat Lady of the Blizzard | 1 weapon skill point, random find, 5 levels, 24 oath coin |
+| Ophanim | Find the portal to the Ophanim; Defeat Ophanim | 1 weapon skill point, random find, 5 levels, 24 oath coin |
+| Fallen Seraph | Find the portal to the Fallen Seraph; Defeat Fallen Seraph | 1 weapon skill point, random find, 5 levels, 24 oath coin |
+| Nebula Leviathan | Find the portal to the Nebula Leviathan; Defeat Nebula Leviathan | 1 weapon skill point, random find, 5 levels, 24 oath coin |
+| Star Weaver | Find the portal to the Star Weaver; Defeat Star Weaver | 1 weapon skill point, random find, 5 levels, 24 oath coin |

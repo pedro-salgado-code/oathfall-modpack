@@ -1391,6 +1391,34 @@ const QUEST_PLACES = {
    "spmovesets:arena_dama_ventisca"
   ],
   "dim": "minecraft:overworld"
+ },
+ "fruit_ofanim": {
+  "name": "the portal to the Ophanim",
+  "ids": [
+   "spmovesets:portal_ofanim"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_serafin_caido": {
+  "name": "the portal to the Fallen Seraph",
+  "ids": [
+   "spmovesets:portal_serafin_caido"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_leviatan": {
+  "name": "the portal to the Nebula Leviathan",
+  "ids": [
+   "spmovesets:portal_leviatan"
+  ],
+  "dim": "minecraft:overworld"
+ },
+ "fruit_tejedora_estrellas": {
+  "name": "the portal to the Star Weaver",
+  "ids": [
+   "spmovesets:portal_tejedora_estrellas"
+  ],
+  "dim": "minecraft:overworld"
  }
 }
 

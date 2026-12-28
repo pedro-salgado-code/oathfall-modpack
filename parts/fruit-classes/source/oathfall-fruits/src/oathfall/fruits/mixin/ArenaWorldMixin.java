@@ -12,7 +12,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 @Mixin(targets = {
     "spmovesets.spmovesets.survival.world.arena.ArenaManager",
     "spmovesets.spmovesets.survival.world.arena.ArenaStructureCommands",
-    "spmovesets.spmovesets.survival.world.arena.ArenaMapTrade"}, remap = false)
+    "spmovesets.spmovesets.survival.world.arena.ArenaMapTrade",
+    "spmovesets.spmovesets.survival.world.realm.RealmPortals"}, remap = false)
 public class ArenaWorldMixin {
   @Redirect(method = "*", require = 0, at = @At(value = "INVOKE", target = "Lspmovesets/spmovesets/survival/SurvivalMode;isOnServer()Z"))
   private static boolean onServer() {

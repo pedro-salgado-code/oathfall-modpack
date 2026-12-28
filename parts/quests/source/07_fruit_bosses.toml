@@ -252,3 +252,63 @@ skill_point = "weapon"
 text = """
 A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
 """
+
+[[quest]]
+id = "fruit_ofanim"
+act = 6
+title = "Ophanim"
+icon = "minecraft:glowstone"
+place = "spmovesets:portal_ofanim"
+place_name = "the portal to the Ophanim"
+boss = "spmovesets:ofanim"
+boss_name = "Ophanim"
+skill_point = "weapon"
+text = """
+The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_serafin_caido"
+act = 6
+title = "Fallen Seraph"
+icon = "minecraft:feather"
+place = "spmovesets:portal_serafin_caido"
+place_name = "the portal to the Fallen Seraph"
+boss = "spmovesets:serafin_caido"
+boss_name = "Fallen Seraph"
+skill_point = "weapon"
+text = """
+The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_leviatan"
+act = 6
+title = "Nebula Leviathan"
+icon = "minecraft:nautilus_shell"
+place = "spmovesets:portal_leviatan"
+place_name = "the portal to the Nebula Leviathan"
+boss = "spmovesets:leviatan"
+boss_name = "Nebula Leviathan"
+skill_point = "weapon"
+text = """
+The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+"""
+
+[[quest]]
+id = "fruit_tejedora_estrellas"
+act = 6
+title = "Star Weaver"
+icon = "minecraft:nether_star"
+place = "spmovesets:portal_tejedora_estrellas"
+place_name = "the portal to the Star Weaver"
+boss = "spmovesets:tejedora_estrellas"
+boss_name = "Star Weaver"
+skill_point = "weapon"
+text = """
+The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+"""

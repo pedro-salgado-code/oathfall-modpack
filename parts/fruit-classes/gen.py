@@ -4,22 +4,23 @@ from pathlib import Path
 here = Path(__file__).parent
 acts = json.loads((here.parent.parent / "balance/acts.json").read_text())["tiers"] if False else None
 TIER = {1: (250, 12), 2: (350, 18), 3: (450, 24), 4: (600, 26), 5: (750, 28), 6: (1000, 32)}   # health, hardest hit (balance/acts.json)
-# Ophanim, Fallen Seraph, Nebula Leviathan and Star Weaver are left out: their arenas are reached through portals,
-# which only work in SPMovesets' Survival world mode.
+# Ophanim, Fallen Seraph, Nebula Leviathan and Star Weaver wait behind a portal: what you find in the world is the portal.
+PORTAL = ("ofanim", "serafin_caido", "leviatan", "tejedora_estrellas")
 BOSSES = {  # act: (arena and balance name, entity, title, icon)
     1: [("mimo", "mimo", "The Mime", "minecraft:white_wool"), ("bufon_pirotecnico", "bufon_pirotecnico", "Pyrotechnic Jester", "minecraft:firework_rocket"), ("ent_ancestral", "ent_ancestral", "Ancient Ent", "minecraft:oak_log")],
     2: [("ciervo_glacial", "ciervo_glacial", "Glacial Stag", "minecraft:blue_ice"), ("mantis_orquidea", "mantis_orquidea", "Orchid Mantis", "minecraft:pink_tulip"), ("pangolin_sismico", "pangolin_sismico", "Seismic Pangolin", "minecraft:pointed_dripstone")],
     3: [("coloso_magma", "coloso_magma", "Magma Colossus", "minecraft:magma_block"), ("salamandra_reina", "salamandra_reina", "Salamander Queen", "minecraft:blaze_powder"), ("wyvern_tormenta", "dragon_tormenta", "Storm Dragon", "minecraft:lightning_rod")],
     4: [("oni_taiko", "oni_taiko", "Taiko Oni", "minecraft:note_block"), ("ronin_bruma", "ronin_bruma", "Mist Ronin", "minecraft:iron_sword"), ("kitsune_niebla", "kitsune_niebla", "Mist Kitsune", "minecraft:sweet_berries")],
     5: [("rey_liche", "rey_liche", "Lich King", "minecraft:wither_skeleton_skull"), ("cubo_vacio", "cubo_vacio", "Void Cube", "minecraft:obsidian"), ("custodio_inmovil", "custodio_inmovil", "Still Custodian", "minecraft:lodestone"), ("monje_vacio", "monje_vacio", "Void Monk", "minecraft:ender_pearl")],
-    6: [("asura_choque", "asura_choque", "Shock Asura", "minecraft:copper_block"), ("dama_ventisca", "dama_ventisca", "Lady of the Blizzard", "minecraft:snow_block")]}
+    6: [("asura_choque", "asura_choque", "Shock Asura", "minecraft:copper_block"), ("dama_ventisca", "dama_ventisca", "Lady of the Blizzard", "minecraft:snow_block"), ("ofanim", "ofanim", "Ophanim", "minecraft:glowstone"),
+        ("serafin_caido", "serafin_caido", "Fallen Seraph", "minecraft:feather"), ("leviatan", "leviatan", "Nebula Leviathan", "minecraft:nautilus_shell"), ("tejedora_estrellas", "tejedora_estrellas", "Star Weaver", "minecraft:nether_star")]}
 
 toml = ["# Written by parts/fruit-classes/gen.py"]
 for act, list_ in BOSSES.items():
     for name, entity, title, icon in list_:
-        toml += ["", "[[quest]]", f'id = "fruit_{name}"', f"act = {act}", f'title = "{title}"', f'icon = "{icon}"', f'place = "spmovesets:arena_{name}"',
-                 f'place_name = "the arena of the {title.removeprefix("The ")}"', f'boss = "spmovesets:{entity}"', *(['dim = "minecraft:the_nether"'] if name == "salamandra_reina" else []), f'boss_name = "{title}"', 'skill_point = "weapon"',
-                 'text = """', f"A fruit boss with its own arena, about as hard as the other bosses of Act {act}. Arenas only appear more than 500 blocks from the middle of the world.", '"""']
+        toml += ["", "[[quest]]", f'id = "fruit_{name}"', f"act = {act}", f'title = "{title}"', f'icon = "{icon}"', f'place = "spmovesets:{"portal" if name in PORTAL else "arena"}_{name}"',
+                 f'place_name = "the {"portal to" if name in PORTAL else "arena of"} the {title.removeprefix("The ")}"', f'boss = "spmovesets:{entity}"', *(['dim = "minecraft:the_nether"'] if name == "salamandra_reina" else []), f'boss_name = "{title}"', 'skill_point = "weapon"',
+                 'text = """', *(["The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."] if name in PORTAL else []), f"A fruit boss with its own arena, about as hard as the other bosses of Act {act}. Arenas only appear more than 500 blocks from the middle of the world.", '"""']
 (here.parent / "quests/source/07_fruit_bosses.toml").write_text("\n".join(toml) + "\n")
 
 balance = json.loads(Path(sys.argv[1]).read_text()); b = balance["bosses"]

@@ -8,6 +8,10 @@ import java.nio.file.Path;
 import java.util.Set;
 import java.util.UUID;
 import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.OwnableEntity;
+import net.minecraft.world.entity.npc.AbstractVillager;
+import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraftforge.event.ItemAttributeModifierEvent;
 import net.minecraft.resources.ResourceLocation;
@@ -71,13 +75,24 @@ public class OathfallFruits {
     settings();
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);
+    MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, this::spare);
+  }
+
+  /** Whether this damage is a fruit move's. "generic" with a player behind it only comes from one (see OwnedDamageMixin). */
+  private static boolean fromFruit(DamageSource source) {
+    ResourceLocation type = source.typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
+    return source.getEntity() instanceof ServerPlayer && type != null && (type.getNamespace().equals("spmovesets") || type.toString().equals("minecraft:generic"));
+  }
+
+  /** Moves hit everything around: tamed animals (cats, wolves, mounts) and villagers are left alone. */
+  private void spare(LivingAttackEvent event) {
+    boolean friend = event.getEntity() instanceof OwnableEntity pet && pet.getOwnerUUID() != null || event.getEntity() instanceof AbstractVillager;
+    if (friend && fromFruit(event.getSource())) event.setCanceled(true);
   }
 
   private void scale(LivingHurtEvent event) {
-    if (!(event.getSource().getEntity() instanceof ServerPlayer player) || event.getEntity() == player) return;
+    if (!fromFruit(event.getSource()) || !(event.getSource().getEntity() instanceof ServerPlayer player) || event.getEntity() == player) return;
     ResourceLocation type = event.getSource().typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
-    // "generic" with a player behind it only comes from a fruit move (see OwnedDamageMixin)
-    if (type == null || !(type.getNamespace().equals("spmovesets") || type.toString().equals("minecraft:generic"))) return;
     double power = gearPower(player);
     Settings s = settings();
     double factor = Math.min(s.maxFactor, 1 + s.perPoint * Math.max(0, power - s.baseline));

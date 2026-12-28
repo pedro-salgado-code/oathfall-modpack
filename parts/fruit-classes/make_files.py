@@ -1,5 +1,5 @@
 """Makes the files of the fruit version, as an overlay on the released pack.
-Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder>
+Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder> [more jars]
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, sys, zipfile
 from pathlib import Path
@@ -32,7 +32,7 @@ def mission(src, name, change):
 SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottle"'),
         (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
-        (r"1 class skill point", "1 weapon skill point"),
+        (r"1 (?:class|weapon) skill point", "1 mastery point"),
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
         (r"your spells, and your wings", "your fruit's moves, and your wings")]
@@ -73,7 +73,8 @@ put("config/rpg_series/loot_scrolls_v2.json", json.dumps(scrolls, indent=1))
 # Arenas closer together and in more kinds of land, so a mission is not thousands of blocks away
 ARENAS = {"mimo": "swamp dark_forest forest", "oni_taiko": "flower_forest meadow plains", "ronin_bruma": "sparse_jungle mangrove_swamp", "kitsune_niebla": "taiga",
           "rey_liche": "forest", "asura_choque": "savanna", "dama_ventisca": "snowy_plains snowy_taiga", "cubo_vacio": "sunflower_plains",
-          "monje_vacio": "windswept_hills forest plains"}
+          "monje_vacio": "windswept_hills forest plains",
+          "ofanim": "stony_peaks snowy_slopes meadow", "serafin_caido": "forest", "leviatan": "badlands savanna", "tejedora_estrellas": "snowy_plains meadow"}
 mod = zipfile.ZipFile(next((base / "mods").glob("spmovesets*.jar")))
 for n in mod.namelist():
     if not n.startswith("data/spmovesets/worldgen/structure_set/arena_"): continue
@@ -81,6 +82,27 @@ for n in mod.namelist():
     put(f"{pack}/{n}", json.dumps(data))
 for name, biomes in ARENAS.items():
     put(f"{pack}/data/spmovesets/tags/worldgen/biome/has_structure/arena_{name}.json", json.dumps({"replace": False, "values": ["minecraft:" + b for b in biomes.split()]}))
+# The weapon skill tree is nearly all spells, which are off. Its points buy plain strength in a tree of our own instead.
+tree = "data/skill_tree_rpgs/puffish_skills/categories/weapon_skills"
+MASTERY = [  # id, title, what it says, icon, attribute, operation, value
+    ("power", "Power", "+1 attack damage. Your fruit's moves grow with it.", "blaze_powder", "generic.attack_damage", "addition", 1),
+    ("vigor", "Vigor", "+1 heart.", "golden_apple", "generic.max_health", "addition", 2),
+    ("guard", "Guard", "+1 armor.", "iron_chestplate", "generic.armor", "addition", 1),
+    ("grit", "Grit", "+1 armor toughness.", "netherite_ingot", "generic.armor_toughness", "addition", 1),
+    ("swift", "Swift", "3% faster.", "feather", "generic.movement_speed", "multiply_base", 0.03),
+    ("steady", "Steady", "Pushed around 10% less.", "anvil", "generic.knockback_resistance", "addition", 0.1)]
+definitions, skills, links = {}, {}, []
+for column, (key, title, about, icon, attribute, operation, value) in enumerate(MASTERY):
+    definitions["fruit_" + key] = {"title": title, "description": about, "icon": {"type": "item", "data": {"item": "minecraft:" + icon}},
+        "rewards": [{"type": "puffish_skills:attribute", "data": {"attribute": attribute, "operation": operation, "value": value}}]}
+    for step in range(3):
+        skills[f"{key}_{step}"] = {"definition": "fruit_" + key, "x": column * 48, "y": step * 48} | ({"root": True} if step == 0 else {})
+        if step: links.append([f"{key}_{step - 1}", f"{key}_{step}"])
+category = json.loads(zipfile.ZipFile(next((base / "mods").glob("skill_tree*.jar"))).read(f"{tree}/category.json"))
+category |= {"title": "Fruit Mastery", "spent_points_limit": 18, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
+for name, data in (("category", category), ("definitions", definitions), ("skills", skills), ("connections", {"normal": {"bidirectional": links}})):
+    put(f"{pack}/{tree}/{name}.json", json.dumps(data))
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
 (out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
+for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
 print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))
