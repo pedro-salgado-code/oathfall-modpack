@@ -1,0 +1,116 @@
+{
+ "moves": {
+  "pyro": [
+   "Te impulsas hacia delante entre tajos de fuego y rematas con una cruz en llamas.",
+   "Invocas a tu dragón a tu lado y le das tres órdenes, una por pulsación: aliento de fuego hacia donde miras, una embestida en llamas que muerde y lanza por los aires, y un rugido final que estalla en llamas.",
+   "Guardia justa: absorbes el golpe como calor y lo devuelves en un cono de llamas.",
+   "En vertical abre una grieta de fuego; en horizontal, un muro de llamas; en el aire, una cruz que revienta.",
+   "Tres tajos encadenados y un golpe final contra el suelo.",
+   "Una rueda de fuego que rueda hacia donde miras. Con Shift, Cielo Despejado: flotas y sueltas una sierra de cuchillas.",
+   "Un dragón de fuego te sigue en la embestida: a quien alcanzas lo enrosca y lo estampa de un mordisco."
+  ],
+  "nebu": [
+   "Una tormenta de cortes dentro de tu niebla: a quien se traga lo trincha y lo despide con una X al salir.",
+   "Te envuelves en un remolino de niebla: flotas y aguantas más, y quien entra se lleva tajos, queda silenciado y frenado. Los proyectiles se deshacen en bruma.",
+   "Tres tajos en media luna bailando hacia delante; quien recibe uno se come el combo entero. Con Shift, Paso de Niebla: apareces a la espalda del enemigo más cercano.",
+   "Una carrera que no perdona: a quien alcanzas lo deshaces en tajos y lo despides.",
+   "Tres dobles de niebla repiten hasta seis golpes tuyos, y al final se lanzan y estallan.",
+   "Todo se vuelve blanco. Solo tú ves; y a quien eliges, lo atraviesas."
+  ],
+  "lectro": [
+   "Cargas y sales disparado como un rayo, arrollando a quien pilles por el camino. Cada cuarto uso, el rayo salta en cadena.",
+   "Tres disparos de rayo en línea recta que rebotan entre enemigos; el tercero sale sobrecargado. Con Shift, una descarga en tres ondas a tu alrededor.",
+   "Una embestida eléctrica que deja estela; al acabar saltas, la estela revienta en cadena y caes en picado como un meteorito.",
+   "Una ráfaga de tajos eléctricos que roban vida y mantienen al rival en el aire. Los golpes que te llegan se absorben y potencian la X final.",
+   "Modo chispa: parpadeas atravesando enemigos en cadenas de hasta tres saltos, dejando ecos que explotan. Vuelve a pulsar para salir.",
+   "Cargas un orbe sobre tu cabeza y lo lanzas: dispara rayos a los cercanos y estalla en una esfera. Vuelve a pulsar para detonarlo antes."
+  ],
+  "nowy": [
+   "Pisotón: una grieta corre hasta donde apuntas y revienta en un racimo de cristales que ensarta y enfría.",
+   "Una bola de nieve que crece rodando y se lleva a quien pilla; vuelve a pulsar para reventarla. Con Shift, Impulso Glacial: sales disparado y acabas en un abanico de cristales.",
+   "Alzas un muro de columnas de cristal que corta el paso.",
+   "Saltas lejos dejando una estela de hielo y aterrizas con una corona de cristales.",
+   "Mantén para que lluevan carámbanos donde apuntas; vuelve a pulsar para el pincho final.",
+   "Siembras un archipiélago de racimos de hielo a tu alrededor y lo rematas con una isla gigante.",
+   "Golpeas el suelo y una onda de escarcha lo congela todo: brota un bosque de agujas y los racimos atacan a quien se quede dentro."
+  ],
+  "darky": [
+   "Guerreros y arqueros esqueleto salen de un charco de tinta y pelean por ti (hasta tres guerreros y dos arqueros).",
+   "Un brazo de sombra arranca el corazón del rival y lo arrastra hacia ti.",
+   "Un cementerio de trampas. Con Shift, un Ojo Sombrío: quien lo mira se queda ciego y lento.",
+   "Tu sombra despierta como un espectro de humo y pelea a tu lado mientras dura.",
+   "Vampiros: vuelan recto hacia donde apuntas; al que alcanzan lo muerden, lo frenan y te curan, y con 5 marcas revientan. Con Shift, escudo.",
+   "Un escuadrón tras su estandarte. Vuelve a pulsar para ordenar la carga.",
+   "Pactas con el Heraldo: le das tu vida, pelea a tu lado y comparte tu dolor. Si sobrevive, te la devuelve."
+  ],
+  "goddy": [
+   "Cargas la lanza como un tridente y saltas girándola en una rueda de cortes hasta clavarla al caer. Vuelve a pulsar en el aire para picar.",
+   "Saltas al cielo y caes sobre el enemigo como un juicio.",
+   "Se abren puertas en el cielo que disparan lanzas sin descanso.",
+   "Tres lanzas flotan a tu espalda: con clic izquierdo lanzas una, que marca a quien acierta y revienta al poco. Mantén Shift para que las que quedan te cubran de frente.",
+   "Seis alas de luz: tres impulsos que cortan y un estallido de plumas.",
+   "Tres ángeles guardianes bajan del cielo: ensartan a tus enemigos y paran los golpes por ti.",
+   "Saltas al cielo y apuntas (clic izquierdo): una mano colosal de luz cae donde marcas, aplasta la zona y deja aturdidos 2,5 s."
+  ],
+  "nita": [
+   "Cargas el Rojo en la mano y lo disparas: al impactar todo se detiene un instante y revienta repeliendo enemigos y bloques.",
+   "Un puñetazo con una galaxia en el puño: la singularidad arranca bloques, los hace orbitar y estalla en supernova.",
+   "Te clavas en guardia: el primer golpe que te llega lo absorbes y lo devuelves.",
+   "Mantén para girar la rueda de los signos; suelta para invocar el que tengas delante.",
+   "Una esfera de atracción que guías con la mirada: lo atrapa todo y lo aplasta al colapsar. Junta el Rojo y el Azul para crear el Púrpura.",
+   "spmovesets.nita.comet.description",
+   "spmovesets.nita.void.description"
+  ],
+  "zyra": [
+   "Te cargas de energía de choque: tus puñetazos sueltan ondas. Saltando y mirando al suelo, clic derecho te impulsa hacia arriba. En el aire, cada golpe dispara una onda a donde miras; con Shift, picado.",
+   "Carga y revienta a puñetazos a quien pilles.",
+   "Una voltereta hacia atrás que acaba en patada: lanza lejos y deja mareado.",
+   "Saltas, flotas y lanzas tres puñetazos al aire que viajan y revientan en ondas.",
+   "Caes sobre el suelo y una onda levanta el terreno a tu alrededor, lanzando por los aires a quien pilla.",
+   "Arrancas en carrera y desatas un torbellino de golpes; al último lo lanzas al cielo, lo sigues y lo estampas en picado. Nada te daña mientras dura."
+  ],
+  "atsu": [
+   "Moldeas la gravedad: repeles a los rivales como bolos o, con Shift, abres un pozo que los atrae y los hace orbitar.",
+   "Tus golpes estampan un sello gravitatorio; con cinco cargas colapsa en un agujero negro. Vuelve a pulsar para detonarlo antes.",
+   "Balas de gravedad que encierran al enemigo en burbujas. Con Shift, te cambias de sitio con él.",
+   "Despegas y vuelas a impulsos; caes en picado y el cráter arrastra a los que estén cerca.",
+   "Arrancas el suelo para formar dos planetas que se atraen y chocan en una supernova. Vuelve a pulsar para lanzar el primero.",
+   "Una cúpula de noche: meteoritos a tu antojo y, al final, la caída de la Luna."
+  ],
+  "vita": [
+   "spmovesets.vita.goblin.description",
+   "spmovesets.vita.lotus.description",
+   "spmovesets.vita.spore.description",
+   "spmovesets.vita.whip.description",
+   "spmovesets.vita.jade.description",
+   "spmovesets.vita.titan.description"
+  ],
+  "sonna": [
+   "Tres notas a compás: un dash rasante, un salto que se lleva a los golpeados y un picado que revienta el suelo.",
+   "Guardia de cuchillas: si paras un golpe, apareces tras el atacante y saltas de enemigo en enemigo.",
+   "Lanzas una cuchilla encadenada: trae al enemigo o, con Shift, vuelas tú hacia él.",
+   "Mantén para saltar golpeando el suelo como un taiko; al soltar, un crescendo que lo revienta todo.",
+   "Bomba de humo y señuelo; vuelve a pulsar para reaparecer detrás del enemigo con un tajo.",
+   "Un salto en media luna que se lleva a los cercanos y se derrumba en una lluvia de fuegos. Con Shift, Festival: figuras a tu ritmo.",
+   "Giras como un remolino de cuchillas y bombas, subes con los atrapados y todo estalla en el cielo."
+  ],
+  "ope": [
+   "Abres una esfera enorme a tu alrededor: tus demás técnicas solo funcionan dentro de ella. Vuelve a pulsar para cerrarla.",
+   "Arrancas cuatro islas de tierra en la Esfera que golpean al salir y se quedan flotando. Clic derecho marca una y clic izquierdo con la mano vacía la lanza (o todas); con Shift, caen a plomo.",
+   "Te cambias de sitio al instante con lo que apuntas en la Esfera, sea un ser o una isla. Con Shift, marcas uno y lo cambias con otro. El enemigo cambiado queda desorientado.",
+   "Una hoja de luz atraviesa paredes, congela a quien corta y revienta: daño, empujón y Seccionado (más lento, sin saltar y con esperas más largas). Hasta tres cortes seguidos; con Shift, en vertical.",
+   "Mantén para agarrar hasta seis enemigos o tus islas delante de ti; suelta para lanzarlos todos hacia donde miras. Chocar contra algo duele.",
+   "Detiene todo lo que hay a 12 bloques de ti, dentro de la Esfera: lo que reciben se guarda y les llega de golpe, con un eco, al soltarse. Vuelve a pulsar para romperla antes.",
+   "Dentro de tu Esfera paras el tiempo: cada tajo queda quieto en el aire y agrieta la cúpula. Al cerrar el puño, todos cortan a la vez y la cúpula se rompe."
+  ],
+  "fryda": [
+   "spmovesets.fryda.frame_step.description",
+   "spmovesets.fryda.24_frames.description",
+   "spmovesets.fryda.frame_lock.description",
+   "spmovesets.fryda.afterimage.description",
+   "spmovesets.fryda.mach_breaker.description",
+   "spmovesets.fryda.moon_palace.description"
+  ]
+ },
+ "goddy_passive": "Con la vida sobre el 80% regeneras energía sin cargar. Por debajo del 40%, +15% de daño cuerpo a cuerpo. Cada muerte carga el demonio un 20%: desde el 50%, pulsa V para convertirte (la carga se gasta siendo demonio y se vacía al morir). En Modo Demonio esta pasiva se apaga entera."
+}
