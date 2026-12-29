@@ -39,6 +39,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - Every move is explained in `move_texts.py` (what it does, how to use it, what it is good for). It writes the line above the hotbar, the fruit
   menu and Handbook texts (`python3 move_texts.py <spmovesets jar>`), and a new move is announced in chat with its line. Written from the
   mod's code, so check it when SPMovesets is updated. Change the table, never the two `en_us.json` files.
+- Energy does not leak while a last move starts (`UltimateEnergyMixin`). Before, last moves that cost 90 always failed at energy level 1.
 - Keys: `balance/keybindings.py` holds them all, with when each one works (`KeyWhen.java`), so one press does one thing. `FruitKeys.java`
   applies that and moves the old keys of an existing game folder once; raise `LAYOUT` there when a key moves again. A number key is a
   hotbar key until its move is earned, and while the fruit is off. The fruit is always on after joining (the mod left the server and

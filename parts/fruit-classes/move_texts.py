@@ -21,9 +21,9 @@ MOVES = {
   "You leap forward in a wheel of cuts and slam your spear into the ground, hitting everything within 4 blocks.",
   "Hold the key to charge, then release. You fly where you face: 7 blocks after a tap, 16 after a full second. Press the key again in the air to drop straight down. It does not work in water.",
   "Starting a fight from a distance and landing in a group."),
- ("Divine Descent", "press to jump, then press SHIFT in the air to strike.",
+ ("Divine Descent", "press to jump, then HOLD SHIFT to dive and strike.",
   "You jump high, then dive and slam the ground. Everything within 5 blocks is hit and thrown back.",
-  "Press the key to jump. Spears appear around you at the top: press Shift then, and you dive. Without Shift you float down and hit nothing. Walk while you press to jump forward instead of straight up. It has 3 uses before it has to recharge.",
+  "Press the key to jump, then hold Shift until you dive. You have about a second. Without Shift you just come down and hit nothing. Walk while you press to jump forward instead of straight up. It has 3 uses before it has to recharge.",
   "Hitting a group around you, or getting out of a crowd."),
  ("Gates of Spears", "HOLD and aim. Release to stop.",
   "You rise 8 blocks and gates open in the sky that rain spears.",
@@ -44,7 +44,7 @@ MOVES = {
  ("Hand of God", "press, then LEFT CLICK the spot you want to crush.",
   "A giant hand of light crushes an area 7 blocks around the spot and stuns for 2.5 seconds. The centre takes the most.",
   "Press and you rise into the sky. Within 3 seconds, look at a spot up to 32 blocks away and left click. If you do not click, it falls where you look.",
-  "Bosses and big groups. It needs a full energy bar."),
+  "Bosses and big groups."),
 ],
 "pyro": [
  ("Mega Boost", "press once. Short windup, then a dash forward.",
@@ -71,9 +71,9 @@ MOVES = {
   "You roll as a wheel of fire for about 19 blocks and explode at the end or on a wall. With Shift you hover for 2.5 seconds while blades cut everything within 6 blocks, then explode.",
   "Press and steer with your view. For the saw, hold Shift and press in the middle of the enemies.",
   "The wheel for escaping or chasing, the saw when you are surrounded."),
- ("Fire Serpent", "press, wait 1.5 s, then you rush where you look.",
+ ("Fire Serpent", "press, aim during the windup, then you rush.",
   "You charge with a fire dragon. The first enemy you touch takes a long combo, and nothing can hurt you while it lasts.",
-  "Aim well before you go: you stand still for 1.5 seconds, then rush straight where you look and cannot turn. If you miss, you only slam the ground.",
+  "Aim well before you go: after a windup you rush straight where you look and cannot turn. If you miss, you only slam the ground.",
   "One strong enemy or a boss, with nothing standing in between."),
 ],
 "lectro": [
@@ -384,6 +384,8 @@ MOVES = {
 ],
 }
 
+LAST = " It is your ultimate move: fill your energy first. It starts after almost 2 seconds, and you cannot move until then."
+
 # While a passive changes the keys, the hint line has to change too. Shown in the passive's explanation as well.
 DEMON = [
  ("Dismantle", "look at an enemy within 6 blocks and press."),
@@ -418,6 +420,7 @@ def main():
     for fruit, moves in MOVES.items():
         assert len(moves) == len(keys["moves"][fruit]), fruit
         for i, (name, hint, what, how, when) in enumerate(moves, 1):
+            if i == len(moves): how += LAST
             hints[f"oathfall_fruits.hint.{fruit}.{i}"] = f"{name}: {hint}"
             texts[keys["moves"][fruit][i - 1]] = text(what, how, when)
     for i, (name, hint) in enumerate(DEMON, 1): hints[f"oathfall_fruits.hint.goddy_demon.{i}"] = f"{name}: {hint}"
