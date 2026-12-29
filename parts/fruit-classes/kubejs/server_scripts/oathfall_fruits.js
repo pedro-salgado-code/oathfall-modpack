@@ -31,12 +31,14 @@ function fruitApply(player) {
   const run = c => player.server.runCommandSilent(c)
   const who = player.username
   const fruit = String(player.persistentData.getString('fruit'))
+  const moves = FRUITS[fruit] ? Growth.moves(player) : 0
+  // Only what is not earned is taken away: giving a move back would announce it again.
   Object.keys(FRUITS).forEach(f => {
-    run('advancement revoke ' + who + ' only spmovesets:' + f)
-    for (let i = 1; i <= 7; i++) run('advancement revoke ' + who + ' only spmovesets:' + f + '_ab' + i)
+    const kept = f == fruit ? moves : 0
+    if (f != fruit) run('advancement revoke ' + who + ' only spmovesets:' + f)
+    for (let i = kept + 1; i <= 7; i++) run('advancement revoke ' + who + ' only spmovesets:' + f + '_ab' + i)
   })
   if (!FRUITS[fruit]) return
-  const moves = Growth.moves(player)
   run('advancement grant ' + who + ' only spmovesets:' + fruit)
   for (let i = 1; i <= moves; i++) run('advancement grant ' + who + ' only spmovesets:' + fruit + '_ab' + i)
   run('advancement grant ' + who + ' only oathfall:fruit_chosen')
