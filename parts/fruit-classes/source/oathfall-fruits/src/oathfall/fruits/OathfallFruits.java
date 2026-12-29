@@ -39,6 +39,7 @@ import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLPaths;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.slf4j.Logger;
@@ -47,11 +48,11 @@ import org.slf4j.LoggerFactory;
 /**
  * Fruit moves do fixed damage. Here they are multiplied by the player's "gear power": the best of their melee
  * damage (with Sharpness), their bow or crossbow damage and their best school spell power, which armor and jewelry raise too.
- * ("generic" spell power is left out: its base value is 100.)
+ * ("generic" spell power is left out: its base value is 100.) Fruit power from gear multiplies that again (see FruitPower).
  */
 @Mod("oathfall_fruits")
 public class OathfallFruits {
-  private static final Logger LOG = LoggerFactory.getLogger("fruits");
+  static final Logger LOG = LoggerFactory.getLogger("fruits");
 
   public static class Settings {
     public boolean spellsOff = true;
@@ -103,6 +104,8 @@ public class OathfallFruits {
 
   public OathfallFruits() {
     settings();
+    FruitPower.register(FMLJavaModLoadingContext.get().getModEventBus());
+    FruitGear.register(FMLJavaModLoadingContext.get().getModEventBus());
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);
@@ -140,8 +143,11 @@ public class OathfallFruits {
     Settings s = settings();
     double factor = factor(power, isWeapon(player.getMainHandItem()))
         * s.moveDamage * s.fruitDamage.getOrDefault(FruitUtils.getPlayerFruitType(player), 1.0);
-    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power);
+    double fruitPower = FruitPower.of(player);
+    factor *= fruitPower;
+    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower);
     event.setAmount((float) (event.getAmount() * factor));
+    Spells.fruitHit(player, event.getEntity());
   }
 
   /** A villager from before the mage gear went may still have it in its offers. */

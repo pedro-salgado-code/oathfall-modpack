@@ -13,7 +13,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 public class WeaponTooltip {
   @SubscribeEvent
   public static void onTooltip(ItemTooltipEvent event) {
-    FruitGear.line(event);
+    FruitArsenal.line(event);
     if (!OathfallFruits.isWeapon(event.getItemStack())) return;
     long percent = Math.round((OathfallFruits.itemFactor(event.getItemStack()) - 1) * 100);
     var lines = event.getToolTip();

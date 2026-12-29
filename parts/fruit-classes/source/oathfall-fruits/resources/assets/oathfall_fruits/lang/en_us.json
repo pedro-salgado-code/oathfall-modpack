@@ -85,5 +85,19 @@
  "oathfall_fruits.hint.fryda.5": "Mach Breaker: press to run, press again on the beat.",
  "oathfall_fruits.hint.fryda.6": "Moon Palace: press once.",
  "oathfall_fruits.weapon": "Fruit moves: +%s%% with this in hand",
- "oathfall_fruits.lock": "  [%s: lock]"
+ "oathfall_fruits.lock": "  [%s: lock]",
+ "attribute.oathfall_fruits.fruit_power": "Fruit power",
+ "attribute.oathfall_fruits.nowy_power": "Nowy power",
+ "attribute.oathfall_fruits.pyro_power": "Pyro power",
+ "attribute.oathfall_fruits.lectro_power": "Lectro power",
+ "attribute.oathfall_fruits.nebu_power": "Nebu power",
+ "attribute.oathfall_fruits.zyra_power": "Zyra power",
+ "attribute.oathfall_fruits.atsu_power": "Atsu power",
+ "attribute.oathfall_fruits.ope_power": "Ope power",
+ "attribute.oathfall_fruits.sonna_power": "Sonna power",
+ "attribute.oathfall_fruits.nita_power": "Nita power",
+ "attribute.oathfall_fruits.vita_power": "Vita power",
+ "attribute.oathfall_fruits.fryda_power": "Fryda power",
+ "attribute.oathfall_fruits.goddy_power": "Goddy power",
+ "attribute.oathfall_fruits.darky_power": "Darky power"
 }

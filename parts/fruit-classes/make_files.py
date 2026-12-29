@@ -3,6 +3,7 @@ Usage: python3 make_files.py <server folder of the release> <built oathfall-frui
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, sys, zipfile
 from pathlib import Path
+import gear_files
 here = Path(__file__).parent.resolve()
 base, jar, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 quests = here.parent / "quests"
@@ -28,6 +29,27 @@ def mission(src, name, change):
     body = "".join(f"\t\t\t\t\t{k}: {json.dumps(v)}\n" for k, v in change["task"].items())
     q = re.sub(r"tasks: \[\n.*?\n\t\t\t\]", lambda m: f'tasks: [\n\t\t\t\t{{\n\t\t\t\t\tid: "{task_id}"\n{body}\t\t\t\t}}\n\t\t\t]', q, count=1, flags=re.S)
     return src[:a] + q + src[b:]
+
+KEY = "spmovesets:gacha_fruta_key"
+FRUIT_GEMS = ("topaz", "citrine", "tanzanite", "aquamarine", "peridot")   # each serves other fruits, see FruitGear.java
+SUPPLIES = [("minecraft:experience_bottle", 8), ("minecraft:ender_pearl", 5), ("minecraft:blaze_rod", 4), ("minecraft:lapis_lazuli", 48), ("minecraft:diamond", 1)]
+IN_PLACE_OF_RUNES = {  # reward tables where swapping each kind of rune for the same thing left no choice
+    "pick_mage_tower": [(f"jewelry:{gem}", 3) for gem in FRUIT_GEMS],
+    "pick_sorcerer_hut": [(KEY, 2), ("minecraft:experience_bottle", 12), ("jewelry:topaz", 1), ("jewelry:tanzanite", 1)],
+    "shop_runes_3": SUPPLIES,   # each worth about the 8 coins of the shelf
+    **{f"act_{n}_dungeon": [(KEY, 2), ("minecraft:golden_apple", 2)] for n in range(1, 7)},
+}
+RUNE = re.compile(r'\n\t\t\{\n(?:\t\t\t(?!item).*\n)*\t\t\titem: "(?:runes|more_rpg_classes):\w+_stone"\n(?:\t\t\t.*\n)*?\t\t\}')
+
+def without_runes(text, goods):
+    entries = "".join(f'\n\t\t{{\n\t\t\titem: "{item}"\n\t\t\tcount: {count}\n\t\t}}' for item, count in goods)
+    text, n = RUNE.subn("", RUNE.sub(lambda m: entries + m[0], text, count=1))
+    assert n > 1, "no runes here"
+    text = re.sub(r'(?m)^(\ttitle: )"\d+ runes of your choice"', r'\1"Supplies of your choice"', text)
+    return re.sub(r'(?m)^(\ticon: )"(?:runes|more_rpg_classes):\w+"', rf'\1"{goods[0][0]}"', text)
+
+def rewards_in(text):
+    return len(re.findall(r"(?m)^\t\t\{$", text[text.index("rewards: ["):]))
 
 def good(src, name, title, item, count, old, price, lines):
     """Another good on a shelf of the shop. The ids stay, saved progress hangs on them."""
@@ -55,11 +77,26 @@ def without_gone(text):
     left = re.search(r'item: "([^"]+)"', text)
     return re.sub(r'(?m)^(\ticon: )"([^"]+)"', lambda m: f'{m[1]}"{left[1]}"' if left and m[2] in GONE else m[0], text)
 
-for f in sorted((base / BOOK).rglob("*.snbt")):
+def true_counts(shop):
+    """The shelves say out of how many you choose. The shop comes last, so the tables are read as they were written."""
+    sizes = {}
+    for f in (base / BOOK / "reward_tables").glob("*.snbt"):
+        text = (out / BOOK / "reward_tables" / f.name if (out / BOOK / "reward_tables" / f.name).exists() else f).read_text()
+        sizes[str(int(re.search(r'id: "(\w+)"', text)[1], 16))] = rewards_in(text)
+    parts = re.split(r"(?<=\n\t\t\}\n)", shop)
+    for i, part in enumerate(parts):
+        table = re.search(r"table_id: (\d+)L", part)
+        if table: parts[i] = re.sub(r'(hoose one of |"One of )\d+', lambda m: m[1] + str(sizes[table[1]]), part)
+    return "".join(parts)
+
+for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.snbt", f)):
     rel = f.relative_to(base); old = text = f.read_text()
+    if f.stem in IN_PLACE_OF_RUNES: text = without_runes(text, IN_PLACE_OF_RUNES[f.stem])
     for a, b in SWAP: text = re.sub(a, b, text)
     if f.parent.name == "reward_tables": text = without_gone(text)
     if f.name == "getting_started.snbt":
+        bottles = r'\t\t\t\t\{\n(?:\t{5}.*\n)*?\t{5}item: "minecraft:experience_bottle"\n(?:\t{5}.*\n)*?\t\t\t\t\}\n'
+        text = re.sub(f"({bottles})(?:{bottles})+", r"\1", text)   # four kinds of runes became the same thing four times
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="minecraft:golden_apple", subtitle="Your fruit is your class",
             text=["A menu with the thirteen fruits opens when you arrive. Press &eF6&r if you closed it. Your fruit is your class for the whole journey.",
                   "", "Press &eX&r to switch it on, then the number keys for your moves. Hold &eI&r to charge energy. &eZ&r locks on to an enemy.",
@@ -68,13 +105,14 @@ for f in sorted((base / BOOK).rglob("*.snbt")):
     if f.name == "shop.snbt":   # the two goods that were runes
         text = good(text, "32 experience bottles", "5 altar keys", "spmovesets:gacha_fruta_key", 5, 4, 12,
                     ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. The other fruits you carry wither.", ""])
-        text = good(text, "64 experience bottles", "8 experience bottles", "minecraft:experience_bottle", 8, 8, 8, [])
+        text = text.replace("64 experience bottles", "Supplies of your choice")   # its icon and price stay
         text = text.replace("textures/market_2.png", "textures/market_3.png")
     if f.name == "act_1_side.snbt":
         text = mission(text, "Runes for your spells", dict(title="Know your fruit", icon="minecraft:experience_bottle",
             text=["When you press a move key, a line above the hotbar says how it works: press once, hold, or press again.",
                   "", "Try each of your moves once on a zombie, then tick this."],
             task={"type": "checkmark", "title": "I tried my moves"}))
+    if f.name == "shop.snbt": text = true_counts(text)
     if text != old: put(rel, text)
 
 # The new tab, its group and the compass places come from the quest sources
@@ -135,8 +173,12 @@ put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_s
 # The mage gear goes: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
 # on the other armor that only had it for staffs
 put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
+# The end-game gear for the fruits (gear/gen.py): which bosses can give a Fruit Heart
+put("kubejs/server_scripts/oathfall_fruit_gear.js", (here / "kubejs/server_scripts/oathfall_fruit_gear.js").read_text())
 put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
+
+gear_files.write(put, base, GONE)
 
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
 if len(sys.argv) > 4: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())

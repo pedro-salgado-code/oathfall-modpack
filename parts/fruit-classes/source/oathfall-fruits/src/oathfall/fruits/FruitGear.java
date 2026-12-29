@@ -1,155 +1,134 @@
 package oathfall.fruits;
 
-import com.google.common.collect.ImmutableMultimap;
-import com.google.common.collect.Multimap;
-import com.google.gson.Gson;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
-import java.util.UUID;
-import net.fabric_extras.ranged_weapon.api.CustomBow;
-import net.fabric_extras.ranged_weapon.api.RangedConfig;
-import net.minecraft.ChatFormatting;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
+import java.util.function.BiConsumer;
+import net.jewelry.JewelryMod;
+import net.jewelry.items.JewelryItems;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.ai.attributes.Attribute;
-import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation;
-import net.minecraft.world.entity.ai.attributes.Attributes;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.item.Rarity;
-import net.minecraft.world.item.SwordItem;
-import net.minecraft.world.item.Tiers;
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
-import net.minecraftforge.event.entity.player.ItemTooltipEvent;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.eventbus.api.EventPriority;
+import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.RegisterEvent;
-import top.theillusivec4.curios.api.SlotContext;
-import top.theillusivec4.curios.api.type.capability.ICurioItem;
+import net.relics_rpgs.RelicsMod;
+import net.relics_rpgs.item.RelicItems;
+import net.relics_rpgs.spell.RelicEffects;
+import net.spell_engine.api.effect.Effects;
+import net.spell_engine.rpg_series.config.AttributeModifier;
+import net.spell_engine.rpg_series.config.EffectConfig;
 
-/** End-game weapons, bows, rings and necklaces that strengthen one fruit or a few. The list is gear.json, written by gear/gen.py. */
-@Mod.EventBusSubscriber(modid = "oathfall_fruits", bus = Mod.EventBusSubscriber.Bus.MOD)
-public class FruitGear {
-  record Entry(String id, String kind, float damage, float speed, Map<String, Double> power) {}
+/**
+ * The jewelry and relics that were for mages are for fruits. Those with attack damage, ranged damage, attack speed or defense stay as they are.
+ * A fruit item gives a larger share than a weapon one, because attack damage raises the weapon and the fruit both.
+ */
+final class FruitGear {
+  private static final Map<String, List<String>> GEMS = Map.of(
+      "topaz", List.of("pyro", "sonna", "nita", "ope"),
+      "citrine", List.of("lectro", "goddy"),
+      "tanzanite", List.of("nowy", "darky"),
+      "aquamarine", List.of("nebu", "fryda"),
+      "peridot", List.of("vita", "atsu", "zyra"));
+  private static final Map<String, List<String>> SCHOOLS = Map.of(
+      "fire", List.of("pyro", "sonna"),
+      "arcane", List.of("nita", "ope"),
+      "healing", List.of("goddy", "lectro"),
+      "frost", List.of("nowy", "darky"),
+      "water", List.of("nebu"),
+      "air", List.of("fryda"),
+      "earth", List.of("atsu", "zyra"),
+      "nature", List.of("vita"));
+  private static final List<String> ALL = List.of(FruitPower.ANY);
+  private static final float GEM = 0.1F, NETHERITE = 0.2F, FIGURINE = 0.1F, LEGENDARY = 0.25F, LEGENDARY_ALL = 0.15F;
 
-  private static final Map<ResourceLocation, Item> ITEMS = new LinkedHashMap<>();
+  private static boolean done;
 
-  @SubscribeEvent
-  public static void register(RegisterEvent event) {
-    if (!event.getRegistryKey().equals(Registries.ITEM)) return;
-    for (Entry entry : read()) {
-      ResourceLocation id = new ResourceLocation("oathfall_fruits", entry.id);
-      Item item = make(entry);
-      ITEMS.put(id, item);
-      event.register(Registries.ITEM, id, () -> item);
-    }
-  }
-
-  @SubscribeEvent
-  public static void tab(BuildCreativeModeTabContentsEvent event) {
-    if (event.getTabKey().equals(CreativeModeTabs.COMBAT)) ITEMS.values().forEach(event::accept);
-  }
-
-  private static Entry[] read() {
-    try (var in = new InputStreamReader(FruitGear.class.getResourceAsStream("/oathfall_fruits/gear.json"), StandardCharsets.UTF_8)) {
-      return new Gson().fromJson(in, Entry[].class);
-    } catch (IOException e) {
-      throw new IllegalStateException("gear.json", e);
-    }
-  }
-
-  private static Item make(Entry entry) {
-    Item.Properties properties = new Item.Properties().fireResistant().rarity(Rarity.EPIC);
-    return switch (entry.kind) {
-      case "blade" -> new Blade(entry, properties);
-      case "bow" -> bow(entry, properties);
-      case "ring", "necklace" -> new Jewel(entry, properties.stacksTo(1));
-      case "heart" -> new Item(properties.stacksTo(16));
-      default -> throw new IllegalArgumentException(entry.id + " is a " + entry.kind);
-    };
-  }
-
-  /** The pull time and arrow speed of the Arsenal's longbows. */
-  private static Item bow(Entry entry, Item.Properties properties) {
-    RangedConfig config = new RangedConfig(entry.damage, 0.5F, 0.75F);
-    for (var power : entry.power.entrySet()) config = config.withAttribute(new ResourceLocation(power.getKey()), Operation.MULTIPLY_BASE, power.getValue());
-    return new CustomBow(properties.durability(Tiers.NETHERITE.getUses()), config, () -> Ingredient.of(Items.NETHERITE_INGOT));
-  }
-
-  private static void addPower(ImmutableMultimap.Builder<Attribute, AttributeModifier> to, Entry entry, UUID id) {
-    entry.power.forEach((name, amount) -> {
-      Attribute attribute = ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation(name));
-      if (attribute == null) throw new IllegalStateException("There is no attribute " + name);
-      to.put(attribute, new AttributeModifier(id, "Fruit gear", amount, Operation.MULTIPLY_BASE));
+  static void register(IEventBus bus) {
+    // The first of these events comes before the other mods make their items, and after they and Oathfall Water have listed them.
+    bus.addListener(EventPriority.HIGHEST, false, RegisterEvent.class, event -> {
+      if (done) return;
+      done = true;
+      jewelry();
+      figurines();
+      effects();
     });
   }
 
-  private static class Blade extends SwordItem {
-    private static final UUID POWER = UUID.fromString("0f2c5b8e-6d0a-4c55-9a4e-1d5f7b3a9c21");
-    private final Entry entry;
-    /** Made on first use: attributes are registered after items. */
-    private Multimap<Attribute, AttributeModifier> modifiers;
+  private static void jewelry() {
+    Map<String, Map<String, Float>> bonuses = new LinkedHashMap<>();
+    BiConsumer<String, Map<String, Float>> pair = (name, bonus) -> {
+      bonuses.put("jewelry:" + name + "_ring", bonus);
+      bonuses.put("jewelry:" + name + "_necklace", bonus);
+    };
+    GEMS.forEach((gem, fruits) -> {
+      pair.accept(gem, powers(fruits, GEM));
+      pair.accept("netherite_" + gem, powers(fruits, NETHERITE));
+    });
+    SCHOOLS.forEach((school, fruits) -> pair.accept("unique_" + school, powers(fruits, LEGENDARY)));
+    pair.accept("unique_spell", powers(ALL, LEGENDARY_ALL));
 
-    Blade(Entry entry, Properties properties) {
-      super(Tiers.NETHERITE, 0, entry.speed, properties);
-      this.entry = entry;
+    Map<String, net.jewelry.config.ItemConfig.Item> config = JewelryMod.itemConfig.value.items;
+    for (JewelryItems.Entry entry : JewelryItems.all) {
+      Map<String, Float> bonus = bonuses.remove(entry.id().toString());
+      if (bonus == null) continue;
+      config.put(entry.id().toString(), net.jewelry.config.ItemConfig.item(bonus.entrySet().stream()
+          .map(b -> new net.jewelry.config.ItemConfig.AttributeModifier(b.getKey(), b.getValue(), Operation.MULTIPLY_BASE)).toList()));
     }
-
-    @Override
-    public float getDamage() {
-      return entry.damage;
-    }
-
-    @Override
-    public Multimap<Attribute, AttributeModifier> getDefaultAttributeModifiers(EquipmentSlot slot) {
-      if (slot != EquipmentSlot.MAINHAND) return ImmutableMultimap.of();
-      if (modifiers == null) {
-        var all = ImmutableMultimap.<Attribute, AttributeModifier>builder();
-        all.put(Attributes.ATTACK_DAMAGE, new AttributeModifier(BASE_ATTACK_DAMAGE_UUID, "Weapon modifier", entry.damage, Operation.ADDITION));
-        all.put(Attributes.ATTACK_SPEED, new AttributeModifier(BASE_ATTACK_SPEED_UUID, "Weapon modifier", entry.speed, Operation.ADDITION));
-        addPower(all, entry, POWER);
-        modifiers = all.build();
-      }
-      return modifiers;
-    }
+    missing(bonuses);
   }
 
-  private static class Jewel extends Item implements ICurioItem {
-    private final Entry entry;
-
-    Jewel(Entry entry, Properties properties) {
-      super(properties);
-      this.entry = entry;
+  private static void figurines() {
+    Map<String, List<String>> left = new LinkedHashMap<>(GEMS);
+    for (RelicItems.Entry entry : RelicItems.entries) {
+      List<String> fruits = left.remove(entry.id().getPath().replace("jewel_figurine_", ""));
+      if (fruits != null) RelicsMod.itemConfig.value.entries.put(entry.id().toString(), new net.relics_rpgs.config.ItemConfig.Entry().withAttributes(modifiers(powers(fruits, FIGURINE))));
     }
-
-    @Override
-    public Multimap<Attribute, AttributeModifier> getAttributeModifiers(SlotContext slot, UUID id, ItemStack stack) {
-      var all = ImmutableMultimap.<Attribute, AttributeModifier>builder();
-      addPower(all, entry, id);
-      return all.build();
-    }
-
-    @Override
-    public boolean canEquipFromUse(SlotContext slot, ItemStack stack) {
-      return true;
-    }
+    missing(left);
   }
 
-  /** A short line under the name, for the pieces that have one. */
-  static void line(ItemTooltipEvent event) {
-    if (!ITEMS.containsValue(event.getItemStack().getItem())) return;
-    String key = event.getItemStack().getDescriptionId() + ".line";
-    if (net.minecraft.locale.Language.getInstance().has(key))
-      event.getToolTip().add(Math.min(1, event.getToolTip().size()), Component.translatable(key).withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC));
+  private static void effects() {
+    Map<String, Map<String, Float>> bonuses = new LinkedHashMap<>();
+    bonuses.put("lesser_spell_power", powers(ALL, 0.2F));
+    bonuses.put("lesser_spell_haste", rush(0.1F));
+    bonuses.put("lesser_spell_crit_chance", powers(ALL, 0.25F));
+    bonuses.put("lesser_spell_crit_damage", powers(ALL, 0.25F));
+    bonuses.put("lesser_arcane_fire", powers(GEMS.get("topaz"), 0.35F));
+    bonuses.put("lesser_frost_healing", powers(List.of("nowy", "darky", "goddy", "lectro"), 0.35F));
+    bonuses.put("medium_spell_power", powers(ALL, 0.4F));
+    bonuses.put("medium_spell_haste", rush(0.2F));
+    SCHOOLS.forEach((school, fruits) -> bonuses.put("medium_" + school + "_power", powers(fruits, 0.5F)));
+    bonuses.put("greater_spell_trance", powers(ALL, 0.1F));
+    bonuses.put("superior_spell_power", powers(ALL, 0.4F));
+
+    Map<String, EffectConfig> config = RelicsMod.effectConfig.value.effects;
+    for (Effects.Entry entry : RelicEffects.entries) {
+      Map<String, Float> bonus = bonuses.remove(entry.id.getPath());
+      if (bonus != null) config.put(entry.id.toString(), new EffectConfig(modifiers(bonus)));
+    }
+    missing(bonuses);
+  }
+
+  private static Map<String, Float> powers(List<String> fruits, float share) {
+    Map<String, Float> powers = new LinkedHashMap<>();
+    fruits.forEach(fruit -> powers.put(FruitPower.id(fruit), share));
+    return powers;
+  }
+
+  /** In place of spell haste, which fruits have nothing like: the same share of fruit power and of speed. */
+  private static Map<String, Float> rush(float share) {
+    Map<String, Float> rush = powers(ALL, share);
+    rush.put(new ResourceLocation("generic.movement_speed").toString(), share);
+    return rush;
+  }
+
+  private static List<AttributeModifier> modifiers(Map<String, Float> bonuses) {
+    List<AttributeModifier> modifiers = new ArrayList<>();
+    bonuses.forEach((id, share) -> modifiers.add(new AttributeModifier(id, share, Operation.MULTIPLY_BASE)));
+    return modifiers;
+  }
+
+  private static void missing(Map<String, ?> left) {
+    if (!left.isEmpty()) OathfallFruits.LOG.warn("No such mage item or effect to turn into a fruit one: {}", left.keySet());
   }
 }
