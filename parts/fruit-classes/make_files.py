@@ -29,6 +29,16 @@ def mission(src, name, change):
     q = re.sub(r"tasks: \[\n.*?\n\t\t\t\]", lambda m: f'tasks: [\n\t\t\t\t{{\n\t\t\t\t\tid: "{task_id}"\n{body}\t\t\t\t}}\n\t\t\t]', q, count=1, flags=re.S)
     return src[:a] + q + src[b:]
 
+def good(src, name, title, item, count, old, price, lines):
+    """Another good on a shelf of the shop. The ids stay, saved progress hangs on them."""
+    a, b = block(src, name)
+    q = src[a:b].replace(f'title: "{name}"', f'title: "{title}"').replace(f'"{old} coins"', f'"{price} coins"').replace(f'"Pay {old} coins"', f'"Pay {price} coins"')
+    q = q.replace(f"count: {old}L", f"count: {price}L")
+    q = re.sub(r'^\t\t\ticon: ".*"$', f'\t\t\ticon: "{item}"', q, count=1, flags=re.M)
+    q = re.sub(r'\t\t\t\t"You choose one of \d+\."\n\t\t\t\t""\n', lambda m: "".join(f"\t\t\t\t{json.dumps(l)}\n" for l in lines), q)
+    q = re.sub(r'type: "choice"\n.*?table_id: \d+L\n', f'type: "item"\n\t\t\t\t\titem: "{item}"\n\t\t\t\t\tcount: {count}\n', q, flags=re.S)
+    return src[:a] + q + src[b:]
+
 SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottle"'),
         (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
@@ -55,6 +65,11 @@ for f in sorted((base / BOOK).rglob("*.snbt")):
                   "", "Press &eX&r to switch it on, then the number keys for your moves. Hold &eI&r to charge energy. &eZ&r locks on to an enemy.",
                   "", "You start with two moves. Every two different bosses give you one more, and a complete fruit brings its own weapon."],
             task={"type": "advancement", "title": "Choose a fruit", "icon": "minecraft:golden_apple", "advancement": "oathfall:fruit_chosen", "criterion": ""}))
+    if f.name == "shop.snbt":   # the two goods that were runes
+        text = good(text, "32 experience bottles", "5 altar keys", "spmovesets:gacha_fruta_key", 5, 4, 12,
+                    ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. The other fruits you carry wither.", ""])
+        text = good(text, "64 experience bottles", "8 experience bottles", "minecraft:experience_bottle", 8, 8, 8, [])
+        text = text.replace("textures/market_2.png", "textures/market_3.png")
     if f.name == "act_1_side.snbt":
         text = mission(text, "Runes for your spells", dict(title="Know your fruit", icon="minecraft:experience_bottle",
             text=["When you press a move key, a line above the hotbar says how it works: press once, hold, or press again.",
@@ -69,6 +84,10 @@ built = (quests / "kubejs/server_scripts/quest_compass.js").read_text()
 places = json.JSONDecoder().raw_decode(built[built.index("const QUEST_PLACES = ") + 21:])[0]
 extra = "".join(f"  {json.dumps(k)}: {json.dumps(v)},\n" for k, v in places.items() if k.startswith("fruit_"))
 put("kubejs/server_scripts/quest_compass.js", compass.replace("const QUEST_PLACES = {\n", "const QUEST_PLACES = {\n" + extra, 1))
+put("kubejs/server_scripts/safe_start.js", (here / "kubejs/server_scripts/safe_start.js").read_text())
+shop = "config/openloader/resources/shop/assets/rpgpack_shop/textures/market_3.png"   # market_2 with the price of the keys
+(out / shop).parent.mkdir(parents=True, exist_ok=True); shutil.copy(here / "market_3.png", out / shop)
+shutil.copy(base / (shop.replace("market_3", "market_2") + ".mcmeta"), out / (shop + ".mcmeta"))
 put("kubejs/server_scripts/oathfall_fruits.js", (here / "kubejs/server_scripts/oathfall_fruits.js").read_text())
 
 # The class skill tree and the spell scrolls go

@@ -2,6 +2,7 @@ package oathfall.fruits.mixin;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
+import oathfall.fruits.Altar;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -17,13 +18,14 @@ public class SwapOnEatingMixin {
   @Inject(method = "begin", at = @At("HEAD"), cancellable = true)
   private static void swap(ServerPlayer player, Element element, CallbackInfoReturnable<Boolean> eaten) {
     String fruit = element.name().toLowerCase(java.util.Locale.ROOT);
-    if (fruit.equals(player.getPersistentData().getCompound("KubeJSPersistentData").getString("fruit"))) {
+    if (Altar.has(player, fruit)) {
       player.sendSystemMessage(Component.literal("You already have this fruit."));
       eaten.setReturnValue(false);
       return;
     }
     player.server.getCommands().performPrefixedCommand(
         player.createCommandSourceStack().withPermission(2).withSuppressedOutput(), "fruit choose " + fruit);
+    Altar.wither(player);
     eaten.setReturnValue(true);
   }
 }

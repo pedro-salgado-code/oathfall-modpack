@@ -18,8 +18,9 @@ Do the same in a copy of the server folder, never the live one. If you use the l
 SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/spmovesets/files/9975065
 
 ## In the game
-- A menu with the 13 fruits opens by itself after you pick your race. Click one to see its moves, then **Choose this fruit** twice. If you closed it, press F6 (on a Mac, fn + F6). To swap it, use a fruit altar: half of the villages have a shrine with an altar and a chest with keys on top. Right click the altar with a key, pick up the fruit and eat it; the moves you earned stay. Keys also turn up rarely in other chests. For testing: `/locate structure minecraft:village_plains`, `/give @s spmovesets:gacha_fruta_key`.
-- The fruit is on as soon as you choose it (X switches it off for your hotbar, and on again). Number keys are the moves, hold I to charge energy, Z locks on to an enemy, \ opens the fruit menu.
+- You start with 5 altar keys, and a line above the hotbar points to the altar in your village. Right click the altar with a key, wait for the wheel, and take the fruit. Five keys give five different fruits. Point at a fruit to read what it does, then hold right click to eat the one you want. The others you carry wither.
+- To change fruit later, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
+- The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold I to charge energy, Z locks on to an enemy, \ opens the fruit menu.
 - A line above the hotbar says for each move whether you press, hold, or press again.
 - You start with 2 moves and get 1 more for every 2 different bosses. A complete fruit gives you its weapon.
 - `/fruit moves 7` gives every move at once for testing. `/fruit moves 0` goes back.

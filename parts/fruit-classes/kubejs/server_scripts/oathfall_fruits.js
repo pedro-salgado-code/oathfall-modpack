@@ -1,4 +1,4 @@
-// Your fruit is your class. Pick one in the menu (it sends /fruit choose), earn more moves by beating act bosses.
+// Your fruit is your class. Draw five at an altar and eat one (that runs /fruit choose), earn more moves by beating act bosses.
 const FRUITS = {
   nowy: { name: 'Nowy, frost', moves: 7, weapon: 'spmovesets:lanza_glacial' },
   pyro: { name: 'Pyro, fire', moves: 7, weapon: 'spmovesets:colmillo_salamandra' },
@@ -52,9 +52,28 @@ function fruitApply(player) {
   // energy level 3, then 4 (no more leaking) from the fifth move
   for (let i = 1; i <= (moves >= FRUITS[fruit].moves ? 5 : moves >= 5 ? 4 : 3); i++) run('advancement grant ' + who + ' only spmovesets:energylvl' + i)
 }
+const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
+
 PlayerEvents.loggedIn(event => {
-  // the choice menu opens from our jar; this brings a fruit chosen in an earlier version up to date
-  if (String(event.player.persistentData.getString('fruit'))) fruitApply(event.player)
+  const player = event.player, data = player.persistentData
+  if (String(data.getString('fruit'))) return fruitApply(player)   // brings a fruit chosen in an earlier version up to date
+  if (!data.getBoolean('altar_keys')) {
+    data.putBoolean('altar_keys', true)
+    player.give(Item.of('spmovesets:gacha_fruta_key', START_KEYS))
+  }
+  player.tell(Text.gold('Choose your fruit. Right click the altar in the village shrine with a key: each key gives a different fruit. Then eat the one you want. The others wither.'))
+})
+
+// Until you have a fruit, a line above the hotbar points to the altar of the starting village
+PlayerEvents.tick(event => {
+  const player = event.player
+  if (player.age % 20 != 0 || String(player.persistentData.getString('fruit'))) return
+  const altar = player.server.persistentData.getIntArray('start_altar')
+  if (altar.length < 3 || String(player.level.dimension) != 'minecraft:overworld') return
+  const dx = altar[0] - player.x, dz = altar[2] - player.z, far = Math.round(Math.sqrt(dx * dx + dz * dz))
+  if (far < 8) return
+  const way = ['south', 'south-west', 'west', 'north-west', 'north', 'north-east', 'east', 'south-east'][(Math.round(Math.atan2(-dx, dz) * 4 / Math.PI + 8) % 8) | 0]
+  player.setStatusMessage(Text.gold('Your fruit waits at the altar: ' + far + ' blocks ' + way))
 })
 
 EntityEvents.death(event => {
@@ -78,14 +97,6 @@ EntityEvents.death(event => {
 ServerEvents.commandRegistry(event => {
   const C = event.commands, A = event.arguments
   event.register(C.literal('fruit')
-    // the reset fruit runs this; fruit bosses beaten stay counted, so the next fruit has as many moves
-    .then(C.literal('reset').requires(s => s.hasPermission(2)).executes(ctx => {
-      const player = ctx.source.playerOrException
-      player.persistentData.putString('fruit', '')
-      fruitApply(player)
-      player.server.runCommandSilent('advancement revoke ' + player.username + ' only oathfall:fruit_chosen')
-      return 1
-    }))
     .then(C.literal('choose').then(C.argument('fruit', A.WORD.create(event)).executes(ctx => {
       const player = ctx.source.playerOrException
       const fruit = String(A.WORD.getResult(ctx, 'fruit'))

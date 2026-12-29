@@ -4,9 +4,10 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 
 ## Files
 - `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <out.jar>`
-- The add-on jar has the choice menu (`FruitMenu`, `FruitScreen`): it opens for a player without a fruit, F6 reopens it.
-- Village altars (mod shrines, half of villages, `ArenaStructureMixin`) always give a random fruit for a key; eating it swaps yours (`SwapOnEatingMixin`). Keys: shrine chests, and 1.5% of other chests (`altarKeyChance`). `ResetFruit` (Fruit of Rebirth, menu again) is operator-only.
-- `kubejs/server_scripts/oathfall_fruits.js`: `/fruit choose` (the menu sends it), moves earned from act and fruit bosses
+- A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
+- Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, keeps the earned moves and withers the fruits you still carry (`Altar.wither`). The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
+- Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).
+- `kubejs/server_scripts/oathfall_fruits.js`: moves earned from act and fruit bosses; `/fruit choose` is for operators.
 - `gen.py`: fruit boss list, their quest source and their numbers (`config/spmovesets_balance.json`)
 - `make_files.py`: makes the overlay on a release (quest changes, datapack, jar). Its output zipped is `fruit-full.zip`
 - Settings: `config/oathfall_fruits.json` (written on first start)

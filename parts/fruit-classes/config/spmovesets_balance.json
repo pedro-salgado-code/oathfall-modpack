@@ -1430,19 +1430,19 @@
     "armas.c.estoque_rebobinar": 200.0
   },
   "gacha": {
-    "LECTRO": 12.28,
-    "NEBU": 12.24,
-    "ZYRA": 12.24,
-    "ATSU": 12.24,
-    "VITA": 12.24,
-    "NOWY": 6.12,
-    "PYRO": 6.12,
-    "DARKY": 6.12,
-    "SONNA": 6.12,
-    "OPE": 6.12,
-    "FRYDA": 6.12,
-    "NITA": 1.02,
-    "GODDY": 1.02
+    "LECTRO": 7.69,
+    "NEBU": 7.69,
+    "ZYRA": 7.69,
+    "ATSU": 7.69,
+    "VITA": 7.69,
+    "NOWY": 7.69,
+    "PYRO": 7.69,
+    "DARKY": 7.69,
+    "SONNA": 7.69,
+    "OPE": 7.69,
+    "FRYDA": 7.69,
+    "NITA": 7.69,
+    "GODDY": 7.69
   },
   "gachaFragmentChance": 0.0,
   "fruitsEnabled": {

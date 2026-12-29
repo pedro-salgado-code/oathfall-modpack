@@ -39,7 +39,6 @@ import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLPaths;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.slf4j.Logger;
@@ -104,10 +103,7 @@ public class OathfallFruits {
 
   public OathfallFruits() {
     settings();
-    FruitMenu.register();
-    ResetFruit.register(FMLJavaModLoadingContext.get().getModEventBus());
-    MinecraftForge.EVENT_BUS.addListener(ResetFruit::intoChests);
-    MinecraftForge.EVENT_BUS.addListener(FruitMenu::joined);
+    MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);
     MinecraftForge.EVENT_BUS.addListener(this::oldOffers);

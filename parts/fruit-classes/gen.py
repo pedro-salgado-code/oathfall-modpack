@@ -42,9 +42,8 @@ for act, list_ in BOSSES.items():
         up = max(1, hit * 0.75 / max(b[k] for k in hits))
         for k in hits: b[k] = round(b[k] * up, 1)
 (here / "config").mkdir(exist_ok=True)
-# The village altars always give a fruit: the mod's rarity weights (3, 1.5, 0.25), scaled to add up to 100
-balance["gacha"] = {"LECTRO": 12.28, "NEBU": 12.24, "ZYRA": 12.24, "ATSU": 12.24, "VITA": 12.24,
-                    "NOWY": 6.12, "PYRO": 6.12, "DARKY": 6.12, "SONNA": 6.12, "OPE": 6.12, "FRYDA": 6.12, "NITA": 1.02, "GODDY": 1.02}
+# The altar never fails and every fruit is as likely (Altar.draw decides; these numbers are what the mod shows)
+balance["gacha"] = {fruit: 7.69 for fruit in balance["gacha"]}
 balance["gachaFragmentChance"] = 0.0
 (here / "config/spmovesets_balance.json").write_text(json.dumps(balance, indent=2) + "\n")
 
