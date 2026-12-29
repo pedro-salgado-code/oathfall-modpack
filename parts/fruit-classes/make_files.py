@@ -1,10 +1,11 @@
 """Makes the files of the fruit version, as an overlay on the released pack.
-Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder> [more jars]
+Usage: python3 make_files.py <server folder of the release> <parts folder with the zips> <built oathfall-fruits jar> <out folder> [more jars]
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
+import gear_files, waiting
 here = Path(__file__).parent.resolve()
-base, jar, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+release, parts, jar, out = map(Path, sys.argv[1:5])
 quests = here.parent / "quests"
 BOOK = "config/ftbquests/quests"
 shutil.rmtree(out, ignore_errors=True)
@@ -31,6 +32,27 @@ def mission(src, name, change):
     if "after" in change: q = re.sub(r"dependencies: \[\n.*?\n\t\t\t\]", f'dependencies: [\n\t\t\t\t"{change["after"]}"\n\t\t\t]', q, count=1, flags=re.S)
     if "rewards" in change: q = re.sub(r"rewards: \[\n.*?\n\t\t\t\]", lambda m: f"rewards: [\n{rewards(change['rewards'])}\t\t\t]", q, count=1, flags=re.S)
     return src[:a] + q + src[b:]
+
+KEY = "spmovesets:gacha_fruta_key"
+FRUIT_GEMS = ("topaz", "citrine", "tanzanite", "aquamarine", "peridot")   # each serves other fruits, see FruitGear.java
+SUPPLIES = [("minecraft:experience_bottle", 8), ("minecraft:ender_pearl", 5), ("minecraft:blaze_rod", 4), ("minecraft:lapis_lazuli", 48), ("minecraft:diamond", 1)]
+IN_PLACE_OF_RUNES = {  # reward tables where swapping each kind of rune for the same thing left no choice
+    "pick_mage_tower": [(f"jewelry:{gem}", 3) for gem in FRUIT_GEMS],
+    "pick_sorcerer_hut": [(KEY, 2), ("minecraft:experience_bottle", 12), ("jewelry:topaz", 1), ("jewelry:tanzanite", 1)],
+    "shop_runes_3": SUPPLIES,   # each worth about the 8 coins of the shelf
+    **{f"act_{n}_dungeon": [(KEY, 2), ("minecraft:golden_apple", 2)] for n in range(1, 7)},
+}
+RUNE = re.compile(r'\n\t\t\{\n(?:\t\t\t(?!item).*\n)*\t\t\titem: "(?:runes|more_rpg_classes):\w+_stone"\n(?:\t\t\t.*\n)*?\t\t\}')
+
+def without_runes(text, goods):
+    entries = "".join(f'\n\t\t{{\n\t\t\titem: "{item}"\n\t\t\tcount: {count}\n\t\t}}' for item, count in goods)
+    text, n = RUNE.subn("", RUNE.sub(lambda m: entries + m[0], text, count=1))
+    assert n > 1, "no runes here"
+    text = re.sub(r'(?m)^(\ttitle: )"\d+ runes of your choice"', r'\1"Supplies of your choice"', text)
+    return re.sub(r'(?m)^(\ticon: )"(?:runes|more_rpg_classes):\w+"', rf'\1"{goods[0][0]}"', text)
+
+def rewards_in(text):
+    return len(re.findall(r"(?m)^\t\t\{$", text[text.index("rewards: ["):]))
 
 def good(src, name, title, item, count, old, price, lines):
     """Another good on a shelf of the shop. The ids stay, saved progress hangs on them."""
@@ -102,6 +124,7 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"your spells, and your wings", "your fruit's moves, and your wings")]
 
 GONE = set(json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/removed.json").read_text()))
+base = waiting.merge(release.resolve(), parts, out, GONE)
 
 def without_gone(text):
     """Takes the removed mage gear out of a reward table, and picks a new icon if the old one went."""
@@ -109,11 +132,26 @@ def without_gone(text):
     left = re.search(r'item: "([^"]+)"', text)
     return re.sub(r'(?m)^(\ticon: )"([^"]+)"', lambda m: f'{m[1]}"{left[1]}"' if left and m[2] in GONE else m[0], text)
 
-for f in sorted((base / BOOK).rglob("*.snbt")):
+def true_counts(shop):
+    """The shelves say out of how many you choose. The shop comes last, so the tables are read as they were written."""
+    sizes = {}
+    for f in (base / BOOK / "reward_tables").glob("*.snbt"):
+        text = (out / BOOK / "reward_tables" / f.name if (out / BOOK / "reward_tables" / f.name).exists() else f).read_text()
+        sizes[str(int(re.search(r'id: "(\w+)"', text)[1], 16))] = rewards_in(text)
+    parts = re.split(r"(?<=\n\t\t\}\n)", shop)
+    for i, part in enumerate(parts):
+        table = re.search(r"table_id: (\d+)L", part)
+        if table: parts[i] = re.sub(r'(hoose one of |"One of )\d+', lambda m: m[1] + str(sizes[table[1]]), part)
+    return "".join(parts)
+
+for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.snbt", f)):
     rel = f.relative_to(base); old = text = f.read_text()
+    if f.stem in IN_PLACE_OF_RUNES: text = without_runes(text, IN_PLACE_OF_RUNES[f.stem])
     for a, b in SWAP: text = re.sub(a, b, text)
     if f.parent.name == "reward_tables": text = without_gone(text)
     if f.name == "getting_started.snbt":
+        bottles = r'\t\t\t\t\{\n(?:\t{5}.*\n)*?\t{5}item: "minecraft:experience_bottle"\n(?:\t{5}.*\n)*?\t\t\t\t\}\n'
+        text = re.sub(f"({bottles})(?:{bottles})+", r"\1", text)   # four kinds of runes became the same thing four times
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="spmovesets:gacha_fruta_key", subtitle="Your fruit is your class",
             place={"x": 0.0, "y": -2.5}, after="129CE50DD90BF244",
             text=["The village where you start has a shrine with a &dfruit altar&r. Right click it with your 5 altar keys. Each key gives you a different fruit.",
@@ -132,13 +170,14 @@ for f in sorted((base / BOOK).rglob("*.snbt")):
     if f.name == "shop.snbt":   # the two goods that were runes
         text = good(text, "32 experience bottles", "5 altar keys", "spmovesets:gacha_fruta_key", 5, 4, 12,
                     ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. The other fruits you carry wither.", ""])
-        text = good(text, "64 experience bottles", "8 experience bottles", "minecraft:experience_bottle", 8, 8, 8, [])
+        text = text.replace("64 experience bottles", "Supplies of your choice")   # its icon and price stay
         text = text.replace("textures/market_2.png", "textures/market_3.png")
     if f.name == "act_1_side.snbt":
         text = mission(text, "Runes for your spells", dict(title="Know your fruit", icon="spmovesets:manual",
             text=["When you press a move key, a line above the hotbar says how it works: press once, hold, or press again.",
                   "", "Try each of your moves once on a zombie, then tick this."],
             task={"type": "checkmark", "title": "I tried my moves"}))
+    if f.name == "shop.snbt": text = true_counts(text)
     if text != old: put(rel, text)
 
 # The new tab, its group and the compass places come from the quest sources
@@ -216,6 +255,8 @@ put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_s
 # The mage gear goes: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
 # on the other armor that only had it for staffs
 put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
+# The end-game gear for the fruits (gear/gen.py): which bosses can give a Fruit Heart
+put("kubejs/server_scripts/oathfall_fruit_gear.js", (here / "kubejs/server_scripts/oathfall_fruit_gear.js").read_text())
 put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
 # Things of the mod with no use here stay out of the item list
 UNUSED = [f"spmovesets:orbe_{fruit}" for fruit in "nowy pyro lectro nebu zyra atsu ope sonna nita vita fryda goddy darky".split()] + [
@@ -223,11 +264,13 @@ UNUSED = [f"spmovesets:orbe_{fruit}" for fruit in "nowy pyro lectro nebu zyra at
 put("kubejs/client_scripts/oathfall_fruit_items.js", f"const UNUSED_FRUIT_ITEMS = {json.dumps(UNUSED)}\nJEIEvents.hideItems(event => UNUSED_FRUIT_ITEMS.forEach(id => event.hide(id)))\n")
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
 
+gear_files.write(put, base, GONE)
+
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
-if len(sys.argv) > 4: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
+if len(sys.argv) > 5: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
 # The keys: this file is for new game folders, the add-on jar moves the keys of older ones
 subprocess.run([sys.executable, here.parent.parent / "balance/keybindings.py", out / "config"], check=True)
-(out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
-for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
+(out / "mods").mkdir(parents=True, exist_ok=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
+for extra in sys.argv[5:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
 print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))

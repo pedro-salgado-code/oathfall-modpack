@@ -1,0 +1,6 @@
+{
+ "parent": "oathfall_fruits:item/bow_skyfire",
+ "textures": {
+  "layer0": "oathfall_fruits:item/bow_skyfire_pulling_1"
+ }
+}

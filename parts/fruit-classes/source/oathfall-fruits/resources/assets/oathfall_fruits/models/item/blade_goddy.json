@@ -1,0 +1,6 @@
+{
+ "parent": "arsenal:item/base/spear_32",
+ "textures": {
+  "layer0": "oathfall_fruits:item/blade_goddy"
+ }
+}
