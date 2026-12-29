@@ -1,0 +1,7 @@
+{
+ "enchantment.combatroll.acrobat.desc": "Brings your dodges back sooner",
+ "enchantment.combatroll.multi_roll": "Multi-Dodge",
+ "enchantment.combatroll.multi_roll.desc": "Grants extra dodges",
+ "attribute.name.combat_roll.count": "Extra Dodge",
+ "attribute.name.combat_roll.recharge": "Dodge Recharge"
+}

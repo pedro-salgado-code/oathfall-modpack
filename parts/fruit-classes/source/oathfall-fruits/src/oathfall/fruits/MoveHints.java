@@ -9,7 +9,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-import spmovesets.spmovesets.events.activar_fruta.ClientFruitData;
 import spmovesets.spmovesets.movesets.energy.ClientEnergyData;
 import spmovesets.spmovesets.movesets.lockon.client.ClientLockOnData;
 
@@ -30,7 +29,7 @@ public class MoveHints {
     }
     for (int i = 1; i <= 7; i++) {
       boolean down = keys[i] != null && keys[i].isDown();
-      if (down && !wasDown[i] && ClientFruitData.isActive()) show(game, String.valueOf(ClientEnergyData.fruitType).toLowerCase(Locale.ROOT), i);
+      if (down && !wasDown[i]) show(game, String.valueOf(ClientEnergyData.fruitType).toLowerCase(Locale.ROOT), i);
       wasDown[i] = down;
     }
   }
