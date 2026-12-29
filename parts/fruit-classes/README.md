@@ -63,8 +63,16 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
 - Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
-  outfits, and runes. Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay. The six armor
-  sets that only had magic power added for staffs keep their armor and lose that bonus.
+  outfits, and runes. So are 54 weak copies of better weapons, two villager outfits and four crystals that made nothing.
+  Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay.
+- Every armor and weapon has a place (`places/`): an act, a main weapon and fruits, with bonuses to match and no magic stats that do
+  nothing. Edit `places/armor.txt` or `places/weapons.txt`, run `python3 places/gen.py`, rebuild the jar (`GearPlaces.java` reads the table).
+  A full armor set gives 5, 8, 10, 16, 20 or 25% fruit power (Act 1 to 6), a weapon 5 to 15%, a fruit's own weapon 25%.
+  `ClassGearMixin` does the same for RPG Series gear, which never fires Forge's attribute event.
+  Looted gear carries its numbers with it (Dungeon Difficulty writes them), so pieces found before a change keep the old ones.
+- `place_files.py`: where those pieces come from. The 13 armor sets of the Races mod drop in the act they belong to and can be recut into
+  another piece of the same set at a stonecutter. The Dragonlord, Blood Tempest and Angel recipes need late boss parts.
+- The Races mod's armor shows its own models (`OwnArmorLookMixin`: Reforged Armors drew it as plain iron).
 
 Later the same day: a portal opened and led to the Nebula Leviathan (1000 health); every move of all 13 fruits cast with no
 errors or crashes; the crosshair lands where the move goes. No full boss fight.
@@ -87,6 +95,8 @@ the first test still apply.
 Fights against most fruit bosses, shaders, Apex, updating a world with progress, Mac.
 
 ## Weapons measured in game (factor on fruit damage, no armor unless said)
+Measured before `places/` changed weapon damage, so many are different now. The weapon's tooltip shows today's number.
+
 | In hand | Factor | In hand | Factor |
 |---|---|---|---|
 | nothing | 1.00 | iron pickaxe | 1.00 |

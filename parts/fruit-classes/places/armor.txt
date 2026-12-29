@@ -89,7 +89,7 @@ threateningly_mobs:ebonlord_armor | Ebonlord | 5 | Heavy | Atsu Zyra | attack=.1
 goblins_tyranny:reinforced_prototype | Skybound | 5 | Fast bow | Fryda Lectro | ranged=.10 draw=.15
 saintsdragons:blood_tempest | Blood Tempest | 6 | Fast | Fryda Lectro |
 saintsdragons:dragonlord | Dragonlord | 6 | Heavy | Pyro Goddy |
-epicpaladins:angel | Angel | 6 | Spear | Goddy Lectro |
+epicpaladins:angel | Angel | 6 | Spear | Lectro |
 cataclysm:ignitium ignitium_elytra | Ignitium | 6 | Heavy | Pyro Sonna |
 cataclysm:cursium | Cursium | 6 | Bow | Nowy Darky | draw=.10
 legendary_monsters:annihilator | Annihilator | 6 | Heavy | Nita Ope |
