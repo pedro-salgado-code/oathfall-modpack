@@ -7,6 +7,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import spmovesets.spmovesets.Spmovesets;
 import spmovesets.spmovesets.movesets.FruitUtils;
 import java.util.Set;
 import java.util.UUID;
@@ -37,6 +38,7 @@ import net.minecraft.world.item.ProjectileWeaponItem;
 import net.minecraft.world.item.TridentItem;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
@@ -103,9 +105,15 @@ public class OathfallFruits {
     return settings;
   }
 
+  /** A player's game always starts with the fruit on, while the server remembers it off: then no number key did anything. */
+  private void fruitOn(PlayerEvent.PlayerLoggedInEvent event) {
+    event.getEntity().getCapability(Spmovesets.FRUIT_ABILITY).ifPresent(fruit -> fruit.setActive(true));
+  }
+
   public OathfallFruits() {
     settings();
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
+    MinecraftForge.EVENT_BUS.addListener(this::fruitOn);
     MinecraftForge.EVENT_BUS.addListener(FruitBook::joined);
     MinecraftForge.EVENT_BUS.addListener(this::repair);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);

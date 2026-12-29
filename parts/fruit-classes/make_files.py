@@ -1,7 +1,7 @@
 """Makes the files of the fruit version, as an overlay on the released pack.
 Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder> [more jars]
 Run gen.py and then parts/quests/build_quests.py first."""
-import json, re, shutil, sys, zipfile
+import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 here = Path(__file__).parent.resolve()
 base, jar, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
@@ -95,6 +95,7 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"1 (?:class|weapon) skill point", "1 mastery point"),
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
+        (r"Press &eR&r to roar", "Press &eY&r to roar"),   # R charges the fruit
         (r"roll out of the way", "dodge out of the way"),   # the fruit's dodge is the only one
         (r"Roll through the swing", "Dodge through the swing"),
         (r"a good roll", "a good dodge"),
@@ -225,6 +226,8 @@ put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attribut
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
 if len(sys.argv) > 4: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
+# The keys: this file is for new game folders, the add-on jar moves the keys of older ones
+subprocess.run([sys.executable, here.parent.parent / "balance/keybindings.py", out / "config"], check=True)
 (out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
 for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
 print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))
