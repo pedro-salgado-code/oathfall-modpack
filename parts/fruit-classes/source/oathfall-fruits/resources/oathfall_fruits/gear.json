@@ -1,0 +1,292 @@
+[
+ {
+  "id": "fruit_heart",
+  "kind": "heart"
+ },
+ {
+  "id": "blade_pyro",
+  "kind": "blade",
+  "damage": 10.2,
+  "speed": -3.0,
+  "power": {
+   "oathfall_fruits:pyro_power": 0.6
+  }
+ },
+ {
+  "id": "blade_nowy",
+  "kind": "blade",
+  "damage": 7.2,
+  "speed": -2.6,
+  "power": {
+   "oathfall_fruits:nowy_power": 0.75
+  }
+ },
+ {
+  "id": "blade_lectro",
+  "kind": "blade",
+  "damage": 6.2,
+  "speed": -2.6,
+  "power": {
+   "oathfall_fruits:lectro_power": 0.9
+  }
+ },
+ {
+  "id": "blade_nebu",
+  "kind": "blade",
+  "damage": 6.2,
+  "speed": -2.4,
+  "power": {
+   "oathfall_fruits:nebu_power": 0.9
+  }
+ },
+ {
+  "id": "blade_zyra",
+  "kind": "blade",
+  "damage": 8.6,
+  "speed": -2.8,
+  "power": {
+   "oathfall_fruits:zyra_power": 0.65
+  }
+ },
+ {
+  "id": "blade_atsu",
+  "kind": "blade",
+  "damage": 12.6,
+  "speed": -3.2,
+  "power": {
+   "oathfall_fruits:atsu_power": 0.6
+  }
+ },
+ {
+  "id": "blade_ope",
+  "kind": "blade",
+  "damage": 6.2,
+  "speed": -2.4,
+  "power": {
+   "oathfall_fruits:ope_power": 0.9
+  }
+ },
+ {
+  "id": "blade_sonna",
+  "kind": "blade",
+  "damage": 8.6,
+  "speed": -2.8,
+  "power": {
+   "oathfall_fruits:sonna_power": 0.65
+  }
+ },
+ {
+  "id": "blade_nita",
+  "kind": "blade",
+  "damage": 10.2,
+  "speed": -3.0,
+  "power": {
+   "oathfall_fruits:nita_power": 0.6
+  }
+ },
+ {
+  "id": "blade_vita",
+  "kind": "blade",
+  "damage": 7.2,
+  "speed": -2.6,
+  "power": {
+   "oathfall_fruits:vita_power": 0.75
+  }
+ },
+ {
+  "id": "blade_fryda",
+  "kind": "blade",
+  "damage": 6.2,
+  "speed": -2.4,
+  "power": {
+   "oathfall_fruits:fryda_power": 0.9
+  }
+ },
+ {
+  "id": "blade_goddy",
+  "kind": "blade",
+  "damage": 6.2,
+  "speed": -2.6,
+  "power": {
+   "oathfall_fruits:goddy_power": 0.9
+  }
+ },
+ {
+  "id": "blade_darky",
+  "kind": "blade",
+  "damage": 7.2,
+  "speed": -2.6,
+  "power": {
+   "oathfall_fruits:darky_power": 0.75
+  }
+ },
+ {
+  "id": "bow_skyfire",
+  "kind": "bow",
+  "damage": 10.8,
+  "power": {
+   "oathfall_fruits:pyro_power": 0.55,
+   "oathfall_fruits:lectro_power": 0.55,
+   "oathfall_fruits:sonna_power": 0.55
+  }
+ },
+ {
+  "id": "bow_hoarfern",
+  "kind": "bow",
+  "damage": 10.8,
+  "power": {
+   "oathfall_fruits:nowy_power": 0.55,
+   "oathfall_fruits:nebu_power": 0.55,
+   "oathfall_fruits:vita_power": 0.55
+  }
+ },
+ {
+  "id": "bow_event_horizon",
+  "kind": "bow",
+  "damage": 10.8,
+  "power": {
+   "oathfall_fruits:atsu_power": 0.55,
+   "oathfall_fruits:ope_power": 0.55,
+   "oathfall_fruits:nita_power": 0.55
+  }
+ },
+ {
+  "id": "bow_duskdawn",
+  "kind": "bow",
+  "damage": 10.8,
+  "power": {
+   "oathfall_fruits:zyra_power": 0.55,
+   "oathfall_fruits:fryda_power": 0.55,
+   "oathfall_fruits:goddy_power": 0.55,
+   "oathfall_fruits:darky_power": 0.55
+  }
+ },
+ {
+  "id": "ring_pyro",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:pyro_power": 0.35
+  }
+ },
+ {
+  "id": "ring_nowy",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:nowy_power": 0.35
+  }
+ },
+ {
+  "id": "ring_lectro",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:lectro_power": 0.35
+  }
+ },
+ {
+  "id": "ring_nebu",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:nebu_power": 0.35
+  }
+ },
+ {
+  "id": "ring_zyra",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:zyra_power": 0.35
+  }
+ },
+ {
+  "id": "ring_atsu",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:atsu_power": 0.35
+  }
+ },
+ {
+  "id": "ring_ope",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:ope_power": 0.35
+  }
+ },
+ {
+  "id": "ring_sonna",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:sonna_power": 0.35
+  }
+ },
+ {
+  "id": "ring_nita",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:nita_power": 0.35
+  }
+ },
+ {
+  "id": "ring_vita",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:vita_power": 0.35
+  }
+ },
+ {
+  "id": "ring_fryda",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:fryda_power": 0.35
+  }
+ },
+ {
+  "id": "ring_goddy",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:goddy_power": 0.35
+  }
+ },
+ {
+  "id": "ring_darky",
+  "kind": "ring",
+  "power": {
+   "oathfall_fruits:darky_power": 0.35
+  }
+ },
+ {
+  "id": "necklace_skyfire",
+  "kind": "necklace",
+  "power": {
+   "oathfall_fruits:pyro_power": 0.3,
+   "oathfall_fruits:lectro_power": 0.3,
+   "oathfall_fruits:sonna_power": 0.3
+  }
+ },
+ {
+  "id": "necklace_hoarfern",
+  "kind": "necklace",
+  "power": {
+   "oathfall_fruits:nowy_power": 0.3,
+   "oathfall_fruits:nebu_power": 0.3,
+   "oathfall_fruits:vita_power": 0.3
+  }
+ },
+ {
+  "id": "necklace_event_horizon",
+  "kind": "necklace",
+  "power": {
+   "oathfall_fruits:atsu_power": 0.3,
+   "oathfall_fruits:ope_power": 0.3,
+   "oathfall_fruits:nita_power": 0.3
+  }
+ },
+ {
+  "id": "necklace_duskdawn",
+  "kind": "necklace",
+  "power": {
+   "oathfall_fruits:zyra_power": 0.3,
+   "oathfall_fruits:fryda_power": 0.3,
+   "oathfall_fruits:goddy_power": 0.3,
+   "oathfall_fruits:darky_power": 0.3
+  }
+ }
+]

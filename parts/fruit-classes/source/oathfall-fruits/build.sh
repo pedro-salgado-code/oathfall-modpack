@@ -1,7 +1,7 @@
 #!/bin/bash
-# build.sh <libraries dir of parts/verify/install.py> <spell_engine jar> <spmovesets jar> <out.jar>
+# build.sh <libraries dir of parts/verify/install.py> <spell_engine jar, in the pack's mods folder> <spmovesets jar> <out.jar>
 # The source uses readable Minecraft names. They are turned into the names that the game uses at the end.
-set -e; HERE=$(cd "$(dirname "$0")" && pwd); L=$(cd "$1" && pwd); DEPS=$(realpath "$2"):$(realpath "$3"); OUT=$(realpath -m "$4"); W=/tmp/oathfall-fruits-build
+set -e; HERE=$(cd "$(dirname "$0")" && pwd); L=$(cd "$1" && pwd); M=$(dirname "$(realpath "$2")"); DEPS=$(realpath "$2"):$(realpath "$3"):$(ls "$M"/curios-forge-*.jar):$(ls "$M"/ranged_weapon_api-forge-*.jar); OUT=$(realpath -m "$4"); W=/tmp/oathfall-fruits-build
 J=/usr/lib/jvm/java-17-openjdk-amd64/bin; ART=$(ls "$L"/net/minecraftforge/ForgeAutoRenamingTool/*/*-all.jar | head -1)
 mkdir -p $W
 if [ ! -f $W/game.jar ]; then   # once: the game with readable names

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:nether_star"
+  },
+  {
+   "tag": "oathfall_fruits:fruits"
+  },
+  {
+   "tag": "oathfall_fruits:late_trophies"
+  },
+  {
+   "tag": "oathfall_fruits:late_trophies"
+  },
+  {
+   "tag": "oathfall_fruits:late_trophies"
+  },
+  {
+   "tag": "oathfall_fruits:late_trophies"
+  }
+ ],
+ "result": {
+  "item": "oathfall_fruits:fruit_heart"
+ }
+}

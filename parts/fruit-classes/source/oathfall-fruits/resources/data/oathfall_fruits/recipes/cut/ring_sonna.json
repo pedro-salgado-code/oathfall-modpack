@@ -1,0 +1,46 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "oathfall_fruits:ring_pyro"
+  },
+  {
+   "item": "oathfall_fruits:ring_nowy"
+  },
+  {
+   "item": "oathfall_fruits:ring_lectro"
+  },
+  {
+   "item": "oathfall_fruits:ring_nebu"
+  },
+  {
+   "item": "oathfall_fruits:ring_zyra"
+  },
+  {
+   "item": "oathfall_fruits:ring_atsu"
+  },
+  {
+   "item": "oathfall_fruits:ring_ope"
+  },
+  {
+   "item": "oathfall_fruits:ring_nita"
+  },
+  {
+   "item": "oathfall_fruits:ring_vita"
+  },
+  {
+   "item": "oathfall_fruits:ring_fryda"
+  },
+  {
+   "item": "oathfall_fruits:ring_goddy"
+  },
+  {
+   "item": "oathfall_fruits:ring_darky"
+  }
+ ],
+ "result": "oathfall_fruits:ring_sonna",
+ "count": 1
+}

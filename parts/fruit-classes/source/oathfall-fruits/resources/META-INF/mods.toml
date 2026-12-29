@@ -18,3 +18,15 @@ mandatory=true
 versionRange="[2.0,)"
 ordering="AFTER"
 side="BOTH"
+[[dependencies.oathfall_fruits]]
+modId="curios"
+mandatory=true
+versionRange="[5,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_fruits]]
+modId="ranged_weapon_api"
+mandatory=true
+versionRange="[2,)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,45 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "cataclysm:ignitium_ingot",
+   "required": false
+  },
+  {
+   "id": "cataclysm:cursium_ingot",
+   "required": false
+  },
+  {
+   "id": "cataclysm:witherite_ingot",
+   "required": false
+  },
+  {
+   "id": "cataclysm:void_core",
+   "required": false
+  },
+  {
+   "id": "cataclysm:essence_of_the_storm",
+   "required": false
+  },
+  {
+   "id": "cataclysm:lacrima",
+   "required": false
+  },
+  {
+   "id": "cataclysm:monstrous_horn",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ancient_metal_ingot",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:hoarfrost_shard",
+   "required": false
+  },
+  {
+   "id": "monsterexpansion:rhyza_gleam_core",
+   "required": false
+  }
+ ]
+}
