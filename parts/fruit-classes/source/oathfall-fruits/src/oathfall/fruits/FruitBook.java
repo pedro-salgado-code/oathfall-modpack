@@ -87,7 +87,7 @@ public class FruitBook {
             new Step(ManualBook.bowl(MeditationTrial.AGUJA), "Meditate",
                 "Your first Resonance Bowl comes from the mission \"Choose your fruit\". Pass its trial to raise your energy level for good."),
             new Step(new ItemStack(Items.WITHER_SKELETON_SKULL), "Beat bosses",
-                "Every " + Growth.BOSSES_PER_MOVE + " different bosses give you a new move."))),
+                "Every " + Growth.BOSSES_PER_MOVE + " different bosses give you a new move. From Act 3 on, fruit bosses make your moves stronger."))),
         new Heading("Read on", GOLD),
         new Cards(List.of(
             new Card(ManualBook.fruitStack("nowy"), "The fruits", "What each one does", GOLD, "frutas"),
@@ -116,8 +116,7 @@ public class FruitBook {
       if (section.equals(moves) && block instanceof Entries list) {
         List<Entry> rows = new ArrayList<>();
         for (Entry entry : list.entries()) {
-          int bosses = Growth.bossesFor(rows.size() + 1);
-          rows.add(new Entry(entry.iconPath(), entry.stack(), entry.name(), bosses == 0 ? "From the start" : "After " + bosses + " bosses",
+          rows.add(new Entry(entry.iconPath(), entry.stack(), entry.name(), Growth.how(rows.size() + 1, list.entries().size()),
               entry.description(), entry.color()));
         }
         return new Entries(rows);
@@ -139,23 +138,37 @@ public class FruitBook {
 
   private static Chapter growth(Chapter old, List<String> fruits) {
     List<List<String>> rows = new ArrayList<>();
-    for (int move = Growth.START_MOVES; move <= 7; move++) rows.add(List.of("" + Growth.bossesFor(move), "" + move));
+    for (int move = Growth.START_MOVES; move <= 7; move++) rows.add(List.of("" + move, Growth.how(move, 7)));
     List<String> short6 = fruits.stream().filter(fruit -> FruitAbilityRegistry.maxTier(fruit) == 6).map(ManualBook::fruitShort).toList();
     return new Chapter(old.id(), old.group(), "New moves", "How your fruit grows", old.accent(), new ItemStack(Items.WITHER_SKELETON_SKULL), List.of(
+        new Paragraph("In Acts 1 to 3 you earn your moves. From Act 3 to Act 6 they grow stronger."),
+        new Heading("Acts 1 to 3: new moves", GOLD),
         new Paragraph("You start with " + Growth.START_MOVES + " moves. Every " + Growth.BOSSES_PER_MOVE + " different bosses you beat give you the next one by themselves."),
         new Bullets(List.of(
             "Act bosses and fruit bosses both count. Beating the same kind twice counts once.",
             "Everyone near the boss when it dies gets the credit.",
+            "Act 1 takes you to " + Growth.ACT_1_MOVES + " moves. The last move waits for a boss of Act " + Growth.LAST_MOVE_ACT + ".",
             "The bosses you have beaten stay counted when you change your fruit.")),
-        new Table(List.of("Different bosses", "Moves"), rows, 1),
-        new Paragraph("These fruits have 6 moves, so they are complete after " + Growth.bossesFor(6) + " bosses: " + String.join(", ", short6) + "."),
+        new Table(List.of("Move", "What it takes"), rows, 0),
+        new Paragraph("These fruits have 6 moves, so their sixth is the last one: " + String.join(", ", short6) + "."),
         new Callout(Tone.TIP, "A complete fruit", "With its last move, your fruit also gives you its own weapon."),
+        new Heading("Acts 3 to 6: awakened moves", GOLD),
+        new Paragraph("Every new fruit boss from Act 3 on awakens one of your moves, starting with the first. When all have awakened, a second round begins."),
+        new Bullets(List.of(
+            "An awakened move comes back " + sooner(0) + "% sooner, and " + sooner(1) + "% sooner after its second time.",
+            "Every awakening also makes all your moves hit " + Math.round(OathfallFruits.settings().awakenedPower * 100) + "% harder.",
+            "Gold gems in the move column show how often a move has awakened.",
+            "Awakenings stay when you change your fruit.")),
         new Heading("What else makes you stronger", GOLD),
         new Bullets(List.of(
             "Gear: your moves hit harder with a better weapon in your hand. Its tooltip says how much.",
-            "Fruit Mastery: skill points buy damage, hearts, armor and speed.",
+            "Fruit Mastery: skill points make your fruit, your weapon or your body stronger. You cannot buy everything.",
             "Energy level: meditation makes energy leak less and charge faster.",
-            "Artifacts: up to 3 that change how your fruit works."))));
+            "Runes: up to 3 that change how your fruit works."))));
+  }
+
+  private static long sooner(int level) {
+    return Math.round((1 - OathfallFruits.settings().awakenedWait[level]) * 100);
   }
 
   private static Chapter change(Chapter old) {
@@ -165,7 +178,7 @@ public class FruitBook {
                 "The Oath Market in your mission book sells them. The chest in a village shrine has a few, and other chests hold one now and then."),
             new Step(new ItemStack(Spmovesets.GACHA_BLOCK_ITEM.get()), "Draw at any altar", "You never draw the fruit you have or one you carry."),
             new Step(ManualBook.fruitStack("nowy"), "Eat the new one", "It takes the place of your old fruit."))),
-        new Callout(Tone.INFO, "What you keep", "Your number of moves, your energy level, your artifacts and your Fruit Mastery.")));
+        new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your Fruit Mastery.")));
   }
 
   private static Chapter meditation(Chapter old) {
@@ -184,7 +197,8 @@ public class FruitBook {
 
   private static Chapter artifacts(Chapter old) {
     return edit(old, (section, block) -> section.equals(t("spmovesets.manual.get.artifacts")) && block instanceof Bullets
-        ? new Bullets(List.of("Your first win over each fruit boss gives you one at random.")) : block);
+        ? new Bullets(List.of("Your first win over each fruit boss gives you one you never had. Runes that suit your fruit come first.",
+            "Once you had all of them, a first win gives you altar keys.")) : block);
   }
 
   private static Chapter bosses(Chapter old) {
@@ -194,7 +208,7 @@ public class FruitBook {
         return new Paragraph("Fruit bosses are huge creatures with their own attacks and two phases. The Fruit Bosses tab in your mission book lists them by act.");
       if (section.equals(t("spmovesets.manual.bosses.2")) && block instanceof Bullets list) {
         List<String> lines = new ArrayList<>(list.lines());
-        lines.set(3, "Each one counts towards your next move, and your first win over it gives you an artifact.");
+        lines.set(3, "Your first win over each one gives you a rune. It counts for your next move, and from Act 3 on it awakens one.");
         return new Bullets(lines);
       }
       if (block instanceof Callout) return new Callout(Tone.INFO, "Where they are",

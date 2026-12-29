@@ -11,7 +11,7 @@ boss = "spmovesets:mimo"
 boss_name = "The Mime"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 1. It counts for your next move, and the first win gives you a rune.
 """
 
 [[quest]]
@@ -25,7 +25,7 @@ boss = "spmovesets:bufon_pirotecnico"
 boss_name = "Pyrotechnic Jester"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 1. It counts for your next move, and the first win gives you a rune.
 """
 
 [[quest]]
@@ -39,7 +39,7 @@ boss = "spmovesets:ent_ancestral"
 boss_name = "Ancient Ent"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 1. It counts for your next move, and the first win gives you a rune.
 """
 
 [[quest]]
@@ -53,7 +53,7 @@ boss = "spmovesets:ciervo_glacial"
 boss_name = "Glacial Stag"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 2. It counts for your next move, and the first win gives you a rune.
 """
 
 [[quest]]
@@ -67,7 +67,7 @@ boss = "spmovesets:mantis_orquidea"
 boss_name = "Orchid Mantis"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 2. It counts for your next move, and the first win gives you a rune.
 """
 
 [[quest]]
@@ -81,7 +81,7 @@ boss = "spmovesets:pangolin_sismico"
 boss_name = "Seismic Pangolin"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 2. It counts for your next move, and the first win gives you a rune.
 """
 
 [[quest]]
@@ -95,7 +95,7 @@ boss = "spmovesets:coloso_magma"
 boss_name = "Magma Colossus"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 3. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -110,7 +110,7 @@ dim = "minecraft:the_nether"
 boss_name = "Salamander Queen"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 3. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -124,7 +124,7 @@ boss = "spmovesets:dragon_tormenta"
 boss_name = "Storm Dragon"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 3. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -138,7 +138,7 @@ boss = "spmovesets:oni_taiko"
 boss_name = "Taiko Oni"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 4. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -152,7 +152,7 @@ boss = "spmovesets:ronin_bruma"
 boss_name = "Mist Ronin"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 4. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -166,7 +166,7 @@ boss = "spmovesets:kitsune_niebla"
 boss_name = "Mist Kitsune"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 4. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -180,7 +180,7 @@ boss = "spmovesets:rey_liche"
 boss_name = "Lich King"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -194,7 +194,7 @@ boss = "spmovesets:cubo_vacio"
 boss_name = "Void Cube"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -208,7 +208,7 @@ boss = "spmovesets:custodio_inmovil"
 boss_name = "Still Custodian"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -222,7 +222,7 @@ boss = "spmovesets:monje_vacio"
 boss_name = "Void Monk"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -236,7 +236,7 @@ boss = "spmovesets:asura_choque"
 boss_name = "Shock Asura"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -250,7 +250,7 @@ boss = "spmovesets:dama_ventisca"
 boss_name = "Lady of the Blizzard"
 skill_point = "weapon"
 text = """
-A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -265,7 +265,7 @@ boss_name = "Ophanim"
 skill_point = "weapon"
 text = """
 The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
-A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -280,7 +280,7 @@ boss_name = "Fallen Seraph"
 skill_point = "weapon"
 text = """
 The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
-A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -295,7 +295,7 @@ boss_name = "Nebula Leviathan"
 skill_point = "weapon"
 text = """
 The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
-A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune.
 """
 
 [[quest]]
@@ -310,5 +310,5 @@ boss_name = "Star Weaver"
 skill_point = "weapon"
 text = """
 The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side.
-A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world.
+A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune.
 """

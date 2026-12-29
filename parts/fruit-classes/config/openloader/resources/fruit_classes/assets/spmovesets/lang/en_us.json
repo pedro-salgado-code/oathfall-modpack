@@ -11,10 +11,14 @@
  "spmovesets.meditation.attempts": "You can try as often as you like",
  "spmovesets.meditation.esc_hint": "ESC to stop",
  "spmovesets.gui.skilltree.uses": "%s / %s new bosses",
- "spmovesets.gui.skilltree.uses_tip": "Every two different bosses you beat give you the next move by itself. Act bosses and fruit bosses both count.",
+ "spmovesets.gui.skilltree.uses_tip": "Every two different bosses you beat give you the next move by itself. The last move needs a boss of Act 3. After that, fruit bosses make your moves stronger.",
  "spmovesets.gui.skilltree.need_uses": "Different bosses still to beat: %s",
+ "spmovesets.gui.party.empty": "Your fruit uses your mission party.",
+ "spmovesets.gui.party.empty_hint": "Make one with the teams button at the top left of your inventory.",
  "spmovesets.manual.dodge.5": "You have %s charges; each one comes back after %s s. Some jewelry, relics and enchantments add charges or bring them back faster.",
  "spmovesets.manual.weapons.rule.6": "They are repaired on an anvil with diamonds.",
  "spmovesets.manual.weapons.get.repair": "Repaired on an anvil with diamonds.",
- "spmovesets.manual.party_and_trades.3": "Fruit moves never hurt other players here, in your party or out of it. A party lets your healing moves reach your friends."
+ "spmovesets.manual.party_and_trades.2": "Your fruit uses your mission party. Make one or join one with the teams button at the top left of your inventory.",
+ "spmovesets.manual.party_and_trades.4": "The hearts of your friends are on your screen, on the left.",
+ "spmovesets.manual.party_and_trades.3": "Fruit moves never hurt other players here, in your party or out of it. Your healing moves reach the friends in your mission party."
 }

@@ -40,6 +40,7 @@ import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
+import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.fml.common.Mod;
@@ -81,6 +82,10 @@ public class OathfallFruits {
     public Map<String, Double> fruitDamage = new LinkedHashMap<>(Map.ofEntries(Map.entry("NITA", 1.1), Map.entry("NEBU", 1.1),
         Map.entry("LECTRO", 1.5), Map.entry("ZYRA", 0.85), Map.entry("SONNA", 1.5), Map.entry("DARKY", 1.3), Map.entry("VITA", 1.5), Map.entry("FRYDA", 1.5),
         Map.entry("GODDY", 1.5), Map.entry("ATSU", 1.5), Map.entry("OPE", 1.5), Map.entry("PYRO", 2.4)));
+    /** How long the wait for a move is after its first and its second awakening. */
+    public double[] awakenedWait = {0.8, 0.65};
+    /** What each awakening adds to the damage of every move. */
+    public double awakenedPower = 0.03;
     /** Whether moves can hit other players. Off: a partner is safe without making a party. */
     public boolean friendlyFire = false;
     /** The chance that a chest holds a key for the village altars. */
@@ -117,6 +122,7 @@ public class OathfallFruits {
     FruitGear.register(FMLJavaModLoadingContext.get().getModEventBus());
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
     MinecraftForge.EVENT_BUS.addListener(this::fruitOn);
+    MinecraftForge.EVENT_BUS.addListener(this::awakenings);
     MinecraftForge.EVENT_BUS.addListener(FruitBook::joined);
     MinecraftForge.EVENT_BUS.addListener(this::repair);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
@@ -148,6 +154,12 @@ public class OathfallFruits {
     }
   }
 
+  /** Every second, because a new life starts with fresh stats. */
+  private void awakenings(TickEvent.PlayerTickEvent event) {
+    if (event.phase == TickEvent.Phase.END && event.player instanceof ServerPlayer player && player.tickCount % 20 == 0)
+      FruitPower.showAwakenings(player, Growth.awakenings(player));
+  }
+
   private void scale(LivingHurtEvent event) {
     if (!fromFruit(event.getSource()) || !(event.getSource().getEntity() instanceof ServerPlayer player) || event.getEntity() == player) return;
     ResourceLocation type = event.getSource().typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
@@ -156,8 +168,9 @@ public class OathfallFruits {
     double factor = factor(power, isWeapon(player.getMainHandItem()))
         * s.moveDamage * s.fruitDamage.getOrDefault(FruitUtils.getPlayerFruitType(player), 1.0);
     double fruitPower = FruitPower.of(player);
-    factor *= fruitPower;
-    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower);
+    double awakened = Growth.strength(player);
+    factor *= fruitPower * awakened;
+    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened);
     event.setAmount((float) (event.getAmount() * factor));
     Spells.fruitHit(player, event.getEntity());
   }

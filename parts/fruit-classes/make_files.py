@@ -158,7 +158,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
                   "", "Look them up in your &dFruit Handbook&r, then eat the one you like. The others wither, but you can change later: &6The Oath Market&r sells keys.",
                   "", keys("{ability_1} and {ability_2} are your moves. Hold {charge_energy} to charge energy. {toggle_fruit} switches the fruit off when you need your hotbar."),
                   keys("{dodge} dodges and {lock_on} locks on to an enemy."),
-                  "", "You start with two moves. Every two different bosses give you one more."],
+                  "", "You start with two moves. Every two different bosses give you one more, and the last one waits in Act 3. From then on, fruit bosses make your moves stronger."],
             task={"type": "advancement", "title": "Eat a fruit", "icon": "spmovesets:gacha_fruta_key", "advancement": "oathfall:fruit_chosen", "criterion": ""},
             rewards=[("34968727917F67A5", BOWL + "1", 1), ("5C8C3B7F0F9512FD", "minecraft:experience_bottle", 8), ("3EC7D0AA718193CE", "kubejs:oath_coin", 2)]))
         at = block(text, "Choose your fruit")[1]
@@ -230,24 +230,34 @@ for n in mod.namelist():
     put(f"{pack}/{n}", json.dumps(data))
 for name, biomes in ARENAS.items():
     put(f"{pack}/data/spmovesets/tags/worldgen/biome/has_structure/arena_{name}.json", json.dumps({"replace": False, "values": ["minecraft:" + b for b in biomes.split()]}))
-# The weapon skill tree is nearly all spells, which are off. Its points buy plain strength in a tree of our own instead.
+# The weapon skill tree is nearly all spells, which are off. Its points buy plain strength in a tree of our own instead:
+# three branches of four columns with four steps each. There are fewer points than steps, so a player chooses.
 tree = "data/skill_tree_rpgs/puffish_skills/categories/weapon_skills"
-MASTERY = [  # id, title, what it says, icon, attribute, operation, value
-    ("power", "Power", "+1 attack damage. Your fruit's moves grow with it.", "blaze_powder", "generic.attack_damage", "addition", 1),
-    ("vigor", "Vigor", "+1 heart.", "golden_apple", "generic.max_health", "addition", 2),
-    ("guard", "Guard", "+1 armor.", "iron_chestplate", "generic.armor", "addition", 1),
-    ("grit", "Grit", "+1 armor toughness.", "netherite_ingot", "generic.armor_toughness", "addition", 1),
-    ("swift", "Swift", "3% faster.", "feather", "generic.movement_speed", "multiply_base", 0.03),
-    ("steady", "Steady", "Pushed around 10% less.", "anvil", "generic.knockback_resistance", "addition", 0.1)]
+STEPS, BUYABLE, COLUMN, BRANCH_GAP, ROW = 4, 36, 40, 32, 40
+FRUIT, BOW = "oathfall_fruits:", "ranged_weapon:"
+MASTERY = [  # a branch: id, title, what it says, icon, attribute, operation, value
+    [("force", "Fruit: Force", "All fruit moves hit 2% harder.", "nether_star", FRUIT + "fruit_power", "multiply_base", 0.02),
+     ("haste", "Fruit: Haste", "All fruit moves come back 2% sooner.", "clock", FRUIT + "move_haste", "multiply_base", 0.02),
+     ("focus", "Fruit: Focus", "Your energy charges 5% faster.", "lightning_rod", FRUIT + "charge_speed", "multiply_base", 0.05),
+     ("nimble", "Fruit: Nimble", "Your dodge comes back 5% sooner.", "rabbit_foot", "combatroll:recharge", "multiply_base", 0.05)],
+    [("power", "Weapon: Power", "+1 attack damage. Fruit moves grow with your weapon too.", "blaze_powder", "generic.attack_damage", "addition", 1),
+     ("tempo", "Weapon: Tempo", "You swing 3% faster.", "iron_sword", "generic.attack_speed", "multiply_base", 0.03),
+     ("aim", "Weapon: Aim", "Bows and crossbows hit 4% harder.", "arrow", BOW + "damage", "multiply_base", 0.04),
+     ("draw", "Weapon: Draw", "You draw bows and crossbows 4% faster.", "bow", BOW + "haste", "multiply_base", 0.04)],
+    [("vigor", "Body: Vigor", "+1 heart.", "golden_apple", "generic.max_health", "addition", 2),
+     ("guard", "Body: Guard", "+1 armor.", "iron_chestplate", "generic.armor", "addition", 1),
+     ("swift", "Body: Swift", "You move 3% faster.", "feather", "generic.movement_speed", "multiply_base", 0.03),
+     ("steady", "Body: Steady", "Pushed around 10% less.", "anvil", "generic.knockback_resistance", "addition", 0.1)]]
 definitions, skills, links = {}, {}, []
-for column, (key, title, about, icon, attribute, operation, value) in enumerate(MASTERY):
-    definitions["fruit_" + key] = {"title": title, "description": about, "icon": {"type": "item", "data": {"item": "minecraft:" + icon}},
-        "rewards": [{"type": "puffish_skills:attribute", "data": {"attribute": attribute, "operation": operation, "value": value}}]}
-    for step in range(3):
-        skills[f"{key}_{step}"] = {"definition": "fruit_" + key, "x": column * 48, "y": step * 48} | ({"root": True} if step == 0 else {})
-        if step: links.append([f"{key}_{step - 1}", f"{key}_{step}"])
+for b, branch in enumerate(MASTERY):
+    for c, (key, title, about, icon, attribute, operation, value) in enumerate(branch):
+        definitions["fruit_" + key] = {"title": title, "description": about, "icon": {"type": "item", "data": {"item": "minecraft:" + icon}},
+            "rewards": [{"type": "puffish_skills:attribute", "data": {"attribute": attribute, "operation": operation, "value": value}}]}
+        for step in range(STEPS):
+            skills[f"{key}_{step}"] = {"definition": "fruit_" + key, "x": b * (len(branch) * COLUMN + BRANCH_GAP) + c * COLUMN, "y": step * ROW} | ({"root": True} if step == 0 else {})
+            if step: links.append([f"{key}_{step - 1}", f"{key}_{step}"])
 category = json.loads(zipfile.ZipFile(next((base / "mods").glob("skill_tree*.jar"))).read(f"{tree}/category.json"))
-category |= {"title": "Fruit Mastery", "spent_points_limit": 18, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
+category |= {"title": "Fruit Mastery", "spent_points_limit": BUYABLE, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
 for name, data in (("category", category), ("definitions", definitions), ("skills", skills), ("connections", {"normal": {"bidirectional": links}})):
     put(f"{pack}/{tree}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more
@@ -265,6 +275,9 @@ put("kubejs/client_scripts/oathfall_fruit_items.js", f"const UNUSED_FRUIT_ITEMS 
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
 
 gear_files.write(put, base, GONE)
+# Later fruit bosses live farther out, like the other bosses of their act
+far = out / "config/structurify.json"
+subprocess.run([sys.executable, here.parent / "act-distances/make_config.py", far, far], check=True)
 
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
 if len(sys.argv) > 5: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())

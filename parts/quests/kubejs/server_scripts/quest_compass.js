@@ -1292,28 +1292,32 @@ const QUEST_PLACES = {
   "ids": [
    "spmovesets:arena_ciervo_glacial"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 800
  },
  "fruit_mantis_orquidea": {
   "name": "the arena of the Orchid Mantis",
   "ids": [
    "spmovesets:arena_mantis_orquidea"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 800
  },
  "fruit_pangolin_sismico": {
   "name": "the arena of the Seismic Pangolin",
   "ids": [
    "spmovesets:arena_pangolin_sismico"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 800
  },
  "fruit_coloso_magma": {
   "name": "the arena of the Magma Colossus",
   "ids": [
    "spmovesets:arena_coloso_magma"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 1400
  },
  "fruit_salamandra_reina": {
   "name": "the arena of the Salamander Queen",
@@ -1327,98 +1331,112 @@ const QUEST_PLACES = {
   "ids": [
    "spmovesets:arena_wyvern_tormenta"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 1400
  },
  "fruit_oni_taiko": {
   "name": "the arena of the Taiko Oni",
   "ids": [
    "spmovesets:arena_oni_taiko"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2000
  },
  "fruit_ronin_bruma": {
   "name": "the arena of the Mist Ronin",
   "ids": [
    "spmovesets:arena_ronin_bruma"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2000
  },
  "fruit_kitsune_niebla": {
   "name": "the arena of the Mist Kitsune",
   "ids": [
    "spmovesets:arena_kitsune_niebla"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2000
  },
  "fruit_rey_liche": {
   "name": "the arena of the Lich King",
   "ids": [
    "spmovesets:arena_rey_liche"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2800
  },
  "fruit_cubo_vacio": {
   "name": "the arena of the Void Cube",
   "ids": [
    "spmovesets:arena_cubo_vacio"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2800
  },
  "fruit_custodio_inmovil": {
   "name": "the arena of the Still Custodian",
   "ids": [
    "spmovesets:arena_custodio_inmovil"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2800
  },
  "fruit_monje_vacio": {
   "name": "the arena of the Void Monk",
   "ids": [
    "spmovesets:arena_monje_vacio"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 2800
  },
  "fruit_asura_choque": {
   "name": "the arena of the Shock Asura",
   "ids": [
    "spmovesets:arena_asura_choque"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 3500
  },
  "fruit_dama_ventisca": {
   "name": "the arena of the Lady of the Blizzard",
   "ids": [
    "spmovesets:arena_dama_ventisca"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 3500
  },
  "fruit_ofanim": {
   "name": "the portal to the Ophanim",
   "ids": [
    "spmovesets:portal_ofanim"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 3500
  },
  "fruit_serafin_caido": {
   "name": "the portal to the Fallen Seraph",
   "ids": [
    "spmovesets:portal_serafin_caido"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 3500
  },
  "fruit_leviatan": {
   "name": "the portal to the Nebula Leviathan",
   "ids": [
    "spmovesets:portal_leviatan"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 3500
  },
  "fruit_tejedora_estrellas": {
   "name": "the portal to the Star Weaver",
   "ids": [
    "spmovesets:portal_tejedora_estrellas"
   ],
-  "dim": "minecraft:overworld"
+  "dim": "minecraft:overworld",
+  "min": 3500
  }
 }
 
