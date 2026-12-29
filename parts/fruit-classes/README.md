@@ -3,7 +3,7 @@
 Your fruit (SPMovesets) is your class. Built on 0.9.3.
 
 ## Files
-- `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <combatroll jar> <out.jar>`
+- `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar in the pack's mods folder> <spmovesets jar> <out.jar>` finds the other jars beside the first
 - A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
 - Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, keeps the earned moves and withers the fruits you still carry (`Altar.wither`). The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
 - Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).
@@ -17,13 +17,18 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
   extra charges and faster recharge (`Dodges`). Longfooted is off, because the dodge always goes the same distance.
 - The mod starts every single player world in its Survival mode (keys, its old book, orbs, a peddler). `ServerModeMixin` keeps it in Server mode.
 - `gen.py`: fruit boss list, their quest source and their numbers (`config/spmovesets_balance.json`)
-- `make_files.py`: makes the overlay on a release (quest changes, datapack, jar). Its output zipped is `fruit-full.zip`
+- `make_files.py <server folder of the release> <parts folder with the zips> <our jar> <out folder> [more jars]`: makes the overlay on a release
+  (quest changes, datapack, jar). The server folder needs `spmovesets-2.1.jar` in `mods/`. The parts folder is `/mnt/project-files/modpack/parts`.
+  Its output zipped is `fruit-full.zip`
+- `waiting.py`: the finished 0.9.x parts that go in the overlay, one function or line each. Left out because they only served mages:
+  endgame-staffs, typhoon-fix, spell-looks, and the staff and robe recipes of druid-camp.
+- `gear_files.py` and `gear/texts.json`: texts of relics, two relic powers made for fruits, armor set bonuses, and loot tier lists without mage gear
 - Settings: `config/oathfall_fruits.json` (written on first start)
 - SPMovesets 2.1 is not ours and not stored: CurseForge project 1761617, file 9975065
 
 ## What it does
 - 13 fruits. 2 moves at the start, 1 more for every 2 different act or fruit bosses. A complete fruit gives its weapon (+6 damage).
-- All Spell Engine spells are off, the class skill tree and spell scroll loot are removed, rune rewards are now experience bottles.
+- All class spells of Spell Engine are off (`Spells.java` says which powers stay: relics, legendary weapons, armor sets, enchantments), the class skill tree and spell scroll loot are removed, rune rewards are now experience bottles, fruit gems, altar keys or supplies.
 - 22 fruit bosses (four behind portals that open without keys), one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
   while the world stays in SPMovesets' Server mode (mixins), closer together and in more biomes than the mod's own.
 - The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery", a tree of plain stats. First win over a fruit boss gives an artifact.
@@ -39,6 +44,11 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - Fruit damage x (1 + 0.12 per point of gear power above 6, plus 0.1 for any weapon in the main hand, at most 4).
   Gear power is the best of weapon damage x 1.4, best school spell power x 1.4, and bow or crossbow damage.
   A weapon is anything that hits or shoots except pickaxes, shovels and hoes. Each says its share on its tooltip.
+- Accessories are a choice (`FruitGear.java`). Attack, ranged, draw speed and other general ones are unchanged. The ones for a school of
+  magic give fruit power instead: topaz Pyro, Sonna, Nita, Ope; citrine Lectro, Goddy; tanzanite Nowy, Darky; aquamarine Nebu, Fryda;
+  peridot Vita, Atsu, Zyra. Gem 10%, netherite 20%, legendary 25%.
+- Fruit power (`FruitPower.java`): attributes `oathfall_fruits:fruit_power` and `oathfall_fruits:<fruit>_power`, base 1. Both multiply fruit damage.
+- A relic with a use is used with C. Powers that start on a spell hit start on a fruit hit, and the ones that start on a roll start on the fruit's dodge.
 - Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
 - Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
@@ -53,7 +63,7 @@ quest progress), both went through one portal to the same Nebula Leviathan.
 ## Next
 1. Pedro plays it; tune damage, boss strength, unlock pace.
 2. Drop some of the old act bosses (none removed yet).
-3. Waiting quest sorting (parts/quest-sort) and more acts.
+3. More acts.
 
 ## Tested
 One test server and one client, shaders not checked. Server starts with 14/14 scripts and no mixin failures. Choosing a fruit,
@@ -78,4 +88,4 @@ Fights against most fruit bosses, shaders, Apex, updating a world with progress,
 | frost robes + frost wand | 2.30 | frost robes + frost staff | 2.93 |
 | frost robes + netherite sword | 1.72 | vanilla bow | 1.10 |
 
-The test character had a race picked, which can add a little. Not measured: melee class armor, jewelry, skill points.
+The test character had a race picked, which can add a little. Not measured: melee class armor, skill points.

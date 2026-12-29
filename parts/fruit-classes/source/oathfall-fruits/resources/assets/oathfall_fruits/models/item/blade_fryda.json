@@ -1,0 +1,6 @@
+{
+ "parent": "arsenal:item/base/claymore_24",
+ "textures": {
+  "layer0": "oathfall_fruits:item/blade_fryda"
+ }
+}

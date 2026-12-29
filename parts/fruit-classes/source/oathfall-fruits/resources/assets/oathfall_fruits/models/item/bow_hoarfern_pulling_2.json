@@ -1,0 +1,6 @@
+{
+ "parent": "oathfall_fruits:item/bow_hoarfern",
+ "textures": {
+  "layer0": "oathfall_fruits:item/bow_hoarfern_pulling_2"
+ }
+}
