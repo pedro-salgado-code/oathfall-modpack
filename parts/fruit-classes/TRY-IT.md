@@ -20,7 +20,7 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 ## In the game
 - You start with 5 altar keys, and a line above the hotbar points to the altar in your village. Right click the altar with a key, wait for the wheel, and take the fruit. Five keys give five different fruits. Point at a fruit to read what it does, then hold right click to eat the one you want. The others you carry wither.
 - To change fruit later, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
-- The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold I to charge energy, Z locks on to an enemy, \ opens the fruit menu.
+- The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold R to charge energy, Z locks on to an enemy, U opens the fruit menu.
 - A line above the hotbar says for each move whether you press, hold, or press again.
 - You start with 2 moves and get 1 more for every 2 different bosses. A complete fruit gives you its weapon.
 - `/fruit moves 7` gives every move at once for testing. `/fruit moves 0` goes back.
@@ -31,6 +31,24 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 - Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. A party (`/spmovesets party create`, `join <name>`, `accept <name>`) is only needed for healing moves and the party panel. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
 - Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are at least 500 blocks from the middle of the world and only in land nobody has visited.
 
-## Keys that moved
-They moved because they collided with the fruit keys, and only if you had not changed them yourself:
-cataclysm ability and the other X abilities to H, zoom from Z to ;, fruit menu from U to \, charge from G to I. The dragon "flex" on 4 has no key now.
+## Keys
+| Key | What it does |
+|---|---|
+| 1 to 7 | Your moves, once earned. Until then, and with the fruit off, they pick what you hold. The mouse wheel always does. |
+| Hold R | Charge energy |
+| X | Fruit off and on |
+| Z | Lock on to an enemy |
+| Left Alt | Dodge (go down, on a dragon) |
+| U | Fruit menu |
+| V | Your fruit's passive, or pick up the villager you look at |
+| C | Power of the dragon you ride, the dragon sword you hold or the relic you wear |
+| G, H | Accessories (G) and helmet power (H). On a dragon, its other two powers |
+| Y, I | Chestplate power, boots power. I also switches a dragon between bites and claws |
+| N, comma, J | Race power, second race power, race talents |
+| B, M, P, K | Backpack, map, waypoints, skill tree |
+| L | Zoom |
+| [ and ] | Pick up a cat, put it down |
+| F7, F8 | Camera over the other shoulder, shader menu |
+| - , =, ; and \ | Invisibility cloak, sculk transmitter, move items between backpack and chest, call your Arborix |
+
+A game folder from an earlier version gets these keys once, at the first start. Keys you changed yourself stay as you set them.

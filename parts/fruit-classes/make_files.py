@@ -1,7 +1,7 @@
 """Makes the files of the fruit version, as an overlay on the released pack.
 Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder> [more jars]
 Run gen.py and then parts/quests/build_quests.py first."""
-import json, re, shutil, sys, zipfile
+import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 here = Path(__file__).parent.resolve()
 base, jar, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
@@ -45,6 +45,7 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"1 (?:class|weapon) skill point", "1 mastery point"),
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
+        (r"Press &eR&r to roar", "Press &eY&r to roar"),   # R charges the fruit
         (r"your spells, and your wings", "your fruit's moves, and your wings")]
 
 GONE = set(json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/removed.json").read_text()))
@@ -61,8 +62,8 @@ for f in sorted((base / BOOK).rglob("*.snbt")):
     if f.parent.name == "reward_tables": text = without_gone(text)
     if f.name == "getting_started.snbt":
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="minecraft:golden_apple", subtitle="Your fruit is your class",
-            text=["A menu with the thirteen fruits opens when you arrive. Press &eF6&r if you closed it. Your fruit is your class for the whole journey.",
-                  "", "Press &eX&r to switch it on, then the number keys for your moves. Hold &eI&r to charge energy. &eZ&r locks on to an enemy.",
+            text=["A menu with the thirteen fruits opens when you arrive. Your fruit is your class for the whole journey.",
+                  "", "The number keys are your moves, as many as you have earned. The others still pick what you hold, and so does the mouse wheel. Hold &eR&r to charge energy. &eZ&r locks on to an enemy. &eX&r switches the fruit off and on.",
                   "", "You start with two moves. Every two different bosses give you one more, and a complete fruit brings its own weapon."],
             task={"type": "advancement", "title": "Choose a fruit", "icon": "minecraft:golden_apple", "advancement": "oathfall:fruit_chosen", "criterion": ""}))
     if f.name == "shop.snbt":   # the two goods that were runes
@@ -141,6 +142,8 @@ put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attribut
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
 if len(sys.argv) > 4: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
+# The keys: this file is for new game folders, the add-on jar moves the keys of older ones
+subprocess.run([sys.executable, here.parent.parent / "balance/keybindings.py", out / "config"], check=True)
 (out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
 for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
 print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))
