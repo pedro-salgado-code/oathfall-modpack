@@ -10,7 +10,6 @@ import java.util.Map;
 import spmovesets.spmovesets.Spmovesets;
 import spmovesets.spmovesets.movesets.FruitUtils;
 import java.util.Set;
-import java.util.UUID;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
@@ -18,9 +17,7 @@ import net.minecraft.world.entity.OwnableEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
-import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraftforge.event.AnvilUpdateEvent;
-import net.minecraftforge.event.ItemAttributeModifierEvent;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.MobType;
@@ -74,8 +71,6 @@ public class OathfallFruits {
     public double rangedWeight = 1;
     /** Every weapon in the main hand adds this, so that even the weakest one helps the fruit. */
     public double weaponBonus = 0.1;
-    /** Extra attack damage on the fruit's own weapon, the reward for having every move. */
-    public double fruitWeaponBonus = 6;
     /** Every move's damage, so that the fruit adds a real share of a fight next to the weapon. */
     public double moveDamage = 1.8;
     /** And per fruit on top, to even out the thirteen. A fruit that is not listed has 1. */
@@ -126,7 +121,7 @@ public class OathfallFruits {
     MinecraftForge.EVENT_BUS.addListener(FruitBook::joined);
     MinecraftForge.EVENT_BUS.addListener(this::repair);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
-    MinecraftForge.EVENT_BUS.addListener(this::weapon);
+    MinecraftForge.EVENT_BUS.addListener(EventPriority.LOWEST, GearPlaces::apply);
     MinecraftForge.EVENT_BUS.addListener(this::oldOffers);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, this::spare);
   }
@@ -182,13 +177,6 @@ public class OathfallFruits {
 
   private static final Set<String> WEAPONS = Set.of("colmillo_salamandra", "lanza_glacial", "pulseras_choque", "baston_tesla", "katana_niebla",
       "mazo_gravitatorio", "nodachi_cirujano", "cuchillas_festival", "aro_zodiacal", "baculo_arbol", "estoque_celuloide", "lanza_serafin", "guadana_heraldo");
-  private static final UUID BONUS = UUID.fromString("5b0f4c52-9a1d-4f0e-8a53-0b7a2c1d6e91");
-
-  private void weapon(ItemAttributeModifierEvent event) {
-    ResourceLocation id = ForgeRegistries.ITEMS.getKey(event.getItemStack().getItem());
-    if (event.getSlotType() != EquipmentSlot.MAINHAND || id == null || !id.getNamespace().equals("spmovesets") || !WEAPONS.contains(id.getPath())) return;
-    event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(BONUS, "Fruit weapon", settings().fruitWeaponBonus, AttributeModifier.Operation.ADDITION));
-  }
 
   /** The mod repairs a fruit weapon with its fruit's orb, and orbs do not drop here. Each diamond gives back a quarter. */
   private void repair(AnvilUpdateEvent event) {

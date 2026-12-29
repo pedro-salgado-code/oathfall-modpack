@@ -1,0 +1,122 @@
+# Every armor set and where it belongs. One line: item ids without the piece | name | act | main weapon | fruits | extra stats.
+# A full set gives its fruits the power of its act (SET_POWER in gen.py), shared out over its pieces. "any": the weapon stats are the point.
+# Extra stats are also for the full set. attack, speed (attack speed), ranged and draw are shares, health is points,
+# armor=20/6 sets the armor and toughness of the whole set, power= replaces the fruit power of the act.
+minecraft:leather | Leather | 1 | Any | any |
+minecraft:chainmail | Chainmail | 1 | Any | any |
+minecraft:golden | Golden | 1 | Any | any |
+minecraft:iron | Iron | 1 | Any | any |
+minecraft:diamond | Diamond | 2 | Any | any |
+minecraft:netherite | Netherite | 3 | Any | any |
+elementary_races:explorer | Oakpath | 1 | Bow | Vita Fryda | armor=9/0 ranged=.10 draw=.06
+elementary_races:watcher | Wayfarer | 1 | Fast | Nebu Ope | armor=9/0 speed=.09
+elementary_races:shaman | Clan Voice | 2 | Fast | Zyra Nita | armor=12/0 speed=.12
+elementary_races:knight | Dawn Oath | 2 | Heavy | Goddy Lectro | armor=18/2 attack=.11
+elementary_races:fairy | Starlight | 3 | Bow | Nita Fryda | armor=8/2 ranged=.10 power=.06
+elementary_races:coral_warrior | Coral Guard | 3 | Heavy | Nebu Atsu | armor=20/6 attack=.12 health=4
+elementary_races:coral_assassin | Coral Assassin | 3 | Fast | Vita Darky | armor=13/2 speed=.15
+elementary_races:coral_archer | Coral Archer | 4 | Bow | Nebu Nowy | armor=16/4 ranged=.22 draw=.10
+elementary_races:aquatic | Reef Keeper | 4 | Spear | Nebu Vita | armor=22/8 attack=.13
+elementary_races:assassin | Sage Shadow | 5 | Fast | Vita Ope | armor=18/8 speed=.16 attack=.06
+elementary_races:paladin | Coral Paladin | 5 | Heavy | Goddy Nebu | armor=28/12 attack=.14 health=6
+elementary_races:coral_king | Coral King | 6 | Any | Nebu Vita | armor=28/14 attack=.15 ranged=.22
+elementary_races:sentinel | Crimson Sentinel | 6 | Spear | Lectro Goddy | armor=32/16 attack=.16 health=6
+rogues:rogue_armor | Rogue | 1 | Fast | any |
+rogues:warrior_armor | Warrior | 1 | Heavy | any |
+archers:archer_armor | Archer | 1 | Bow | any |
+berserker_rpg:wildling | Wildling | 1 | Heavy | Sonna Atsu |
+forcemaster_rpg:oriene | Oriene | 1 | Knuckles | Nita Zyra |
+paladins:paladin_armor | Paladin (class set) | 1 | Mace, shield | Goddy Lectro |
+epicpaladins:knight | Knight (Epic Paladins) | 1 | Heavy | Goddy Lectro |
+epicpaladins:assassin | Assassin (Epic Paladins) | 1 | Fast | Darky Ope |
+gears_of_valor:arismas_awakening | Arisma's Awakening | 1 | Any | Nita Ope |
+dwarfs_tyranny:rusty_dwarf_armor | Rusty Dwarf | 1 | Heavy | Atsu | attack=.05
+dwarfs_tyranny:dwarf_armor | Dwarf | 1 | Heavy | Atsu Pyro | attack=.07
+threateningly_mobs:bionics_armor | Bionics | 4 | Knuckles | Lectro Zyra | armor=22/8 speed=.12
+rogues:assassin_armor | Assassin (class set) | 2 | Fast | any |
+rogues:berserker_armor | Berserker | 2 | Heavy | any |
+archers:ranger_armor | Ranger | 2 | Bow | any |
+archers_expansion:tundra_hunter | Tundra | 2 | Bow | Nowy Darky |
+archers_expansion:war_archer | Bowman | 2 | Crossbow | any |
+archers_expansion:deadeye | Deadeye | 2 | Fast bow | any |
+berserker_rpg:northling | Northling | 2 | Heavy | Nowy Sonna |
+forcemaster_rpg:phasleb | Phasleb | 2 | Knuckles | Nita Zyra |
+paladins:crusader_armor | Crusader | 2 | Mace, shield | Goddy Lectro |
+block_factorys_bosses:dragon_bones | Dragon Bones | 2 | Any | Pyro Sonna |
+block_factorys_bosses:knight | Knight (Helvar) | 2 | Heavy | Darky |
+aquamirae:terrible | Terrible | 2 | Fast | Nebu |
+aquamirae:salvager salvager_suit salvager_waders | Salvager | 2 | Spear, trident | Nebu | attack=.08
+gears_of_valor:woodland_spirit | Woodland Spirit | 2 | Bow | Vita Nowy | draw=.06
+mowziesmobs:geomancer_beads geomancer geomancer_belt geomancer_sandals | Geomancer | 2 | Heavy | Atsu Zyra |
+monsterexpansion:ignathos | Ignathos | 2 | Any | Vita Pyro |
+saintsdragons:draconian | Draconian | 3 | Heavy | Vita Atsu |
+dwarfs_tyranny:mythril_armor | Mythril | 2 | Fast | Ope Fryda | armor=18/6 speed=.09
+gears_of_valor:paladin | Paladin (Gears of Valor) | 3 | Mace, shield | Goddy |
+gears_of_valor:reapers_embrace | Reaper's Embrace | 3 | Scythe | Darky |
+aether:zanite | Zanite | 3 | Fast | Ope Nita | speed=.09
+aether:gravitite | Gravitite | 3 | Heavy | Fryda Atsu |
+aether:valkyrie | Valkyrie | 3 | Spear | Goddy Lectro |
+aether:neptune | Neptune | 3 | Spear, trident | Nebu |
+aether:phoenix | Phoenix | 3 | Bow | Pyro Sonna | ranged=.15
+aether:obsidian | Obsidian | 3 | Heavy | Atsu Zyra |
+rogues:netherite_assassin_armor | Netherite Assassin | 3 | Fast | any |
+rogues:netherite_berserker_armor | Netherite Berserker | 3 | Heavy | any |
+archers:netherite_ranger_armor | Netherite Ranger | 3 | Bow | any |
+archers_expansion:netherite_tundra_hunter | Netherite Tundra | 3 | Bow | Nowy Darky |
+archers_expansion:netherite_war_archer | Netherite Bowman | 3 | Crossbow | any |
+archers_expansion:netherite_deadeye | Netherite Deadeye | 3 | Fast bow | any |
+berserker_rpg:netherite_northling | Netherite Northling | 3 | Heavy | Nowy Sonna |
+forcemaster_rpg:aken | Aken | 3 | Knuckles | Nita Zyra |
+paladins:netherite_crusader_armor | Netherite Crusader | 3 | Mace, shield | Goddy Lectro |
+epicpaladins:arclight | Arclight | 4 | Fast | Lectro |
+epicpaladins:bloodstone | Bloodstone | 4 | Heavy | Pyro Sonna |
+epicpaladins:cryorium | Cryorium | 4 | Heavy | Nowy |
+epicpaladins:jade | Jade | 4 | Spear | Vita Zyra | attack=.10
+epicpaladins:moonlight | Moonlight | 4 | Bow | Nita Ope | draw=.08
+epicpaladins:sculk | Sculk | 4 | Fast | Darky |
+threateningly_mobs:desert_armor | Desert | 4 | Fast | Zyra Fryda | speed=.12
+dwarfs_tyranny:dwarf_netherite_armor | Dwarf Netherite | 4 | Heavy | Atsu Pyro | attack=.12
+eeeabsmobs:ghost_warrior | Ghost Warrior | 4 | Any | Darky Sonna |
+deeperdarker:resonarium | Resonarium | 4 | Bow | Atsu Zyra | draw=.08
+deeperdarker:warden | Warden | 4 | Heavy | Darky Ope |
+aquamirae:abyssal_tiara abyssal_heaume abyssal_brigandine abyssal | Abyssal | 4 | Trident, axe | Nebu Nowy | attack=.12
+monsterexpansion:skrythe | Skrythe | 4 | Bow | Fryda Zyra | draw=.08
+monsterexpansion:rakoth | Rakoth | 4 | Heavy | Atsu Zyra |
+cataclysm:bone_reptile | Bone Reptile | 6 | Bow | Atsu Zyra | ranged=.07 power=.16
+monsterexpansion:rhyza | Rhyza | 5 | Fast | Nita Fryda |
+monsterexpansion:leivekilth | Leivekilth | 5 | Heavy | Nowy |
+threateningly_mobs:ebonlord_armor | Ebonlord | 5 | Heavy | Atsu Zyra | attack=.15
+goblins_tyranny:reinforced_prototype | Skybound | 5 | Fast bow | Fryda Lectro | ranged=.10 draw=.15
+saintsdragons:blood_tempest | Blood Tempest | 6 | Fast | Fryda Lectro |
+saintsdragons:dragonlord | Dragonlord | 6 | Heavy | Pyro Goddy |
+epicpaladins:angel | Angel | 6 | Spear | Goddy Lectro |
+cataclysm:ignitium ignitium_elytra | Ignitium | 6 | Heavy | Pyro Sonna |
+cataclysm:cursium | Cursium | 6 | Bow | Nowy Darky | draw=.10
+legendary_monsters:annihilator | Annihilator | 6 | Heavy | Nita Ope |
+netherman:azazel | Azazel | 6 | Spear, scythe | Pyro Darky |
+berserker_rpg:warlord | Norse Warlord | 5 | Heavy | any | speed=.10
+forcemaster_rpg:billporon | Billporon | 5 | Knuckles | any | attack=.15
+armory_rpgs:strider_armor | Strider | 5 | Bow | any |
+armory_rpgs:lightbringer_armor | Lightbringer | 5 | Mace, shield | any | health=6
+armory_rpgs:onslaught_armor | Onslaught | 5 | Heavy | any |
+armory_rpgs:slayer_armor | Slayer | 5 | Fast | any |
+armory_rpgs:riftstalker_armor | Riftstalker | 5 | Crossbow | any |
+armory_rpgs:justicar_armor | Justicar | 5 | Mace, shield | any | attack=.15
+armory_rpgs:destroyer_armor | Destroyer | 5 | Heavy | any |
+armory_rpgs:deathmantle_armor | Deathmantle | 5 | Fast | any |
+archers_expansion:bounty_hunter | Bounty Hunter | 5 | Fast bow | any |
+archers_expansion:polar_stalker | Polar Stalker | 5 | Bow | Nowy Darky |
+archers_expansion:sentinel_archer | Sentinel Archer | 5 | Crossbow | any |
+
+# Single pieces: a little power for one fruit
+block_factorys_bosses:dragon Pyro
+legendary_monsters:fiery Pyro
+mowziesmobs:wrought Atsu
+cataclysm:bloom_stone_pauldrons Atsu
+legendary_monsters:mossy Vita
+legendary_monsters:withered_ribcage Darky
+cataclysm:monstrous Darky
+legendary_monsters:shulker Ope
+legendary_monsters:chorus Ope
+legendary_monsters:atmospheric Fryda
+legendary_monsters:blastproof Zyra

@@ -5,10 +5,11 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.Set;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** The mage gear that this version takes away: never in loot, never sold. What a player already has stays. */
+/** The gear that this version takes away, for mages or a worse copy of another weapon: never in loot, never sold. What a player already has stays. */
 public class Removed {
   private static final Set<String> IDS = read();
 
@@ -21,7 +22,11 @@ public class Removed {
   }
 
   public static boolean is(ItemStack stack) {
-    ResourceLocation id = ForgeRegistries.ITEMS.getKey(stack.getItem());
+    return is(stack.getItem());
+  }
+
+  static boolean is(Item item) {
+    ResourceLocation id = ForgeRegistries.ITEMS.getKey(item);
     return id != null && IDS.contains(id.toString());
   }
 }

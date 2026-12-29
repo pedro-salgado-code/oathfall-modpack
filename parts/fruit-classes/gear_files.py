@@ -2,6 +2,7 @@
 make_files.py calls write()."""
 import json, zipfile
 from pathlib import Path
+import place_files
 here = Path(__file__).parent.resolve()
 DATA, TEXTS = "config/openloader/data/fruit_classes", "config/openloader/resources/fruit_classes"
 SCHOOLS = {"arcane": ("nita", "ope"), "fire": ("pyro", "sonna"), "frost": ("nowy", "darky"), "healing": ("goddy", "lectro"),   # as in FruitGear
@@ -56,6 +57,7 @@ def write(put, base, gone):
                     if bonus.pop("spells", None):
                         bonus["attributes"] = {"modifiers": [{"type": "oathfall_fruits:fruit_power", "amount": SET_BONUS, "id": f"{path[1]}:full_set_bonus",
                                                               "operation": "add_multiplied_base", "slot": "armor"}]}
+                place_files.set_bonus(path[1], armor)
                 put(f"{DATA}/{n}", json.dumps(armor))
     # The loot lists: the cached one is what a first start reads, the script takes the gear out of the tags it comes from
     tags = json.loads((base / "config/rpg_series/tag_cache.json").read_text())
@@ -64,6 +66,7 @@ def write(put, base, gone):
     loot = json.loads((base / "config/rpg_series/loot_equipment_v2.json").read_text())
     for pool in [*loot["injectors"].values(), *loot["regex_injectors"].values()]:
         pool["entries"] = [e for e in pool["entries"] if e.get("id") not in gone]
+    place_files.loot(loot, tags["cache"])
     acts = fruit_bosses()
     for boss, act in acts.items():
         loot["injectors"][f"spmovesets:entities/{boss}"] = loot["injectors"][ORDINARY[act]]
