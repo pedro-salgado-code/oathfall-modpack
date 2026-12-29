@@ -3,11 +3,19 @@
 Your fruit (SPMovesets) is your class. Built on 0.9.3.
 
 ## Files
-- `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <out.jar>`
+- `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <combatroll jar> <out.jar>`
 - A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
 - Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, keeps the earned moves and withers the fruits you still carry (`Altar.wither`). The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
 - Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).
 - `kubejs/server_scripts/oathfall_fruits.js`: moves earned from act and fruit bosses; `/fruit choose` is for operators.
+- The mod's rule book is ours (`FruitBook`, given once on the first join): it keeps the mod's pages that are true here and replaces the rest. Texts of the mod are changed in
+  `config/openloader/resources/fruit_classes/`, because the mod's own file wins over one inside our jar.
+- Energy level: only meditation raises it, and it stays on a fruit change. Bowls 1 to 4 come from "Choose your fruit", the Sunbird, Frostmaw and Ashlord, or from crafting.
+  A failed trial does not wear the bowl (`MeditationMixin`).
+- No orbs: the mod's "use moves, then an orb" rule is off (`BossProgressMixin`), so moves come only from different bosses. Fruit weapons are repaired with diamonds.
+- One dodge: Combat Roll cannot be removed (oathfall-enchants needs it), so it is switched off and its key R is free. Its gear and enchantments give the fruit's dodge
+  extra charges and faster recharge (`Dodges`). Longfooted is off, because the dodge always goes the same distance.
+- The mod starts every single player world in its Survival mode (keys, its old book, orbs, a peddler). `ServerModeMixin` keeps it in Server mode.
 - `gen.py`: fruit boss list, their quest source and their numbers (`config/spmovesets_balance.json`)
 - `make_files.py`: makes the overlay on a release (quest changes, datapack, jar). Its output zipped is `fruit-full.zip`
 - Settings: `config/oathfall_fruits.json` (written on first start)

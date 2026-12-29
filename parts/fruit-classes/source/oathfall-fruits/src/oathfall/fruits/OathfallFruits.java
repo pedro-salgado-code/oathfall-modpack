@@ -18,6 +18,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraftforge.event.AnvilUpdateEvent;
 import net.minecraftforge.event.ItemAttributeModifierEvent;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
@@ -28,6 +29,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.PickaxeItem;
 import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.HoeItem;
@@ -104,6 +106,8 @@ public class OathfallFruits {
   public OathfallFruits() {
     settings();
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
+    MinecraftForge.EVENT_BUS.addListener(FruitBook::joined);
+    MinecraftForge.EVENT_BUS.addListener(this::repair);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, this::scale);
     MinecraftForge.EVENT_BUS.addListener(this::weapon);
     MinecraftForge.EVENT_BUS.addListener(this::oldOffers);
@@ -157,6 +161,20 @@ public class OathfallFruits {
     ResourceLocation id = ForgeRegistries.ITEMS.getKey(event.getItemStack().getItem());
     if (event.getSlotType() != EquipmentSlot.MAINHAND || id == null || !id.getNamespace().equals("spmovesets") || !WEAPONS.contains(id.getPath())) return;
     event.addModifier(Attributes.ATTACK_DAMAGE, new AttributeModifier(BONUS, "Fruit weapon", settings().fruitWeaponBonus, AttributeModifier.Operation.ADDITION));
+  }
+
+  /** The mod repairs a fruit weapon with its fruit's orb, and orbs do not drop here. Each diamond gives back a quarter. */
+  private void repair(AnvilUpdateEvent event) {
+    ItemStack weapon = event.getLeft();
+    ResourceLocation id = ForgeRegistries.ITEMS.getKey(weapon.getItem());
+    if (id == null || !id.getNamespace().equals("spmovesets") || !WEAPONS.contains(id.getPath()) || !weapon.isDamaged() || !event.getRight().is(Items.DIAMOND)) return;
+    int quarter = weapon.getMaxDamage() / 4;
+    int diamonds = Math.min(event.getRight().getCount(), (weapon.getDamageValue() + quarter - 1) / quarter);
+    ItemStack repaired = weapon.copy();
+    repaired.setDamageValue(Math.max(0, weapon.getDamageValue() - diamonds * quarter));
+    event.setOutput(repaired);
+    event.setMaterialCost(diamonds);
+    event.setCost(diamonds);
   }
 
   private static final ResourceLocation RANGED_DAMAGE = new ResourceLocation("ranged_weapon", "damage");
