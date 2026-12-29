@@ -72,7 +72,9 @@ PlayerEvents.tick(event => {
   if (altar.length < 3 || String(player.level.dimension) != 'minecraft:overworld') return
   const dx = altar[0] - player.x, dz = altar[2] - player.z, far = Math.round(Math.sqrt(dx * dx + dz * dz))
   if (far < 8) return
-  const way = ['south', 'south-west', 'west', 'north-west', 'north', 'north-east', 'east', 'south-east'][(Math.round(Math.atan2(-dx, dz) * 4 / Math.PI + 8) % 8) | 0]
+  // plain comparisons: picking from a list by a computed number gives the wrong entry in KubeJS
+  const ns = dz < -0.38 * far ? 'north' : dz > 0.38 * far ? 'south' : '', ew = dx < -0.38 * far ? 'west' : dx > 0.38 * far ? 'east' : ''
+  const way = ns + (ns && ew ? '-' : '') + ew
   player.setStatusMessage(Text.gold('Your fruit waits at the altar: ' + far + ' blocks ' + way))
 })
 
