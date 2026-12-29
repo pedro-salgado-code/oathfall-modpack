@@ -14,14 +14,14 @@ first if it is there, because two copies stop the game from starting.
 ## On a test server
 Do the same in a copy of the server folder, never the live one. If you use the live server instead, stop it, move
 `kubejs/server_scripts/chunky_when_empty.js` (if it is there) out of `kubejs`, set `level-name=fruit-test` in `server.properties`
-(write the old line down), and undo all of it afterwards. Delete the old jar, extract `fruit-full.zip` there, and keep `spmovesets-2.1.jar` in `mods`. Players need `spmovesets-2.1.jar`, plus the two jars from the zip's `mods` folder, in their `mods`.
+(write the old line down), and undo all of it afterwards. Delete the old jar, extract `fruit-full.zip` there, and keep `spmovesets-2.1.jar` in `mods`. Each player extracts `fruit-profile.zip` into their own copy of the game, as above.
 SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/spmovesets/files/9975065
 
 ## In the game
 - You start with 5 altar keys, and a line above the hotbar points to the altar in your village. Right click the altar with a key, wait for the wheel, and take the fruit. Five keys give five different fruits. Point at a fruit to read what it does, then hold right click to eat the one you want. The others you carry wither.
 - To change fruit later, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
 - The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold R to charge energy, Z locks on to an enemy, U opens the fruit menu.
-- A line above the hotbar says for each move whether you press, hold, or press again.
+- What does a move do? Press U, open Abilities and point at it: what it does, how to use it and what it is good for. The Fruit Handbook says the same for all 13 fruits, so you can read before you choose. The line above the hotbar is the short version, and a new move is explained in chat when you earn it.
 - You start with 2 moves and get 1 more for every 2 different bosses: up to 4 in Act 1, all but the last in Act 2, and the last from an Act 3 boss. A complete fruit gives you its weapon.
 - From Act 3 on, every new fruit boss awakens one of your moves: it comes back sooner and your whole fruit hits harder. Gold gems beside a move show it.
 - The Fruit Handbook in your bag has the rules, every fruit's moves and the bosses.
