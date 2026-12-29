@@ -1,0 +1,20 @@
+{
+ "spmovesets.portal.cerrado": "A sealed portal. Right click the lock to open it.",
+ "item.spmovesets.manual": "Fruit Handbook",
+ "item.spmovesets.manual.tooltip": "How to get a fruit and make it strong.",
+ "item.spmovesets.manual_survival": "Fruit Handbook",
+ "item.spmovesets.manual_survival.tooltip": "How to get a fruit and make it strong.",
+ "item.spmovesets.gacha_fruta_key": "Altar Key",
+ "block.spmovesets.gacha": "Fruit Altar",
+ "spmovesets.gacha.no_key": "You need an altar key",
+ "spmovesets.mode.notice_old_world": "Fruits are ready in this world. Your Fruit Handbook explains them.",
+ "spmovesets.meditation.attempts": "You can try as often as you like",
+ "spmovesets.meditation.esc_hint": "ESC to stop",
+ "spmovesets.gui.skilltree.uses": "%s / %s new bosses",
+ "spmovesets.gui.skilltree.uses_tip": "Every two different bosses you beat give you the next move by itself. Act bosses and fruit bosses both count.",
+ "spmovesets.gui.skilltree.need_uses": "Different bosses still to beat: %s",
+ "spmovesets.manual.dodge.5": "You have %s charges; each one comes back after %s s. Some jewelry, relics and enchantments add charges or bring them back faster.",
+ "spmovesets.manual.weapons.rule.6": "They are repaired on an anvil with diamonds.",
+ "spmovesets.manual.weapons.get.repair": "Repaired on an anvil with diamonds.",
+ "spmovesets.manual.party_and_trades.3": "Fruit moves never hurt other players here, in your party or out of it. A party lets your healing moves reach your friends."
+}

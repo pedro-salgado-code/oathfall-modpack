@@ -49,8 +49,8 @@ function fruitApply(player) {
     player.give(FRUITS[fruit].weapon)
     player.tell(Text.gold('Your fruit is complete. Its weapon is yours.'))
   }
-  // energy level 3, then 4 (no more leaking) from the fifth move
-  for (let i = 1; i <= (moves >= FRUITS[fruit].moves ? 5 : moves >= 5 ? 4 : 3); i++) run('advancement grant ' + who + ' only spmovesets:energylvl' + i)
+  // The energy level is raised by meditating and stays when the fruit changes. A first fruit starts at 1.
+  run('advancement grant ' + who + ' only spmovesets:energylvl1')
 }
 const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
 

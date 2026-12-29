@@ -23,6 +23,9 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 - The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold R to charge energy, Z locks on to an enemy, U opens the fruit menu.
 - A line above the hotbar says for each move whether you press, hold, or press again.
 - You start with 2 moves and get 1 more for every 2 different bosses. A complete fruit gives you its weapon.
+- The Fruit Handbook in your bag has the rules, every fruit's moves and the bosses.
+- The mission "Choose your fruit" gives your first Resonance Bowl. Hold it, right click, and pass the trial to raise your energy level. A failed try costs nothing.
+- Left Alt dodges while the fruit is on. The old roll is gone, and R charges energy now.
 - `/fruit moves 7` gives every move at once for testing. `/fruit moves 0` goes back.
 - The camera sits over your shoulder and the crosshair marks where a move goes. F5 changes the view, arrow keys move the camera.
 - Four fruit bosses (Ophanim, Fallen Seraph, Nebula Leviathan, Star Weaver) wait behind a portal: right click its lock.

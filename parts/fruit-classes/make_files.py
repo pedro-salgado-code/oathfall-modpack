@@ -27,6 +27,9 @@ def mission(src, name, change):
     task_id = re.search(r'tasks: \[\n\t\t\t\t\{\n\t\t\t\t\tid: "(\w+)"', q)[1]   # saved progress hangs on this id
     body = "".join(f"\t\t\t\t\t{k}: {json.dumps(v)}\n" for k, v in change["task"].items())
     q = re.sub(r"tasks: \[\n.*?\n\t\t\t\]", lambda m: f'tasks: [\n\t\t\t\t{{\n\t\t\t\t\tid: "{task_id}"\n{body}\t\t\t\t}}\n\t\t\t]', q, count=1, flags=re.S)
+    for key, value in change.get("place", {}).items(): q = re.sub(rf"^\t\t\t{key}: .*$", f"\t\t\t{key}: {value}d", q, count=1, flags=re.M)
+    if "after" in change: q = re.sub(r"dependencies: \[\n.*?\n\t\t\t\]", f'dependencies: [\n\t\t\t\t"{change["after"]}"\n\t\t\t]', q, count=1, flags=re.S)
+    if "rewards" in change: q = re.sub(r"rewards: \[\n.*?\n\t\t\t\]", lambda m: f"rewards: [\n{rewards(change['rewards'])}\t\t\t]", q, count=1, flags=re.S)
     return src[:a] + q + src[b:]
 
 def good(src, name, title, item, count, old, price, lines):
@@ -39,6 +42,53 @@ def good(src, name, title, item, count, old, price, lines):
     q = re.sub(r'type: "choice"\n.*?table_id: \d+L\n', f'type: "item"\n\t\t\t\t\titem: "{item}"\n\t\t\t\t\tcount: {count}\n', q, flags=re.S)
     return src[:a] + q + src[b:]
 
+def rewards(items):
+    """Reward lines from (id, item, count)."""
+    return "".join(f'\t\t\t\t{{\n\t\t\t\t\tid: "{i}"\n\t\t\t\t\ttype: "item"\n\t\t\t\t\titem: "{item}"\n\t\t\t\t\tcount: {n}\n\t\t\t\t}}\n' for i, item, n in items)
+
+def also_give(src, name, *items):
+    a, b = block(src, name)
+    return src[:a] + src[a:b].replace("rewards: [\n", "rewards: [\n" + rewards(items), 1) + src[b:]
+
+def keys(line):
+    """A line where {name} becomes the key that the player has set for it."""
+    parts = re.split(r"\{(\w+)\}", line)
+    return json.dumps({"text": "", "extra": [{"text": p} if n % 2 == 0 else {"keybind": "key.spmovesets." + p, "color": "yellow"} for n, p in enumerate(parts) if p]})
+
+BOWL = "spmovesets:calavera_resonancia_"
+QUIET_MIND = '''		{
+			id: "5B1D7C0E92A4F361"
+			title: "A quiet mind"
+			icon: "spmovesets:calavera_resonancia_1"
+			x: -2.5d
+			y: -2.5d
+			shape: "rsquare"
+			subtitle: "More energy, for good"
+			description: [
+				"Meditation raises your energy level. First your energy leaks away more slowly, and from the second trial on it also charges faster. The level stays when you change your fruit."
+				""
+				"Go somewhere safe, hold the Resonance Bowl and right click. Pass its trial to gain the level. A failed try costs nothing."
+				""
+				"Three stronger bowls wait with the Sunbird, Frostmaw and Ashlord."
+			]
+			dependencies: [
+				"0889113E04D3203F"
+			]
+			tasks: [
+				{
+					id: "5B1D7C0E92A4F362"
+					type: "advancement"
+					title: "Pass your first trial"
+					icon: "spmovesets:calavera_resonancia_1"
+					advancement: "spmovesets:energylvl2"
+					criterion: ""
+				}
+			]
+			rewards: [
+''' + rewards([("5B1D7C0E92A4F363", "minecraft:experience_bottle", 8), ("5B1D7C0E92A4F364", "kubejs:oath_coin", 2)]) + '''			]
+		}
+'''
+
 SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottle"'),
         (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
@@ -46,6 +96,9 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
         (r"Press &eR&r to roar", "Press &eY&r to roar"),   # R charges the fruit
+        (r"roll out of the way", "dodge out of the way"),   # the fruit's dodge is the only one
+        (r"Roll through the swing", "Dodge through the swing"),
+        (r"a good roll", "a good dodge"),
         (r"your spells, and your wings", "your fruit's moves, and your wings")]
 
 GONE = set(json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/removed.json").read_text()))
@@ -61,18 +114,28 @@ for f in sorted((base / BOOK).rglob("*.snbt")):
     for a, b in SWAP: text = re.sub(a, b, text)
     if f.parent.name == "reward_tables": text = without_gone(text)
     if f.name == "getting_started.snbt":
-        text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="minecraft:golden_apple", subtitle="Your fruit is your class",
-            text=["A menu with the thirteen fruits opens when you arrive. Your fruit is your class for the whole journey.",
-                  "", "The number keys are your moves, as many as you have earned. The others still pick what you hold, and so does the mouse wheel. Hold &eR&r to charge energy. &eZ&r locks on to an enemy. &eX&r switches the fruit off and on.",
-                  "", "You start with two moves. Every two different bosses give you one more, and a complete fruit brings its own weapon."],
-            task={"type": "advancement", "title": "Choose a fruit", "icon": "minecraft:golden_apple", "advancement": "oathfall:fruit_chosen", "criterion": ""}))
+        text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="spmovesets:gacha_fruta_key", subtitle="Your fruit is your class",
+            place={"x": 0.0, "y": -2.5}, after="129CE50DD90BF244",
+            text=["The village where you start has a shrine with a &dfruit altar&r. Right click it with your 5 altar keys. Each key gives you a different fruit.",
+                  "", "Look them up in your &dFruit Handbook&r, then eat the one you like. The others wither, but you can change later: &6The Oath Market&r sells keys.",
+                  "", keys("{ability_1} and {ability_2} are your moves. Hold {charge_energy} to charge energy. {toggle_fruit} switches the fruit off when you need your hotbar."),
+                  keys("{dodge} dodges and {lock_on} locks on to an enemy."),
+                  "", "You start with two moves. Every two different bosses give you one more."],
+            task={"type": "advancement", "title": "Eat a fruit", "icon": "spmovesets:gacha_fruta_key", "advancement": "oathfall:fruit_chosen", "criterion": ""},
+            rewards=[("34968727917F67A5", BOWL + "1", 1), ("5C8C3B7F0F9512FD", "minecraft:experience_bottle", 8), ("3EC7D0AA718193CE", "kubejs:oath_coin", 2)]))
+        at = block(text, "Choose your fruit")[1]
+        text = text[:at] + "\n" + QUIET_MIND.rstrip("\n") + text[at:]
+    if f.name == "act_1.snbt":
+        text = also_give(text, "The Sunbird's throne", ("5B1D7C0E92A4F365", BOWL + "2", 1))
+        text = also_give(text, "Frostmaw", ("5B1D7C0E92A4F366", BOWL + "3", 1))
+    if f.name == "act_2.snbt": text = also_give(text, "Ashlord, the Infernal Dragon", ("5B1D7C0E92A4F367", BOWL + "4", 1))
     if f.name == "shop.snbt":   # the two goods that were runes
         text = good(text, "32 experience bottles", "5 altar keys", "spmovesets:gacha_fruta_key", 5, 4, 12,
                     ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. The other fruits you carry wither.", ""])
         text = good(text, "64 experience bottles", "8 experience bottles", "minecraft:experience_bottle", 8, 8, 8, [])
         text = text.replace("textures/market_2.png", "textures/market_3.png")
     if f.name == "act_1_side.snbt":
-        text = mission(text, "Runes for your spells", dict(title="Know your fruit", icon="minecraft:experience_bottle",
+        text = mission(text, "Runes for your spells", dict(title="Know your fruit", icon="spmovesets:manual",
             text=["When you press a move key, a line above the hotbar says how it works: press once, hold, or press again.",
                   "", "Try each of your moves once on a zombie, then tick this."],
             task={"type": "checkmark", "title": "I tried my moves"}))
@@ -94,11 +157,28 @@ put("kubejs/server_scripts/oathfall_fruits.js", (here / "kubejs/server_scripts/o
 # The class skill tree and the spell scrolls go
 pack = "config/openloader/data/fruit_classes"
 put(f"{pack}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description": "Fruit classes"}}))
+# The mod's own text file wins over one inside our jar, so ours goes into a resource folder, which is on top
+texts = "config/openloader/resources/fruit_classes"
+put(f"{texts}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description": "Fruit texts"}}))
+for mod_id in ("spmovesets", "combatroll"):
+    rel = f"{texts}/assets/{mod_id}/lang/en_us.json"; put(rel, (here / rel).read_text())
+# The fruit's dodge always goes as far, so the enchantment for longer rolls would do nothing
+put("config/combatroll/enchantments.json", json.dumps({
+    "longfooted": {"enabled": False, "max_level": 5, "min_cost": 12, "step_cost": 12, "bonus_per_level": 1.0},
+    "acrobat": {"enabled": True, "max_level": 10, "min_cost": 15, "step_cost": 14, "bonus_per_level": 0.1},
+    "multi_roll": {"enabled": True, "max_level": 4, "min_cost": 15, "step_cost": 17, "bonus_per_level": 1.0}}, indent=2))
 put(f"{pack}/data/skill_tree_rpgs/puffish_skills/config.json", json.dumps({"version": 3, "categories": ["weapon_skills"]}))
 put(f"{pack}/data/oathfall/advancements/fruit_chosen.json", json.dumps({"criteria": {"chosen": {"trigger": "minecraft:impossible"}}}))
 scrolls = json.loads((base / "config/rpg_series/loot_scrolls_v2.json").read_text())
 scrolls["injectors"] = {}
 put("config/rpg_series/loot_scrolls_v2.json", json.dumps(scrolls, indent=1))
+# Bowls and the book are craftable. The mod only has these recipes in its Survival mode, which this pack never uses
+RECIPES = {BOWL + "1": ([" R ", "M M", " M "], dict(R="amethyst_shard", M="copper_ingot")), BOWL + "2": ([" R ", "M M", " M "], dict(R="amethyst_block", M="gold_ingot")),
+           BOWL + "3": ([" R ", "M M", " M "], dict(R="calibrated_sculk_sensor", M="diamond")), BOWL + "4": ([" E ", "G G", " N "], dict(E="echo_shard", G="gold_ingot", N="netherite_ingot")),
+           "spmovesets:manual": (["BA"], dict(B="book", A="apple"))}
+for item, (pattern, key) in RECIPES.items():
+    put(f"{pack}/data/oathfall/recipes/{item.split(':')[1]}.json", json.dumps({"type": "minecraft:crafting_shaped", "category": "misc", "pattern": pattern,
+        "key": {k: {"item": "minecraft:" + v} for k, v in key.items()}, "result": {"item": item}}))
 # Arenas closer together and in more kinds of land, so a mission is not thousands of blocks away
 ARENAS = {"mimo": "swamp dark_forest forest", "oni_taiko": "flower_forest meadow plains", "ronin_bruma": "sparse_jungle mangrove_swamp", "kitsune_niebla": "taiga",
           "rey_liche": "forest", "asura_choque": "savanna", "dama_ventisca": "snowy_plains snowy_taiga", "cubo_vacio": "sunflower_plains",
@@ -137,6 +217,10 @@ put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_s
 # on the other armor that only had it for staffs
 put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
 put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
+# Things of the mod with no use here stay out of the item list
+UNUSED = [f"spmovesets:orbe_{fruit}" for fruit in "nowy pyro lectro nebu zyra atsu ope sonna nita vita fryda goddy darky".split()] + [
+    "spmovesets:" + i for i in ("dark_root", "fragmento_llave", "manual_survival", "maxear_fruta")]
+put("kubejs/client_scripts/oathfall_fruit_items.js", f"const UNUSED_FRUIT_ITEMS = {json.dumps(UNUSED)}\nJEIEvents.hideItems(event => UNUSED_FRUIT_ITEMS.forEach(id => event.hide(id)))\n")
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
 
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
