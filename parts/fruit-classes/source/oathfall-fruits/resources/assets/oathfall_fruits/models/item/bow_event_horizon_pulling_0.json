@@ -1,0 +1,6 @@
+{
+ "parent": "oathfall_fruits:item/bow_event_horizon",
+ "textures": {
+  "layer0": "oathfall_fruits:item/bow_event_horizon_pulling_0"
+ }
+}

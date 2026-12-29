@@ -3,7 +3,7 @@
 Your fruit (SPMovesets) is your class. Built on 0.9.3.
 
 ## Files
-- `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar> <spmovesets jar> <combatroll jar> <jewelry jar> <relics jar> <out.jar>`
+- `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar in the pack's mods folder> <spmovesets jar> <out.jar>` finds the other jars beside the first
 - A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
 - Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, keeps the earned moves and withers the fruits you still carry (`Altar.wither`). The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
 - Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).

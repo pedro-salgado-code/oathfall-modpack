@@ -1,0 +1,46 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "oathfall_fruits:blade_pyro"
+  },
+  {
+   "item": "oathfall_fruits:blade_nowy"
+  },
+  {
+   "item": "oathfall_fruits:blade_lectro"
+  },
+  {
+   "item": "oathfall_fruits:blade_nebu"
+  },
+  {
+   "item": "oathfall_fruits:blade_zyra"
+  },
+  {
+   "item": "oathfall_fruits:blade_atsu"
+  },
+  {
+   "item": "oathfall_fruits:blade_ope"
+  },
+  {
+   "item": "oathfall_fruits:blade_sonna"
+  },
+  {
+   "item": "oathfall_fruits:blade_nita"
+  },
+  {
+   "item": "oathfall_fruits:blade_vita"
+  },
+  {
+   "item": "oathfall_fruits:blade_goddy"
+  },
+  {
+   "item": "oathfall_fruits:blade_darky"
+  }
+ ],
+ "result": "oathfall_fruits:blade_fryda",
+ "count": 1
+}

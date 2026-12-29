@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "oathfall_fruits:necklace_skyfire"
+  },
+  {
+   "item": "oathfall_fruits:necklace_hoarfern"
+  },
+  {
+   "item": "oathfall_fruits:necklace_duskdawn"
+  }
+ ],
+ "result": "oathfall_fruits:necklace_event_horizon",
+ "count": 1
+}

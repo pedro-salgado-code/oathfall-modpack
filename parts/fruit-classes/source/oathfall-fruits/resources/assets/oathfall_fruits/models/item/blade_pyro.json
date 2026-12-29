@@ -1,0 +1,6 @@
+{
+ "parent": "arsenal:item/base/claymore_32",
+ "textures": {
+  "layer0": "oathfall_fruits:item/blade_pyro"
+ }
+}

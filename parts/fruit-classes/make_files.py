@@ -255,6 +255,8 @@ put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_s
 # The mage gear goes: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
 # on the other armor that only had it for staffs
 put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
+# The end-game gear for the fruits (gear/gen.py): which bosses can give a Fruit Heart
+put("kubejs/server_scripts/oathfall_fruit_gear.js", (here / "kubejs/server_scripts/oathfall_fruit_gear.js").read_text())
 put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
 # Things of the mod with no use here stay out of the item list
 UNUSED = [f"spmovesets:orbe_{fruit}" for fruit in "nowy pyro lectro nebu zyra atsu ope sonna nita vita fryda goddy darky".split()] + [
