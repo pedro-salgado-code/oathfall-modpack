@@ -1,7 +1,7 @@
 #!/bin/bash
-# build.sh <libraries dir of parts/verify/install.py> <spell_engine jar> <spmovesets jar> <out.jar>
+# build.sh <libraries dir of parts/verify/install.py> <spell_engine jar> <spmovesets jar> <jewelry jar> <relics jar> <out.jar>
 # The source uses readable Minecraft names. They are turned into the names that the game uses at the end.
-set -e; HERE=$(cd "$(dirname "$0")" && pwd); L=$(cd "$1" && pwd); DEPS=$(realpath "$2"):$(realpath "$3"); OUT=$(realpath -m "$4"); W=/tmp/oathfall-fruits-build
+set -e; HERE=$(cd "$(dirname "$0")" && pwd); L=$(cd "$1" && pwd); DEPS=$(realpath "$2"):$(realpath "$3"):$(realpath "$4"):$(realpath "$5"); OUT=$(realpath -m "$6"); W=/tmp/oathfall-fruits-build
 J=/usr/lib/jvm/java-17-openjdk-amd64/bin; ART=$(ls "$L"/net/minecraftforge/ForgeAutoRenamingTool/*/*-all.jar | head -1)
 mkdir -p $W
 if [ ! -f $W/game.jar ]; then   # once: the game with readable names
@@ -10,8 +10,9 @@ if [ ! -f $W/game.jar ]; then   # once: the game with readable names
   rm -rf "$T/META-INF"; (cd "$T" && zip -qr0 $W/game-srg.jar .)
   $J/java -jar "$ART" --input $W/game-srg.jar --output $W/game.jar --map $W/srg2moj.tsrg > $W/names.log
 fi
-CLASSES=$(mktemp -d)
-CP=$W/game.jar:$DEPS:$(find -L "$L" -name '*.jar' ! -path '*/net/minecraft/*' ! -path '*/net/minecraftforge/forge/*' ! -name '*-all.jar' | tr '\n' ':')
+CLASSES=$(mktemp -d); INNER=$(mktemp -d)
+unzip -qoj "$4" 'META-INF/*.jar' -d "$INNER"   # tiny_config, inside the jewelry jar
+CP=$W/game.jar:$DEPS:$(find -L "$INNER" "$L" -name '*.jar' ! -path '*/net/minecraft/*' ! -path '*/net/minecraftforge/forge/*' ! -name '*-all.jar' | tr '\n' ':')
 $J/javac -Xlint:-removal -Xlint:-deprecation --release 17 -proc:none -cp "$CP" -d "$CLASSES" $(find "$HERE/src" -name '*.java')
 cp -r "$HERE"/resources/. "$CLASSES"; rm -f $W/readable.jar; (cd "$CLASSES" && zip -qr $W/readable.jar .)
 $J/java -jar "$ART" --input $W/readable.jar --output "$OUT" --map $W/moj2srg.tsrg --lib $W/game.jar >> $W/names.log
