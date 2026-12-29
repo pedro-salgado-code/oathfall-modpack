@@ -3,7 +3,7 @@ Usage: python3 make_files.py <server folder of the release> <parts folder with t
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
-import gear_files, waiting
+import gear_files, place_files, waiting
 here = Path(__file__).parent.resolve()
 release, parts, jar, out = map(Path, sys.argv[1:5])
 quests = here.parent / "quests"
@@ -177,6 +177,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
             text=["When you press a move key, a line above the hotbar says how it works: press once, hold, or press again.",
                   "", "Try each of your moves once on a zombie, then tick this."],
             task={"type": "checkmark", "title": "I tried my moves"}))
+    if f.name == "act_5_side.snbt": text = place_files.relic_mission(text)
     if f.name == "shop.snbt": text = true_counts(text)
     if text != old: put(rel, text)
 
@@ -263,7 +264,7 @@ for name, data in (("category", category), ("definitions", definitions), ("skill
     put(f"{pack}/{tree}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more
 put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_scripts/oathfall_no_spell_items.js").read_text())
-# The mage gear goes: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
+# The mage gear and the worse copies of weapons go: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
 # on the other armor that only had it for staffs
 put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scripts/oathfall_removed_gear.js").read_text())
 # The end-game gear for the fruits (gear/gen.py): which bosses can give a Fruit Heart
@@ -281,6 +282,7 @@ put("kubejs/client_scripts/oathfall_fruit_items.js", f"const UNUSED_FRUIT_ITEMS 
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
 
 gear_files.write(put, base, GONE)
+place_files.write(put, base)
 # Later fruit bosses live farther out, like the other bosses of their act
 far = out / "config/structurify.json"
 subprocess.run([sys.executable, here.parent / "act-distances/make_config.py", far, far], check=True)

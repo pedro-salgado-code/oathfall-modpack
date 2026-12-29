@@ -33,6 +33,7 @@ Tars Endgame Armor 1.2.2 (`tarsendgamearmor-1.2.2.jar`, both sides) is from http
 - Four fruit bosses (Ophanim, Fallen Seraph, Nebula Leviathan, Star Weaver) wait behind a portal: right click its lock.
 - The first win over each fruit boss gives a new rune, never a repeat (drag it onto a slot under Artifacts in the fruit menu).
 - Bosses of Acts 5 and 6 can give a Fruit Heart. Cut it at a stonecutter into a weapon, bow, ring, necklace or piece of armor for your fruit. Every fruit has its own armor set, one heart for each piece. For testing: `/give @s oathfall_fruits:fruit_heart`.
+- Armor and weapons say on their tooltip which fruits they help. Gear you looted before this version keeps its old numbers. A piece of a new armor set (Oakpath, Coral King, Crimson Sentinel and ten more) can be recut into another piece of that set at a stonecutter.
 - Skill points now go into "Fruit Mastery", with a branch for your fruit, your weapon and your body.
 - Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. Healing moves reach your mission party, which you make with the teams button at the top left of your inventory. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
 - Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are farther out for later acts and only in land nobody has visited.

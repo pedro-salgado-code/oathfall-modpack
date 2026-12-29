@@ -1,0 +1,97 @@
+# Every weapon and shield and where it belongs. One line: ids (first match wins) ~ name ~ act ~ main weapon ~ fruits ~ damage.
+# Fruits: "Pyro,Sonna" for the whole line, or "axe:Atsu sword:Goddy" by name. The power is WEAPON_POWER of the act in gen.py.
+# Damage is per second, (1 + attack damage) x (4 + attack speed): ">=13" lifts what is weaker, "<=16" lowers what is stronger, "=14" sets it.
+# A name in front limits it ("twinblade|katana<=10"). "bow:ranged=10" sets a bow's damage, "shield+health=4" adds health.
+^elementary_races:(paladin|sentinel)_ ~ Coral Paladin and Azure Sentinel lance and shield ~ 5 ~ Spear, shield ~ paladin:Goddy,Nebu sentinel:Lectro ~ paladin_lance=15 sentinel_lance=16.5 shield+health=4
+^minecraft:(wooden|stone|golden|iron)_|:(flint|stone|wooden)_|^aether:(skyroot|holystone) ~ Wooden, stone, flint, golden and iron starters ~ 1 ~ any ~ any
+^minecraft:diamond_ ~ Diamond sword and axe ~ 2 ~ Sword, axe ~ any
+^minecraft:netherite_ ~ Netherite sword and axe ~ 3 ~ Sword, axe ~ any
+^minecraft:(bow|crossbow|shield|trident) ~ Bow, crossbow, shield, trident ~ 1 ~ Bow, crossbow, shield, trident ~ any
+^simplyswords:iron ~ Simply Swords iron ~ 1 ~ Fast, heavy ~ any ~ twinblade|katana|cutlass<=10
+^simplyswords:diamond ~ Simply Swords diamond ~ 2 ~ Fast, heavy ~ any ~ twinblade|katana|cutlass<=12
+^simplyswords:netherite ~ Simply Swords netherite ~ 3 ~ Fast, heavy ~ any ~ twinblade|katana|cutlass<=13.5
+^simplyswords:runic ~ Runic ~ 4 ~ Fast, heavy ~ any ~ >=12.5 <=14
+^simplyswords:sword_on_a_stick ~ Sword on a Stick ~ 1 ~ joke weapon with reach ~ any
+^simplyswords:(chompolotl|bloodwake) ~ Bloodwake, Chomp'olotl ~ 5 ~ Fast ~ any
+^simplyswords:(decaying|enigma|magi) ~ Decaying Relic, Magiscythe, Magispear, Magiblade, Enigma ~ 5 ~ Scythe, spear, sword, heavy ~ any ~ <=16
+^simplyswords:(brimstone|emberblade|hearthflame|molten_edge|sunfire|emberlash|flamewind|wickpiercer|soulpyre) ~ Simply Swords fire uniques ~ 5 ~ Sword, heavy, fast ~ Pyro,Sonna ~ <=16
+^simplyswords:(frostfall|icewhisper|livyatan) ~ Frostfall, Icewhisper, Livyatan ~ 5 ~ Heavy, sword, axe ~ Nowy ~ <=16
+^simplyswords:(storm|ionbound|thunderbrand|mjolnir|tempest) ~ Simply Swords storm uniques ~ 5 ~ Sword, hammer ~ Lectro,Fryda ~ <=16
+^simplyswords:(arcanethyst|stars_edge|caelestis|riftmane) ~ Arcanethyst, Star's Edge, Caelestis, Riftmane ~ 5 ~ Heavy, fast ~ Nita,Ope ~ <=16
+^simplyswords:(watch|the_devourer|soul|slumbering|waking|awakened|shadowsting|harbinger|tainted|wraith|gloampiercer|dreadwhisper|twisted) ~ Simply Swords soul and shadow uniques ~ 5 ~ Heavy, scythe, dagger ~ Darky ~ <=16
+^simplyswords:(bramblethorn|toxic|hiveheart|waxweaver) ~ Bramblethorn, Plague, Hiveheart, Waxweaver ~ 5 ~ Fast, heavy ~ Vita ~ <=16
+^simplyswords:(whisperwind|ribboncleaver) ~ Whisperwind, Ribboncleaver ~ 5 ~ Fast, heavy ~ Fryda ~ <=16
+^simplyswords:(dormant|righteous|dawnquiver) ~ Dormant and Righteous Relic, Dawnquiver ~ 5 ~ Sword, bow form ~ Goddy
+^(bards_rpg|rogues|berserker_rpg|forcemaster_rpg|paladins|archers):aether_ ~ Aether class weapons ~ 3 ~ every main weapon ~ knuckle:Nita,Zyra harp:Goddy,Nita
+^(bards_rpg|berserker_rpg|forcemaster_rpg|arsenal|archers|paladins|rogues):unique_ ~ Arsenal legendaries (all kinds) ~ 5 ~ every main weapon ~ knuckle:Nita,Zyra harp:Goddy,Nita
+^(bards_rpg|rogues|berserker_rpg|forcemaster_rpg|paladins|archers):(iron_|harp_|composite|flint) ~ Class weapons, iron ~ 1 ~ every main weapon ~ knuckle:Nita,Zyra harp:Goddy,Nita
+^(bards_rpg|rogues|berserker_rpg|forcemaster_rpg|paladins|archers):(diamond_|mechanic_shortbow|royal|rapid_|heavy_) ~ Class weapons, diamond ~ 2 ~ every main weapon ~ knuckle:Nita,Zyra harp:Goddy,Nita
+^(bards_rpg|rogues|berserker_rpg|forcemaster_rpg|paladins|archers):netherite_ ~ Class weapons, netherite ~ 3 ~ every main weapon ~ knuckle:Nita,Zyra harp:Goddy,Nita
+^elementary_races:(oathkeeper|dawnwatch) ~ Oathkeeper Maul, Dawnwatch Greatsword ~ 1 ~ Heavy ~ maul:Atsu sword:Goddy
+^elementary_races:(cathedral|consecrated) ~ Cathedral Maul, Consecrated Greatsword ~ 2 ~ Heavy ~ maul:Atsu sword:Goddy
+^elementary_races:(sunsovereign|solar) ~ Sunsovereign Maul, Solar Judgement ~ 3 ~ Heavy ~ maul:Atsu sword:Goddy
+^spmovesets: ~ The 13 fruits' own weapons ~ 4 ~ one per fruit ~ own ~ =14
+^oathfall_fruits: ~ Fruit Heart blades and bows ~ 6 ~ one per fruit, bows for 3 or 4 ~ any
+^block_factorys_bosses:(dragon_guard|enhanced)|^aether:.*shield ~ Dragon Guard and Enhanced Shield ~ 2 ~ Shield ~ any
+^block_factorys_bosses:ice_gauntlet ~ Skor Gauntlet ~ 2 ~ Knuckles ~ Nowy ~ >=10
+^block_factorys_bosses:(large_sword|warrior_sword|dagger) ~ Large Sword, Warrior Sword, Dagger ~ 2 ~ Heavy, sword, dagger ~ any ~ large_sword>=11
+^block_factorys_bosses:knight_sword ~ Helvar's Sword ~ 3 ~ Heavy ~ Darky
+^block_factorys_bosses:pirate ~ Pirate Saber ~ 4 ~ Fast ~ Nebu
+^block_factorys_bosses:(kraken|undying) ~ Kraken Trident, Undying Tentacle ~ 4 ~ Trident, reach ~ Nebu ~ kraken>=13 undying>=11
+^epicpaladins:arclight ~ Arclight sword, axe ~ 3 ~ Sword, axe ~ Lectro
+^epicpaladins:jade ~ Jade sword, axe ~ 3 ~ Sword, axe ~ Vita,Zyra
+^epicpaladins:moonlight ~ Moonlight sword, axe, glaive ~ 3 ~ Sword, axe, glaive ~ Nita,Ope
+^epicpaladins:bloodstone ~ Bloodstone sword, axe ~ 3 ~ Sword, axe ~ Pyro,Sonna
+^epicpaladins:cryorium ~ Cryorium sword, axe, battleaxe ~ 3 ~ Sword, heavy ~ Nowy
+^epicpaladins:sculk ~ Sculk sword, axe ~ 4 ~ Sword, axe ~ Darky
+^epicpaladins:angel ~ Angel Sword ~ 6 ~ Sword ~ Goddy
+^mowziesmobs:wrought_axe ~ Axe of a Thousand Metals ~ 2 ~ Heavy ~ Atsu ~ >=11
+^mowziesmobs:blowgun ~ Blowgun ~ 1 ~ Darts with effects ~ any
+^kobolds: ~ Kobold sword, axe ~ 1 ~ Sword, axe ~ any
+^threateningly_mobs:(dracoscopius|bettle|riptooth|bionics|night|swordof|rosethorn|copas|wood_horn) ~ Dracoscorpius, Bettle, Riptooth, Bionics, Night, Courage, Rosethorn, Copas, Wood Horn ~ 4 ~ Sword, heavy, axe ~ horn|bionics:Lectro rosethorn:Vita night:Darky ~ >=13
+^threateningly_mobs:magma ~ Magma Shell Shield ~ 5 ~ Shield ~ Pyro
+^threateningly_mobs:ebonlord ~ Ebonlord sword, shield ~ 5 ~ Sword, shield ~ Atsu,Zyra ~ blade=14.4
+^netherman:(azazel|manip) ~ Longinus, Judicus, Aegis of Faith, Staff of Manipulation ~ 6 ~ Spear, scythe, shield ~ spear|scythe|shield:Pyro,Darky
+^phantasm: ~ Crystalline sword, axe ~ 5 ~ Sword, axe ~ Nita ~ >=14
+^aquamirae:(remnant|terrible|dagger|jaw|maze) ~ Remnant, Terrible, Dagger of Greed, Jawbreaker, Maze Rose ~ 2 ~ Fast, chakram ~ Nebu
+^aquamirae:shatter ~ Shatterblade, Shatterspike ~ 4 ~ Sword, heavy ~ Nebu,Nowy ~ >=13
+^aquamirae:(tide|tempest) ~ Tidepiercer, Tempest Trident ~ 6 ~ Trident ~ Nebu,Lectro
+^aether:(zanite|gravitite|valkyrie) ~ Zanite, Gravitite, Valkyrie weapons ~ 3 ~ Sword, axe, lance ~ zanite:Ope gravitite:Fryda valkyrie:Goddy ~ >=12
+^aether:(flaming|lightning|holy|vampire|pig|hammer) ~ Flaming, Lightning, Holy, Vampire, Pig Slayer, Hammer of Kingbdogz ~ 3 ~ Sword, hammer ~ flaming:Pyro lightning:Lectro holy:Goddy vampire:Darky hammer:Atsu ~ >=12
+^aether:(golden_dart|poison|enchanted) ~ Dart Shooters ~ 3 ~ Darts with effects ~ any
+^aether:phoenix_bow ~ Phoenix Bow ~ 3 ~ Bow ~ Pyro,Sonna ~ phoenix_bow:ranged=10
+^illagerinvasion: ~ Platinum Infused Hatchet ~ 2 ~ Thrown axe ~ any
+^eeeabsmobs:(immortal|netherworld) ~ Immortal sword, axe, Netherworld Katana ~ 4 ~ Sword, axe, katana ~ Darky ~ >=13
+^eeeabsmobs: ~ Buster Gauntlet, Sawblade, Doombolt, Guardian Battleaxe ~ 4 ~ Knuckles, heavy ~ Lectro
+^cataclysm:(coral|athame|khopesh) ~ Coral Spear, Bardiche, Athame, Khopesh ~ 4 ~ Spear, dagger, sickle ~ coral:Nebu athame:Darky khopesh:Atsu ~ >=12.5
+^cataclysm:black_steel ~ Black Steel sword, axe, targe ~ 4 ~ Sword, axe, shield ~ any ~ >=13
+^cataclysm:(azure|bulwark) ~ Azure Sea Shield, Bulwark of the Flame ~ 6 ~ Shield ~ azure:Nebu bulwark:Pyro
+^cataclysm:(gauntlet|tidal) ~ Gauntlets and Tidal Claws ~ 5 ~ Knuckles ~ gauntlet:Zyra tidal:Nebu
+^cataclysm:(the_incin|the_immol) ~ Incinerator, Immolator ~ 6 ~ Heavy, mace ~ Pyro,Sonna ~ incinerator=16
+^cataclysm:(cursed|soul_render|the_ann) ~ Cursed Bow, Soul Render, Annihilator mace ~ 6 ~ Bow, heavy, mace ~ Nowy,Darky ~ cursed_bow:ranged=13.5
+^cataclysm:(astrape|ceraunus) ~ Astrape, Ceraunus ~ 6 ~ Spear, heavy ~ Lectro
+^cataclysm:(meat|ancient) ~ Meat Shredder, Ancient Spear ~ 5 ~ Heavy, spear ~ meat:Sonna ancient:Atsu
+^saintsdragons:worldroot ~ Worldroot sword, axe ~ 3 ~ Sword, axe ~ Vita
+^saintsdragons:(blood|dragonlord) ~ Blood Tempest Katana, Dragonlord Sword ~ 6 ~ Fast, sword ~ blood:Fryda,Lectro dragonlord:Pyro
+^goblins_tyranny: ~ Goblin spear, sword, axe, shield ~ 2 ~ Spear, sword, axe, shield ~ any
+^deeperdarker:resonarium ~ Resonarium sword, axe ~ 4 ~ Sword, axe ~ Atsu,Zyra ~ >=13
+^deeperdarker:warden ~ Warden sword, axe ~ 4 ~ Sword, axe ~ Darky,Ope
+^gears_of_valor:(harb|heaven) ~ Harbringer, Heaven's Fall ~ 3 ~ Sword, heavy ~ harbringer:Goddy heavens:Fryda ~ >=12.7
+^gears_of_valor:(fury|shadow) ~ Fury's Call, Shadow Stalker ~ 3 ~ Sword, fast ~ fury:Sonna shadow:Darky ~ >=12.7
+^monsterexpansion:(rimes|leiv) ~ Rimescourge ~ 5 ~ Heavy, ice slam ~ Nowy ~ >=12
+^monsterexpansion:charcraw ~ Charcraw ~ 2 ~ Fire burst ~ Pyro,Vita ~ >=9.5
+^monsterexpansion:duskrend ~ Duskrend ~ 5 ~ Fast, parry ~ Nita ~ =14.5
+^monsterexpansion:horn ~ Horn of the Shattercry ~ 4 ~ Sound mines ~ Fryda ~ >=11
+^monsterexpansion:spire ~ Spire Shell Bulwark ~ 4 ~ Shield weapon ~ Atsu,Zyra ~ >=11
+^endermanoverhaul: ~ Corrupted Blade, Shield ~ 2 ~ Sword, shield ~ Ope
+^dwarfs_tyranny: ~ Mythril sword, axe ~ 2 ~ Sword, axe ~ Ope,Fryda ~ sword=11.2
+^legendary_monsters:(chorus_blade|enderitium|buckler|chorus_cannon|shulker) ~ Chorus, Shulker and Enderitium weapons ~ 5 ~ Sword, axe, sickle, shield, cannon ~ Ope,Nita ~ >=14
+^legendary_monsters:(the_great_frost|frostbitten) ~ The Great Frost, Frostbitten Shield ~ 2 ~ Sword, shield ~ Nowy ~ >=11.2
+^legendary_monsters:dinosaur ~ Dinosaur Bone club, shield ~ 2 ~ Heavy, shield ~ Atsu ~ >=11
+^legendary_monsters:(void_sword|withered) ~ Void Sword, Withered Scythe ~ 3 ~ Sword, scythe ~ Darky ~ void>=12.7
+^legendary_monsters:(monstrous_anchor|anchor|sharp) ~ Monstrous Anchor, Sharp Sai, Sharp Battle Axe, Anchor Handle ~ 4 ~ Heavy, fast ~ monstrous|sharp:Nebu ~ monstrous|sharp>=13
+^legendary_monsters:(wand|axe_of) ~ Wand of Clouds, Axe of Lightning ~ 2 ~ Sword, axe ~ wand:Fryda axe:Lectro
+^legendary_monsters:(soul_great|knights|shattered|resurrected|somber) ~ Soul Great Sword, Knight's, Shattered, Javelin, Somber Key ~ 4 ~ Heavy, sword, spear ~ soul|somber:Darky knights|shattered|javelin:Goddy ~ knights>=13
+^legendary_monsters:sand_cannon ~ Sand Cannon ~ 2 ~ Cannon ~ Zyra
+^legendary_monsters:spiky ~ Spiky Shield ~ 3 ~ Shield ~ any
+^legendary_monsters:the_tess ~ The Tesseract ~ 6 ~ Heavy ~ Nita,Ope ~ =16.5
