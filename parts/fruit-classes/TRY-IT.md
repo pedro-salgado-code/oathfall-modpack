@@ -16,6 +16,7 @@ Do the same in a copy of the server folder, never the live one. If you use the l
 `kubejs/server_scripts/chunky_when_empty.js` (if it is there) out of `kubejs`, set `level-name=fruit-test` in `server.properties`
 (write the old line down), and undo all of it afterwards. Delete the old jar, extract `fruit-full.zip` there, and keep `spmovesets-2.1.jar` in `mods`. Each player extracts `fruit-profile.zip` into their own copy of the game, as above.
 SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/spmovesets/files/9975065
+Tars Endgame Armor 1.2.2 (`tarsendgamearmor-1.2.2.jar`, both sides) is from https://www.curseforge.com/minecraft/mc-mods/tarsendgamearmor/files/9371902
 
 ## In the game
 - You start with 5 altar keys, and a line above the hotbar points to the altar in your village. Right click the altar with a key, wait for the wheel, and take the fruit. Five keys give five different fruits. Point at a fruit to read what it does, then hold right click to eat the one you want. The others you carry wither.
@@ -31,7 +32,7 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 - The camera sits over your shoulder and the crosshair marks where a move goes. F5 changes the view, arrow keys move the camera.
 - Four fruit bosses (Ophanim, Fallen Seraph, Nebula Leviathan, Star Weaver) wait behind a portal: right click its lock.
 - The first win over each fruit boss gives a new rune, never a repeat (drag it onto a slot under Artifacts in the fruit menu).
-- Bosses of Acts 5 and 6 can give a Fruit Heart. Cut it at a stonecutter into a weapon, bow, ring or necklace for your fruit. For testing: `/give @s oathfall_fruits:fruit_heart`.
+- Bosses of Acts 5 and 6 can give a Fruit Heart. Cut it at a stonecutter into a weapon, bow, ring, necklace or piece of armor for your fruit. Every fruit has its own armor set, one heart for each piece. For testing: `/give @s oathfall_fruits:fruit_heart`.
 - Skill points now go into "Fruit Mastery", with a branch for your fruit, your weapon and your body.
 - Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. Healing moves reach your mission party, which you make with the teams button at the top left of your inventory. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
 - Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are farther out for later acts and only in land nobody has visited.

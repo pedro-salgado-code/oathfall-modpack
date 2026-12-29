@@ -27,6 +27,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - `gear_files.py` and `gear/texts.json`: texts of relics, two relic powers made for fruits, armor set bonuses, and loot tier lists without mage gear
 - Settings: `config/oathfall_fruits.json` (written on first start)
 - SPMovesets 2.1 is not ours and not stored: CurseForge project 1761617, file 9975065
+- Tars Endgame Armor 1.2.2 is not ours and not stored: CurseForge file 9371902. Our jar needs it on both sides, so pass it to `make_files.py` as one of the more jars. Its sets are the fruits' armor, see `gear/README.md`
 
 ## What it does
 - 13 fruits. 2 moves at the start, 1 more for every 2 different act or fruit bosses: at most 4 in Act 1, all but the last in

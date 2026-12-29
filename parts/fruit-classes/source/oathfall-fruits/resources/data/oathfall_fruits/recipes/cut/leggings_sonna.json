@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "tarsendgamearmor:dylan_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:ayaz_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:arzu_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:shogun_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:danilo_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:demir_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:janus_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:evren_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:tolga_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:kayra_beinschutz"
+  },
+  {
+   "item": "tarsendgamearmor:kaan_beinschutz"
+  }
+ ],
+ "result": "tarsendgamearmor:ezgi_beinschutz",
+ "count": 1
+}

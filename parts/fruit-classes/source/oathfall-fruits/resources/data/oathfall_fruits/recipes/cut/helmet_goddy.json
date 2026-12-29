@@ -1,0 +1,46 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "tarsendgamearmor:dylan_helm"
+  },
+  {
+   "item": "tarsendgamearmor:ayaz_helm"
+  },
+  {
+   "item": "tarsendgamearmor:arzu_helm"
+  },
+  {
+   "item": "tarsendgamearmor:shogun_helm"
+  },
+  {
+   "item": "tarsendgamearmor:danilo_helm"
+  },
+  {
+   "item": "tarsendgamearmor:demir_helm"
+  },
+  {
+   "item": "tarsendgamearmor:janus_helm"
+  },
+  {
+   "item": "tarsendgamearmor:ezgi_helm"
+  },
+  {
+   "item": "tarsendgamearmor:evren_helm"
+  },
+  {
+   "item": "tarsendgamearmor:tolga_helm"
+  },
+  {
+   "item": "tarsendgamearmor:kayra_helm"
+  },
+  {
+   "item": "tarsendgamearmor:kaan_helm"
+  }
+ ],
+ "result": "epicpaladins:angel_helmet",
+ "count": 1
+}

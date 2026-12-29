@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "tarsendgamearmor:dylan_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:arzu_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:shogun_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:danilo_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:demir_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:janus_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:ezgi_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:evren_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:tolga_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:kayra_brustpanzer"
+  },
+  {
+   "item": "tarsendgamearmor:kaan_brustpanzer"
+  }
+ ],
+ "result": "tarsendgamearmor:ayaz_brustpanzer",
+ "count": 1
+}

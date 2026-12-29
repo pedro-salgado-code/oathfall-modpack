@@ -269,6 +269,11 @@ put("kubejs/server_scripts/oathfall_removed_gear.js", (here / "kubejs/server_scr
 # The end-game gear for the fruits (gear/gen.py): which bosses can give a Fruit Heart
 put("kubejs/server_scripts/oathfall_fruit_gear.js", (here / "kubejs/server_scripts/oathfall_fruit_gear.js").read_text())
 put("kubejs/client_scripts/oathfall_removed_gear.js", f"const HIDDEN_GEAR = {json.dumps(sorted(GONE))}\nJEIEvents.hideItems(event => HIDDEN_GEAR.forEach(id => event.hide(id)))\n")
+# Tars Endgame Armor is here for the looks of the 12 sets in gear/gen.py: nothing else of it can be found, made or seen
+TARS_SETS = "|".join(sorted({i.split(":")[1].split("_")[0] for i in json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/armor.json").read_text()) if i.startswith("tars")}))
+put("kubejs/server_scripts/oathfall_fruit_armor.js", "ServerEvents.recipes(event => event.remove({ mod: 'tarsendgamearmor' }))\n")
+put("kubejs/client_scripts/oathfall_fruit_armor.js", f"JEIEvents.hideItems(event => event.hide(/^tarsendgamearmor:(?!({TARS_SETS})_(helm|brustpanzer|beinschutz|stiefel)$).*/))\n")
+put(f"{pack}/data/tarsendgamearmor/worldgen/structure/altar.json", json.dumps({"type": "tarsendgamearmor:altar", "biomes": [], "step": "surface_structures", "terrain_adaptation": "none", "spawn_overrides": {}}))
 # Things of the mod with no use here stay out of the item list
 UNUSED = [f"spmovesets:orbe_{fruit}" for fruit in "nowy pyro lectro nebu zyra atsu ope sonna nita vita fryda goddy darky".split()] + [
     "spmovesets:" + i for i in ("dark_root", "fragmento_llave", "manual_survival", "maxear_fruta")]
