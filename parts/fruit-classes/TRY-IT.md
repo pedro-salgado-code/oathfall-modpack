@@ -46,6 +46,7 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 | Y, I | Chestplate power, boots power. I also switches a dragon between bites and claws |
 | N, comma, J | Race power, second race power, race talents |
 | B, M, P, K | Backpack, map, waypoints, skill tree |
+| O | Sandstorm in a Bottle |
 | L | Zoom |
 | [ and ] | Pick up a cat, put it down |
 | F7, F8 | Camera over the other shoulder, shader menu |
