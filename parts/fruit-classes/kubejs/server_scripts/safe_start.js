@@ -18,7 +18,7 @@ const SAFE_START = {
     'threateningly_mobs:dracoscorpius_nest', 'threateningly_mobs:worm_nest', 'threateningly_mobs:castylosaurus_nest',
     'threateningly_mobs:flamepalace', 'threateningly_mobs:forestpalace', 'threateningly_mobs:icepalace'] },
   villageSearch: 160,
-  seconds: 25   // a host stops a server that hangs for 60 seconds
+  seconds: 20   // a host stops a server that hangs for 60 seconds, and the last village can take 15 more
 }
 const SafeJava = {
   Registries: Java.loadClass('net.minecraft.core.registries.Registries'),
@@ -123,26 +123,32 @@ ServerEvents.loaded(event => {
   const level = event.server.overworld()
   if (level.getLevelData().getGameTime() > 0 || !event.server.getWorldData().worldGenOptions().generateStructures()) return
   const began = Date.now(), spawn = level.getSharedSpawnPos(), groups = safeGroups(level)
-  let late = false, altar = null
-  const v = safeVillage(level, safeVillageSets(level), spawn.getX(), spawn.getZ(), v => {
-    late = Date.now() - began > SAFE_START.seconds * 1000
-    if (late) return true
+  let altar = null, plain = null, tried = 0
+  let best = safeVillage(level, safeVillageSets(level), spawn.getX(), spawn.getZ(), v => {
+    if (Date.now() - began > SAFE_START.seconds * 1000) return true
+    // the boss check is quick, building the village to look at it takes seconds
+    if (safeThreat(level, groups, v.x, v.z) != null) return false
+    tried++
     if (!safeReal(level, v)) return false
     altar = safeShrine(level, v)
-    return altar != null && safeThreat(level, groups, v.x, v.z) == null
+    if (altar == null && plain == null) plain = v
+    return altar != null
   })
-  if (v == null || late) {
-    // no village fits in time: the start stays, and gets a bare altar
-    const x = spawn.getX() + 6, z = spawn.getZ()
-    level.getChunk(x >> 4, z >> 4)
-    altar = new SafeJava.BlockPos(x, level.getHeight(SafeJava.Heightmap.MOTION_BLOCKING_NO_LEAVES, x, z), z)
+  const searched = Date.now() - began
+  if (altar == null) best = plain   // too late or none has a shrine: a safe village without one gets a bare altar
+  let home = best == null ? spawn : new SafeJava.BlockPos(best.x, 0, best.z)
+  if (altar == null) {
+    let bareX = home.getX() + 6, bareZ = home.getZ()
+    level.getChunk(bareX >> 4, bareZ >> 4)
+    altar = new SafeJava.BlockPos(bareX, level.getHeight(SafeJava.Heightmap.MOTION_BLOCKING_NO_LEAVES, bareX, bareZ), bareZ)
     level.getBlock(altar).set('spmovesets:gacha')
-    console.warn(`[safe start] no safe village with a shrine was found in time. Bare altar at ${altar.getX()} ${altar.getY()} ${altar.getZ()}`)
-  } else if (Math.abs(v.x - spawn.getX()) > 64 || Math.abs(v.z - spawn.getZ()) > 64) {
-    level.getChunk(v.x >> 4, v.z >> 4)
-    level.setDefaultSpawnPos(new SafeJava.BlockPos(v.x, level.getHeight(SafeJava.Heightmap.MOTION_BLOCKING_NO_LEAVES, v.x, v.z), v.z), 0)
-    console.info(`[safe start] New start: ${v.id} at ${v.x} ${v.z} instead of ${spawn.getX()} ${spawn.getZ()}`)
+    console.info('[safe start] No village with a shrine in time, so this is a bare altar')
+  }
+  if (Math.abs(home.getX() - spawn.getX()) > 64 || Math.abs(home.getZ() - spawn.getZ()) > 64) {
+    level.getChunk(home.getX() >> 4, home.getZ() >> 4)
+    level.setDefaultSpawnPos(home.atY(level.getHeight(SafeJava.Heightmap.MOTION_BLOCKING_NO_LEAVES, home.getX(), home.getZ())), 0)
+    console.info(`[safe start] New start: ${best.id} at ${best.x} ${best.z} instead of ${spawn.getX()} ${spawn.getZ()}`)
   }
   event.server.persistentData.putIntArray('start_altar', [altar.getX(), altar.getY(), altar.getZ()])
-  console.info(`[safe start] altar at ${altar.getX()} ${altar.getY()} ${altar.getZ()} (${Date.now() - began} ms)`)
+  console.info(`[safe start] altar at ${altar.getX()} ${altar.getY()} ${altar.getZ()} (villages built: ${tried}, search ${searched} ms, all ${Date.now() - began} ms)`)
 })
