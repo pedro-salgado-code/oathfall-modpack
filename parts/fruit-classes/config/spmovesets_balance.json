@@ -567,22 +567,12 @@
   "bossRewards": {
     "pangolin_sismico": [
       {
-        "item": "spmovesets:orbe_zyra",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:pulseras_choque",
         "count": 1,
         "chance": 3.0
       }
     ],
     "custodio_inmovil": [
-      {
-        "item": "spmovesets:orbe_ope",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:nodachi_cirujano",
         "count": 1,
@@ -591,22 +581,12 @@
     ],
     "ciervo_glacial": [
       {
-        "item": "spmovesets:orbe_nowy",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:lanza_glacial",
         "count": 1,
         "chance": 3.0
       }
     ],
     "tejedora_estrellas": [
-      {
-        "item": "spmovesets:orbe_nita",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:aro_zodiacal",
         "count": 1,
@@ -615,22 +595,12 @@
     ],
     "oni_taiko": [
       {
-        "item": "spmovesets:orbe_sonna",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:cuchillas_festival",
         "count": 1,
         "chance": 3.0
       }
     ],
     "cubo_vacio": [
-      {
-        "item": "spmovesets:orbe_ope",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:nodachi_cirujano",
         "count": 1,
@@ -639,22 +609,12 @@
     ],
     "serafin_caido": [
       {
-        "item": "spmovesets:orbe_goddy",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:lanza_serafin",
         "count": 1,
         "chance": 3.0
       }
     ],
     "ronin_bruma": [
-      {
-        "item": "spmovesets:orbe_nebu",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:katana_niebla",
         "count": 1,
@@ -663,22 +623,12 @@
     ],
     "leviatan": [
       {
-        "item": "spmovesets:orbe_nita",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:aro_zodiacal",
         "count": 1,
         "chance": 3.0
       }
     ],
     "mantis_orquidea": [
-      {
-        "item": "spmovesets:orbe_vita",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:baculo_arbol",
         "count": 1,
@@ -687,22 +637,12 @@
     ],
     "kitsune_niebla": [
       {
-        "item": "spmovesets:orbe_nebu",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:katana_niebla",
         "count": 1,
         "chance": 3.0
       }
     ],
     "dama_ventisca": [
-      {
-        "item": "spmovesets:orbe_nowy",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:lanza_glacial",
         "count": 1,
@@ -711,22 +651,12 @@
     ],
     "rey_liche": [
       {
-        "item": "spmovesets:orbe_darky",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:guadana_heraldo",
         "count": 1,
         "chance": 3.0
       }
     ],
     "bufon_pirotecnico": [
-      {
-        "item": "spmovesets:orbe_sonna",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:cuchillas_festival",
         "count": 1,
@@ -735,22 +665,12 @@
     ],
     "salamandra_reina": [
       {
-        "item": "spmovesets:orbe_pyro",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:colmillo_salamandra",
         "count": 1,
         "chance": 3.0
       }
     ],
     "mimo": [
-      {
-        "item": "spmovesets:orbe_fryda",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:estoque_celuloide",
         "count": 1,
@@ -759,22 +679,12 @@
     ],
     "asura_choque": [
       {
-        "item": "spmovesets:orbe_zyra",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:pulseras_choque",
         "count": 1,
         "chance": 3.0
       }
     ],
     "wyvern_tormenta": [
-      {
-        "item": "spmovesets:orbe_lectro",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:baston_tesla",
         "count": 1,
@@ -783,22 +693,12 @@
     ],
     "coloso_magma": [
       {
-        "item": "spmovesets:orbe_pyro",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:colmillo_salamandra",
         "count": 1,
         "chance": 3.0
       }
     ],
     "monje_vacio": [
-      {
-        "item": "spmovesets:orbe_atsu",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:mazo_gravitatorio",
         "count": 1,
@@ -807,22 +707,12 @@
     ],
     "ent_ancestral": [
       {
-        "item": "spmovesets:orbe_vita",
-        "count": 1,
-        "chance": 40.0
-      },
-      {
         "item": "spmovesets:baculo_arbol",
         "count": 1,
         "chance": 3.0
       }
     ],
     "ofanim": [
-      {
-        "item": "spmovesets:orbe_goddy",
-        "count": 1,
-        "chance": 40.0
-      },
       {
         "item": "spmovesets:lanza_serafin",
         "count": 1,

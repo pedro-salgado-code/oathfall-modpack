@@ -49,8 +49,8 @@ function fruitApply(player) {
     player.give(FRUITS[fruit].weapon)
     player.tell(Text.gold('Your fruit is complete. Its weapon is yours.'))
   }
-  // energy level 3, then 4 (no more leaking) from the fifth move
-  for (let i = 1; i <= (moves >= FRUITS[fruit].moves ? 5 : moves >= 5 ? 4 : 3); i++) run('advancement grant ' + who + ' only spmovesets:energylvl' + i)
+  // The energy level is raised by meditating and stays when the fruit changes. A first fruit starts at 1.
+  run('advancement grant ' + who + ' only spmovesets:energylvl1')
 }
 const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
 
@@ -105,7 +105,7 @@ ServerEvents.commandRegistry(event => {
       if (old && !ctx.source.hasPermission(2)) { player.tell('You already have a fruit. An operator can change it.'); return 0 }
       player.persistentData.putString('fruit', fruit)
       fruitApply(player)
-      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. Your fruit is on (X switches it off and on): 1 to ' + fruitMoves(player, fruit) + ' are your moves. Hold I to charge energy, Z locks on to an enemy.'))
+      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. 1 to ' + fruitMoves(player, fruit) + ' are your moves, and the mouse wheel changes what you hold. Hold R to charge energy, Z locks on to an enemy, X switches the fruit off and on.'))
       return 1
     })))
     // for testing: /fruit moves 7 gives that many moves; /fruit moves 0 goes back to what you earned

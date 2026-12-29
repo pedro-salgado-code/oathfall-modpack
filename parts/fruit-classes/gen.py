@@ -45,6 +45,8 @@ for act, list_ in BOSSES.items():
 # The altar never fails and every fruit is as likely (Altar.draw decides; these numbers are what the mod shows)
 balance["gacha"] = {fruit: 7.69 for fruit in balance["gacha"]}
 balance["gachaFragmentChance"] = 0.0
+# Moves come from beating bosses, so the mod's orbs have no use
+for boss, items in balance["bossRewards"].items(): balance["bossRewards"][boss] = [i for i in items if not i["item"].startswith("spmovesets:orbe_")]
 (here / "config/spmovesets_balance.json").write_text(json.dumps(balance, indent=2) + "\n")
 
 js = here / "kubejs/server_scripts/oathfall_fruits.js"

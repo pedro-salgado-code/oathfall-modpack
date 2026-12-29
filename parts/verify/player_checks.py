@@ -41,13 +41,53 @@ def joined(server, client, seconds=300):
 
 
 def shared_keys(client):
-    """Keys that two or more actions use, read from the options the game itself wrote."""
+    """Keys that two or more actions use at the same time. oathfall-fruits lists them itself, because it knows when each key
+    works. Older versions: every key used twice, read from the options the game wrote."""
+    log = client.log.read_text(errors="replace")
+    if any(p.name.startswith("oathfall-fruits") for p in (client.dir / "mods").iterdir()):
+        if not (client.dir / "config/oathfall_keys.txt").exists():
+            return {"every key": ["was not set up by oathfall-fruits"]}
+        pairs = collections.defaultdict(set)
+        for key, one, two in re.findall(r"Shared key (\S+): (\S+) (\S+)", log):
+            pairs[key if key.startswith("key.") else "key.keyboard." + key] |= {one, two}
+        return {k: sorted(v) for k, v in pairs.items()}
     text = (client.dir / "options.txt").read_text()
     by_key = collections.defaultdict(set)
     for action, key, modifier in re.findall(r"(?m)^key_(.+?):(key\.[\w.]+)(?::(\w+))?$", text):
         if key != "key.keyboard.unknown":
             by_key[key + ("+" + modifier if modifier not in ("", "NONE") else "")].add(action)
     return {k: sorted(v) for k, v in by_key.items() if len(v) > 1}
+
+
+def number_keys(server, client):
+    """A number key is a fruit move once that move is earned and the fruit is on, and picks a hotbar slot otherwise."""
+    if not any(p.name.startswith("spmovesets") for p in (client.dir / "mods").iterdir()):
+        return
+    name = client.player
+
+    def slots(*numbers):
+        out = []
+        for n in numbers:
+            client.x("key", n)
+            time.sleep(0.6)
+            out.append(int(re.search(r"data: (\d)", server.do(f"data get entity {name} SelectedItemSlot"))[1]))
+        return out
+
+    def expect(what, numbers, want):
+        got = slots(*numbers)
+        if got != want:
+            yield f"{what}: pressing {numbers} selected slots {got} and not {want}"
+
+    server.do(f"execute as {name} run fruit choose nowy")
+    server.do(f"execute as {name} run fruit moves 2")
+    time.sleep(3)
+    yield from expect("with 2 moves", [3, 5, 8, 1, 2], [2, 4, 7, 7, 7])
+    client.x("key", "x")
+    time.sleep(1)
+    yield from expect("with the fruit off", [1, 2], [0, 1])
+    time.sleep(3)
+    client.x("key", "x")
+    server.do(f"execute as {name} run fruit moves 0")
 
 
 def older_world(server, old):
@@ -464,6 +504,7 @@ def main(new_version, old_version):
         report("The Ender Dragon brings its guards", dragon(s))
         report("A blood moon brings a horde to every player", blood_moon(s))
         report("The health bar stays steady while walking", steady_health_bar(s, ann))
+        report("Number keys are moves or hotbar, never dead", number_keys(s, ann))
         report("No new key conflicts", (f"{k} does {', '.join(v)}" for k, v in shared_keys(ann).items() if not set(v) <= set(ACCEPTED_KEYS.get(k, []))))
         report("Nobody's game crashed", (f"{c.player}'s game is gone, see {c.log}" for c in clients if not c.alive()))
         for c in clients:
