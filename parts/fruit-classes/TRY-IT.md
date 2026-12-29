@@ -14,7 +14,7 @@ first if it is there, because two copies stop the game from starting.
 ## On a test server
 Do the same in a copy of the server folder, never the live one. If you use the live server instead, stop it, move
 `kubejs/server_scripts/chunky_when_empty.js` (if it is there) out of `kubejs`, set `level-name=fruit-test` in `server.properties`
-(write the old line down), and undo all of it afterwards. Delete the old jar, extract `fruit-full.zip` there, and keep `spmovesets-2.1.jar` in `mods`. Players need `spmovesets-2.1.jar`, plus the two jars from the zip's `mods` folder, in their `mods`.
+(write the old line down), and undo all of it afterwards. Delete the old jar, extract `fruit-full.zip` there, and keep `spmovesets-2.1.jar` in `mods`. Each player extracts `fruit-profile.zip` into their own copy of the game, as above.
 SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/spmovesets/files/9975065
 
 ## In the game
