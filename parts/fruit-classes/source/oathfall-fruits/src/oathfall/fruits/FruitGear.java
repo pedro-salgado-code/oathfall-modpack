@@ -98,7 +98,7 @@ final class FruitGear {
     bonuses.put("medium_spell_power", powers(ALL, 0.4F));
     bonuses.put("medium_spell_haste", rush(0.2F));
     SCHOOLS.forEach((school, fruits) -> bonuses.put("medium_" + school + "_power", powers(fruits, 0.5F)));
-    bonuses.put("greater_spell_trance", powers(ALL, 0.1F));
+    bonuses.put("greater_spell_trance", powers(ALL, 0.05F));
     bonuses.put("superior_spell_power", powers(ALL, 0.4F));
 
     Map<String, EffectConfig> config = RelicsMod.effectConfig.value.effects;

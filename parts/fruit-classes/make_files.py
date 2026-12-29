@@ -1,11 +1,11 @@
 """Makes the files of the fruit version, as an overlay on the released pack.
-Usage: python3 make_files.py <server folder of the release> <built oathfall-fruits jar> <out folder> [more jars]
+Usage: python3 make_files.py <server folder of the release> <parts folder with the zips> <built oathfall-fruits jar> <out folder> [more jars]
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, sys, zipfile
 from pathlib import Path
-import gear_files
+import gear_files, waiting
 here = Path(__file__).parent.resolve()
-base, jar, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+release, parts, jar, out = map(Path, sys.argv[1:5])
 quests = here.parent / "quests"
 BOOK = "config/ftbquests/quests"
 shutil.rmtree(out, ignore_errors=True)
@@ -70,6 +70,7 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"your spells, and your wings", "your fruit's moves, and your wings")]
 
 GONE = set(json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/removed.json").read_text()))
+base = waiting.merge(release.resolve(), parts, out, GONE)
 
 def without_gone(text):
     """Takes the removed mage gear out of a reward table, and picks a new icon if the old one went."""
@@ -179,8 +180,8 @@ put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attribut
 gear_files.write(put, base, GONE)
 
 # Over-the-shoulder camera: the player turns with the camera and the crosshair marks where a move will really go
-if len(sys.argv) > 4: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
+if len(sys.argv) > 5: put("config/shouldersurfing-client.toml", (here / "config/shouldersurfing-client.toml").read_text())
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
-(out / "mods").mkdir(parents=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
-for extra in sys.argv[4:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
+(out / "mods").mkdir(parents=True, exist_ok=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
+for extra in sys.argv[5:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
 print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))
