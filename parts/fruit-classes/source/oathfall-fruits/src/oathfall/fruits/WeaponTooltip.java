@@ -14,6 +14,7 @@ public class WeaponTooltip {
   @SubscribeEvent
   public static void onTooltip(ItemTooltipEvent event) {
     FruitArsenal.line(event);
+    FruitArmor.trim(event);
     if (!OathfallFruits.isWeapon(event.getItemStack())) return;
     long percent = Math.round((OathfallFruits.itemFactor(event.getItemStack()) - 1) * 100);
     var lines = event.getToolTip();

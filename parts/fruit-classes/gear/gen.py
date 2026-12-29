@@ -30,6 +30,13 @@ GROUPS = {  # bow name, its line, necklace name, fruits
     "event_horizon": ("Event Horizon", "The arrow has already hit.", "Event Horizon Chain", ("atsu", "ope", "nita")),
     "duskdawn": ("Dusk and Dawn", "One arm for each half of the day.", "Dusk and Dawn Chain", ("zyra", "fryda", "goddy", "darky"))}
 RINGS = {f: f"{f.capitalize()} Signet" for f in WEAPONS}
+# One armor set per fruit, items of other mods. FruitArmor.java gives them these stats, so that all sets are worth the same (Ignitium has 32 armor, 16 toughness)
+ARMOR_POWER = .08   # each piece, for its own fruit
+SLOTS = {"helmet": 6, "chestplate": 10, "leggings": 8, "boots": 6}   # armor points
+TOUGHNESS, STEADY = 4, .1
+TARS_PIECES = dict(zip(SLOTS, ("helm", "brustpanzer", "beinschutz", "stiefel")))
+TARS = {"pyro": "dylan", "nowy": "ayaz", "lectro": "arzu", "nebu": "shogun", "zyra": "danilo", "atsu": "demir", "ope": "janus", "sonna": "ezgi",
+        "nita": "evren", "vita": "tolga", "fryda": "kayra", "darky": "kaan"}   # Goddy has the Angel set of Epic Paladins, which keeps its own stats
 # Any four of these, all dropped by bosses of Acts 5 and 6, a nether star and any fruit make a Fruit Heart
 TROPHIES = ["cataclysm:ignitium_ingot", "cataclysm:cursium_ingot", "cataclysm:witherite_ingot", "cataclysm:void_core", "cataclysm:essence_of_the_storm", "cataclysm:lacrima",
             "cataclysm:monstrous_horn", "cataclysm:ancient_metal_ingot", "monsterexpansion:hoarfrost_shard", "monsterexpansion:rhyza_gleam_core"]
@@ -46,7 +53,7 @@ def put(rel, data):
     f = res / rel; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(data, indent=1) + "\n")
 model = lambda parent, tex: {"parent": parent, "textures": {"layer0": f"{NS}:item/{tex}"}}
 
-add("fruit_heart", "Fruit Heart", "Cut it at a stonecutter into fruit gear of your choice: a weapon, a bow, a ring or a necklace.", kind="heart")
+add("fruit_heart", "Fruit Heart", "Cut it at a stonecutter into fruit gear of your choice: a weapon, a bow, a ring, a necklace or a piece of armor.", kind="heart")
 for f, (kind, name, line) in WEAPONS.items():
     damage, speed, more, moves, held = KINDS[kind]
     add(f"blade_{f}", name, line, kind="blade", damage=round((damage + 1) * WEAKER - 1, 1), speed=speed, power={power(f): more})
@@ -77,9 +84,20 @@ for item in gear[1:]:   # from a heart, or from another piece of the same kind w
     others = [i["id"] for i in gear if i["kind"] == item["kind"] and i != item]
     put(f"data/{NS}/recipes/cut/{item['id']}.json", {"type": "minecraft:stonecutting", "ingredient": [{"item": f"{NS}:{o}"} for o in ["fruit_heart", *others]], "result": f"{NS}:{item['id']}", "count": 1})
 
+armor = {}
+for slot, points in SLOTS.items():
+    pieces = {f: f"tarsendgamearmor:{name}_{TARS_PIECES[slot]}" for f, name in TARS.items()}
+    for f, item in pieces.items():
+        armor[item] = {"set": {"minecraft:generic.armor": points, "minecraft:generic.armor_toughness": TOUGHNESS, "minecraft:generic.knockback_resistance": STEADY}, "power": {power(f): ARMOR_POWER}}
+    angel = f"epicpaladins:angel_{slot}"
+    armor[angel] = {"set": {}, "power": {power("goddy"): ARMOR_POWER}}
+    for f, item in (pieces | {"goddy": angel}).items():   # Angel can also be made without a heart, so it cannot be cut into the others
+        put(f"data/{NS}/recipes/cut/{slot}_{f}.json", {"type": "minecraft:stonecutting", "ingredient": [{"item": i} for i in (f"{NS}:fruit_heart", *pieces.values()) if i != item], "result": item, "count": 1})
+put(f"{NS}/armor.json", armor)
+
 bosses = json.loads((root / "balance/acts.json").read_text())["bosses"]
 source = (fruit_classes / "gen.py").read_text(); space = {}
-exec(source[source.index("BOSSES = {"):source.index("\ntoml = ")], space)   # the fruit bosses by act
+exec(source[source.index("BOSSES = {"):source.index("\n# What Growth.java knows")], space)   # the fruit bosses by act
 chance = {b: c for act, c in DROPS.items() for b in [*bosses[act], *(f"spmovesets:{e}" for _, e, _, _ in space["BOSSES"][int(act)])] if b not in NO_HEART}
 script = fruit_classes / "kubejs/server_scripts/oathfall_fruit_gear.js"
 script.write_text(f"""// Written by parts/fruit-classes/gear/gen.py: late bosses can give a Fruit Heart, which is cut into fruit gear at a stonecutter.

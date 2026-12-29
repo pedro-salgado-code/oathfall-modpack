@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "oathfall_fruits:fruit_heart"
+  },
+  {
+   "item": "tarsendgamearmor:dylan_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:arzu_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:shogun_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:danilo_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:demir_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:janus_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:ezgi_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:evren_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:tolga_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:kayra_stiefel"
+  },
+  {
+   "item": "tarsendgamearmor:kaan_stiefel"
+  }
+ ],
+ "result": "tarsendgamearmor:ayaz_stiefel",
+ "count": 1
+}

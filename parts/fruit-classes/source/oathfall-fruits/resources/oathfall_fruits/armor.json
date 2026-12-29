@@ -1,0 +1,506 @@
+{
+ "tarsendgamearmor:dylan_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:pyro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ayaz_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nowy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:arzu_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:lectro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:shogun_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nebu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:danilo_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:zyra_power": 0.08
+  }
+ },
+ "tarsendgamearmor:demir_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:atsu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:janus_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:ope_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ezgi_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:sonna_power": 0.08
+  }
+ },
+ "tarsendgamearmor:evren_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:tolga_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:vita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kayra_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:fryda_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kaan_helm": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:darky_power": 0.08
+  }
+ },
+ "epicpaladins:angel_helmet": {
+  "set": {},
+  "power": {
+   "oathfall_fruits:goddy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:dylan_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:pyro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ayaz_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nowy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:arzu_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:lectro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:shogun_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nebu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:danilo_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:zyra_power": 0.08
+  }
+ },
+ "tarsendgamearmor:demir_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:atsu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:janus_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:ope_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ezgi_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:sonna_power": 0.08
+  }
+ },
+ "tarsendgamearmor:evren_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:tolga_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:vita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kayra_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:fryda_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kaan_brustpanzer": {
+  "set": {
+   "minecraft:generic.armor": 10,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:darky_power": 0.08
+  }
+ },
+ "epicpaladins:angel_chestplate": {
+  "set": {},
+  "power": {
+   "oathfall_fruits:goddy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:dylan_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:pyro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ayaz_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nowy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:arzu_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:lectro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:shogun_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nebu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:danilo_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:zyra_power": 0.08
+  }
+ },
+ "tarsendgamearmor:demir_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:atsu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:janus_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:ope_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ezgi_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:sonna_power": 0.08
+  }
+ },
+ "tarsendgamearmor:evren_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:tolga_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:vita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kayra_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:fryda_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kaan_beinschutz": {
+  "set": {
+   "minecraft:generic.armor": 8,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:darky_power": 0.08
+  }
+ },
+ "epicpaladins:angel_leggings": {
+  "set": {},
+  "power": {
+   "oathfall_fruits:goddy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:dylan_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:pyro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ayaz_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nowy_power": 0.08
+  }
+ },
+ "tarsendgamearmor:arzu_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:lectro_power": 0.08
+  }
+ },
+ "tarsendgamearmor:shogun_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nebu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:danilo_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:zyra_power": 0.08
+  }
+ },
+ "tarsendgamearmor:demir_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:atsu_power": 0.08
+  }
+ },
+ "tarsendgamearmor:janus_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:ope_power": 0.08
+  }
+ },
+ "tarsendgamearmor:ezgi_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:sonna_power": 0.08
+  }
+ },
+ "tarsendgamearmor:evren_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:nita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:tolga_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:vita_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kayra_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:fryda_power": 0.08
+  }
+ },
+ "tarsendgamearmor:kaan_stiefel": {
+  "set": {
+   "minecraft:generic.armor": 6,
+   "minecraft:generic.armor_toughness": 4,
+   "minecraft:generic.knockback_resistance": 0.1
+  },
+  "power": {
+   "oathfall_fruits:darky_power": 0.08
+  }
+ },
+ "epicpaladins:angel_boots": {
+  "set": {},
+  "power": {
+   "oathfall_fruits:goddy_power": 0.08
+  }
+ }
+}
