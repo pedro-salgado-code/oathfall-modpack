@@ -27,6 +27,7 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 - The camera sits over your shoulder and the crosshair marks where a move goes. F5 changes the view, arrow keys move the camera.
 - Four fruit bosses (Ophanim, Fallen Seraph, Nebula Leviathan, Star Weaver) wait behind a portal: right click its lock.
 - The first win over each fruit boss gives a fruit artifact (put it on from the fruit menu).
+- Bosses of Acts 5 and 6 can give a Fruit Heart. Cut it at a stonecutter into a weapon, bow, ring or necklace for your fruit. For testing: `/give @s oathfall_fruits:fruit_heart`.
 - Skill points now go into "Fruit Mastery": damage, hearts, armor, speed.
 - Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. A party (`/spmovesets party create`, `join <name>`, `accept <name>`) is only needed for healing moves and the party panel. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
 - Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are at least 500 blocks from the middle of the world and only in land nobody has visited.

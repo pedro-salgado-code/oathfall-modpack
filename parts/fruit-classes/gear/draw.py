@@ -126,13 +126,13 @@ def bow(limb, string, orn, pull):
     L = []
     if pull is not None:
         tail = 3 - d
-        L += [(seg((20.5, tail), (20.5, tail + 14), .55), WOOD), (diamond(20.5, tail + 14.5, 1.7, 2.6), STEEL), (seg((20.5, tail), (20.5, tail + 2), 1.1, .6), ramp("c8c8d0 ffffff"))]
+        L += [(seg((20.5, tail), (20.5, tail + 12), .55), WOOD), (diamond(20.5, tail + 12, 1.7, 2.6), STEEL), (seg((20.5, tail), (20.5, tail + 2), 1.1, .6), ramp("c8c8d0 ffffff"))]
     L += [(seg(a, (20.5, 3 - d), .42), string), (seg((20.5, 3 - d), b, .42), string)]
     def arc(u, v):
         if not 2 <= u <= 39: return None
-        t = (u - 2) / 37; c = 2.6 + 8.2 * math.sin(math.pi * t) ** .8; w = 1.0 + 1.1 * math.sin(math.pi * t) + (.5 if int(u / 3) % 2 else 0)
+        t = (u - 2) / 37; c = 2 + 6.4 * math.sin(math.pi * t) ** .8; w = 1.0 + 1.1 * math.sin(math.pi * t) + (.5 if int(u / 3) % 2 else 0)
         if abs(v - c) <= w: return .5 + (v - c) / (2 * w) * .8
-    return L + [(arc, limb)] + orn
+    return L + [(arc, limb)] + [(lambda u, v, f=f: f(u, v + 2.2), cols) for f, cols in orn]
 
 BOWS = dict(
     skyfire=(ramp("7c1c08 c8480e ff9420 ffe070"), ramp("fff0a0 ffffff"), [(seg((10, 9), (5, 14), 1.5, .3), FLAME), (seg((31, 9), (36, 14), 1.5, .3), FLAME), (disc(20.5, 11, 2.3), BOLT), (seg((20.5, 12), (20.5, 16.5), 1.4, .3), FEST)]),
