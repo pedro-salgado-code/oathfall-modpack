@@ -53,7 +53,7 @@ public class FruitBook {
     out.add(start(keys, fruits.size()));
     out.add(old.get("controles"));
     out.add(fruits(old.get("frutas"), fruits));
-    fruits.forEach(fruit -> out.add(fruit(old.get(fruit))));
+    fruits.forEach(fruit -> out.add(fruit(old.get(fruit), keys)));
     out.add(old.get("armas"));
     for (Chapter chapter : mod) if (chapter.group().equals(old.get("armas").group()) && !chapter.id().equals("armas")) out.add(weapon(chapter));
     out.add(growth(old.get("progresion"), fruits));
@@ -83,7 +83,7 @@ public class FruitBook {
                 "Look up your fruits in this book first. The one you eat is your fruit, and the others you carry wither."),
             new Step(new ItemStack(Items.NETHER_STAR), "Fight",
                 "Your moves are on " + key(keys.ability(1)) + " to " + key(keys.ability(7)) + ". They cost energy: hold " + key(keys.charge())
-                    + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again."),
+                    + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again. A line above the hotbar says how each move works, and " + key(keys.menu()) + ", then Abilities, explains it in full."),
             new Step(ManualBook.bowl(MeditationTrial.AGUJA), "Meditate",
                 "Your first Resonance Bowl comes from the mission \"Choose your fruit\". Pass its trial to raise your energy level for good."),
             new Step(new ItemStack(Items.WITHER_SKELETON_SKULL), "Beat bosses",
@@ -105,14 +105,14 @@ public class FruitBook {
         new Callout(Tone.TIP, "No fruit is rarer than another", "The altar gives all of them equally often.")));
   }
 
-  private static Chapter fruit(Chapter old) {
+  private static Chapter fruit(Chapter old, Keys keys) {
     String moves = t("spmovesets.manual.fruit.7"), how = t("spmovesets.manual.fruit.17");
     return edit(old, (section, block) -> {
       if (section.equals(how)) return null;
       if (block instanceof Hero hero) return new Hero(hero.stack(), hero.tagline(), hero.facts().stream()
           .filter(fact -> !fact.label().equals(t("spmovesets.manual.fruit.2")) && !fact.label().equals(t("spmovesets.manual.fruit.3"))).toList());
       if (section.equals(moves) && block instanceof Paragraph)
-        return new Paragraph("You start with the first " + Growth.START_MOVES + ". The others come one by one as you beat different bosses.");
+        return new Paragraph("Every move and how to use it. " + key(keys.menu()) + ", then Abilities, says the same about the moves you have. You start with the first " + Growth.START_MOVES + ", and the others come as you beat different bosses.");
       if (section.equals(moves) && block instanceof Entries list) {
         List<Entry> rows = new ArrayList<>();
         for (Entry entry : list.entries()) {

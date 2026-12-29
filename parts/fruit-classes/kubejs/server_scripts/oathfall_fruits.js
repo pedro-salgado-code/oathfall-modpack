@@ -29,6 +29,11 @@ function fruitMoves(player, fruit) {
   const test = player.persistentData.getInt('fruit_test')
   return Math.min(FRUITS[fruit].moves, test || START_MOVES + Math.floor(fruitBosses(player).length / BOSSES_PER_MOVE))
 }
+// Names the moves from this one on and says how to use them (the same lines as the one above the hotbar)
+function tellMoves(player, fruit, from) {
+  for (let i = from; i <= fruitMoves(player, fruit); i++) player.tell(Text.yellow(i + ' ').append(Text.translate('oathfall_fruits.hint.' + fruit + '.' + i).white()))
+  player.tell(Text.gray('To read all about a move, press U, open Abilities and point at it.'))
+}
 // Takes away every fruit and gives back the chosen one with the moves earned
 function fruitApply(player) {
   const run = c => player.server.runCommandSilent(c)
@@ -91,7 +96,8 @@ EntityEvents.death(event => {
     if (FRUIT_BOSSES.indexOf(id) >= 0) p.give('spmovesets:artefacto_' + ARTIFACTS[Math.floor(Math.random() * ARTIFACTS.length)])
     if (FRUITS[fruit] && fruitMoves(p, fruit) > before) {
       fruitApply(p)
-      p.tell(Text.gold('Your fruit grows stronger: you have a new move.'))
+      p.tell(Text.gold('Your fruit grows stronger. You have a new move:'))
+      tellMoves(p, fruit, before + 1)
     }
   })
 })
@@ -108,6 +114,7 @@ ServerEvents.commandRegistry(event => {
       player.persistentData.putString('fruit', fruit)
       fruitApply(player)
       player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. 1 to ' + fruitMoves(player, fruit) + ' are your moves, and the mouse wheel changes what you hold. Hold R to charge energy, Z locks on to an enemy, X switches the fruit off and on.'))
+      tellMoves(player, fruit, 1)
       return 1
     })))
     // for testing: /fruit moves 7 gives that many moves; /fruit moves 0 goes back to what you earned

@@ -31,7 +31,9 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - Shoulder Surfing camera (coupled to the player, dynamic crosshair).
 - Moves do not hit other players (`friendlyFire`), with or without a party. Fruit bosses have no extra health of their own per
   player: the pack's Dungeon Difficulty already adds 35% each, like for every boss.
-- A line above the hotbar says how each move works.
+- Every move is explained in `move_texts.py` (what it does, how to use it, what it is good for). It writes the line above the hotbar, the fruit
+  menu and Handbook texts (`python3 move_texts.py <spmovesets jar>`), and a new move is announced in chat with its line. Written from the
+  mod's code, so check it when SPMovesets is updated. Change the table, never the two `en_us.json` files.
 - Keys: `balance/keybindings.py` holds them all, with when each one works (`KeyWhen.java`), so one press does one thing. `FruitKeys.java`
   applies that and moves the old keys of an existing game folder once; raise `LAYOUT` there when a key moves again. A number key is a
   hotbar key until its move is earned, and while the fruit is off. The fruit is always on after joining (the mod left the server and
