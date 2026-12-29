@@ -35,3 +35,21 @@ Boss fights (one fighter, one fight each, so single results are noisy): of 83 fi
 fast as the weapon alone or faster, 12 slower, and in 10 the fruit fighter did not win in 5 minutes where the weapon alone
 did (mostly Ope, Goddy, Darky and Atsu). Ignis was not beaten by the weapon alone and was by most fruits.
 The Yeti never engaged the fighter, so Act 2 used the Frostbitten Golem.
+
+## Awakenings, 2026-12-29
+Act 6 gear, weapon and moves together, no awakening against 14 (all moves twice). `run.py` takes `awaken` in a plan.
+
+| Fruit | Damage a second without | With 14 | Runs each |
+|---|---|---|---|
+| Pyro | 49 | 62 | 3 |
+| Nita | 35 | 49 | 2 and 3 |
+| Fryda | 49 | 65 | 1 |
+| Nowy | 47 | 60 | 1 |
+| Zyra | 52 | 57 | 1 |
+| Lectro | 41 | 40 | 1 |
+
+That is about a quarter more, which was the aim, so `awakenedWait` (0.8, 0.65) and `awakenedPower` (0.03) stay.
+Real bosses, one fight each: Shock Asura was not beaten in 5 minutes without awakenings, and fell in 41 s (Pyro) and 169 s (Nita) with 14.
+Ignis took 257 s (Pyro) or was not beaten (Nita), and with 14 took 73 s and 96 s. Bosses heal when the player goes down, so a bit more damage saves a lot of time.
+
+Trap: the dummy in the third column (x=320) of a batch can die at under 200 damage, as if it never got its 1024 health. Leave out rows whose total is far below the others.
