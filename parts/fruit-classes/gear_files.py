@@ -6,7 +6,14 @@ here = Path(__file__).parent.resolve()
 DATA, TEXTS = "config/openloader/data/fruit_classes", "config/openloader/resources/fruit_classes"
 SCHOOLS = {"arcane": ("nita", "ope"), "fire": ("pyro", "sonna"), "frost": ("nowy", "darky"), "healing": ("goddy", "lectro"),   # as in FruitGear
            "water": ("nebu",), "air": ("fryda",), "earth": ("atsu", "zyra"), "nature": ("vita",)}
+ORDINARY = {1: "mowziesmobs:entities/umvuthi", 2: "mowziesmobs:entities/sculptor", 3: "aether:entities/slider",   # an act's usual boss: fruit bosses drop the same gear
+            4: "block_factorys_bosses:entities/kraken", 5: "legendary_monsters:entities/endersent", 6: "cataclysm:entities/scylla"}
 SET_BONUS = 0.15   # fruit power for a whole armor set, where its bonus improved a class spell
+
+
+def fruit_bosses():
+    counted = json.loads((here / "source/oathfall-fruits/resources/oathfall_fruits/bosses.json").read_text())
+    return {boss.split(":")[1]: act for boss, act in counted.items() if boss.startswith("spmovesets:")}
 
 
 def orb_texts():
@@ -57,4 +64,13 @@ def write(put, base, gone):
     loot = json.loads((base / "config/rpg_series/loot_equipment_v2.json").read_text())
     for pool in [*loot["injectors"].values(), *loot["regex_injectors"].values()]:
         pool["entries"] = [e for e in pool["entries"] if e.get("id") not in gone]
+    acts = fruit_bosses()
+    for boss, act in acts.items():
+        loot["injectors"][f"spmovesets:entities/{boss}"] = loot["injectors"][ORDINARY[act]]
+    for act in range(1, 7):   # coins and enchanted books
+        for part, name in (("shop", "rpgpack_shop"), ("enchants", "oathfall_enchants")):
+            file = f"config/openloader/data/{part}/data/{name}/loot_modifiers/act_{act}_drop_boss.json"
+            drop = json.loads((base / file).read_text())
+            drop["conditions"][0]["terms"] += [{"condition": "forge:loot_table_id", "loot_table_id": f"spmovesets:entities/{boss}"} for boss, of in acts.items() if of == act]
+            put(file, json.dumps(drop, indent=1))
     put("config/rpg_series/loot_equipment_v2.json", json.dumps(loot, indent=1))

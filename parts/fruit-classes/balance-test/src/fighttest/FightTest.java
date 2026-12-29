@@ -30,11 +30,12 @@ public class FightTest {
         });
         bus.addListener(EventPriority.LOWEST, (LivingDamageEvent e) -> {
             if (e.getEntity() instanceof Fighter f) f.onHit(e);
-            if (e.getSource().getEntity() instanceof Fighter f && e.getEntity() != f) f.onDealt(e.getEntity(), e.getAmount());
+            if (e.getSource().getEntity() instanceof Fighter f && e.getEntity() != f) { f.onDealt(e.getEntity(), e.getAmount()); if (e.getAmount() > 300) System.out.println("BIG " + e.getAmount() + " " + e.getSource().getMsgId() + " by " + f.getScoreboardName() + " direct " + e.getSource().getDirectEntity()); }
         });
         bus.addListener(EventPriority.HIGHEST, (LivingDeathEvent e) -> {
             if (e.getEntity() instanceof Fighter f) { e.setCanceled(true); f.down("death"); }
-            else for (Fighter f : FIGHTERS.values()) f.onDeath(e.getEntity());
+            else { if (!FIGHTERS.isEmpty()) System.out.println("DEATH " + e.getEntity() + " by " + e.getSource().getMsgId() + " from " + e.getSource().getDirectEntity() + " / " + e.getSource().getEntity());
+            for (Fighter f : FIGHTERS.values()) f.onDeath(e.getEntity()); }
         });
     }
 

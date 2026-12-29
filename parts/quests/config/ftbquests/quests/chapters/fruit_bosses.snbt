@@ -22,7 +22,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. It counts for your next move, and the first win gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mimo\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mimo next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -83,7 +83,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. It counts for your next move, and the first win gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_bufon_pirotecnico\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_bufon_pirotecnico next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -144,7 +144,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 1. It counts for your next move, and the first win gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ent_ancestral\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ent_ancestral next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -205,7 +205,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. It counts for your next move, and the first win gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ciervo_glacial\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ciervo_glacial next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -266,7 +266,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. It counts for your next move, and the first win gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mantis_orquidea\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_mantis_orquidea next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -327,7 +327,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 2. It counts for your next move, and the first win gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_pangolin_sismico\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_pangolin_sismico next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -388,7 +388,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_coloso_magma\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_coloso_magma next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -449,7 +449,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_salamandra_reina\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_salamandra_reina next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -510,7 +510,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 3. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_wyvern_tormenta\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_wyvern_tormenta next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -571,7 +571,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_oni_taiko\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_oni_taiko next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -632,7 +632,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ronin_bruma\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ronin_bruma next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -693,7 +693,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 4. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_kitsune_niebla\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_kitsune_niebla next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -754,7 +754,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_rey_liche\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_rey_liche next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -815,7 +815,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_cubo_vacio\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_cubo_vacio next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -876,7 +876,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_custodio_inmovil\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_custodio_inmovil next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -937,7 +937,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 5. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_monje_vacio\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_monje_vacio next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -998,7 +998,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_asura_choque\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_asura_choque next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -1059,7 +1059,7 @@
 			shape: "hexagon"
 			size: 1.75d
 			description: [
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_dama_ventisca\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_dama_ventisca next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -1121,7 +1121,7 @@
 			size: 1.75d
 			description: [
 				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ofanim\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_ofanim next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -1183,7 +1183,7 @@
 			size: 1.75d
 			description: [
 				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_serafin_caido\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_serafin_caido next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -1245,7 +1245,7 @@
 			size: 1.75d
 			description: [
 				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_leviatan\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_leviatan next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
@@ -1307,7 +1307,7 @@
 			size: 1.75d
 			description: [
 				"The compass leads to a portal. Right click its lock, step through, and the boss is waiting on the other side."
-				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. Arenas only appear more than 500 blocks from the middle of the world."
+				"A fruit boss with its own arena, about as hard as the other bosses of Act 6. The first win awakens one of your moves and gives you a rune."
 				""
 				"{\"text\": \"\\u00bb Point my compass here\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_tejedora_estrellas\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"
 				"{\"text\": \"\\u00bb Find a different one\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/quest_compass fruit_tejedora_estrellas next\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Carry your Explorer's Compass and click\"}}"

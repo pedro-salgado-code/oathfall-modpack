@@ -14,24 +14,16 @@ const FRUITS = {
   goddy: { name: 'Goddy, light spears', moves: 7, weapon: 'spmovesets:lanza_serafin' },
   darky: { name: 'Darky, shadow summoner', moves: 7, weapon: 'spmovesets:guadana_heraldo' },
 }
-const FRUIT_BOSSES = ["spmovesets:mimo", "spmovesets:bufon_pirotecnico", "spmovesets:ent_ancestral", "spmovesets:ciervo_glacial", "spmovesets:mantis_orquidea", "spmovesets:pangolin_sismico", "spmovesets:coloso_magma", "spmovesets:salamandra_reina", "spmovesets:dragon_tormenta", "spmovesets:oni_taiko", "spmovesets:ronin_bruma", "spmovesets:kitsune_niebla", "spmovesets:rey_liche", "spmovesets:cubo_vacio", "spmovesets:custodio_inmovil", "spmovesets:monje_vacio", "spmovesets:asura_choque", "spmovesets:dama_ventisca", "spmovesets:ofanim", "spmovesets:serafin_caido", "spmovesets:leviatan", "spmovesets:tejedora_estrellas"]
-// Fruit artifacts only drop in the mod's Survival world mode. Here the first win over each fruit boss gives one.
-const ARTIFACTS = ['hyper_charge', 'blood_pact', 'last_reserve', 'catalyst', 'idle_recovery', 'elemental_leech', 'primed_edge', 'double_edge', 'double_echo', 'broken_bond', 'stone_skin', 'second_wind', 'false_step']
-const START_MOVES = 2        // moves you have on choosing
-const BOSSES_PER_MOVE = 2    // different act bosses for each further move, so all are yours around the end of Act 2
-const ACT_BOSSES = ["mowziesmobs:umvuthi", "mowziesmobs:frostmaw", "cataclysm:amethyst_crab", "legendary_monsters:mossy_golem", "legendary_monsters:overgrown_colossus", "mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:sculptor", "legendary_monsters:dune_sentinel", "legendary_monsters:frostbitten_golem", "legendary_monsters:cloud_golem", "block_factorys_bosses:yeti", "block_factorys_bosses:sandworm", "monsterexpansion:ignathos", "cataclysm:coralssus", "block_factorys_bosses:infernal_dragon", "threateningly_mobs:ferox_death_worm", "legendary_monsters:lava_eater", "legendary_monsters:skeletosaurus", "legendary_monsters:warped_fungussus", "legendary_monsters:withered_abomination", "netherman:gilded_golem", "aether:slider", "aether:valkyrie_queen", "aether:sun_spirit", "minecraft:wither", "cataclysm:wadjet", "block_factorys_bosses:underworld_knight", "legendary_monsters:beheaded_knight", "legendary_monsters:resurrected_knight", "legendary_monsters:posessed_paladin", "legendary_monsters:ancient_guardian", "block_factorys_bosses:kraken", "monsterexpansion:skrythe", "monsterexpansion:rakoth", "eeeabsmobs:nameless_guardian", "eeeabsmobs:relic_annihilator", "eeeabsmobs:immortal", "cataclysm:aptrgangr", "deeperdarker:stalker", "minecraft:warden", "ydtwo:twisted_warden", "threateningly_mobs:terra_dragon_re", "threateningly_mobs:the_inferno", "threateningly_mobs:ferox_iceworm", "minecraft:ender_dragon", "legendary_monsters:shulker_mimic", "legendary_monsters:endersent", "legendary_monsters:annihilation_pursuer", "monsterexpansion:rhyza", "monsterexpansion:leivekilth", "cataclysm:ender_golem", "cataclysm:the_harbinger", "cataclysm:netherite_monstrosity", "eeeabsmobs:realm_warden", "cataclysm:ender_guardian", "threateningly_mobs:titan_rabbit_re", "threateningly_mobs:abyss_fang", "cataclysm:the_prowler", "cataclysm:kobolediator", "cataclysm:clawdian", "netherman:bell_guardian", "cataclysm:ancient_remnant", "cataclysm:maledictus", "cataclysm:the_leviathan", "cataclysm:scylla", "legendary_monsters:the_obliterator", "netherman:azazel", "netherman:azazel_human", "cataclysm:ignis", "threateningly_mobs:corrupted_heroicsoul", "threateningly_mobs:hypocritical_saint"]
+// What the beaten bosses are worth (moves, awakenings, the next rune) is worked out in our jar, which shows it in the handbook too
+const Growth = Java.loadClass('oathfall.fruits.Growth')
 
 function fruitBosses(player) {
   const list = String(player.persistentData.getString('fruit_bosses'))
   return list ? list.split(' ') : []
 }
-function fruitMoves(player, fruit) {
-  const test = player.persistentData.getInt('fruit_test')
-  return Math.min(FRUITS[fruit].moves, test || START_MOVES + Math.floor(fruitBosses(player).length / BOSSES_PER_MOVE))
-}
 // Names the moves from this one on and says how to use them (the same lines as the one above the hotbar)
 function tellMoves(player, fruit, from) {
-  for (let i = from; i <= fruitMoves(player, fruit); i++) player.tell(Text.yellow(i + ' ').append(Text.translate('oathfall_fruits.hint.' + fruit + '.' + i).white()))
+  for (let i = from; i <= Growth.moves(player); i++) player.tell(Text.yellow(i + ' ').append(Text.translate('oathfall_fruits.hint.' + fruit + '.' + i).white()))
   player.tell(Text.gray('To read all about a move, press U, open Abilities and point at it.'))
 }
 // Takes away every fruit and gives back the chosen one with the moves earned
@@ -44,7 +36,7 @@ function fruitApply(player) {
     for (let i = 1; i <= 7; i++) run('advancement revoke ' + who + ' only spmovesets:' + f + '_ab' + i)
   })
   if (!FRUITS[fruit]) return
-  const moves = fruitMoves(player, fruit)
+  const moves = Growth.moves(player)
   run('advancement grant ' + who + ' only spmovesets:' + fruit)
   for (let i = 1; i <= moves; i++) run('advancement grant ' + who + ' only spmovesets:' + fruit + '_ab' + i)
   run('advancement grant ' + who + ' only oathfall:fruit_chosen')
@@ -83,22 +75,33 @@ PlayerEvents.tick(event => {
   player.setStatusMessage(Text.gold('Your fruit waits at the altar: ' + far + ' blocks ' + way))
 })
 
+// The first win over a fruit boss gives a rune the player never had. After all of them it gives altar keys.
+function giveRune(player) {
+  const rune = String(Growth.nextRune(player))
+  if (!rune) return player.give(Item.of('spmovesets:gacha_fruta_key', 2))
+  const data = player.persistentData
+  data.putString('fruit_runes', (String(data.getString('fruit_runes')) + ' ' + rune).trim())
+  player.give('spmovesets:artefacto_' + rune)
+}
+
 EntityEvents.death(event => {
   const id = String(event.entity.type)
-  if (ACT_BOSSES.indexOf(id) < 0 && FRUIT_BOSSES.indexOf(id) < 0) return
+  if (!Growth.counts(id)) return
   event.server.players.filter(p => p.level.dimension == event.entity.level.dimension && p.distanceToEntitySqr(event.entity) < 4096).forEach(p => {
-    const fruit = String(p.persistentData.getString('fruit'))
     const beaten = fruitBosses(p)
     if (beaten.indexOf(id) >= 0) return
-    const before = FRUITS[fruit] ? fruitMoves(p, fruit) : 0
+    const chosen = !!FRUITS[String(p.persistentData.getString('fruit'))]
+    const moves = Growth.moves(p), awake = Growth.awakenings(p)
     beaten.push(id)
     p.persistentData.putString('fruit_bosses', beaten.join(' '))
-    if (FRUIT_BOSSES.indexOf(id) >= 0) p.give('spmovesets:artefacto_' + ARTIFACTS[Math.floor(Math.random() * ARTIFACTS.length)])
-    if (FRUITS[fruit] && fruitMoves(p, fruit) > before) {
+    if (Growth.isFruitBoss(id)) giveRune(p)
+    if (!chosen) return
+    if (Growth.moves(p) > moves) {
       fruitApply(p)
-      p.tell(Text.gold('Your fruit grows stronger. You have a new move:'))
-      tellMoves(p, fruit, before + 1)
+      p.tell(Text.gold(Growth.moves(p) > moves + 1 ? 'Your fruit grows stronger. You have new moves:' : 'Your fruit grows stronger. You have a new move:'))
+      tellMoves(p, String(p.persistentData.getString('fruit')), moves + 1)
     }
+    if (Growth.awakenings(p) > awake) p.tell(Text.gold('Your fruit awakens: ').append(Text.translate(Growth.latest(p)).yellow()).append(Text.gold(' comes back sooner, and all your moves hit harder.')))
   })
 })
 
@@ -113,8 +116,13 @@ ServerEvents.commandRegistry(event => {
       if (old && !ctx.source.hasPermission(2)) { player.tell('You already have a fruit. An operator can change it.'); return 0 }
       player.persistentData.putString('fruit', fruit)
       fruitApply(player)
-      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. 1 to ' + fruitMoves(player, fruit) + ' are your moves, and the mouse wheel changes what you hold. Hold R to charge energy, Z locks on to an enemy, X switches the fruit off and on.'))
+      player.tell(Text.gold('You are now ' + FRUITS[fruit].name + '. 1 to ' + Growth.moves(player) + ' are your moves, and the mouse wheel changes what you hold. Hold R to charge energy, Z locks on to an enemy, X switches the fruit off and on.'))
       tellMoves(player, fruit, 1)
+      return 1
+    })))
+    // for testing: /fruit awaken 12 gives that many awakenings; /fruit awaken 0 goes back to what you earned
+    .then(C.literal('awaken').requires(s => s.hasPermission(2)).then(C.argument('count', A.INTEGER.create(event)).executes(ctx => {
+      ctx.source.playerOrException.persistentData.putInt('fruit_awaken_test', Math.max(0, A.INTEGER.getResult(ctx, 'count')))
       return 1
     })))
     // for testing: /fruit moves 7 gives that many moves; /fruit moves 0 goes back to what you earned

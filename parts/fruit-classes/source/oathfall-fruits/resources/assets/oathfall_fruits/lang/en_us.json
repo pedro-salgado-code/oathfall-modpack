@@ -1,5 +1,9 @@
 {
  "oathfall_fruits.weapon": "Fruit moves: +%s%% with this in hand",
+ "oathfall_fruits.party": "Your fruit uses your mission party. Make one with the teams button at the top left of your inventory.",
+ "attribute.oathfall_fruits.move_haste": "Move haste",
+ "attribute.oathfall_fruits.charge_speed": "Energy charge speed",
+ "attribute.oathfall_fruits.awakenings": "Awakenings",
  "attribute.oathfall_fruits.fruit_power": "Fruit power",
  "attribute.oathfall_fruits.nowy_power": "Nowy power",
  "attribute.oathfall_fruits.pyro_power": "Pyro power",
