@@ -19,6 +19,7 @@ class FruitUser {
     final Fighter f;
     final String fruit;
     final int moves;
+    final int awaken;
     int next, holding, holdTicks, wait;
     boolean charging;
     float best;
@@ -32,6 +33,7 @@ class FruitUser {
         this.f = f;
         fruit = job.get("fruit").getAsString();
         moves = job.get("moves").getAsInt();
+        awaken = job.has("awaken") ? job.get("awaken").getAsInt() : 0;
         only = job.has("only") ? job.get("only").getAsInt() : 0;
     }
 
@@ -40,9 +42,12 @@ class FruitUser {
         s.getCommands().performPrefixedCommand(s.createCommandSourceStack().withSuppressedOutput(), command);
     }
 
-    /** The same advancements that oathfall_fruits.js grants. */
+    /** The same advancements that oathfall_fruits.js grants. The scripts must know the fruit too, for its awakenings. */
     void grant() {
         String who = f.getGameProfile().getName();
+        console("execute as " + who + " run fruit choose " + fruit);
+        console("execute as " + who + " run fruit moves " + moves);
+        console("execute as " + who + " run fruit awaken " + awaken);
         console("advancement grant " + who + " only spmovesets:" + fruit);
         for (int i = 1; i <= moves; i++) console("advancement grant " + who + " only spmovesets:" + fruit + "_ab" + i);
         for (int i = 1; i <= (moves >= 5 ? 4 : 3); i++) console("advancement grant " + who + " only spmovesets:energylvl" + i);

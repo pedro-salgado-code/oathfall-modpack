@@ -19,6 +19,12 @@ counted = {boss: int(act) for act, bosses in json.loads((here.parent.parent / "b
 counted |= {f"spmovesets:{entity}": act for act, list_ in BOSSES.items() for _, entity, *_ in list_}
 (here / "source/oathfall-fruits/resources/oathfall_fruits/bosses.json").write_text(json.dumps(counted, indent=1) + "\n")
 
+# The mod's bosses have no loot table, and class gear is only added to tables that ship in a mod jar, so ours has empty ones
+tables = here / "source/oathfall-fruits/resources/data/spmovesets/loot_tables/entities"
+tables.mkdir(parents=True, exist_ok=True)
+for boss in counted:
+    if boss.startswith("spmovesets:"): (tables / f"{boss.split(':')[1]}.json").write_text('{"type": "minecraft:entity", "pools": []}\n')
+
 REWARD = {False: "It counts for your next move, and the first win gives you a rune.", True: "The first win awakens one of your moves and gives you a rune."}
 toml = ["# Written by parts/fruit-classes/gen.py"]
 for act, list_ in BOSSES.items():

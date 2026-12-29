@@ -7,7 +7,8 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
 - Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, keeps the earned moves and withers the fruits you still carry (`Altar.wither`). The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
 - Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).
-- `kubejs/server_scripts/oathfall_fruits.js`: moves earned from act and fruit bosses; `/fruit choose` is for operators.
+- `kubejs/server_scripts/oathfall_fruits.js`: remembers the beaten bosses and gives moves and runes; `/fruit choose` is for operators.
+  What the bosses are worth is in `Growth.java`.
 - The mod's rule book is ours (`FruitBook`, given once on the first join): it keeps the mod's pages that are true here and replaces the rest. Texts of the mod are changed in
   `config/openloader/resources/fruit_classes/`, because the mod's own file wins over one inside our jar.
 - Energy level: only meditation raises it, and it stays on a fruit change. Bowls 1 to 4 come from "Choose your fruit", the Sunbird, Frostmaw and Ashlord, or from crafting.
@@ -16,7 +17,8 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - One dodge: Combat Roll cannot be removed (oathfall-enchants needs it), so it is switched off and its key R is free. Its gear and enchantments give the fruit's dodge
   extra charges and faster recharge (`Dodges`). Longfooted is off, because the dodge always goes the same distance.
 - The mod starts every single player world in its Survival mode (keys, its old book, orbs, a peddler). `ServerModeMixin` keeps it in Server mode.
-- `gen.py`: fruit boss list, their quest source and their numbers (`config/spmovesets_balance.json`)
+- `gen.py`: fruit boss list, their quest source, their empty loot tables in our jar (class gear is only added to tables in a jar) and their numbers
+  (`config/spmovesets_balance.json`). They drop their act's gear, coins and enchanted books (`gear_files.py`), and their arenas follow `parts/act-distances`.
 - `make_files.py <server folder of the release> <parts folder with the zips> <our jar> <out folder> [more jars]`: makes the overlay on a release
   (quest changes, datapack, jar). The server folder needs `spmovesets-2.1.jar` in `mods/`. The parts folder is `/mnt/project-files/modpack/parts`.
   Its output zipped is `fruit-full.zip`
@@ -27,11 +29,17 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - SPMovesets 2.1 is not ours and not stored: CurseForge project 1761617, file 9975065
 
 ## What it does
-- 13 fruits. 2 moves at the start, 1 more for every 2 different act or fruit bosses. A complete fruit gives its weapon (+6 damage).
+- 13 fruits. 2 moves at the start, 1 more for every 2 different act or fruit bosses: at most 4 in Act 1, all but the last in
+  Act 2, and the last needs an Act 3 boss. A complete fruit gives its weapon (+6 damage).
+- Awakenings: every different fruit boss from Act 3 on awakens one move, in order, twice around. An awakened move comes back sooner
+  (`awakenedWait`) and each awakening makes all moves hit a bit harder (`awakenedPower`). Gold gems in the move column count them.
+- The first win over each fruit boss gives a rune the player never had, first those that suit the fruit. There are 28.
+- One party: friends are the FTB Teams party that shares missions (`MissionParty`). The mod's own party cannot be made.
 - All class spells of Spell Engine are off (`Spells.java` says which powers stay: relics, legendary weapons, armor sets, enchantments), the class skill tree and spell scroll loot are removed, rune rewards are now experience bottles, fruit gems, altar keys or supplies.
 - 22 fruit bosses (four behind portals that open without keys), one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
   while the world stays in SPMovesets' Server mode (mixins), closer together and in more biomes than the mod's own.
-- The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery", a tree of plain stats. First win over a fruit boss gives an artifact.
+- The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery", a tree of plain stats with three branches (fruit, weapon,
+  body): 48 upgrades, and a player can buy 36. The druids' own tree is gone.
 - Moves spare tamed animals and villagers, including the burning and frost they leave.
 - Shoulder Surfing camera (coupled to the player, dynamic crosshair).
 - Moves do not hit other players (`friendlyFire`), with or without a party. Fruit bosses have no extra health of their own per

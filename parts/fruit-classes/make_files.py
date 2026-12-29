@@ -207,6 +207,7 @@ put("config/combatroll/enchantments.json", json.dumps({
     "acrobat": {"enabled": True, "max_level": 10, "min_cost": 15, "step_cost": 14, "bonus_per_level": 0.1},
     "multi_roll": {"enabled": True, "max_level": 4, "min_cost": 15, "step_cost": 17, "bonus_per_level": 1.0}}, indent=2))
 put(f"{pack}/data/skill_tree_rpgs/puffish_skills/config.json", json.dumps({"version": 3, "categories": ["weapon_skills"]}))
+put(f"{pack}/data/druids/puffish_skills/config.json", json.dumps({"version": 3, "categories": []}))   # its tree is for druid spells
 put(f"{pack}/data/oathfall/advancements/fruit_chosen.json", json.dumps({"criteria": {"chosen": {"trigger": "minecraft:impossible"}}}))
 scrolls = json.loads((base / "config/rpg_series/loot_scrolls_v2.json").read_text())
 scrolls["injectors"] = {}

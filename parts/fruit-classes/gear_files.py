@@ -67,8 +67,6 @@ def write(put, base, gone):
     acts = fruit_bosses()
     for boss, act in acts.items():
         loot["injectors"][f"spmovesets:entities/{boss}"] = loot["injectors"][ORDINARY[act]]
-        # the mod's bosses have no loot table, and without one nothing can be added
-        put(f"{DATA}/data/spmovesets/loot_tables/entities/{boss}.json", json.dumps({"type": "minecraft:entity", "pools": []}))
     for act in range(1, 7):   # coins and enchanted books
         for part, name in (("shop", "rpgpack_shop"), ("enchants", "oathfall_enchants")):
             file = f"config/openloader/data/{part}/data/{name}/loot_modifiers/act_{act}_drop_boss.json"

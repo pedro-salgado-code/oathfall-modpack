@@ -22,18 +22,19 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 - To change fruit later, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
 - The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold R to charge energy, Z locks on to an enemy, U opens the fruit menu.
 - A line above the hotbar says for each move whether you press, hold, or press again.
-- You start with 2 moves and get 1 more for every 2 different bosses. A complete fruit gives you its weapon.
+- You start with 2 moves and get 1 more for every 2 different bosses: up to 4 in Act 1, all but the last in Act 2, and the last from an Act 3 boss. A complete fruit gives you its weapon.
+- From Act 3 on, every new fruit boss awakens one of your moves: it comes back sooner and your whole fruit hits harder. Gold gems beside a move show it.
 - The Fruit Handbook in your bag has the rules, every fruit's moves and the bosses.
 - The mission "Choose your fruit" gives your first Resonance Bowl. Hold it, right click, and pass the trial to raise your energy level. A failed try costs nothing.
 - Left Alt dodges while the fruit is on. The old roll is gone, and R charges energy now.
-- `/fruit moves 7` gives every move at once for testing. `/fruit moves 0` goes back.
+- For testing, `/fruit moves 7` gives every move at once and `/fruit awaken 14` awakens them all twice. With 0 each goes back to what you earned.
 - The camera sits over your shoulder and the crosshair marks where a move goes. F5 changes the view, arrow keys move the camera.
 - Four fruit bosses (Ophanim, Fallen Seraph, Nebula Leviathan, Star Weaver) wait behind a portal: right click its lock.
-- The first win over each fruit boss gives a fruit artifact (put it on from the fruit menu).
+- The first win over each fruit boss gives a new rune, never a repeat (drag it onto a slot under Artifacts in the fruit menu).
 - Bosses of Acts 5 and 6 can give a Fruit Heart. Cut it at a stonecutter into a weapon, bow, ring or necklace for your fruit. For testing: `/give @s oathfall_fruits:fruit_heart`.
-- Skill points now go into "Fruit Mastery": damage, hearts, armor, speed.
-- Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. A party (`/spmovesets party create`, `join <name>`, `accept <name>`) is only needed for healing moves and the party panel. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
-- Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are at least 500 blocks from the middle of the world and only in land nobody has visited.
+- Skill points now go into "Fruit Mastery", with a branch for your fruit, your weapon and your body.
+- Moves no longer hurt tamed animals or villagers. Your moves do not hit other players either. Healing moves reach your mission party, which you make with the teams button at the top left of your inventory. `friendlyFire` in `config/oathfall_fruits.json` turns hits between players back on.
+- Fruit bosses have their own tab in the quest book, one row per act. The compass links find their arenas, which are farther out for later acts and only in land nobody has visited.
 
 ## Keys
 | Key | What it does |

@@ -3,7 +3,7 @@
   run.py setup <release> <overlay> <spmovesets.jar> <fighter.jar>   makes the server folder
   run.py dummy <out.jsonl> [act ...]                                3 minutes on a dummy that cannot die, per fruit and gear
   run.py moves <out.jsonl>                                          each move on its own (act 3 gear)
-  run.py boss <out.jsonl> <plan.json>                               real fights, [{"boss":id,"act":n,"fruit":name|null,"kit":"melee"}]
+  run.py boss <out.jsonl> <plan.json>                               real fights, [{"boss":id,"act":n,"fruit":name|null,"kit":"melee","awaken":n}]
 Needs /tmp/verify (a copy of parts/verify) and bossfight.jar from parts/fight-test/bosses."""
 import json, shutil, sys, time, re
 from pathlib import Path
@@ -108,7 +108,7 @@ def dummy(server, out, acts, fruits=None, batch=14, ticks=3600, plan_of=None):
                 server.do(f"data merge entity @e[tag={tag},limit=1] {{Health:1024f}}")
                 job = dict(pos=[x + .5, 200, z], gear=gears[p["kit"]], target={"tag": tag}, mode="trade", dummy=True, swing=p["swing"], potions=0, food=0, maxTicks=ticks, wait=1)
                 if p["fruit"]:
-                    job.update(fruit=p["fruit"], moves=min(MOVES[p["fruit"]], ACT_MOVES[act]), only=p.get("only", 0))
+                    job.update(fruit=p["fruit"], moves=min(MOVES[p["fruit"]], ACT_MOVES[act]), only=p.get("only", 0), awaken=p.get("awaken", 0))
                 start_fighter(server, name, job)
                 names.append(name)
             t = time.time()
@@ -142,7 +142,7 @@ def boss(server, out, plan, ticks=6000, batch=1):
             floor(server, x, z, 48)
             job = dict(pos=[x + 13, 200, z], gear=gear(server, act, kit), target={"tag": tag}, mode="trade", swing=True, potions=0, food=0, wait=1, giveUp=3000, maxTicks=ticks)
             if p.get("fruit"):
-                job.update(fruit=p["fruit"], moves=min(MOVES[p["fruit"]], ACT_MOVES[act]))
+                job.update(fruit=p["fruit"], moves=min(MOVES[p["fruit"]], ACT_MOVES[act]), awaken=p.get("awaken", 0))
             start_fighter(server, name, job)
             server.do(f'summon {p["boss"]} {x} 200 {z} {{Tags:["{tag}"]}}')
             server.do(f"tag @e[type={p['boss']},x={x},y=200,z={z},distance=..32] add {tag}")
