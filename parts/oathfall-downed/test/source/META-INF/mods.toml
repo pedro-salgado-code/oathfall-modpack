@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+[[mods]]
+modId="dntest"
+version="1.0.0"
+displayName="Downed test (never ship)"
