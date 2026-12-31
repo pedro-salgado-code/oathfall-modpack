@@ -162,7 +162,7 @@ public class FruitBook {
         new Heading("What else makes you stronger", GOLD),
         new Bullets(List.of(
             "Gear: your moves hit harder with a better weapon in your hand. Its tooltip says how much.",
-            "Fruit Mastery: skill points make your fruit, your weapon or your body stronger. You cannot buy everything.",
+            "Fruit Mastery (K): a tree with six paths. Each branch forks, and taking one path closes the other. An Orb of Oblivion gives your points back.",
             "Energy level: meditation makes energy leak less and charge faster.",
             "Runes: up to 3 that change how your fruit works."))));
   }

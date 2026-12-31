@@ -51,10 +51,22 @@ function fruitApply(player) {
   // The energy level is raised by meditating and stays when the fruit changes. A first fruit starts at 1.
   run('advancement grant ' + who + ' only spmovesets:energylvl1')
 }
+const SkillsAPI = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
+const MASTERY_SHAPE = 2   // raise it when mastery.py gets another shape: everyone gets their points back and is told so
+function newMastery(player) {
+  const data = player.persistentData
+  if (data.getInt('mastery_shape') == MASTERY_SHAPE) return
+  data.putInt('mastery_shape', MASTERY_SHAPE)
+  const mastery = SkillsAPI.getCategory('skill_tree_rpgs:weapon_skills').get()
+  mastery.resetSkills(player)
+  const points = mastery.getPointsLeft(player)
+  if (points > 0) player.tell(Text.gold('Fruit Mastery is now a tree with six paths. You have all your points back: ' + points + '. Press K to spend them.'))
+}
 const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
 
 PlayerEvents.loggedIn(event => {
   const player = event.player, data = player.persistentData
+  newMastery(player)
   if (String(data.getString('fruit'))) return fruitApply(player)   // brings a fruit chosen in an earlier version up to date
   if (!data.getBoolean('altar_keys')) {
     data.putBoolean('altar_keys', true)
