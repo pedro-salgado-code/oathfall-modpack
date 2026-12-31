@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_downed"
+version="1.0.0"
+displayName="Oathfall Downed"
+description="Monsters ignore a downed player until someone gets them up."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_downed]]
+modId="hardcorerevival"
+mandatory=true
+versionRange="[20.1.19,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.oathfall_downed]]
+modId="monsterexpansion"
+mandatory=true
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"

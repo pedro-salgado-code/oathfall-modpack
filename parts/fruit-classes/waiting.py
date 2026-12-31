@@ -15,6 +15,7 @@ ZIPS = {  # part: its zip, as Pedro got it
     "dragon-aim": "oathfall-dragon-fix-players.zip",
     "fort-monsters": "oathfall-dungeon-monsters-server.zip",
     "martyrfall-fix": "oathfall-martyrfall-fix-server.zip",
+    "oathfall-downed": "oathfall-downed-server.zip",
     "quest-sort": "oathfall-quest-extras-server.zip",   # the Extras tabs, and the missions to evolve a race
 }
 CAMP = "config/openloader/data/druid_camp/data/druids/"
