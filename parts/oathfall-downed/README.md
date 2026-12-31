@@ -16,10 +16,12 @@ Merge: put the jar in the server's mods folder. It needs Hardcore Revival 20.1.1
 
 ## Tested on a real server with the fruit version (fruits 0.2.0), 2026-12-31
 - Without the jar, Rakoth against a simulated downed player: hunted for 150 of 190 ticks, 5 hits, thrown 28 blocks. With it: none.
+- Without the jar, 48 other monsters: 5 kept hunting or hitting the downed player (Leivekilth, Stalker, Ancient Remnant, Cloud Golem, armor_desert).
 - With the jar, 380 monsters of the pack, one at a time: none landed a hit on the downed player. 364 of them had hunted or hit the player before.
   Five big monsters went for the standing friend instead.
 - Real game client, downed by a real Rakoth and a real Frostmaw: both walked away. After `/revive` the Rakoth attacked again.
   Left alone, the player died after 60 seconds.
+- Together with the fruits 0.3.0 update: starts, and the Rakoth test passes again.
 - Not tested: Apex, a revive by a second real player with this jar (it does not touch that part), monsters that change health without a hit.
 
 Build: `source/oathfall-downed/build.sh <Forge libraries> <out.jar> <hardcorerevival.jar>:<monsterexpansion.jar>`.
