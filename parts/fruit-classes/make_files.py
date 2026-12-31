@@ -3,7 +3,7 @@ Usage: python3 make_files.py <server folder of the release> <parts folder with t
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
-import gear_files, place_files, waiting
+import gear_files, mastery, place_files, waiting
 here = Path(__file__).parent.resolve()
 release, parts, jar, out = map(Path, sys.argv[1:5])
 quests = here.parent / "quests"
@@ -116,6 +116,8 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
         (r"1 (?:class|weapon) skill point", "1 mastery point"),
+        (r"to open the skill trees", "to open Fruit Mastery"),
+        (r"Spend the first one on something you do in every fight\.", "It is a tree: where a branch forks, taking one path closes the other. An Orb of Oblivion gives your points back."),
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
         (r"Press &eR&r to roar", "Press &eY&r to roar"),   # R charges the fruit
@@ -201,6 +203,7 @@ put(f"{pack}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description"
 # The mod's own text file wins over one inside our jar, so ours goes into a resource folder, which is on top
 texts = "config/openloader/resources/fruit_classes"
 put(f"{texts}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description": "Fruit texts"}}))
+put(f"{texts}/assets/skill_tree_rpgs/lang/en_us.json", json.dumps({"item.skill_tree_rpgs.orb_of_oblivion.lore.0": "Use it to get all your Fruit Mastery points back."}))
 for mod_id in ("spmovesets", "combatroll"):
     rel = f"{texts}/assets/{mod_id}/lang/en_us.json"; put(rel, (here / rel).read_text())
 # The fruit's dodge always goes as far, so the enchantment for longer rolls would do nothing
@@ -233,36 +236,11 @@ for n in mod.namelist():
     put(f"{pack}/{n}", json.dumps(data))
 for name, biomes in ARENAS.items():
     put(f"{pack}/data/spmovesets/tags/worldgen/biome/has_structure/arena_{name}.json", json.dumps({"replace": False, "values": ["minecraft:" + b for b in biomes.split()]}))
-# The weapon skill tree is nearly all spells, which are off. Its points buy plain strength in a tree of our own instead:
-# three branches of four columns with four steps each. There are fewer points than steps, so a player chooses.
+# The weapon skill tree is nearly all spells, which are off. Its points go into a tree of our own instead (mastery.py)
 tree = "data/skill_tree_rpgs/puffish_skills/categories/weapon_skills"
-STEPS, BUYABLE, COLUMN, BRANCH_GAP, ROW = 4, 36, 40, 32, 40
-FRUIT, BOW = "oathfall_fruits:", "ranged_weapon:"
-MASTERY = [  # a branch: id, title, what it says, icon, attribute, operation, value
-    [("force", "Fruit: Force", "All fruit moves hit 2% harder.", "nether_star", FRUIT + "fruit_power", "multiply_base", 0.02),
-     ("haste", "Fruit: Haste", "All fruit moves come back 2% sooner.", "clock", FRUIT + "move_haste", "multiply_base", 0.02),
-     ("focus", "Fruit: Focus", "Your energy charges 5% faster.", "lightning_rod", FRUIT + "charge_speed", "multiply_base", 0.05),
-     ("nimble", "Fruit: Nimble", "Your dodge comes back 5% sooner.", "rabbit_foot", "combatroll:recharge", "multiply_base", 0.05)],
-    [("power", "Weapon: Power", "+1 attack damage. Fruit moves grow with your weapon too.", "blaze_powder", "generic.attack_damage", "addition", 1),
-     ("tempo", "Weapon: Tempo", "You swing 3% faster.", "iron_sword", "generic.attack_speed", "multiply_base", 0.03),
-     ("aim", "Weapon: Aim", "Bows and crossbows hit 4% harder.", "arrow", BOW + "damage", "multiply_base", 0.04),
-     ("draw", "Weapon: Draw", "You draw bows and crossbows 4% faster.", "bow", BOW + "haste", "multiply_base", 0.04)],
-    [("vigor", "Body: Vigor", "+1 heart.", "golden_apple", "generic.max_health", "addition", 2),
-     ("guard", "Body: Guard", "+1 armor.", "iron_chestplate", "generic.armor", "addition", 1),
-     ("swift", "Body: Swift", "You move 3% faster.", "feather", "generic.movement_speed", "multiply_base", 0.03),
-     ("steady", "Body: Steady", "Pushed around 10% less.", "anvil", "generic.knockback_resistance", "addition", 0.1)]]
-definitions, skills, links = {}, {}, []
-for b, branch in enumerate(MASTERY):
-    for c, (key, title, about, icon, attribute, operation, value) in enumerate(branch):
-        definitions["fruit_" + key] = {"title": title, "description": about, "icon": {"type": "item", "data": {"item": "minecraft:" + icon}},
-            "rewards": [{"type": "puffish_skills:attribute", "data": {"attribute": attribute, "operation": operation, "value": value}}]}
-        for step in range(STEPS):
-            skills[f"{key}_{step}"] = {"definition": "fruit_" + key, "x": b * (len(branch) * COLUMN + BRANCH_GAP) + c * COLUMN, "y": step * ROW} | ({"root": True} if step == 0 else {})
-            if step: links.append([f"{key}_{step - 1}", f"{key}_{step}"])
 category = json.loads(zipfile.ZipFile(next((base / "mods").glob("skill_tree*.jar"))).read(f"{tree}/category.json"))
-category |= {"title": "Fruit Mastery", "spent_points_limit": BUYABLE, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
-for name, data in (("category", category), ("definitions", definitions), ("skills", skills), ("connections", {"normal": {"bidirectional": links}})):
-    put(f"{pack}/{tree}/{name}.json", json.dumps(data))
+category |= {"title": "Fruit Mastery", "spent_points_limit": mastery.BUYABLE, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
+for name, data in ({"category": category} | mastery.files()).items(): put(f"{pack}/{tree}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more
 put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_scripts/oathfall_no_spell_items.js").read_text())
 # The mage gear and the worse copies of weapons go: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
