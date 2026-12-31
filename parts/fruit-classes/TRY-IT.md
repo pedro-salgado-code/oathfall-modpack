@@ -12,10 +12,11 @@ To update the "Oathfall Fruits test" copy you already have, extract it there the
 `mods/oathfall-fruits-*.jar` first, because two copies stop the game from starting.
 
 ## Update a server and players that already have the fruit version (0.2.0 or 0.3.0 to 0.4.0)
-The world stays as it is. `oathfall-fruits-update-0.4.0.zip` is the same for the server and for every player.
-Coming from 0.3.0, the players alone are enough: 0.4.0 only adds the race column, and it joins a server that still has 0.3.0.
-1. Server: stop it. Delete the older `mods/oathfall-fruits-*.jar`. Extract the zip in the server's main folder and replace files. Start it.
-2. Every player: close the game. Delete the older `mods/oathfall-fruits-*.jar` in the game folder. Extract the zip there and replace files.
+The world stays as it is. Only the names of the old jars differ, so delete whichever `mods/oathfall-fruits-*.jar` is there: two copies stop the start.
+1. Server: stop it. Delete the older `mods/oathfall-fruits-*.jar`. Extract `oathfall-fruits-server-0.4.0.zip` in the server's main folder and replace files. Start it.
+   It also has `oathfall-downed-1.0.0.jar` (monsters ignore a downed player), which only the server needs.
+2. Every player: close the game. Delete the older `mods/oathfall-fruits-*.jar`. Extract `oathfall-fruits-players-0.4.0.zip` and put the jar from its `mods` folder into the game's
+   `mods` folder. On a Mac, move the jar and not the folder, because replacing a folder there deletes what was in it.
 
 ## On a test server
 Do the same in a copy of the server folder, never the live one. If you use the live server instead, stop it, move
