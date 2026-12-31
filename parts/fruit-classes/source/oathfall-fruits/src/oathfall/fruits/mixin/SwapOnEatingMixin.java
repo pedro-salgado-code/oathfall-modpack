@@ -25,7 +25,6 @@ public class SwapOnEatingMixin {
     }
     player.server.getCommands().performPrefixedCommand(
         player.createCommandSourceStack().withPermission(2).withSuppressedOutput(), "fruit choose " + fruit);
-    Altar.wither(player);
     eaten.setReturnValue(true);
   }
 }

@@ -5,7 +5,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 ## Files
 - `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar in the pack's mods folder> <spmovesets jar> <out.jar>` finds the other jars beside the first
 - A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
-- Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, keeps the earned moves and withers the fruits you still carry (`Altar.wither`). The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
+- Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, uses that fruit up and keeps the earned moves. The other fruits you carry stay, to change again later. The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
 - Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).
 - `kubejs/server_scripts/oathfall_fruits.js`: remembers the beaten bosses and gives moves and runes; `/fruit choose` is for operators.
   What the bosses are worth is in `Growth.java`.
@@ -61,6 +61,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
   peridot Vita, Atsu, Zyra. Gem 10%, netherite 20%, legendary 25%.
 - Fruit power (`FruitPower.java`): attributes `oathfall_fruits:fruit_power` and `oathfall_fruits:<fruit>_power`, base 1. Both multiply fruit damage.
 - A relic with a use is used with C. Powers that start on a spell hit start on a fruit hit, and the ones that start on a roll start on the fruit's dodge.
+- Energy leaks half as fast at levels 1 to 3 (`EnergyLeakMixin`). Cult of Azazel's Preachers and Believers give no Bad Omen when killed (`NoOmenMixin`).
 - Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
 - Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard

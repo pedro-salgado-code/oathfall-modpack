@@ -80,7 +80,7 @@ public class FruitBook {
             new Step(new ItemStack(Spmovesets.GACHA_FRUTA_KEY.get()), "Draw your fruits",
                 "Right click the altar with a key. Every key gives a fruit, and never one you already carry, so 5 keys show you 5 different fruits."),
             new Step(ManualBook.fruitStack("pyro"), "Eat one",
-                "Look up your fruits in this book first. The one you eat is your fruit, and the others you carry wither."),
+                "Look up your fruits in this book first. The one you eat is your fruit. Keep the others: eat one whenever you want to change, and your earned moves stay."),
             new Step(new ItemStack(Items.NETHER_STAR), "Fight",
                 "Your moves are on " + key(keys.ability(1)) + " to " + key(keys.ability(7)) + ". They cost energy: hold " + key(keys.charge())
                     + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again. A line above the hotbar says how each move works, and " + key(keys.menu()) + ", then Abilities, explains it in full."),
@@ -177,7 +177,7 @@ public class FruitBook {
             new Step(new ItemStack(Spmovesets.GACHA_FRUTA_KEY.get()), "Get altar keys",
                 "The Oath Market in your mission book sells them. The chest in a village shrine has a few, and other chests hold one now and then."),
             new Step(new ItemStack(Spmovesets.GACHA_BLOCK_ITEM.get()), "Draw at any altar", "You never draw the fruit you have or one you carry."),
-            new Step(ManualBook.fruitStack("nowy"), "Eat the new one", "It takes the place of your old fruit."))),
+            new Step(ManualBook.fruitStack("nowy"), "Eat the new one", "It takes the place of your old fruit, which is used up. Fruits you kept from earlier work too, without an altar."))),
         new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your Fruit Mastery.")));
   }
 

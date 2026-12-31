@@ -7,6 +7,7 @@ import gear_files, place_files, waiting
 here = Path(__file__).parent.resolve()
 release, parts, jar, out = map(Path, sys.argv[1:5])
 quests = here.parent / "quests"
+VERSION = re.search(r'^version="(.+)"', (here / "source/oathfall-fruits/resources/META-INF/mods.toml").read_text(), re.M)[1]
 BOOK = "config/ftbquests/quests"
 shutil.rmtree(out, ignore_errors=True)
 
@@ -155,7 +156,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="spmovesets:gacha_fruta_key", subtitle="Your fruit is your class",
             place={"x": 0.0, "y": -2.5}, after="129CE50DD90BF244",
             text=["The village where you start has a shrine with a &dfruit altar&r. Right click it with your 5 altar keys. Each key gives you a different fruit.",
-                  "", "Look them up in your &dFruit Handbook&r, then eat the one you like. The others wither, but you can change later: &6The Oath Market&r sells keys.",
+                  "", "Look them up in your &dFruit Handbook&r, then eat the one you like. Keep the others and eat one whenever you want to change. &6The Oath Market&r sells more keys.",
                   "", keys("{ability_1} and {ability_2} are your moves. Hold {charge_energy} to charge energy. {toggle_fruit} switches the fruit off when you need your hotbar."),
                   keys("{dodge} dodges and {lock_on} locks on to an enemy."),
                   "", "You start with two moves. Every two different bosses give you one more, and the last one waits in Act 3. From then on, fruit bosses make your moves stronger."],
@@ -169,7 +170,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
     if f.name == "act_2.snbt": text = also_give(text, "Ashlord, the Infernal Dragon", ("5B1D7C0E92A4F367", BOWL + "4", 1))
     if f.name == "shop.snbt":   # the two goods that were runes
         text = good(text, "32 experience bottles", "5 altar keys", "spmovesets:gacha_fruta_key", 5, 4, 12,
-                    ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. The other fruits you carry wither.", ""])
+                    ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. Keep the other fruits to change again later.", ""])
         text = text.replace("64 experience bottles", "Supplies of your choice")   # its icon and price stay
         text = text.replace("textures/market_2.png", "textures/market_3.png")
     if f.name == "act_1_side.snbt":
@@ -292,6 +293,6 @@ if len(sys.argv) > 5: put("config/shouldersurfing-client.toml", (here / "config/
 put("config/spmovesets_balance.json", (here / "config/spmovesets_balance.json").read_text())
 # The keys: this file is for new game folders, the add-on jar moves the keys of older ones
 subprocess.run([sys.executable, here.parent.parent / "balance/keybindings.py", out / "config"], check=True)
-(out / "mods").mkdir(parents=True, exist_ok=True); shutil.copy(jar, out / "mods/oathfall-fruits-0.2.0.jar")
+(out / "mods").mkdir(parents=True, exist_ok=True); shutil.copy(jar, out / f"mods/oathfall-fruits-{VERSION}.jar")   # a new number for every build that goes out
 for extra in sys.argv[5:]: shutil.copy(extra, out / "mods")   # Shoulder Surfing (MIT), the over-the-shoulder camera
 print("\n".join(sorted(str(f.relative_to(out)) for f in out.rglob("*") if f.is_file())))

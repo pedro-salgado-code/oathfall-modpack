@@ -42,7 +42,7 @@ public class FruitTooltip {
     for (int i = 0; i < moves.size(); i++) {
       ours.add(Component.literal((i + 1) + "  ").append(moves.get(i)).withStyle(i < 2 ? ChatFormatting.WHITE : ChatFormatting.DARK_GRAY));
     }
-    ours.add(Component.literal("Eat it to make it yours. The other fruits you carry wither.").withStyle(ChatFormatting.GRAY));
+    ours.add(Component.literal("Eat it to make it yours. Your earned moves stay.").withStyle(ChatFormatting.GRAY));
     lines.addAll(at, ours);
   }
 

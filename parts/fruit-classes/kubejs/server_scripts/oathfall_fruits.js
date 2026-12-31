@@ -60,7 +60,7 @@ PlayerEvents.loggedIn(event => {
     data.putBoolean('altar_keys', true)
     player.give(Item.of('spmovesets:gacha_fruta_key', START_KEYS))
   }
-  player.tell(Text.gold('Choose your fruit. Right click the altar in the village shrine with a key: each key gives a different fruit. Then eat the one you want. The others wither.'))
+  player.tell(Text.gold('Choose your fruit. Right click the altar in the village shrine with a key: each key gives a different fruit. Then eat the one you want, and keep the others to change later.'))
 })
 
 // Until you have a fruit, a line above the hotbar points to the altar of the starting village

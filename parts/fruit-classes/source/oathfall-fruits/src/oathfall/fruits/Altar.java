@@ -6,11 +6,8 @@ import java.util.Locale;
 import java.util.Optional;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.entity.player.Inventory;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.storage.loot.LootPool;
@@ -20,11 +17,10 @@ import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraftforge.event.LootTableLoadEvent;
 import spmovesets.spmovesets.Gacha.GachaFruits;
 import spmovesets.spmovesets.Spmovesets;
-import spmovesets.spmovesets.items.FruitItem;
 import spmovesets.spmovesets.survival.world.santuario.SantuarioPlacement;
 import spmovesets.spmovesets.survival.world.santuario.SantuarioTipo;
 
-/** The altar is where a fruit is chosen and changed: a key draws one, eating one keeps it. */
+/** The altar is where a fruit is chosen and changed: a key draws one, eating one makes it yours. */
 public class Altar {
   private static String id(int index) {
     return GachaFruits.get(index).codename().toLowerCase(Locale.ROOT);
@@ -46,20 +42,6 @@ public class Altar {
     }
     List<Integer> from = fresh.isEmpty() ? all : fresh;
     return from.get(player.getRandom().nextInt(from.size()));
-  }
-
-  /** The choice is made: the other fruits the player carries are gone. */
-  public static void wither(ServerPlayer player) {
-    Inventory bag = player.getInventory();
-    ItemStack eaten = player.getUseItem();
-    int gone = 0;
-    for (int i = 0; i < bag.getContainerSize(); i++) {
-      ItemStack stack = bag.getItem(i);
-      if (stack == eaten || !(stack.getItem() instanceof FruitItem)) continue;
-      bag.setItem(i, ItemStack.EMPTY);
-      gone++;
-    }
-    if (gone > 0) player.sendSystemMessage(Component.literal(gone == 1 ? "The other fruit you carried withers." : "The other " + gone + " fruits you carried wither."));
   }
 
   static void keysInChests(LootTableLoadEvent event) {

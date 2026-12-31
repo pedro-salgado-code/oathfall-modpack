@@ -8,8 +8,13 @@ It is the released 0.9.3 with the files of `fruit-full.zip` on top. Your live se
 3. Put `fruit-profile.zip` in that folder, right click, Extract All, and choose to replace files. It holds everything, SPMovesets included.
 4. Start the game and make a new world.
 
-To update the "Oathfall Fruits test" copy you already have, extract it there the same way; delete `mods/oathfall-fruits-0.1.0.jar`
-first if it is there, because two copies stop the game from starting.
+To update the "Oathfall Fruits test" copy you already have, extract it there the same way; delete every older
+`mods/oathfall-fruits-*.jar` first, because two copies stop the game from starting.
+
+## Update a server and players that already have the fruit version (0.2.0 to 0.3.0)
+The world stays as it is. `oathfall-fruits-update-0.3.0.zip` is the same for the server and for every player.
+1. Server: stop it. Delete `mods/oathfall-fruits-0.2.0.jar`. Extract the zip in the server's main folder and replace files. Start it.
+2. Every player: close the game. Delete `mods/oathfall-fruits-0.2.0.jar` in the game folder. Extract the zip there and replace files.
 
 ## On a test server
 Do the same in a copy of the server folder, never the live one. If you use the live server instead, stop it, move
@@ -19,8 +24,8 @@ SPMovesets 2.1 is downloaded from https://www.curseforge.com/minecraft/mc-mods/s
 Tars Endgame Armor 1.2.2 (`tarsendgamearmor-1.2.2.jar`, both sides) is from https://www.curseforge.com/minecraft/mc-mods/tarsendgamearmor/files/9371902
 
 ## In the game
-- You start with 5 altar keys, and a line above the hotbar points to the altar in your village. Right click the altar with a key, wait for the wheel, and take the fruit. Five keys give five different fruits. Point at a fruit to read what it does, then hold right click to eat the one you want. The others you carry wither.
-- To change fruit later, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
+- You start with 5 altar keys, and a line above the hotbar points to the altar in your village. Right click the altar with a key, wait for the wheel, and take the fruit. Five keys give five different fruits. Point at a fruit to read what it does, then hold right click to eat the one you want. Keep the others.
+- To change fruit later, eat another one you kept. For more, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
 - The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold R to charge energy, Z locks on to an enemy, U opens the fruit menu.
 - What does a move do? Press U, open Abilities and point at it: what it does, how to use it and what it is good for. The Fruit Handbook says the same for all 13 fruits, so you can read before you choose. The line above the hotbar is the short version, and a new move is explained in chat when you earn it.
 - You start with 2 moves and get 1 more for every 2 different bosses: up to 4 in Act 1, all but the last in Act 2, and the last from an Act 3 boss. A complete fruit gives you its weapon.
