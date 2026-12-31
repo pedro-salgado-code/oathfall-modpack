@@ -123,7 +123,7 @@ def build(q):
         ids = p if isinstance(p, list) else [p]
         for i in ids: check("structures", i)
         name = q.get("place_name", q["title"])
-        places[k] = {"name": name, "ids": ids, "dim": q.get("dim", "minecraft:overworld")}
+        places[k] = {"name": name, "ids": ids, "dim": q.get("dim", "minecraft:overworld")} | ({"near": q["near"]} if "near" in q else {})
         if len(ids) > 1: tags[k] = ids
         deep = q.get("underground")
         if deep and not q.get("own_directions"): text += ["", "&bThis place is under the ground.&r " + (deep if isinstance(deep, str) else "Go where the needle points and dig down in steps.") + " Hold the compass to see how deep it is."]
@@ -199,7 +199,7 @@ for t in tables:
     "disable_gui": False, "grid_scale": 0.5, "pause_game": False, "lock_message": "", "progression_mode": "flexible", "detection_delay": 20, "drop_book_on_death": False, "show_lock_icons": True}) + "\n")
 (DATA / "pack.mcmeta").write_text(json.dumps({"pack": {"pack_format": 15, "description": "Structure groups for the quest book"}}, indent=2))
 for k, ids in tags.items(): (DATA / f"data/quests/tags/worldgen/structure/{k}.json").write_text(json.dumps({"values": [{"id": i, "required": False} for i in ids]}, indent=1))
-# Least distance from the world's middle for places of later acts (parts/act-distances).
+# Least distance from where players start for places of later acts (parts/act-distances).
 FAR = {p: a["min"] for a in json.loads((here.parent / "act-distances/distances.json").read_text()).values() for p in a["places"]}
 for p in places.values():
     if far := min(FAR.get(i, 0) for i in p["ids"]): p["min"] = far

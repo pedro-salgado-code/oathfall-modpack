@@ -1,5 +1,5 @@
 # Later acts farther out (Pedro, 2026-12-27: chose "Keep this world")
-Overworld boss places of later acts keep a least distance from the world's middle: Act 2 800, 3 1400, 4 2000, 5 2800, 6 3500 (`distances.json`). Server only: `oathfall-act-distances-server.zip` (two files), extract into the server folder, restart.
+Overworld boss places of later acts keep a least distance from the start (from 0 0 without `../closer-places`): Act 2 800, 3 1400, 4 2000, 5 2800, 6 3500 (`distances.json`). Server only: `oathfall-act-distances-server.zip` (two files), extract into the server folder, restart.
 - `config/structurify.json` (made by `make_config.py <old> <new>`): new land only.
 - The quest compass skips nearer places, also in land that exists. Source: `../quests/source/quest_compass.template.js`; `build_quests.py` reads `distances.json`. If nothing far enough is in reach it searches from the player, then takes the nearest after all.
 ## Merge

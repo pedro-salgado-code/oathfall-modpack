@@ -11,6 +11,7 @@ ZIPS = {  # part: its zip, as Pedro got it
     "water-dragons": "oathfall-fewer-water-dragons-server.zip",
     "ice-maze": "oathfall-ice-maze-server.zip",
     "act-distances": "oathfall-act-distances-server.zip",
+    "closer-places": "oathfall-closer-places-server.zip",   # its jar; make_files.py writes the compass and the arenas anew
     "druid-camp": "oathfall-druid-camp-server.zip",
     "dragon-aim": "oathfall-dragon-fix-players.zip",
     "fort-monsters": "oathfall-dungeon-monsters-server.zip",

@@ -1,7 +1,7 @@
 """Makes the files of the fruit version, as an overlay on the released pack.
 Usage: python3 make_files.py <server folder of the release> <parts folder with the zips> <built oathfall-fruits jar> <out folder> [more jars]
 Run gen.py and then parts/quests/build_quests.py first."""
-import json, re, shutil, subprocess, sys, zipfile
+import json, re, shutil, subprocess, sys, tomllib, zipfile
 from pathlib import Path
 import gear_files, place_files, waiting
 here = Path(__file__).parent.resolve()
@@ -184,11 +184,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
 
 # The new tab, its group and the compass places come from the quest sources
 for rel in (f"{BOOK}/chapters/fruit_bosses.snbt", f"{BOOK}/chapter_groups.snbt"): put(rel, (quests / rel).read_text())
-compass = (base / "kubejs/server_scripts/quest_compass.js").read_text()
-built = (quests / "kubejs/server_scripts/quest_compass.js").read_text()
-places = json.JSONDecoder().raw_decode(built[built.index("const QUEST_PLACES = ") + 21:])[0]
-extra = "".join(f"  {json.dumps(k)}: {json.dumps(v)},\n" for k, v in places.items() if k.startswith("fruit_"))
-put("kubejs/server_scripts/quest_compass.js", compass.replace("const QUEST_PLACES = {\n", "const QUEST_PLACES = {\n" + extra, 1))
+put("kubejs/server_scripts/quest_compass.js", (quests / "kubejs/server_scripts/quest_compass.js").read_text())
 put("kubejs/server_scripts/safe_start.js", (here / "kubejs/server_scripts/safe_start.js").read_text())
 shop = "config/openloader/resources/shop/assets/rpgpack_shop/textures/market_3.png"   # market_2 with the price of the keys
 (out / shop).parent.mkdir(parents=True, exist_ok=True); shutil.copy(here / "market_3.png", out / shop)
@@ -221,7 +217,10 @@ RECIPES = {BOWL + "1": ([" R ", "M M", " M "], dict(R="amethyst_shard", M="coppe
 for item, (pattern, key) in RECIPES.items():
     put(f"{pack}/data/oathfall/recipes/{item.split(':')[1]}.json", json.dumps({"type": "minecraft:crafting_shaped", "category": "misc", "pattern": pattern,
         "key": {k: {"item": "minecraft:" + v} for k, v in key.items()}, "result": {"item": item}}))
-# Arenas closer together and in more kinds of land, so a mission is not thousands of blocks away
+# Arenas closer together and in more kinds of land, so a mission is not thousands of blocks away. From Act 3 on they start far out
+# anyway, and at 22 one desert had four Magma Colossus arenas and six Leviathan portals. Changing these numbers hides
+# the arenas in land that exists from the compass.
+ARENA_ACT = {q["place"].split("_", 1)[1]: q["act"] for q in tomllib.loads((quests / "source/07_fruit_bosses.toml").read_text())["quest"]}
 ARENAS = {"mimo": "swamp dark_forest forest", "oni_taiko": "flower_forest meadow plains", "ronin_bruma": "sparse_jungle mangrove_swamp", "kitsune_niebla": "taiga",
           "rey_liche": "forest", "asura_choque": "savanna", "dama_ventisca": "snowy_plains snowy_taiga", "cubo_vacio": "sunflower_plains",
           "monje_vacio": "windswept_hills forest plains",
@@ -229,7 +228,8 @@ ARENAS = {"mimo": "swamp dark_forest forest", "oni_taiko": "flower_forest meadow
 mod = zipfile.ZipFile(next((base / "mods").glob("spmovesets*.jar")))
 for n in mod.namelist():
     if not n.startswith("data/spmovesets/worldgen/structure_set/arena_"): continue
-    data = json.loads(mod.read(n)); data["placement"] |= {"spacing": 22, "separation": 8}
+    act = ARENA_ACT[n.split("/arena_")[1][:-5]]
+    data = json.loads(mod.read(n)); data["placement"] |= {"spacing": 22, "separation": 8} if act < 3 else {"spacing": 40, "separation": 24}
     put(f"{pack}/{n}", json.dumps(data))
 for name, biomes in ARENAS.items():
     put(f"{pack}/data/spmovesets/tags/worldgen/biome/has_structure/arena_{name}.json", json.dumps({"replace": False, "values": ["minecraft:" + b for b in biomes.split()]}))

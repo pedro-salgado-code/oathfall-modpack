@@ -11,6 +11,19 @@ const QC_Status = Java.loadClass('net.minecraft.world.level.chunk.ChunkStatus')
 const QC_Heights = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const QC_FOUND = 2, QC_NOT_FOUND = 3
 const QC_DIMENSIONS = { 'minecraft:overworld': 'the Overworld', 'minecraft:the_nether': 'the Nether', 'minecraft:the_end': 'the End', 'aether:the_aether': 'the Aether', 'deeperdarker:otherside': 'the Otherside', 'aquamirae:the_maelstrom': 'the Maelstrom', 'threateningly_mobs:distortion_dimension': 'the Distortion Land' }
+const QC_Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+const QC_ChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')
+const QC_Blocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
+const QC_Ticket = Java.loadClass('net.minecraft.server.level.TicketType')
+const QC_Planner = Java.loadClass('oathfall.start.Planner')   // oathfall-start (parts/act-distances)
+const QC_Box = Java.loadClass('net.minecraft.world.level.levelgen.structure.BoundingBox')
+// A place with `near` that is farther away than `far` is built this close to the player instead (questBuildNear).
+// lived: ticks a player may have spent around that land. ground and more: what bare land is made of.
+const QUEST_NEAR = { far: 1000, from: 250, to: 900, steep: 9, seconds: 90, lived: 12000,
+  wet: ['minecraft:is_ocean', 'minecraft:is_river', 'minecraft:is_beach'],
+  ground: ['minecraft:dirt', 'minecraft:sand', 'minecraft:terracotta', 'minecraft:base_stone_overworld', 'minecraft:snow', 'minecraft:ice'],
+  trees: ['minecraft:logs', 'minecraft:leaves'],
+  more: ['minecraft:gravel', 'minecraft:sandstone', 'minecraft:red_sandstone', 'minecraft:calcite', 'minecraft:clay', 'minecraft:cactus', 'minecraft:smooth_basalt', 'minecraft:basalt'] }
 const questSearches = {}
 
 function questCompassStack(player) {
@@ -48,15 +61,16 @@ function questCompass(player, key, next) {
   nbt.remove('QuestRoof')
   QC_Mod.explorersCompass.setSearching(stack, place.ids[0], player)
   QC_Mod.explorersCompass.setSearchRadius(stack, 0, player)
-  // A place of a later act is searched from at least its distance out (parts/act-distances).
+  // A place of a later act is searched from at least its distance out (parts/act-distances), counted from where players start.
   let start = player.blockPosition()
-  const min = place.min || 0
-  if (Math.sqrt(player.x * player.x + player.z * player.z) < min) {
-    let angle = Math.atan2(player.z, player.x), reach = min + 300
-    start = new QC_BlockPos(Math.round(Math.cos(angle) * reach), player.blockPosition().getY(), Math.round(Math.sin(angle) * reach))
+  const min = place.min || 0, home = level.getSharedSpawnPos()
+  const fromX = player.x - home.getX(), fromZ = player.z - home.getZ()
+  if (Math.sqrt(fromX * fromX + fromZ * fromZ) < min) {
+    let angle = Math.atan2(fromZ, fromX), reach = min + 300
+    start = new QC_BlockPos(home.getX() + Math.round(Math.cos(angle) * reach), player.blockPosition().getY(), home.getZ() + Math.round(Math.sin(angle) * reach))
   }
   manager.createWorkers(level, player, stack, structures, place.ids[0], false, start, previous)
-  questSearches[id] = { manager: manager, stack: stack, name: place.name, ids: place.ids, structures: structures, start: start, min: min, tries: 0, skip: new QC_ArrayList(previous) }
+  questSearches[id] = { manager: manager, stack: stack, name: place.name, ids: place.ids, structures: structures, start: start, min: min, home: home, key: key, near: next ? null : place.near, tries: 0, skip: new QC_ArrayList(previous) }
   if (!manager.start()) QC_Mod.explorersCompass.setNotFound(stack, 0, 0)
   player.tell(Text.aqua(`Your compass is searching for ${place.name}...`))
   return 1
@@ -131,10 +145,11 @@ function questSearchAgain(player, search, previous) {
   if (!search.manager.start()) QC_Mod.explorersCompass.setNotFound(search.stack, 0, 0)
 }
 
-// True when the place found is too near the middle of the world for its act: it is then skipped and the search goes on.
+// True when the place found is too near the start for its act: it is then skipped and the search goes on.
 function questTooNear(player, search) {
   const nbt = search.stack.nbt
-  if (Math.sqrt(nbt.getInt('FoundX') * nbt.getInt('FoundX') + nbt.getInt('FoundZ') * nbt.getInt('FoundZ')) >= search.min) return false
+  const dx = nbt.getInt('FoundX') - search.home.getX(), dz = nbt.getInt('FoundZ') - search.home.getZ()
+  if (Math.sqrt(dx * dx + dz * dz) >= search.min) return false
   const previous = new QC_ArrayList()
   nbt.getList('PrevPos', 10).forEach(p => previous.add(new QC_BlockPos(p.getInt('X'), p.getInt('Y'), p.getInt('Z'))))
   if (search.tries >= 40) search.min = 0
@@ -153,16 +168,173 @@ function questWiden(player, search) {
   return true
 }
 
+// When the nearest place of an early mission is far away, one is built near the player, once per world, and written down the
+// way the game writes down its own places, so visits, monsters and danger titles know it. The compass only looks where the
+// game would plan a place, so it finds these through `quest_place_<mission>`. True while a spot is still being looked for.
+function questNear(player, search) {
+  if (!search.near) return false
+  const nbt = search.stack.nbt, saved = player.server.persistentData, name = 'quest_place_' + search.key
+  const away = (x, z) => Math.sqrt((x - player.x) * (x - player.x) + (z - player.z) * (z - player.z))
+  const natural = nbt.getInt('State') == QC_FOUND ? away(nbt.getInt('FoundX'), nbt.getInt('FoundZ')) : 1000000
+  if (natural <= QUEST_NEAR.far) return false
+  if (!saved.contains(name)) {
+    if (!search.build) player.tell(Text.aqua('The nearest is far away. Looking for a closer spot, this can take a minute...'))
+    if (!search.build) search.build = { spots: questSpots(player, search), step: 'pick', began: Date.now(), why: {} }
+    let built = questBuildStep(player.level, search)
+    if (built === undefined) return true
+    console.info(`[quest place] ${search.key}: ${built == null ? 'no spot found' : 'built at ' + built[0] + ' ' + built[1]}, nearest was ${Math.round(natural)} away, ${Date.now() - search.build.began} ms, ${JSON.stringify(search.build.why)}`)
+    if (built == null) return false
+    saved.putString(name, `${Math.round(built[0])} ${Math.round(built[1])}`)
+  }
+  const at = String(saved.getString(name)).split(' ').map(n => parseInt(n))
+  if (away(at[0], at[1]) > natural) return false
+  const previous = new QC_ArrayList(search.skip)
+  previous.add(new QC_BlockPos(at[0], 0, at[1]))
+  QC_Mod.explorersCompass.succeed(search.stack, search.ids[0], false, at[0], at[1], previous, 0, true)
+  return false
+}
+
+function questIs(thing, tags) {
+  return thing.getTags().anyMatch(tag => tags.indexOf(String(tag.location())) >= 0)
+}
+
+// Chunks all around the player: first those with the place's own kind of land, then any dry land, nearest first.
+function questSpots(player, search) {
+  const own = [], other = [], turn = Math.random() * 6.283, biomes = search.structures.get(0).biomes()
+  const source = player.level.getChunkSource(), map = source.getGenerator().getBiomeSource(), sampler = source.randomState().sampler()
+  for (let far = QUEST_NEAR.from; far <= QUEST_NEAR.to; far += 65) for (let a = 0; a < 16; a++) {
+    let x = Math.round(player.x + Math.cos(turn + a * 0.3927) * far) >> 4, z = Math.round(player.z + Math.sin(turn + a * 0.3927) * far) >> 4
+    let biome = map.getNoiseBiome(x * 4 + 2, 20, z * 4 + 2, sampler)
+    if (biomes.contains(biome)) own.push([x, z])
+    else if (search.near == 'any' && !biome.tags().anyMatch(tag => QUEST_NEAR.wet.indexOf(String(tag.location())) >= 0)) other.push([x, z])
+  }
+  return own.concat(other)
+}
+
+// Holds land with the kind of ticket a portal uses (15 seconds), so that it is loaded or made in the background. True once it is there.
+function questLand(level, job) {
+  const source = level.getChunkSource()
+  if (job.wait++ % 200 == 0) source.addRegionTicket(QC_Ticket.PORTAL, job.pos, job.reach, job.pos.getWorldPosition())
+  return job.chunks.every(c => source.getChunkNow(c[0], c[1]) != null)
+}
+
+function questArea(job, x0, z0, x1, z1) {
+  job.chunks = []; job.reach = 0; job.wait = 0; job.look = { tops: [], columns: 0, wet: 0, built: 0 }
+  for (let cx = x0 >> 4; cx <= x1 >> 4; cx++) for (let cz = z0 >> 4; cz <= z1 >> 4; cz++) {
+    job.chunks.push([cx, cz])
+    job.reach = Math.max(job.reach, Math.abs(cx - job.pos.x) + 1, Math.abs(cz - job.pos.z) + 1)
+  }
+}
+
+// What is wrong with the land in job.chunks, or null when a place can stand there.
+function questFault(level, job, boxes) {
+  if (job.chunks.some(c => questTaken(level, c[0], c[1], boxes, job.look))) return 'taken'
+  const look = job.look, tops = look.tops.sort((m, n) => m - n), edge = Math.floor(tops.length * 0.05)
+  if (look.wet > look.columns * 0.03) return 'water'
+  if (look.built > look.columns * 0.08) return 'built'
+  return tops[tops.length - 1 - edge] - tops[edge] > QUEST_NEAR.steep ? 'steep' : null
+}
+
+// A little of the work each tick, so that the server never stands still: look at the middle of a spot, plan the place in the
+// background, look at all of its land, build it. (KubeJS fails on a const in a block that runs again.)
+// Gives back undefined while there is more to do, then the chunk of the new place as [x, z], or null.
+function questBuildStep(level, search) {
+  const job = search.build, structure = search.structures.get(0)
+  const next = why => { job.why[why] = (job.why[why] || 0) + 1; job.step = 'pick' }
+  if (job.step == 'pick') {
+    if (job.spots.length == 0 || Date.now() - job.began > QUEST_NEAR.seconds * 1000) return null
+    let spot = job.spots.shift(), x = spot[0] * 16 + 8, z = spot[1] * 16 + 8
+    job.pos = new QC_ChunkPos(spot[0], spot[1])
+    questArea(job, x - 24, z - 24, x + 24, z + 24)
+    // the next spots can get ready meanwhile
+    job.spots.slice(0, 4).forEach(s => { let pos = new QC_ChunkPos(s[0], s[1]); level.getChunkSource().addRegionTicket(QC_Ticket.PORTAL, pos, job.reach, pos.getWorldPosition()) })
+    job.step = 'middle'
+  } else if (job.step == 'plan') {
+    if (!job.plan.isDone()) return undefined
+    job.start = job.plan.join()
+    if (!job.start.isValid()) { next('refused'); return undefined }
+    let box = job.start.getBoundingBox()
+    job.boxes = questBoxes(job.start.getPieces()).map(b => b.inflatedBy(4))
+    questArea(job, box.minX() - 4, box.minZ() - 4, box.maxX() + 4, box.maxZ() + 4)
+    // tents can stand far apart, and what lies between them stays as it is
+    job.chunks = job.chunks.filter(c => job.boxes.some(b => b.intersects(c[0] * 16, c[1] * 16, c[0] * 16 + 15, c[1] * 16 + 15)))
+    job.step = 'land'
+  } else if (!questLand(level, job)) {
+    if (job.wait > 1200) next('slow')
+  } else {
+    let fault = questFault(level, job, job.step == 'land' ? job.boxes : [])
+    if (fault != null) next(fault)
+    else if (job.step == 'middle') { job.plan = QC_Planner.plan(level, structure, job.pos); job.step = 'plan' }
+    else {
+      job.boxes.forEach(b => questClear(level, b))
+      questPlace(level, structure, job.start, job.pos)
+      return [job.pos.x * 16 + 8, job.pos.z * 16 + 8]
+    }
+  }
+  return undefined
+}
+
+// True when something else stands where the new place's rooms go: another place, chests or beds, or land where players have lived.
+// Otherwise it notes how high the ground is, and how much of it is water or was made by someone.
+function questTaken(level, cx, cz, boxes, look) {
+  const chunk = level.getChunk(cx, cz)
+  let taken = chunk.getInhabitedTime() > QUEST_NEAR.lived
+  chunk.getBlockEntities().keySet().forEach(p => { if (boxes.some(b => b.isInside(p))) taken = true })
+  level.structureManager().startsForStructure(new QC_ChunkPos(cx, cz), s => true).forEach(start => {
+    questBoxes(start.getPieces()).forEach(other => { if (boxes.some(b => b.intersects(other))) taken = true })
+  })
+  if (taken) return true
+  for (let i = 2; i < 16; i += 4) for (let j = 2; j < 16; j += 4) {
+    let x = cx * 16 + i, z = cz * 16 + j, y = level.getHeight(QC_Heights.MOTION_BLOCKING_NO_LEAVES, x, z) - 1, block = level.getBlockState(new QC_BlockPos(x, y, z))
+    if (boxes.length > 0 && !boxes.some(b => b.intersects(x, z, x, z))) continue
+    look.columns++
+    if (!block.getFluidState().isEmpty()) look.wet++
+    else if (questIs(block, QUEST_NEAR.ground) || QUEST_NEAR.more.indexOf(String(block.block.id)) >= 0) look.tops.push(y)
+    else if (!questIs(block, QUEST_NEAR.trees)) look.built++
+  }
+  return false
+}
+
+// Trees grow after places are built. Here they stand already, so the ones in the way go.
+function questClear(level, box) {
+  for (let x = box.minX(); x <= box.maxX(); x++) for (let z = box.minZ(); z <= box.maxZ(); z++) {
+    for (let y = level.getHeight(QC_Heights.MOTION_BLOCKING, x, z) - 1; y > 63; y--) {
+      let pos = new QC_BlockPos(x, y, z), block = level.getBlockState(pos)
+      if (block.isAir()) continue
+      if (!questIs(block, QUEST_NEAR.trees)) break
+      level.setBlock(pos, QC_Blocks.AIR.defaultBlockState(), 2)
+    }
+  }
+}
+
+function questPlace(level, structure, start, pos) {
+  const box = start.getBoundingBox(), low = level.getMinBuildHeight(), high = level.getMaxBuildHeight()
+  const home = level.getChunk(pos.x, pos.z)
+  home.setStartForStructure(structure, start)
+  level.onStructureStartsAvailable(home)
+  for (let cx = box.minX() >> 4; cx <= box.maxX() >> 4; cx++) for (let cz = box.minZ() >> 4; cz <= box.maxZ() >> 4; cz++) {
+    let chunk = level.getChunk(cx, cz)
+    chunk.addReferenceForStructure(structure, pos.toLong())
+    chunk.setUnsaved(true)
+    start.placeInChunk(level, level.structureManager(), level.getChunkSource().getGenerator(), level.random,
+      new QC_Box(cx * 16, low, cz * 16, cx * 16 + 15, high, cz * 16 + 15), new QC_ChunkPos(cx, cz))
+  }
+  home.setUnsaved(true)
+}
+
 function questStep(player) {
   const search = questSearches[player.stringUuid]
   if (!search || !search.stack.nbt) return
   const state = search.stack.nbt.getInt('State')
   if (state == QC_FOUND) {
     if (questTooNear(player, search)) return
+    if (questNear(player, search)) return
     questFound(player, search)
   } else if (state == QC_NOT_FOUND) {
     if (questWiden(player, search)) return
-    player.tell(Text.gold(`No ${search.name} close enough. Travel a few thousand blocks and click again.`))
+    if (questNear(player, search)) return
+    if (search.stack.nbt.getInt('State') == QC_FOUND) questFound(player, search)
+    else player.tell(Text.gold(`No ${search.name} close enough. Travel a few thousand blocks and click again.`))
   } else return
   delete questSearches[player.stringUuid]
 }
@@ -176,7 +348,10 @@ ServerEvents.commandRegistry(event => {
 
 PlayerEvents.tick(event => {
   const player = event.player
-  if (player.level.isClientSide() || player.age % 20 != 0) return
+  if (player.level.isClientSide()) return
+  const search = questSearches[player.stringUuid]
+  if (search && search.build) return questStep(player)
+  if (player.age % 20 != 0) return
   questDepthHint(player)
   questStep(player)
 })
