@@ -103,11 +103,12 @@ public final class Mastery {
   }
 
   public static float cost(ServerPlayer player, float energy) {
-    return (float) (energy * Math.max(0, 1 - Talent.ENERGY_SAVED.of(player)));
+    return (float) (energy * Math.max(0, 1 - Talent.ENERGY_SAVED.of(player)) * FruitTree.cost(player));
   }
 
   /** A move started and its energy is paid. */
   public static void moveStarted(ServerPlayer player, float energyBefore) {
+    FruitTree.moveStarted(player);
     Recent recent = recent(player);
     int now = now(player);
     if (energyBefore >= FULL_ENERGY) recent.fullCharge = now + FULL_CHARGE_TIME;
@@ -125,7 +126,7 @@ public final class Mastery {
   static double moveHit(ServerPlayer player, LivingEntity target) {
     Recent recent = recent(player);
     int now = now(player);
-    double health = target.getHealth() / target.getMaxHealth(), more = 1;
+    double health = target.getHealth() / target.getMaxHealth(), more = 1 + FruitTree.hit(player);
     if (health > OPENING_HEALTH) more += Talent.OPENING_BLOW.of(player);
     if (health < FINISHING_HEALTH) more += Talent.FINISHING_BLOW.of(player);
     if (recent.fullCharge > now) more += Talent.FULL_CHARGE.of(player);

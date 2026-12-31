@@ -3,7 +3,7 @@ Usage: python3 make_files.py <server folder of the release> <parts folder with t
 Run gen.py and then parts/quests/build_quests.py first."""
 import json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
-import gear_files, mastery, place_files, waiting
+import fruit_trees, gear_files, mastery, place_files, waiting
 here = Path(__file__).parent.resolve()
 release, parts, jar, out = map(Path, sys.argv[1:5])
 quests = here.parent / "quests"
@@ -115,8 +115,8 @@ QUIET_MIND = '''		{
 SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottle"'),
         (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
-        (r"1 (?:class|weapon) skill point", "1 mastery point"),
-        (r"to open the skill trees", "to open Fruit Mastery"),
+        (r"1 (?:class|weapon) skill point", "1 skill point"),
+        (r"to open the skill trees", "to open your skill trees"),
         (r"Spend the first one on something you do in every fight\.", "It is a tree: where a branch forks, taking one path closes the other. An Orb of Oblivion gives your points back."),
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
@@ -203,7 +203,7 @@ put(f"{pack}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description"
 # The mod's own text file wins over one inside our jar, so ours goes into a resource folder, which is on top
 texts = "config/openloader/resources/fruit_classes"
 put(f"{texts}/pack.mcmeta", json.dumps({"pack": {"pack_format": 15, "description": "Fruit texts"}}))
-put(f"{texts}/assets/skill_tree_rpgs/lang/en_us.json", json.dumps({"item.skill_tree_rpgs.orb_of_oblivion.lore.0": "Use it to get all your Fruit Mastery points back."}))
+put(f"{texts}/assets/skill_tree_rpgs/lang/en_us.json", json.dumps({"item.skill_tree_rpgs.orb_of_oblivion.lore.0": "Use it to get all your skill points back."}))
 for mod_id in ("spmovesets", "combatroll"):
     rel = f"{texts}/assets/{mod_id}/lang/en_us.json"; put(rel, (here / rel).read_text())
 # The fruit's dodge always goes as far, so the enchantment for longer rolls would do nothing
@@ -239,8 +239,15 @@ for name, biomes in ARENAS.items():
 # The weapon skill tree is nearly all spells, which are off. Its points go into a tree of our own instead (mastery.py)
 tree = "data/skill_tree_rpgs/puffish_skills/categories/weapon_skills"
 category = json.loads(zipfile.ZipFile(next((base / "mods").glob("skill_tree*.jar"))).read(f"{tree}/category.json"))
-category |= {"title": "Fruit Mastery", "spent_points_limit": mastery.BUYABLE, "icon": {"type": "item", "data": {"item": "minecraft:golden_apple"}}}
-for name, data in ({"category": category} | mastery.files()).items(): put(f"{pack}/{tree}/{name}.json", json.dumps(data))
+category |= {"title": "Weapon and Body", "spent_points_limit": mastery.BUYABLE, "icon": {"type": "item", "data": {"item": "minecraft:iron_sword"}}}
+for name, data in ({"category": category} | mastery.tree().files()).items(): put(f"{pack}/{tree}/{name}.json", json.dumps(data))
+# And every fruit has a tree of its own (fruit_trees.py). FruitTree.java shows a player only that of the fruit they have
+put(f"{pack}/data/oathfall_fruits/puffish_skills/config.json", json.dumps({"version": 3, "categories": list(fruit_trees.TREES)}))
+for fruit, about in fruit_trees.TREES.items():
+    category |= {"title": about["name"], "unlocked_by_default": False, "spent_points_limit": fruit_trees.BUYABLE,
+                 "icon": {"type": "item", "data": {"item": f"spmovesets:fruta_{fruit}"}}}
+    for name, data in ({"category": category} | fruit_trees.tree(fruit).files()).items():
+        put(f"{pack}/data/oathfall_fruits/puffish_skills/categories/{fruit}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more
 put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_scripts/oathfall_no_spell_items.js").read_text())
 # The mage gear and the worse copies of weapons go: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power

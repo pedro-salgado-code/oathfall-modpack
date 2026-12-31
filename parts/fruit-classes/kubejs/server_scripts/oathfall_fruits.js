@@ -52,15 +52,15 @@ function fruitApply(player) {
   run('advancement grant ' + who + ' only spmovesets:energylvl1')
 }
 const SkillsAPI = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
-const MASTERY_SHAPE = 2   // raise it when mastery.py gets another shape: everyone gets their points back and is told so
+const MASTERY_SHAPE = 3   // raise it when mastery.py or fruit_trees.py gets another shape: everyone gets their points back and is told so
 function newMastery(player) {
   const data = player.persistentData
   if (data.getInt('mastery_shape') == MASTERY_SHAPE) return
   data.putInt('mastery_shape', MASTERY_SHAPE)
   const mastery = SkillsAPI.getCategory('skill_tree_rpgs:weapon_skills').get()
   mastery.resetSkills(player)
-  const points = mastery.getPointsLeft(player)
-  if (points > 0) player.tell(Text.gold('Fruit Mastery is now a tree with six paths. You have all your points back: ' + points + '. Press K to spend them.'))
+  const points = mastery.getPointsTotal(player) - mastery.getPoints(player, 'oathfall_fruits:share')
+  if (points > 0) player.tell(Text.gold('Your fruit now has a tree of its own. You have all your points back: ' + points + '. Half are for your fruit and half for Weapon and Body. Press K to spend them.'))
 }
 const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
 

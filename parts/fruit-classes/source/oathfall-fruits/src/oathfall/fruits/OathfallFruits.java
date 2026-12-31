@@ -115,6 +115,7 @@ public class OathfallFruits {
     settings();
     FruitPower.register(FMLJavaModLoadingContext.get().getModEventBus());
     Mastery.register(FMLJavaModLoadingContext.get().getModEventBus());
+    FruitTree.register();
     FruitGear.register(FMLJavaModLoadingContext.get().getModEventBus());
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
     MinecraftForge.EVENT_BUS.addListener(this::fruitOn);
@@ -167,7 +168,7 @@ public class OathfallFruits {
     double awakened = Growth.strength(player);
     double talents = Mastery.moveHit(player, event.getEntity());
     factor *= fruitPower * awakened * talents;
-    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {}, talents {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened, talents);
+    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {}, talents {}, {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened, talents, MoveSource.current());
     event.setAmount((float) (event.getAmount() * factor));
     Spells.fruitHit(player, event.getEntity());
   }
