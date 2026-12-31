@@ -27,6 +27,8 @@ import spmovesets.spmovesets.movesets.energy.ClientEnergyData;
 public class MoveHints {
   private static final byte TITAN = 5;   // GoblinHud
   private static final int TICKS = 90, TIMES = 5, WIDTH = 230, ABOVE_BOTTOM = 86;
+  /** Both sides of the line together, so that it stays clear of the race column on a small screen. */
+  private static final int ASIDE = 240;
   private static List<FormattedCharSequence> lines = List.of();
   private static int shown, until;
   private static final Map<String, Integer> told = new HashMap<>();
@@ -59,11 +61,38 @@ public class MoveHints {
 
   private static void show(Minecraft game, String fruit, int move) {
     String key = "oathfall_fruits.hint." + fruit + "." + move, text = I18n.get(key);
-    if (text.equals(key) || told.merge(key, 1, Integer::sum) > TIMES) return;
+    if (text.equals(key) || !firstUses(key)) return;
     int name = text.indexOf(':') + 1;
-    MutableComponent line = Component.literal(text.substring(0, name)).withStyle(ChatFormatting.YELLOW)
-        .append(Component.literal(text.substring(name)).withStyle(ChatFormatting.WHITE));
-    lines = game.font.split(line, WIDTH);
+    say(game, explained(text.substring(0, name), text.substring(name)), move);
+  }
+
+  private static MutableComponent explained(String name, String text) {
+    return Component.literal(name).withStyle(ChatFormatting.YELLOW).append(Component.literal(text).withStyle(ChatFormatting.WHITE));
+  }
+
+  private static int width(Minecraft game) {
+    return Math.min(WIDTH, game.getWindow().getGuiScaledWidth() - ASIDE);
+  }
+
+  /** The first sentences of a long text, as many as fit on two lines with the name. The whole text is in the race talents (J). */
+  static MutableComponent beginning(Minecraft game, String name, String text) {
+    String kept = "";
+    for (String sentence : text.replace('\n', ' ').split("(?<=\\.) ")) {
+      String longer = kept.isEmpty() ? sentence : kept + " " + sentence;
+      if (!kept.isEmpty() && game.font.split(explained(name, longer), width(game)).size() > 2) break;
+      kept = longer;
+    }
+    return explained(name, kept);
+  }
+
+  /** Is this one of the first uses, when a power still explains itself? */
+  static boolean firstUses(String power) {
+    return told.merge(power, 1, Integer::sum) <= TIMES;
+  }
+
+  /** @param move the number of the move whose key keeps the line on screen, 0 for none */
+  static void say(Minecraft game, Component line, int move) {
+    lines = game.font.split(line, width(game));
     shown = move;
     until = game.player.tickCount + TICKS;
   }

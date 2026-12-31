@@ -17,6 +17,10 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - One dodge: Combat Roll cannot be removed (oathfall-enchants needs it), so it is switched off and its key R is free. Its gear and enchantments give the fruit's dodge
   extra charges and faster recharge (`Dodges`). Longfooted is off, because the dodge always goes the same distance.
 - The mod starts every single player world in its Survival mode (keys, its old book, orbs, a peddler). `ServerModeMixin` keeps it in Server mode.
+- Race powers: `RaceColumn` draws them like the fruit's moves, with the brushes of the mod's own move column (`FruitColumn`). It replaces the race mod's
+  icon and messages, which were drawn behind the move column (`RaceHudMixin`), and F9 opens the settings that move and resize both (`RaceHudSettingsMixin`).
+  `accesstransformer.cfg` opens the race mod's talent pictures; without it the game crashes for a race with a final talent. The race mod's version is fixed in `mods.toml`,
+  so check the column again when that mod is updated.
 - `gen.py`: fruit boss list, their quest source, their empty loot tables in our jar (class gear is only added to tables in a jar) and their numbers
   (`config/spmovesets_balance.json`). They drop their act's gear, coins and enchanted books (`gear_files.py`), and their arenas follow `parts/act-distances`.
 - `make_files.py <server folder of the release> <parts folder with the zips> <our jar> <out folder> [more jars]`: makes the overlay on a release

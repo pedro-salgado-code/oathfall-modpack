@@ -11,10 +11,12 @@ It is the released 0.9.3 with the files of `fruit-full.zip` on top. Your live se
 To update the "Oathfall Fruits test" copy you already have, extract it there the same way; delete every older
 `mods/oathfall-fruits-*.jar` first, because two copies stop the game from starting.
 
-## Update a server and players that already have the fruit version (0.2.0 to 0.3.0)
-The world stays as it is. `oathfall-fruits-update-0.3.0.zip` is the same for the server and for every player.
-1. Server: stop it. Delete `mods/oathfall-fruits-0.2.0.jar`. Extract the zip in the server's main folder and replace files. Start it.
-2. Every player: close the game. Delete `mods/oathfall-fruits-0.2.0.jar` in the game folder. Extract the zip there and replace files.
+## Update a server and players that already have the fruit version (0.2.0 or 0.3.0 to 0.4.0)
+The world stays as it is. Only the names of the old jars differ, so delete whichever `mods/oathfall-fruits-*.jar` is there: two copies stop the start.
+1. Server: stop it. Delete the older `mods/oathfall-fruits-*.jar`. Extract `oathfall-fruits-server-0.4.0.zip` in the server's main folder and replace files. Start it.
+   It also has `oathfall-downed-1.0.0.jar` (monsters ignore a downed player), which only the server needs.
+2. Every player: close the game. Delete the older `mods/oathfall-fruits-*.jar`. Extract `oathfall-fruits-players-0.4.0.zip` and put the jar from its `mods` folder into the game's
+   `mods` folder. On a Mac, move the jar and not the folder, because replacing a folder there deletes what was in it.
 
 ## On a test server
 Do the same in a copy of the server folder, never the live one. If you use the live server instead, stop it, move
@@ -28,6 +30,7 @@ Tars Endgame Armor 1.2.2 (`tarsendgamearmor-1.2.2.jar`, both sides) is from http
 - To change fruit later, eat another one you kept. For more, buy 5 altar keys for 12 coins in the shop and use any altar (most villages have one). The moves you earned stay. Keys also turn up in shrine chests, and rarely in others.
 - The fruit is on as soon as you eat it (X switches it off for your hotbar, and on again). Number keys are the moves, hold R to charge energy, Z locks on to an enemy, U opens the fruit menu.
 - What does a move do? Press U, open Abilities and point at it: what it does, how to use it and what it is good for. The Fruit Handbook says the same for all 13 fruits, so you can read before you choose. The line above the hotbar is the short version, and a new move is explained in chat when you earn it.
+- Your race power has its own column beside the moves, with its picture, key (N) and recharge. The second power (comma) joins above it once an evolved race learns it. The first uses explain what the power does; the full text is in the race talents (J).
 - You start with 2 moves and get 1 more for every 2 different bosses: up to 4 in Act 1, all but the last in Act 2, and the last from an Act 3 boss. A complete fruit gives you its weapon.
 - From Act 3 on, every new fruit boss awakens one of your moves: it comes back sooner and your whole fruit hits harder. Gold gems beside a move show it.
 - The Fruit Handbook in your bag has the rules, every fruit's moves and the bosses.
@@ -61,6 +64,7 @@ Tars Endgame Armor 1.2.2 (`tarsendgamearmor-1.2.2.jar`, both sides) is from http
 | O | Sandstorm in a Bottle |
 | L | Zoom |
 | [ and ] | Pick up a cat, put it down |
+| F9 | Size and place of the move and race columns |
 | F7, F8 | Camera over the other shoulder, shader menu |
 | - , =, ; and \ | Invisibility cloak, sculk transmitter, move items between backpack and chest, call your Arborix |
 
