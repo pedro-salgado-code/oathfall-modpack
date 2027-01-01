@@ -143,7 +143,7 @@ public class FruitBook {
     return new Chapter(old.id(), old.group(), "New moves", "How your fruit grows", old.accent(), new ItemStack(Items.WITHER_SKELETON_SKULL), List.of(
         new Paragraph("In Acts 1 to 3 you earn your moves. From Act 3 to Act 6 they grow stronger."),
         new Heading("Acts 1 to 3: new moves", GOLD),
-        new Paragraph("You start with " + Growth.START_MOVES + " moves. Every " + Growth.BOSSES_PER_MOVE + " different bosses you beat give you the next one by themselves."),
+        new Paragraph("You start with " + Growth.START_MOVES + " moves. Every " + Growth.BOSSES_PER_MOVE + " different bosses you beat give you the next one by themselves, and a point for your fruit tree, up to " + Growth.MOST_POINTS + "."),
         new Bullets(List.of(
             "Act bosses and fruit bosses both count. Beating the same kind twice counts once.",
             "Everyone near the boss when it dies gets the credit.",

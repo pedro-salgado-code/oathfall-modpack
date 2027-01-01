@@ -117,7 +117,7 @@ SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottl
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
         (r"1 (?:class|weapon) skill point", "1 skill point"),
         (r"to open the skill trees", "to open your skill trees"),
-        (r"Spend the first one on something you do in every fight\.", "It is a tree: where a branch forks, taking one path closes the other. An Orb of Oblivion gives your points back."),
+        (r"Spend the first one on something you do in every fight\.", "It is a tree: where a branch forks, taking one path closes the other. Every two different bosses give your fruit one more point, up to five. An Orb of Oblivion gives your points back."),
         (r"runes of your choice", "experience bottles"),
         (r"for your spell table", "for better tools"),
         (r"Press &eR&r to roar", "Press &eY&r to roar"),   # R charges the fruit

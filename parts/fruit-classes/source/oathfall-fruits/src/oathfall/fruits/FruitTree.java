@@ -45,7 +45,7 @@ import spmovesets.spmovesets.movesets.progression.SyncAbilityProgressPacket;
 /**
  * The trees of the fruits: one for each, and a player sees only that of the fruit they have. The trees, their texts and what every upgrade
  * does are in fruit_trees.py; the kinds of effects are carried out here, and changed numbers in Tuning. The first point goes to the fruit,
- * the next to Weapon and Body, and so on. Every fruit's tree gets the same points, so changing fruit costs nothing and each tree is kept
+ * the next to Weapon and Body, and so on, and every two different bosses give the fruits one more. Every fruit's tree gets the same points, so changing fruit costs nothing and each tree is kept
  * as it was.
  */
 public final class FruitTree {
@@ -178,10 +178,10 @@ public final class FruitTree {
     Category general = SkillsAPI.getCategory(GENERAL).orElse(null);
     if (general == null) return;
     String fruit = fruit(player);
-    int earned = general.getPointsTotal(player) - general.getPoints(player, SHARE), forFruit = (earned + 1) / 2;
+    int earned = general.getPointsTotal(player) - general.getPoints(player, SHARE), forFruit = (earned + 1) / 2, withBosses = forFruit + Growth.points(player);
     if (general.getPoints(player, SHARE) != -forFruit) general.setPointsSilently(player, SHARE, -forFruit);
     for (String name : TABLE.trees) SkillsAPI.getCategory(id(name)).ifPresent(tree -> {
-      if (tree.getPoints(player, SHARE) != forFruit) tree.setPointsSilently(player, SHARE, forFruit);
+      if (tree.getPoints(player, SHARE) != withBosses) tree.setPointsSilently(player, SHARE, withBosses);
       boolean own = name.equals(fruit);
       if (own && !tree.isUnlocked(player)) tree.unlock(player);
       if (!own && tree.isUnlocked(player)) tree.lock(player);

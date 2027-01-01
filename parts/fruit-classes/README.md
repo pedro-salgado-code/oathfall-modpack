@@ -59,7 +59,8 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
   `move_keys.json`, and those of the moves come from `move_texts.py`.
 - The second is "Weapon and Body" (`mastery.py`), in place of the weapon skill tree, which was nearly all spells. Its talents are attributes that
   `Mastery.java` reads.
-- `FruitTree.share` shares the points out: the first goes to the fruit, the next to Weapon and Body, and so on, up to 15 each. Every fruit's tree
+- `FruitTree.share` shares the points out: the first goes to the fruit, the next to Weapon and Body, and so on. On top of that, every two different bosses
+  give the fruits one more, up to 5 (`Growth.points`). A fruit takes 20 points and Weapon and Body 15, and no tree can be filled. Every fruit's tree
   gets the same points and keeps what was bought, so a change of fruit costs nothing. An Orb of Oblivion resets all trees.
   `python3 mastery.py` and `python3 fruit_trees.py` print the trees. After a change of their shape, raise `MASTERY_SHAPE` in
   `oathfall_fruits.js`, so everyone gets their points back. The druids' own tree is gone.
