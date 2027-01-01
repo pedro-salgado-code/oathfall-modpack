@@ -1,8 +1,9 @@
 """The trees of the fruits, one for each, and what every upgrade in them does. A player sees the tree of the fruit they have.
 make_files.py writes the trees; build.sh writes the effects into the jar (fruit_trees.py --jar), where FruitTree.java carries them out.
 
-Every tree has the same form: a seed, two groups of moves, and for each move two upgrades that make it stronger and then a choice between
-two talents. Below each group is a last upgrade, and only one of the two can be had. The points are shared out in FruitTree.java.
+Every tree has the same form: the passive, the moves below it in two groups, and below each move two upgrades that make it stronger and then
+a choice between two talents. Each group ends in something for all moves and a last upgrade, and only one of the two can be had.
+The passive and the moves cost nothing: FruitTree.java gives them as they are earned, and it shares out the points.
 
 An effect belongs to the upgrade it stands in, and to that upgrade's move unless it says `move`. In a last upgrade it is for all moves.
 What each kind does is at Effect in FruitTree.java. `within` names methods of the mod (or Class.method): only hits made there count.
@@ -14,6 +15,7 @@ BUYABLE, TALENT_COST, LAST_COST = 15, 2, 3
 PATH, LANE = 58, 15   # narrower than Weapon and Body: six or seven moves side by side
 ICONS = "spmovesets:textures/ui/abilities/{}.png"
 POWER = 0.08
+STEP = "minecraft:amethyst_shard"
 
 def effect(kind, **more): return dict(kind=kind, **more)
 def hit(by, within=None, when=None, move=None): return effect("hit", by=by, within=within, when=when, move=move)
@@ -383,7 +385,6 @@ GIVES = {"sooner": ("All your moves come back 5% sooner.", wait(.95)), "cheaper"
 def upgrades(fruit):
     """Every upgrade of the tree that does something: its id, the number of its move (0: all moves) and its effects."""
     groups = TREES[fruit]["groups"]
-    yield "seed", 0, [hit(.04)]
     for group in groups:
         yield group["id"], 0, [GIVES[group["gives"]][1]]
         yield group["last"][0], 0, list(group["last"][4:])
@@ -403,28 +404,38 @@ def effects():
                 else: all_effects.append({"move": move} | one)
     return {"trees": list(TREES), "effects": all_effects, "numbers": numbers}
 
+def comes(move, all):
+    """How a move is earned, as Growth.java counts it."""
+    if move <= 2: return "Yours from the start."
+    return f"Comes after {2 * (move - 2)} different bosses" + (", one of them from Act 3." if move == all else ", one of them from Act 2." if move > 4 else ".")
+
 def tree(fruit):
-    about = TREES[fruit]
-    groups = about["groups"]
-    tree = Tree(fruit + "_", PATH * (sum(len(g["moves"]) for g in groups) - 1) / 2)
-    tree.node("seed", "The Seed of " + about["name"], "spmovesets:fruta_" + fruit, tree.middle, 0, about="All your moves hit 4% harder.", frame="goal", size=1.25)
+    """The passive, the moves as they are earned, and what points make of each: everything about a fruit is in this one tree."""
+    about, keys = TREES[fruit], json.load(open(os.path.dirname(os.path.abspath(__file__)) + "/move_keys.json", encoding="utf-8"))
+    groups, count, explained = about["groups"], len(keys["moves"][fruit]), []
+    for name, text in keys["passives"][fruit]: explained += [{"translate": name, "color": "yellow"}, "\n", {"translate": text}, "\n"]
+    tree = Tree(fruit + "_", PATH * (count - 1) / 2)
+    tree.node("seed", about["name"], "spmovesets:fruta_" + fruit, tree.middle, 0, about={"text": "", "extra": explained[:-1]}, notes=["Always on."], frame="goal", size=1.4, cost=0)
     column = 0
     for group in groups:
         center, ends = PATH * (column + (len(group["moves"]) - 1) / 2), []
-        tree.node(group["id"], group["name"], group["icon"], center, 1.4, "seed", about=group["about"] + " " + GIVES[group["gives"]][0], frame="goal", size=1.15)
         for number, (name, icon, talents) in group["moves"].items():
-            x, power = PATH * column, f"{number}_power_"
+            x, move, power = PATH * column, f"move_{number}", f"{number}_power_"
+            # FruitTree.java gives it once the move is earned. No player has so many neighbours bought, so it can't be clicked before
+            tree.node(move, f"{number}. {name}", ICONS.format(icon), x, 1.7, "seed", about={"translate": keys["moves"][fruit][number - 1]},
+                      notes=[comes(number, count)], frame="goal", size=1.35, cost=0, required_skills=99)
             stronger = f"{name} comes back {POWER:.0%} sooner." if (fruit, number) in QUIET else f"{name} hits {POWER:.0%} harder."
-            for step, y, parent in ((1, 2.6, group["id"]), (2, 3.6, power + "1")):
-                tree.node(power + str(step), name, ICONS.format(icon), x, y, parent, about=stronger)
+            for step, y, parent in ((1, 3, move), (2, 3.9, power + "1")):
+                tree.node(power + str(step), name, STEP, x, y, parent, about=stronger)
             for side, (id, title, item, text, *_) in enumerate(talents):
-                tree.node(id, title, item, x + (LANE if side else -LANE), 4.8, power + "2", about=text, choice=talents[1 - side][1], cost=TALENT_COST, frame="challenge")
+                tree.node(id, title, item, x + (LANE if side else -LANE), 5, power + "2", about=text, choice=talents[1 - side][1], cost=TALENT_COST, frame="challenge")
                 ends.append(id)
             tree.rival(*(t[0] for t in talents))
             column += 1
+        tree.node(group["id"], group["name"], group["icon"], center, 6.3, *ends, about=group["about"] + " " + GIVES[group["gives"]][0], frame="goal", size=1.15)
         id, title, icon, text, *_ = group["last"]
         other = next(g for g in groups if g is not group)["last"][1]
-        tree.node(id, title, icon, center, 6.4, *ends, about=text, choice=other, cost=LAST_COST, frame="challenge", size=1.35)
+        tree.node(id, title, icon, center, 7.6, group["id"], about=text, choice=other, cost=LAST_COST, frame="challenge", size=1.35)
     tree.rival(*(g["last"][0] for g in groups))
     return tree
 

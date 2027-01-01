@@ -71,13 +71,13 @@ class Tree:
     def __init__(self, prefix, middle):
         self.prefix, self.middle, self.definitions, self.skills, self.links, self.rivals = prefix, middle, {}, {}, [], []
 
-    def node(self, id, title, icon, x, y, *parents, about=None, stats=None, talent=None, choice=None, **more):
+    def node(self, id, title, icon, x, y, *parents, about=None, stats=None, talent=None, choice=None, notes=(), **more):
         stats, id = stats or {}, self.prefix + id
-        text = [{"text": t, "color": c} for t, c in (
+        text = [{"text": t, "color": c} if isinstance(t, str) else t | {"color": c} for t, c in (
             [(about, "gray" if stats else "white")] if about else []) + [(line(s, v) + ".", "green" if v > 0 else "red") for s, v in stats.items()]
             + ([(f"Choose one: this closes {choice}.", "gold")] if choice else [])
-            + ([(f"Costs {more['cost']} points.", "gold")] if "cost" in more else [])]
-        for t in text[:-1]: t["text"] += "\n"
+            + ([(f"Costs {more['cost']} points.", "gold")] if more.get("cost", 1) > 1 else []) + [(t, "gold") for t in notes]]
+        text = [part for t in text for part in (t, {"text": "\n"})][:-1]
         rewards = [give(STATS[s][0], STATS[s][1], v) for s, v in stats.items()] + ([give(OURS + talent[0], "addition", talent[1])] if talent else [])
         picture = {"type": "texture", "data": {"texture": icon}} if icon.endswith(".png") else {"type": "item", "data": {"item": icon if ":" in icon else "minecraft:" + icon}}
         self.definitions[id] = {"title": title, "description": ["", *text], "icon": picture, "rewards": rewards, **more}
@@ -93,7 +93,7 @@ class Tree:
 
     def show(self, points):
         print(len(self.definitions), "upgrades,", points, "points to spend")
-        for id, d in self.definitions.items(): print(f"  {id}: {d['title']}: " + "".join(t["text"] for t in d["description"][1:]).replace("\n", " "))
+        for id, d in self.definitions.items(): print(f"  {id}: {d['title']}: " + "".join(t.get("text", t.get("translate", "")) for t in d["description"][1:]).replace("\n", " "))
 
 def tree():
     tree = Tree(PREFIX, MIDDLE)

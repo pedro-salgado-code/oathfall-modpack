@@ -39,6 +39,8 @@ import spmovesets.spmovesets.movesets.artifacts.CastContext;
 import spmovesets.spmovesets.movesets.artifacts.SummonBond;
 import spmovesets.spmovesets.movesets.cooldowns.CooldownManager;
 import spmovesets.spmovesets.movesets.energy.EnergyManager;
+import spmovesets.spmovesets.movesets.progression.FruitAbilityRegistry;
+import spmovesets.spmovesets.movesets.progression.SyncAbilityProgressPacket;
 
 /**
  * The trees of the fruits: one for each, and a player sees only that of the fruit they have. The trees, their texts and what every upgrade
@@ -108,7 +110,8 @@ public final class FruitTree {
     final Map<Effect, Double> given = new HashMap<>();
     /** Until when all moves hit harder, by the effect that does it. */
     final Map<Effect, Integer> rage = new HashMap<>();
-
+    /** The fruit, its moves and the bosses beaten since, as the player's screen last heard of them. */
+    String progress = "";
   }
 
   /** The player's effects of a kind that count now. */
@@ -182,8 +185,27 @@ public final class FruitTree {
       boolean own = name.equals(fruit);
       if (own && !tree.isUnlocked(player)) tree.unlock(player);
       if (!own && tree.isUnlocked(player)) tree.lock(player);
+      if (own) showMoves(player, tree, name);
     });
     read(player);
+    String progress = fruit + Growth.moves(player) + " " + Growth.towardsNextMove(player);
+    if (progress.equals(state(player).progress)) return;
+    state(player).progress = progress;
+    SyncAbilityProgressPacket.sendTo(player, false);
+  }
+
+  /** The passive and the earned moves are in the tree without points, and the other moves wait there. */
+  private static void showMoves(ServerPlayer player, Category tree, String fruit) {
+    Set<String> has = tree.streamUnlockedSkills(player).map(Skill::getId).collect(Collectors.toSet());
+    int earned = Growth.moves(player);
+    show(player, tree, has, fruit + "_seed", true);
+    for (int move = 1; move <= FruitAbilityRegistry.maxTier(fruit); move++) show(player, tree, has, fruit + "_move_" + move, move <= earned);
+  }
+
+  private static void show(ServerPlayer player, Category tree, Set<String> has, String id, boolean shown) {
+    if (has.contains(id) == shown) return;
+    Skill skill = tree.getSkill(id).orElseThrow();
+    if (shown) skill.unlock(player); else skill.lock(player);
   }
 
   private static boolean has(Object who, String upgrade, Number better) {

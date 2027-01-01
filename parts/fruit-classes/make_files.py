@@ -245,7 +245,8 @@ for name, data in ({"category": category} | mastery.tree().files()).items(): put
 put(f"{pack}/data/oathfall_fruits/puffish_skills/config.json", json.dumps({"version": 3, "categories": list(fruit_trees.TREES)}))
 for fruit, about in fruit_trees.TREES.items():
     category |= {"title": about["name"], "unlocked_by_default": False, "spent_points_limit": fruit_trees.BUYABLE,
-                 "icon": {"type": "item", "data": {"item": f"spmovesets:fruta_{fruit}"}}}
+                 "icon": {"type": "item", "data": {"item": f"spmovesets:fruta_{fruit}"}},
+                 "background": {"texture": f"spmovesets:textures/gui/skilltree/{fruit}.png", "width": 320, "height": 180, "position": "fill"}}
     for name, data in ({"category": category} | fruit_trees.tree(fruit).files()).items():
         put(f"{pack}/data/oathfall_fruits/puffish_skills/categories/{fruit}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more

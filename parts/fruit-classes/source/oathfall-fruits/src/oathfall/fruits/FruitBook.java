@@ -83,7 +83,7 @@ public class FruitBook {
                 "Look up your fruits in this book first. The one you eat is your fruit. Keep the others: eat one whenever you want to change, and your earned moves stay."),
             new Step(new ItemStack(Items.NETHER_STAR), "Fight",
                 "Your moves are on " + key(keys.ability(1)) + " to " + key(keys.ability(7)) + ". They cost energy: hold " + key(keys.charge())
-                    + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again. A line above the hotbar says how each move works, and " + key(keys.menu()) + ", then Abilities, explains it in full."),
+                    + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again. A line above the hotbar says how each move works, and your fruit tree (" + key(keys.menu()) + ", then Abilities) explains it in full and makes it stronger."),
             new Step(ManualBook.bowl(MeditationTrial.AGUJA), "Meditate",
                 "Your first Resonance Bowl comes from the mission \"Choose your fruit\". Pass its trial to raise your energy level for good."),
             new Step(new ItemStack(Items.WITHER_SKELETON_SKULL), "Beat bosses",
@@ -112,7 +112,7 @@ public class FruitBook {
       if (block instanceof Hero hero) return new Hero(hero.stack(), hero.tagline(), hero.facts().stream()
           .filter(fact -> !fact.label().equals(t("spmovesets.manual.fruit.2")) && !fact.label().equals(t("spmovesets.manual.fruit.3"))).toList());
       if (section.equals(moves) && block instanceof Paragraph)
-        return new Paragraph("Every move and how to use it. " + key(keys.menu()) + ", then Abilities, says the same about the moves you have. You start with the first " + Growth.START_MOVES + ", and the others come as you beat different bosses.");
+        return new Paragraph("Every move and how to use it. Your fruit tree (" + key(keys.menu()) + ", then Abilities) says the same, and there you make them stronger. You start with the first " + Growth.START_MOVES + ", and the others come as you beat different bosses.");
       if (section.equals(moves) && block instanceof Entries list) {
         List<Entry> rows = new ArrayList<>();
         for (Entry entry : list.entries()) {

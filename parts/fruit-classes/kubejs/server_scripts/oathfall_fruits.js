@@ -24,7 +24,7 @@ function fruitBosses(player) {
 // Names the moves from this one on and says how to use them (the same lines as the one above the hotbar)
 function tellMoves(player, fruit, from) {
   for (let i = from; i <= Growth.moves(player); i++) player.tell(Text.yellow(i + ' ').append(Text.translate('oathfall_fruits.hint.' + fruit + '.' + i).white()))
-  player.tell(Text.gray('To read all about a move, press U, open Abilities and point at it.'))
+  player.tell(Text.gray('To read all about a move, press K and point at it in your fruit tree.'))
 }
 // Takes away every fruit and gives back the chosen one with the moves earned
 function fruitApply(player) {
@@ -52,15 +52,17 @@ function fruitApply(player) {
   run('advancement grant ' + who + ' only spmovesets:energylvl1')
 }
 const SkillsAPI = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
-const MASTERY_SHAPE = 3   // raise it when mastery.py or fruit_trees.py gets another shape: everyone gets their points back and is told so
+const MASTERY_SHAPE = 4   // raise it when mastery.py or fruit_trees.py gets another shape: everyone gets their points back and is told so
 function newMastery(player) {
   const data = player.persistentData
-  if (data.getInt('mastery_shape') == MASTERY_SHAPE) return
+  const had = data.getInt('mastery_shape')
+  if (had == MASTERY_SHAPE) return
   data.putInt('mastery_shape', MASTERY_SHAPE)
   const mastery = SkillsAPI.getCategory('skill_tree_rpgs:weapon_skills').get()
-  mastery.resetSkills(player)
+  if (had < 3) mastery.resetSkills(player)   // Weapon and Body is the same since 3
+  Object.keys(FRUITS).forEach(f => SkillsAPI.getCategory('oathfall_fruits:' + f).get().resetSkills(player))
   const points = mastery.getPointsTotal(player) - mastery.getPoints(player, 'oathfall_fruits:share')
-  if (points > 0) player.tell(Text.gold('Your fruit now has a tree of its own. You have all your points back: ' + points + '. Half are for your fruit and half for Weapon and Body. Press K to spend them.'))
+  if (points > 0) player.tell(Text.gold('Your fruit has one tree now: its moves, and what makes them stronger. You have the points of your fruit back' + (had < 3 ? ', and those of Weapon and Body too' : '') + '. Press K to spend them.'))
 }
 const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
 

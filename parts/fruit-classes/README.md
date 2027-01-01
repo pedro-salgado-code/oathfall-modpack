@@ -51,6 +51,10 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
   - `Tuning.java` is for the numbers inside a move, such as how far it reaches. `number(...)` in `fruit_trees.py` names the class, the
     method, the number and the variable that holds the player. The game does not start if one is missing, so a new version of
     SPMovesets shows at once what has moved.
+- It is the only tree of a fruit. The mod's own ability screen only showed which moves are unlocked, so U > Abilities opens ours too
+  (`OneTreeMixin`). `FruitTree.showMoves` unlocks the passive and the earned moves in it, without points. `TreeScreen` adds the bosses
+  until the next move and the button to the element reactions, which were on that screen. The names and texts of the passives are in
+  `move_keys.json`, and those of the moves come from `move_texts.py`.
 - The second is "Weapon and Body" (`mastery.py`), in place of the weapon skill tree, which was nearly all spells. Its talents are attributes that
   `Mastery.java` reads.
 - `FruitTree.share` shares the points out: the first goes to the fruit, the next to Weapon and Body, and so on, up to 15 each. Every fruit's tree
