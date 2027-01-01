@@ -13,7 +13,6 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraftforge.server.ServerLifecycleHooks;
-import spmovesets.spmovesets.entities.GoofyGoblin;
 import spmovesets.spmovesets.movesets.artifacts.SummonBond;
 
 /**
@@ -72,10 +71,9 @@ public record MoveHit(int move, Set<String> within) {
     return other != null ? other : place.group(2) == null ? 0 : Integer.parseInt(place.group(2));
   }
 
-  /** The hit of a summon that fights by itself: the goblin, or a skeleton, which says in a tag which move called it. */
+  /** The hit of a summon that fights by itself: a skeleton says in a tag which move called it. */
   static MoveHit ofSummon(DamageSource source) {
     Entity summon = source.getEntity();
-    if (summon instanceof GoofyGoblin) return new MoveHit(1, Set.of());
     if (summon != null) for (int move : new int[] {1, 3, 6}) if (summon.getTags().contains("darky_ab" + move)) return new MoveHit(move, Set.of());
     return now();
   }

@@ -16,7 +16,7 @@ ICONS = "spmovesets:textures/ui/abilities/{}.png"
 POWER = 0.08
 
 def effect(kind, **more): return dict(kind=kind, **more)
-def hit(by, within=None, when=None): return effect("hit", by=by, within=within, when=when)
+def hit(by, within=None, when=None, move=None): return effect("hit", by=by, within=within, when=when, move=move)
 def wait(times, shift=None): return effect("wait", by=times, shift=shift)
 def cost(times): return effect("cost", by=times)
 def charges(only=None, move=None): return effect("charges", only=only, move=move)
@@ -32,7 +32,7 @@ def number(place, was, who, to, which=None): return dict(place=place, was=str(wa
 
 # A move is (name, icon, two talents), in the order of the keys. A talent is (id, name, icon, text, effects...).
 # QUIET moves do no damage: their first two upgrades make them come back sooner instead.
-QUIET = {("ope", 1), ("ope", 3)}
+QUIET = {("ope", 1), ("ope", 3), ("vita", 1)}
 
 TREES = {
     "lectro": dict(name="Lectro", groups=[
@@ -286,10 +286,10 @@ TREES = {
             5: ("Jade Needles", "plant_bamboo_field", [
                 ("grove", "Big Finish", "bamboo", "The last needles reach 4.5 blocks, not 2.8.", number("Vita/Ab5/BambooFieldEventHandler.finale", 2.8, "caster", 4.5)),
                 ("rest", "Resting Place", "pink_petals", "The bamboo circle (with Shift) heals twice as much.", number("Vita/Ab5/BambooFieldEventHandler.sanctuary", 1.0, "caster", 2.0, [9]))])},
-            last=("cycle", "Cycle of Life", "oak_sapling", "Every enemy you or your goblin defeat heals you for 2 hearts and brings all your moves back 2 seconds sooner.", kill("heal", 4), kill("sooner", 2))),
+            last=("cycle", "Cycle of Life", "oak_sapling", "Every enemy you defeat heals you for 2 hearts and brings all your moves back 2 seconds sooner.", kill("heal", 4), kill("sooner", 2))),
         dict(id="thorn", name="Thorn", icon="cactus", about="For those who let nature hit back.", gives="cheaper", moves={
             1: ("The Goblin", "plant_goblin", [
-                ("teeth", "Sharp Teeth", "bone", "Your goblin hits 30% harder.", hit(.3)),
+                ("hunt", "Good Hunter", "bone", "The enemy your goblin hunts takes 15% more damage from all your moves.", hit(.15, when="hunted", move=0)),
                 ("stubborn", "Stubborn", "totem_of_undying", "You help your goblin up twice as fast.", number("Vita/Ab1/GoblinEventHandler.tickDowned", 160, "owner", 80))]),
             4: ("Root Fist / Travel", "plant_ally_panda", [
                 ("fist", "Heavy Roots", "mangrove_roots", "The last strike, the slam, hits 35% harder.", hit(.35, "slam")),
@@ -298,7 +298,7 @@ TREES = {
                 ("giant", "Giant Fists", "netherite_axe", "The titan hits 25% harder.", hit(.25)),
                 ("garden", "Walking Garden", "flowering_azalea", "The titan's flowers and seeds heal twice as much.",
                     number("Vita/Ab6/titan/GoblinTitan.tickFlowers", .5, "owner", 1.0), number("Vita/Ab6/titan/GoblinTitan.seeds", 4.0, "owner", 8.0, [1]))])},
-            last=("roots", "Deep Roots", "beacon", "All your moves, and your goblin, hit slowed enemies 20% harder.", hit(.2, when="slowed")))]),
+            last=("roots", "Deep Roots", "beacon", "All your moves hit slowed enemies 20% harder.", hit(.2, when="slowed")))]),
     "sonna": dict(name="Sonna", groups=[
         dict(id="tempo", name="Tempo", icon="clock", about="For those who never miss a beat.", gives="sooner", moves={
             1: ("Rising Scale", "sonna_combo", [

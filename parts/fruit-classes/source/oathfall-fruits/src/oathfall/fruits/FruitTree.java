@@ -33,6 +33,7 @@ import net.puffish.skillsmod.api.Category;
 import net.puffish.skillsmod.api.Skill;
 import net.puffish.skillsmod.api.SkillsAPI;
 import net.skill_tree_rpgs.utils.SkillHelper;
+import spmovesets.spmovesets.movesets.Elementos.Vita.Ab1.GoblinData;
 import spmovesets.spmovesets.movesets.FruitUtils;
 import spmovesets.spmovesets.movesets.artifacts.CastContext;
 import spmovesets.spmovesets.movesets.artifacts.SummonBond;
@@ -249,8 +250,14 @@ public final class FruitTree {
       case "airborne" -> !target.onGround() && !target.isInWater();
       case "far" -> target.distanceTo(player) > FAR;
       case "summon" -> summon;
+      case "hunted" -> hunted(player, target);
       default -> throw new IllegalArgumentException(when);
     };
+  }
+
+  private static boolean hunted(ServerPlayer player, LivingEntity target) {
+    GoblinData.State goblin = GoblinData.get(player.getUUID());
+    return goblin != null && target.getUUID().equals(goblin.followTarget);
   }
 
   /** How much a hit still gives, up to the limit for each use of the move. */
