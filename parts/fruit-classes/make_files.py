@@ -239,13 +239,14 @@ for name, biomes in ARENAS.items():
 # The weapon skill tree is nearly all spells, which are off. Its points go into a tree of our own instead (mastery.py)
 tree = "data/skill_tree_rpgs/puffish_skills/categories/weapon_skills"
 category = json.loads(zipfile.ZipFile(next((base / "mods").glob("skill_tree*.jar"))).read(f"{tree}/category.json"))
-category |= {"title": "Weapon and Body", "spent_points_limit": mastery.BUYABLE, "icon": {"type": "item", "data": {"item": "minecraft:iron_sword"}}}
+category |= {"title": "Weapon and Body", "spent_points_limit": mastery.BUYABLE, "icon": {"type": "texture", "data": {"texture": "oathfall_fruits:textures/tree/mastery/weapon.png"}}}
 for name, data in ({"category": category} | mastery.tree().files()).items(): put(f"{pack}/{tree}/{name}.json", json.dumps(data))
 # And every fruit has a tree of its own (fruit_trees.py). FruitTree.java shows a player only that of the fruit they have
 put(f"{pack}/data/oathfall_fruits/puffish_skills/config.json", json.dumps({"version": 3, "categories": list(fruit_trees.TREES)}))
 for fruit, about in fruit_trees.TREES.items():
     category |= {"title": about["name"], "unlocked_by_default": False, "spent_points_limit": fruit_trees.BUYABLE,
-                 "icon": {"type": "item", "data": {"item": f"spmovesets:fruta_{fruit}"}}}
+                 "icon": {"type": "item", "data": {"item": f"spmovesets:fruta_{fruit}"}},
+                 "background": {"texture": f"spmovesets:textures/gui/skilltree/{fruit}.png", "width": 320, "height": 180, "position": "fill"}}
     for name, data in ({"category": category} | fruit_trees.tree(fruit).files()).items():
         put(f"{pack}/data/oathfall_fruits/puffish_skills/categories/{fruit}/{name}.json", json.dumps(data))
 # What only served spells cannot be made any more
