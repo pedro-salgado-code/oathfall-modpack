@@ -43,10 +43,20 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - All class spells of Spell Engine are off (`Spells.java` says which powers stay: relics, legendary weapons, armor sets, enchantments), the class skill tree and spell scroll loot are removed, rune rewards are now experience bottles, fruit gems, altar keys or supplies.
 - 22 fruit bosses (four behind portals that open without keys), one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
   while the world stays in SPMovesets' Server mode (mixins), closer together and in more biomes than the mod's own.
-- The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery" (`mastery.py`): a seed, three branches (fruit, weapon, body) that each
-  fork into two paths, and on each path a choice between two talents and a last upgrade. 64 upgrades, and a player can spend 30 points.
-  Talents are attributes that `Mastery.java` reads. `python3 mastery.py` prints the tree. After a change of its shape, change `PREFIX` there and
-  raise `MASTERY_SHAPE` in `oathfall_fruits.js`, so everyone gets their points back. The druids' own tree is gone.
+- The skill screen (K) has two trees. The first is the player's fruit's own: a seed, two groups of three or four moves, for each move two
+  upgrades and a choice between two talents, and below each group a last upgrade, of which only one can be had.
+  - `fruit_trees.py` says all of it: the places, the texts, and what every upgrade does. `build.sh` puts that into the jar.
+  - `FruitTree.java` carries out the effects (harder hits, shorter waits, charges, energy, healing, and so on). `MoveHit` tells which move a
+    hit comes from. The end of a move is told apart by the name of the mod's method that hits (`within`).
+  - `Tuning.java` is for the numbers inside a move, such as how far it reaches. `number(...)` in `fruit_trees.py` names the class, the
+    method, the number and the variable that holds the player. The game does not start if one is missing, so a new version of
+    SPMovesets shows at once what has moved.
+- The second is "Weapon and Body" (`mastery.py`), in place of the weapon skill tree, which was nearly all spells. Its talents are attributes that
+  `Mastery.java` reads.
+- `FruitTree.share` shares the points out: the first goes to the fruit, the next to Weapon and Body, and so on, up to 15 each. Every fruit's tree
+  gets the same points and keeps what was bought, so a change of fruit costs nothing. An Orb of Oblivion resets all trees.
+  `python3 mastery.py` and `python3 fruit_trees.py` print the trees. After a change of their shape, raise `MASTERY_SHAPE` in
+  `oathfall_fruits.js`, so everyone gets their points back. The druids' own tree is gone.
 - Moves spare tamed animals and villagers, including the burning and frost they leave.
 - Shoulder Surfing camera (coupled to the player, dynamic crosshair).
 - Moves do not hit other players (`friendlyFire`), with or without a party. Fruit bosses have no extra health of their own per

@@ -1,4 +1,5 @@
-"""The Fruit Mastery tree: one seed, three branches, and on each branch a fork into two paths. Taking one side of a fork closes the other.
+"""The Weapon and Body tree: one seed, two branches, and on each branch a fork into two paths. Taking one side of a fork closes the other.
+The fruits have trees of their own (fruit_trees.py), which use the Tree class from here.
 A path has two lanes that end in a choice between two talents, and a last upgrade below them. make_files.py writes it with files().
 
 The stats and talents are attributes. Ours are registered in FruitPower.java and Mastery.java, and Mastery.java says what a talent does.
@@ -6,16 +7,12 @@ Times and limits in the texts below stand in Mastery.java too, so change both. C
 the skills mod counts only upgrades that exist, so new names give everyone their points back (oathfall_fruits.js tells them)."""
 import re
 
-PREFIX, BUYABLE, LAST_COST = "tree_", 30, 3
+PREFIX, BUYABLE, LAST_COST = "tree_", 15, 3
 OURS, BOW = "oathfall_fruits:", "ranged_weapon:"
 LANE, PATH, ROW = 20, 92, 38   # half the distance between two lanes, the distance between two paths, and between two rows
 TOP = -58   # the screen opens with its middle at 0, so the seed is the first thing in view
 
 STATS = {  # attribute, operation, how a line says it
-    "fruit": (OURS + "fruit_power", "multiply_base", "Fruit moves hit {:g}% {}", ("harder", "softer")),
-    "haste": (OURS + "move_haste", "multiply_base", "Fruit moves come back {:g}% {}", ("sooner", "later")),
-    "charge": (OURS + "charge_speed", "multiply_base", "Energy charges {:g}% {}", ("faster", "slower")),
-    "thrift": (OURS + "energy_saved", "addition", "Fruit moves cost {:g}% {} energy", ("less", "more")),
     "nimble": ("combatroll:recharge", "multiply_base", "Your dodge comes back {:g}% {}", ("sooner", "later")),
     "attack": ("generic.attack_damage", "addition", "{:g} {} attack damage", ("more", "less")),
     "swing": ("generic.attack_speed", "multiply_base", "You swing {:g}% {}", ("faster", "slower")),
@@ -32,17 +29,6 @@ def path(id, name, icon, about, gives, left, right, talents, last):
 # A lane is (name, icon, stat, value). A talent is (id, name, icon, what it says, value); {} in the text is the value.
 SEED = ("The Seed", "glow_berries", dict(health=2))
 BRANCHES = [
-    dict(id="fruit", name="Fruit", icon="nether_star", about="For those who win with their moves.", gives=dict(fruit=.02), paths=[
-        path("meteor", "Meteor", "fire_charge", "Few moves, but heavy ones.", dict(fruit=.10, haste=-.08),
-             ("Force", "blaze_powder", "fruit", .02), ("Focus", "lightning_rod", "charge", .05),
-             [("opening_blow", "Opening Blow", "firework_star", "Fruit moves hit {}% harder on enemies with more than 80% of their health.", .15),
-              ("finishing_blow", "Finishing Blow", "netherite_axe", "Fruit moves hit {}% harder on enemies with less than 35% of their health.", .15)],
-             ("full_charge", "Full Charge", "beacon", "Start a move with at least 95 energy, and your moves hit {}% harder for 4 seconds.", .25)),
-        path("tempest", "Tempest", "trident", "Many quick moves, one after the other.", dict(haste=.10, fruit=-.04),
-             ("Haste", "clock", "haste", .02), ("Thrift", "amethyst_shard", "thrift", .03),
-             [("kill_energy", "Harvest", "wheat", "Every enemy you kill gives you {} energy.", 12),
-              ("move_energy", "Flow", "heart_of_the_sea", "Fruit moves that hit give you {} energy, at most twice a second.", 2)],
-             ("storm", "Eye of the Storm", "ender_eye", "Every move you start makes your moves hit {}% harder for 6 seconds. This adds up to 5 times.", .04))]),
     dict(id="weapon", name="Weapon", icon="iron_sword", about="For those who fight between their moves.", gives=dict(swing=.03), paths=[
         path("blade", "Blade", "diamond_sword", "Stay close and never stop swinging.", dict(attack=1, aim=-.10),
              ("Power", "iron_axe", "attack", 1), ("Tempo", "feather", "swing", .03),
@@ -80,22 +66,38 @@ def line(stat, value):
 def give(attribute, operation, value):
     return {"type": "puffish_skills:attribute", "data": {"attribute": attribute, "operation": operation, "value": value}}
 
-def files():
-    """definitions, skills and connections, as the skills mod reads them."""
-    definitions, skills, links, rivals = {}, {}, [], []
+class Tree:
+    """Collects upgrades and gives the definitions, skills and connections as the skills mod reads them. x and y are in lanes and rows."""
+    def __init__(self, prefix, middle):
+        self.prefix, self.middle, self.definitions, self.skills, self.links, self.rivals = prefix, middle, {}, {}, [], []
 
-    def node(id, title, icon, x, y, *parents, about=None, stats=None, talent=None, choice=None, **more):
-        stats = stats or {}
+    def node(self, id, title, icon, x, y, *parents, about=None, stats=None, talent=None, choice=None, **more):
+        stats, id = stats or {}, self.prefix + id
         text = [{"text": t, "color": c} for t, c in (
             [(about, "gray" if stats else "white")] if about else []) + [(line(s, v) + ".", "green" if v > 0 else "red") for s, v in stats.items()]
             + ([(f"Choose one: this closes {choice}.", "gold")] if choice else [])
             + ([(f"Costs {more['cost']} points.", "gold")] if "cost" in more else [])]
         for t in text[:-1]: t["text"] += "\n"
         rewards = [give(STATS[s][0], STATS[s][1], v) for s, v in stats.items()] + ([give(OURS + talent[0], "addition", talent[1])] if talent else [])
-        definitions[PREFIX + id] = {"title": title, "description": ["", *text], "icon": {"type": "item", "data": {"item": "minecraft:" + icon}}, "rewards": rewards, **more}
-        skills[PREFIX + id] = {"definition": PREFIX + id, "x": x - MIDDLE, "y": round(TOP + y * ROW), **({} if parents else {"root": True})}
-        links.extend([PREFIX + p, PREFIX + id] for p in parents)
+        picture = {"type": "texture", "data": {"texture": icon}} if icon.endswith(".png") else {"type": "item", "data": {"item": icon if ":" in icon else "minecraft:" + icon}}
+        self.definitions[id] = {"title": title, "description": ["", *text], "icon": picture, "rewards": rewards, **more}
+        self.skills[id] = {"definition": id, "x": round(x - self.middle), "y": round(TOP + y * ROW), **({} if parents else {"root": True})}
+        self.links.extend([self.prefix + p, id] for p in parents)
 
+    def rival(self, *ids):
+        self.rivals.append([self.prefix + id for id in ids])
+
+    def files(self):
+        return {"definitions": self.definitions, "skills": self.skills,
+                "connections": {"normal": {"unidirectional": self.links}, "exclusive": {"bidirectional": self.rivals}}}
+
+    def show(self, points):
+        print(len(self.definitions), "upgrades,", points, "points to spend")
+        for id, d in self.definitions.items(): print(f"  {id}: {d['title']}: " + "".join(t["text"] for t in d["description"][1:]).replace("\n", " "))
+
+def tree():
+    tree = Tree(PREFIX, MIDDLE)
+    node = tree.node
     name, icon, gives = SEED
     node("seed", name, icon, MIDDLE, 0, about="Everything grows from here.", stats=gives, frame="goal", size=1.25)
     for b, branch in enumerate(BRANCHES):
@@ -115,12 +117,8 @@ def files():
                 ends.append(id + "_3")
             key, title, icon, text, much = p["last"]
             node(key, title, icon, x, 8, *ends, about=text.format(number(much)), talent=(key, much), cost=LAST_COST, frame="challenge", size=1.35)
-            rivals.append([PREFIX + t[0] for t in p["talents"]])
-        rivals.append([PREFIX + p["id"] for p in branch["paths"]])
-    return {"definitions": definitions, "skills": skills, "connections": {"normal": {"bidirectional": links}, "exclusive": {"bidirectional": rivals}}}
+            tree.rival(*(t[0] for t in p["talents"]))
+        tree.rival(*(p["id"] for p in branch["paths"]))
+    return tree
 
-if __name__ == "__main__":
-    tree = files()
-    costs = {id: d.get("cost", 1) for id, d in tree["definitions"].items()}
-    print(len(costs), "upgrades,", BUYABLE, "points to spend")
-    for id, d in tree["definitions"].items(): print(f"  {id}: {d['title']}: " + "".join(t["text"] for t in d["description"][1:]).replace("\n", " "))
+if __name__ == "__main__": tree().show(BUYABLE)

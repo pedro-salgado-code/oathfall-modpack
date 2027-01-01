@@ -28,13 +28,26 @@ public class Growth {
 
   /** Every boss that counts, and its act. Written by gen.py. */
   private static final Map<String, Integer> ACT_OF = read("/oathfall_fruits/bosses.json");
-  /** The mod waits by a move's name, not its number. These are the names that are not in its list of moves. */
-  private static final Map<String, Integer> MOVE_OF = new HashMap<>(Map.of("mist_paso", 3, "pyro_ab6_wheel", 6, "pyro_ab6_sky", 6,
-      "god_demon_x_slash", 1, "god_demon_dash", 2, "god_crescent_x", 3, "god_dark_pinnacle", 4));
+  /** The mod waits by a move's name, not its number. */
+  private static final Map<String, Integer> MOVE_OF = new HashMap<>();
+  private static final Map<String, List<String>> WAITS = new HashMap<>();
 
   static {
     for (String fruit : FruitPower.FRUITS)
-      for (int move = 1; move <= FruitAbilityRegistry.maxTier(fruit); move++) MOVE_OF.put(FruitAbilityRegistry.ability(fruit, move).iconId(), move);
+      for (int move = 1; move <= FruitAbilityRegistry.maxTier(fruit); move++) name(fruit, move, FruitAbilityRegistry.ability(fruit, move).iconId());
+    // names that are not in the mod's list of moves
+    name("nebu", 3, "mist_paso");
+    name("pyro", 6, "pyro_ab6_wheel");
+    name("pyro", 6, "pyro_ab6_sky");
+    name("goddy", 1, "god_demon_x_slash");
+    name("goddy", 2, "god_demon_dash");
+    name("goddy", 3, "god_crescent_x");
+    name("goddy", 4, "god_dark_pinnacle");
+  }
+
+  private static void name(String fruit, int move, String name) {
+    MOVE_OF.put(name, move);
+    WAITS.computeIfAbsent(fruit + move, key -> new ArrayList<>()).add(name);
   }
 
   private static Map<String, Integer> read(String file) {
@@ -120,6 +133,16 @@ public class Growth {
   public static String latest(Player player) {
     int count = awakenings(player);
     return count == 0 ? "" : FruitAbilityRegistry.ability(data(player).getString("fruit"), (count - 1) % all(player) + 1).name();
+  }
+
+  /** The number of the move that waits by this name, 0 when we don't know it. */
+  static int moveOf(String name) {
+    return MOVE_OF.getOrDefault(name, 0);
+  }
+
+  /** Every name that a move of a fruit waits by. */
+  static List<String> waitsOf(String fruit, int move) {
+    return WAITS.getOrDefault(fruit + move, List.of());
   }
 
   /** How much longer or shorter the player waits for a move. */

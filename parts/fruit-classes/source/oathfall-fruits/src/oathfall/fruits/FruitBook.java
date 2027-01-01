@@ -162,7 +162,7 @@ public class FruitBook {
         new Heading("What else makes you stronger", GOLD),
         new Bullets(List.of(
             "Gear: your moves hit harder with a better weapon in your hand. Its tooltip says how much.",
-            "Fruit Mastery (K): a tree with six paths. Each branch forks, and taking one path closes the other. An Orb of Oblivion gives your points back.",
+            "Skill trees (K): one of your fruit, and one for Weapon and Body. Where a branch forks, taking one side closes the other. Your points go to them in turn. An Orb of Oblivion gives them back.",
             "Energy level: meditation makes energy leak less and charge faster.",
             "Runes: up to 3 that change how your fruit works."))));
   }
@@ -178,7 +178,7 @@ public class FruitBook {
                 "The Oath Market in your mission book sells them. The chest in a village shrine has a few, and other chests hold one now and then."),
             new Step(new ItemStack(Spmovesets.GACHA_BLOCK_ITEM.get()), "Draw at any altar", "You never draw the fruit you have or one you carry."),
             new Step(ManualBook.fruitStack("nowy"), "Eat the new one", "It takes the place of your old fruit, which is used up. Fruits you kept from earlier work too, without an altar."))),
-        new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your Fruit Mastery.")));
+        new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your skill points. The tree of your old fruit waits as you left it.")));
   }
 
   private static Chapter meditation(Chapter old) {

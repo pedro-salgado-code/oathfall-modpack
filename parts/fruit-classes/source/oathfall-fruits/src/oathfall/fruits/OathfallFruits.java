@@ -115,6 +115,7 @@ public class OathfallFruits {
     settings();
     FruitPower.register(FMLJavaModLoadingContext.get().getModEventBus());
     Mastery.register(FMLJavaModLoadingContext.get().getModEventBus());
+    FruitTree.register();
     FruitGear.register(FMLJavaModLoadingContext.get().getModEventBus());
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
     MinecraftForge.EVENT_BUS.addListener(this::fruitOn);

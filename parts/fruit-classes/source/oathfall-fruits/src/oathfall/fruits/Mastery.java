@@ -23,7 +23,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.entity.EntityAttributeModificationEvent;
 import net.minecraftforge.event.entity.living.LivingDamageEvent;
-import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.server.ServerStoppedEvent;
@@ -35,12 +34,11 @@ import net.minecraftforge.registries.RegistryObject;
 import spmovesets.spmovesets.movesets.energy.EnergyManager;
 
 /**
- * The talents of the Fruit Mastery tree. The tree itself, its texts and how strong each talent is are in mastery.py: a talent there
+ * The talents of the Weapon and Body tree. The tree itself, its texts and how strong each talent is are in mastery.py: a talent there
  * raises the attribute of the same name here from 0. The times and limits below are said in those texts too.
  */
 public final class Mastery {
   enum Talent {
-    ENERGY_SAVED, OPENING_BLOW, FINISHING_BLOW, FULL_CHARGE, KILL_ENERGY, MOVE_ENERGY, STORM,
     STRIKE_ENERGY, SPELLBLADE, BLADE_DANCE, MARK, SHOT_ENERGY, LONG_SHOT,
     LAST_STAND, IRON_WILL, UNDYING, SLIPSTREAM, RIPOSTE, GHOST_STEP;
 
@@ -59,9 +57,8 @@ public final class Mastery {
   private static final DeferredRegister<Attribute> REGISTER = DeferredRegister.create(ForgeRegistries.ATTRIBUTES, "oathfall_fruits");
 
   private static final int SECOND = 20;
-  private static final double OPENING_HEALTH = 0.8, FINISHING_HEALTH = 0.35, LAST_STAND_HEALTH = 0.35, UNDYING_HEALTH = 0.25;
-  private static final float FULL_ENERGY = 95;
-  private static final int FULL_CHARGE_TIME = 4 * SECOND, STORM_TIME = 6 * SECOND, DANCE_TIME = 4 * SECOND, SPELLBLADE_TIME = 5 * SECOND,
+  private static final double LAST_STAND_HEALTH = 0.35, UNDYING_HEALTH = 0.25;
+  private static final int DANCE_TIME = 4 * SECOND, SPELLBLADE_TIME = 5 * SECOND,
       MARK_TIME = 6 * SECOND, RIPOSTE_TIME = 3 * SECOND, GHOST_TIME = 2 * SECOND, ENERGY_WAIT = SECOND / 2, UNDYING_WAIT = 300 * SECOND;
   private static final int MOST_STACKS = 5;
   private static final double LONG_SHOT_DISTANCE = 12;
@@ -69,7 +66,7 @@ public final class Mastery {
 
   /** What a player did in the last seconds. Times are server ticks, and each says when something ends. */
   private static final class Recent {
-    int fullCharge, storm, stormStacks, danced, spellblade, riposte, ghost;
+    int danced, spellblade, riposte, ghost;
     int danceStacks, dancedStacks;
     UUID marked;
     int mark;
@@ -89,7 +86,6 @@ public final class Mastery {
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, Mastery::weaponHit);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, Mastery::playerHurt);
     MinecraftForge.EVENT_BUS.addListener(EventPriority.LOWEST, Mastery::undying);
-    MinecraftForge.EVENT_BUS.addListener(EventPriority.LOWEST, Mastery::kill);
     MinecraftForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedOutEvent event) -> RECENT.remove(event.getEntity().getUUID()));
     MinecraftForge.EVENT_BUS.addListener((ServerStoppedEvent event) -> RECENT.clear());
   }
@@ -102,17 +98,11 @@ public final class Mastery {
     return player.server.getTickCount();
   }
 
-  public static float cost(ServerPlayer player, float energy) {
-    return (float) (energy * Math.max(0, 1 - Talent.ENERGY_SAVED.of(player)));
-  }
-
   /** A move started and its energy is paid. */
-  public static void moveStarted(ServerPlayer player, float energyBefore) {
+  public static void moveStarted(ServerPlayer player) {
+    FruitTree.moveStarted(player);
     Recent recent = recent(player);
     int now = now(player);
-    if (energyBefore >= FULL_ENERGY) recent.fullCharge = now + FULL_CHARGE_TIME;
-    recent.stormStacks = recent.storm > now ? Math.min(MOST_STACKS, recent.stormStacks + 1) : 1;
-    recent.storm = now + STORM_TIME;
     recent.spellblade = now + SPELLBLADE_TIME;
     if (recent.danceStacks > 0) {
       recent.dancedStacks = recent.danceStacks;
@@ -125,15 +115,10 @@ public final class Mastery {
   static double moveHit(ServerPlayer player, LivingEntity target) {
     Recent recent = recent(player);
     int now = now(player);
-    double health = target.getHealth() / target.getMaxHealth(), more = 1;
-    if (health > OPENING_HEALTH) more += Talent.OPENING_BLOW.of(player);
-    if (health < FINISHING_HEALTH) more += Talent.FINISHING_BLOW.of(player);
-    if (recent.fullCharge > now) more += Talent.FULL_CHARGE.of(player);
-    if (recent.storm > now) more += Talent.STORM.of(player) * recent.stormStacks;
+    double more = 1 + FruitTree.hit(player, target, MoveHit.now(), false);
     if (recent.danced > now) more += Talent.BLADE_DANCE.of(player) * recent.dancedStacks;
     if (recent.mark > now && target.getUUID().equals(recent.marked)) more += Talent.MARK.of(player);
     if (recent.riposte > now) more += Talent.RIPOSTE.of(player);
-    energy(player, recent, Talent.MOVE_ENERGY);
     return more;
   }
 
@@ -191,11 +176,6 @@ public final class Mastery {
     player.level().playSound(null, player.blockPosition(), SoundEvents.TOTEM_USE, SoundSource.PLAYERS, 0.7F, 1.2F);
     player.serverLevel().sendParticles(ParticleTypes.TOTEM_OF_UNDYING, player.getX(), player.getY() + 1, player.getZ(), 40, 0.4, 0.8, 0.4, 0.3);
     player.displayClientMessage(Component.translatable("oathfall_fruits.undying").withStyle(ChatFormatting.GOLD), true);
-  }
-
-  private static void kill(LivingDeathEvent event) {
-    if (event.getSource().getEntity() instanceof ServerPlayer player && event.getEntity() != player)
-      EnergyManager.addEnergy(player, (float) Talent.KILL_ENERGY.of(player));
   }
 
   static void dodged(ServerPlayer player) {
