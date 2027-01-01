@@ -16,7 +16,8 @@ PATH, LANE = 58, 15   # narrower than Weapon and Body: six or seven moves side b
 ICONS = "spmovesets:textures/ui/abilities/{}.png"
 POWER = 0.08
 FIRST = 3   # the moves of the first group, by number: the others belong to the second
-STEP = "minecraft:amethyst_shard"
+PICTURES = "oathfall_fruits:textures/tree/{}/{}.png"   # drawn by tree_icons.py
+DRAWN = {"lectro"}   # the other fruits still show items
 
 def effect(kind, **more): return dict(kind=kind, **more)
 def hit(by, within=None, when=None, move=None): return effect("hit", by=by, within=within, when=when, move=move)
@@ -415,6 +416,7 @@ def tree(fruit):
     about, keys = TREES[fruit], json.load(open(os.path.dirname(os.path.abspath(__file__)) + "/move_keys.json", encoding="utf-8"))
     groups, count, explained = about["groups"], len(keys["moves"][fruit]), []
     for name, text in keys["passives"][fruit]: explained += [{"translate": name, "color": "yellow"}, "\n", {"translate": text}, "\n"]
+    picture = lambda id, item: PICTURES.format(fruit, id) if fruit in DRAWN else item
     tree = Tree(fruit + "_", PATH * (count - 2) / 2)
     tree.node("seed", about["name"], "spmovesets:fruta_" + fruit, -PATH, 0, about={"text": "", "extra": explained[:-1]}, notes=["Always on."], frame="goal", size=1.4, cost=0)
     moves = sorted(move for group in groups for move in group["moves"].items())
@@ -427,15 +429,15 @@ def tree(fruit):
                       notes=[comes(number, count)], frame="goal", size=1.35, cost=0, required_points=99)
             stronger = f"{name} comes back {POWER:.0%} sooner." if (fruit, number) in QUIET else f"{name} hits {POWER:.0%} harder."
             for step, y, parent in ((1, 1.3, move), (2, 2.2, power + "1")):
-                tree.node(power + str(step), name, STEP, x, y, parent, about=stronger)
+                tree.node(power + str(step), name, picture(power + str(step), "amethyst_shard"), x, y, parent, about=stronger)
             for side, (id, title, item, text, *_) in enumerate(talents):
-                tree.node(id, title, item, x + (LANE if side else -LANE), 3.3, power + "2", about=text, choice=talents[1 - side][1], cost=TALENT_COST, frame="challenge")
+                tree.node(id, title, picture(id, item), x + (LANE if side else -LANE), 3.3, power + "2", about=text, choice=talents[1 - side][1], cost=TALENT_COST, frame="challenge")
                 ends.append(id)
             tree.rival(*(t[0] for t in talents))
-        tree.node(group["id"], group["name"], group["icon"], center, 4.6, *ends, about=group["about"] + " " + GIVES[group["gives"]][0], frame="goal", size=1.15)
+        tree.node(group["id"], group["name"], picture(group["id"], group["icon"]), center, 4.6, *ends, about=group["about"] + " " + GIVES[group["gives"]][0], frame="goal", size=1.15)
         id, title, icon, text, *_ = group["last"]
         other = next(g for g in groups if g is not group)["last"][1]
-        tree.node(id, title, icon, center, 5.9, group["id"], about=text, choice=other, cost=LAST_COST, frame="challenge", size=1.35)
+        tree.node(id, title, picture(id, icon), center, 5.9, group["id"], about=text, choice=other, cost=LAST_COST, frame="challenge", size=1.35)
     tree.rival(*(g["last"][0] for g in groups))
     return tree
 
