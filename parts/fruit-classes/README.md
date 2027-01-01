@@ -85,7 +85,9 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - A relic with a use is used with C. Powers that start on a spell hit start on a fruit hit, and the ones that start on a roll start on the fruit's dodge.
 - Energy leaks half as fast at levels 1 to 3 (`EnergyLeakMixin`). Cult of Azazel's Preachers and Believers give no Bad Omen when killed (`NoOmenMixin`).
 - Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
-- Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
+- Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted. Spell scrolls are in no
+  chest (`loot_scrolls_v2.json`: its lists and its fallback for all other chests are empty), and the accessories screen has no spell book slot.
+  The table still stands in villages as decoration: it does not open and drops nothing (`oathfall_no_spell_items.js`). Owned scrolls and books stay.
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
   outfits, and runes. So are 54 weak copies of better weapons, two villager outfits and four crystals that made nothing.
   Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay.
