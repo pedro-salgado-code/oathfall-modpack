@@ -23,34 +23,34 @@ STATS = {  # attribute, operation, how a line says it
     "speed": ("generic.movement_speed", "multiply_base", "You move {:g}% {}", ("faster", "slower")),
 }
 
-def path(id, name, icon, about, gives, left, right, talents, last):
-    return dict(id=id, name=name, icon=icon, about=about, gives=gives, lanes=(left, right), talents=talents, last=last)
+def path(id, name, about, gives, left, right, talents, last):
+    return dict(id=id, name=name, about=about, gives=gives, lanes=(left, right), talents=talents, last=last)
 
-# A lane is (name, icon, stat, value). A talent is (id, name, icon, what it says, value); {} in the text is the value.
-SEED = ("The Seed", "glow_berries", dict(health=2))
+# A lane is (name, stat, value). A talent is (id, name, what it says, value); {} in the text is the value.
+SEED = ("The Seed", dict(health=2))
 BRANCHES = [
-    dict(id="weapon", name="Weapon", icon="iron_sword", about="For those who fight between their moves.", gives=dict(swing=.03), paths=[
-        path("blade", "Blade", "diamond_sword", "Stay close and never stop swinging.", dict(attack=1, aim=-.10),
-             ("Power", "iron_axe", "attack", 1), ("Tempo", "feather", "swing", .03),
-             [("strike_energy", "Soul Drinker", "redstone", "Hitting with a melee weapon gives you {} energy, at most twice a second.", 4),
-              ("spellblade", "Spellblade", "enchanted_book", "After you start a move, your next melee hit within 5 seconds does {}% more.", .4)],
-             ("blade_dance", "Blade Dance", "netherite_sword", "Every melee hit stores {}% for your next move, up to 5 times. The move then hits that much harder for 4 seconds.", .06)),
-        path("hunter", "Hunter", "bow", "Keep your distance and pick your prey.", dict(aim=.08, swing=-.05),
-             ("Aim", "arrow", "aim", .04), ("Draw", "string", "draw", .04),
-             [("mark", "Marked Prey", "spectral_arrow", "Your arrows mark an enemy for 6 seconds. Fruit moves hit it {}% harder.", .2),
-              ("shot_energy", "Siphon Shot", "tipped_arrow", "Hitting with an arrow gives you {} energy, at most twice a second.", 6)],
-             ("long_shot", "Eagle Eye", "spyglass", "Arrows hit {}% harder on enemies more than 12 blocks away.", .25))]),
-    dict(id="body", name="Body", icon="iron_chestplate", about="For those who want to stay standing.", gives=dict(armor=1), paths=[
-        path("mountain", "Mountain", "shield", "Take the hit and stay where you are.", dict(health=4, speed=-.04),
-             ("Vigor", "golden_apple", "health", 2), ("Guard", "netherite_scrap", "armor", 1),
-             [("last_stand", "Last Stand", "goat_horn", "Below 35% of your health you take {}% less damage.", .2),
-              ("iron_will", "Iron Will", "anvil", "While you charge energy you take {}% less damage.", .35)],
-             ("undying", "Undying", "totem_of_undying", "A hit that would kill you leaves you with a quarter of your health. Works once every 5 minutes.", 1)),
-        path("wind", "Wind", "elytra", "What cannot be caught cannot be hurt.", dict(speed=.05, health=-2),
-             ("Swift", "leather_boots", "speed", .03), ("Nimble", "rabbit_foot", "nimble", .05),
-             [("slipstream", "Slipstream", "phantom_membrane", "Every dodge gives you {} energy.", 8),
-              ("riposte", "Riposte", "prismarine_shard", "For 3 seconds after a dodge, your moves and weapons hit {}% harder.", .15)],
-             ("ghost_step", "Ghost Step", "white_candle", "For 2 seconds after a dodge you take {}% less damage.", .3))]),
+    dict(id="weapon", name="Weapon", about="For those who fight between their moves.", gives=dict(swing=.03), paths=[
+        path("blade", "Blade", "Stay close and never stop swinging.", dict(attack=1, aim=-.10),
+             ("Power", "attack", 1), ("Tempo", "swing", .03),
+             [("strike_energy", "Soul Drinker", "Hitting with a melee weapon gives you {} energy, at most twice a second.", 4),
+              ("spellblade", "Spellblade", "After you start a move, your next melee hit within 5 seconds does {}% more.", .4)],
+             ("blade_dance", "Blade Dance", "Every melee hit stores {}% for your next move, up to 5 times. The move then hits that much harder for 4 seconds.", .06)),
+        path("hunter", "Hunter", "Keep your distance and pick your prey.", dict(aim=.08, swing=-.05),
+             ("Aim", "aim", .04), ("Draw", "draw", .04),
+             [("mark", "Marked Prey", "Your arrows mark an enemy for 6 seconds. Fruit moves hit it {}% harder.", .2),
+              ("shot_energy", "Siphon Shot", "Hitting with an arrow gives you {} energy, at most twice a second.", 6)],
+             ("long_shot", "Eagle Eye", "Arrows hit {}% harder on enemies more than 12 blocks away.", .25))]),
+    dict(id="body", name="Body", about="For those who want to stay standing.", gives=dict(armor=1), paths=[
+        path("mountain", "Mountain", "Take the hit and stay where you are.", dict(health=4, speed=-.04),
+             ("Vigor", "health", 2), ("Guard", "armor", 1),
+             [("last_stand", "Last Stand", "Below 35% of your health you take {}% less damage.", .2),
+              ("iron_will", "Iron Will", "While you charge energy you take {}% less damage.", .35)],
+             ("undying", "Undying", "A hit that would kill you leaves you with a quarter of your health. Works once every 5 minutes.", 1)),
+        path("wind", "Wind", "What cannot be caught cannot be hurt.", dict(speed=.05, health=-2),
+             ("Swift", "speed", .03), ("Nimble", "nimble", .05),
+             [("slipstream", "Slipstream", "Every dodge gives you {} energy.", 8),
+              ("riposte", "Riposte", "For 3 seconds after a dodge, your moves and weapons hit {}% harder.", .15)],
+             ("ghost_step", "Ghost Step", "For 2 seconds after a dodge you take {}% less damage.", .3))]),
 ]
 MIDDLE = PATH * (2 * len(BRANCHES) - 1) // 2
 
@@ -98,25 +98,26 @@ class Tree:
 def tree():
     tree = Tree(PREFIX, MIDDLE)
     node = tree.node
-    name, icon, gives = SEED
-    node("seed", name, icon, MIDDLE, 0, about="Everything grows from here.", stats=gives, frame="goal", size=1.25)
+    name, gives = SEED
+    picture = "oathfall_fruits:textures/tree/mastery/{}.png".format   # drawn by tree_icons.py
+    node("seed", name, picture("seed"), MIDDLE, 0, about="Everything grows from here.", stats=gives, frame="goal", size=1.25)
     for b, branch in enumerate(BRANCHES):
         center = PATH * (2 * b) + PATH // 2
-        node(branch["id"], branch["name"], branch["icon"], center, 1.4, "seed", about=branch["about"], stats=branch["gives"], frame="goal", size=1.15)
+        node(branch["id"], branch["name"], picture(branch["id"]), center, 1.4, "seed", about=branch["about"], stats=branch["gives"], frame="goal", size=1.15)
         for side, p in enumerate(branch["paths"]):
             x, other = PATH * (2 * b + side), branch["paths"][1 - side]
-            node(p["id"], "Path: " + p["name"], p["icon"], x, 2.6, branch["id"], about=p["about"], stats=p["gives"], choice="the path " + other["name"], frame="goal", size=1.15)
+            node(p["id"], "Path: " + p["name"], picture(p["id"]), x, 2.6, branch["id"], about=p["about"], stats=p["gives"], choice="the path " + other["name"], frame="goal", size=1.15)
             ends = []
-            for lane, ((title, icon, stat, value), talent) in enumerate(zip(p["lanes"], p["talents"])):
+            for lane, ((title, stat, value), talent) in enumerate(zip(p["lanes"], p["talents"])):
                 at, id = x + (LANE if lane else -LANE), p["id"] + "_" + stat
-                node(id + "_1", title, icon, at, 3.8, p["id"], stats={stat: value})
-                node(id + "_2", title, icon, at, 4.8, id + "_1", stats={stat: value})
-                key, title2, icon2, text, much = talent
-                node(key, title2, icon2, at, 5.8, id + "_2", about=text.format(number(much)), talent=(key, much), choice=p["talents"][1 - lane][1], frame="challenge")
-                node(id + "_3", title, icon, at, 6.8, key, stats={stat: value})
+                node(id + "_1", title, picture(id), at, 3.8, p["id"], stats={stat: value})
+                node(id + "_2", title, picture(id), at, 4.8, id + "_1", stats={stat: value})
+                key, title2, text, much = talent
+                node(key, title2, picture(key), at, 5.8, id + "_2", about=text.format(number(much)), talent=(key, much), choice=p["talents"][1 - lane][1], frame="challenge")
+                node(id + "_3", title, picture(id), at, 6.8, key, stats={stat: value})
                 ends.append(id + "_3")
-            key, title, icon, text, much = p["last"]
-            node(key, title, icon, x, 8, *ends, about=text.format(number(much)), talent=(key, much), cost=LAST_COST, frame="challenge", size=1.35)
+            key, title, text, much = p["last"]
+            node(key, title, picture(key), x, 8, *ends, about=text.format(number(much)), talent=(key, much), cost=LAST_COST, frame="challenge", size=1.35)
             tree.rival(*(t[0] for t in p["talents"]))
         tree.rival(*(p["id"] for p in branch["paths"]))
     return tree
