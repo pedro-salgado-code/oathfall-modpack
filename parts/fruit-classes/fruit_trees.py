@@ -362,7 +362,7 @@ TREES = {
                 ("guard", "Long Guard", "shield", "The guard (with Shift) lasts 2 seconds, not 1.2.", number("Fryda/Ab4/Fryda_Ab4.castStance", 24, "player", 40)),
                 ("replay", "Replay", "sugar", "Every hit brings Tracking Shot back half a second sooner, up to 4 seconds.", sooner(.5, 4))]),
             5: ("Mach Breaker", "fryda_mach_breaker", [
-                ("punch", "Supersonic", "netherite_axe", "The last punch hits 35% harder.", hit(.35, "heavy")),
+                ("punch", "Supersonic", "netherite_axe", "The last punch hits 35% harder.", hit(.35, "slamAll FrydaStep.hit")),
                 ("boom", "Sonic Boom", "tnt", "The shock wave reaches 5.5 blocks, not 3.5.", number("Fryda/Ab5/Fryda_Ab5.boom", 3.5, "p", 5.5))])},
             last=("flicker", "Fast Forward", "phantom_membrane", "Every enemy you defeat brings all your moves back 2 seconds sooner, and every move you start makes you faster for 4 seconds.",
                 kill("sooner", 2), after("speed", 4))),

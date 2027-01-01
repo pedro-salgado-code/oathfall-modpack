@@ -21,7 +21,7 @@ import spmovesets.spmovesets.movesets.artifacts.SummonBond;
  * the code that is running at the moment of the hit tells the move. `within` holds the names of the mod's methods that led to the hit, alone and
  * with their class.
  */
-record MoveHit(int move, Set<String> within) {
+public record MoveHit(int move, Set<String> within) {
   private static final Pattern PLACE = Pattern.compile("\\.movesets\\.Elementos\\.(\\w+\\.(?:ModoDemonio\\.)?(?:Ab(\\d+)|\\w+)).*");
   private static final Pattern LAMBDA = Pattern.compile("lambda\\$(\\w+)\\$\\d+");
   /** Packages whose number is not that of the key. As a demon Goddy has other moves on keys 1 to 4. */
@@ -46,8 +46,21 @@ record MoveHit(int move, Set<String> within) {
         within.add(method);
         within.add(type.substring(type.lastIndexOf('.') + 1) + "." + method);
       }
-      return new MoveHit(move, within);
+      return new MoveHit(within.contains("FrydaStep.hit") ? dashMove : move, within);
     });
+  }
+
+  /** Fryda's moves 4 and 5 hit with the code of her first. A dash carries a piece of the code that started it, and that one tells. */
+  private static int dashMove;
+
+  public static void dashHits(Object dash) {
+    try {
+      Field start = dash.getClass().getDeclaredField("onHit");
+      start.setAccessible(true);
+      dashMove = moveOf(start.get(dash).getClass().getName());
+    } catch (ReflectiveOperationException e) {
+      throw new IllegalStateException("SPMovesets has changed how Fryda's dashes work", e);
+    }
   }
 
   private static int moveOf(String type) {
