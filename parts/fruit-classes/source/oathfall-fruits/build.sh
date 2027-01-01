@@ -14,7 +14,8 @@ fi
 CLASSES=$(mktemp -d); INNER=$(mktemp -d)
 unzip -qoj "$JEWELRY" 'META-INF/*.jar' -d "$INNER"   # tiny_config, inside the jewelry jar
 CP=$W/game.jar:$DEPS:$(find -L "$INNER" "$L" -name '*.jar' ! -path '*/net/minecraft/*' ! -path '*/net/minecraftforge/forge/*' ! -name '*-all.jar' | tr '\n' ':')
-$J/javac -Xlint:-removal -Xlint:-deprecation --release 17 -proc:none -cp "$CP" -d "$CLASSES" $(find "$HERE/src" -name '*.java')
+GEN=$(mktemp -d); python3 "$HERE/../../fruit_trees.py" --jar "$CLASSES" "$GEN"   # what the upgrades of the fruit trees do
+$J/javac -Xlint:-removal -Xlint:-deprecation --release 17 -proc:none -cp "$CP" -d "$CLASSES" $(find "$HERE/src" "$GEN" -name '*.java')
 cp -r "$HERE"/resources/. "$CLASSES"; python3 "$HERE/../../../../balance/keybindings.py" --jar "$CLASSES/oathfall_fruits/keys.txt"; rm -f $W/readable.jar; (cd "$CLASSES" && zip -qr $W/readable.jar .)
 $J/java -jar "$ART" --input $W/readable.jar --output "$OUT" --map $W/moj2srg.tsrg --lib $W/game.jar >> $W/names.log
 echo "built $OUT"

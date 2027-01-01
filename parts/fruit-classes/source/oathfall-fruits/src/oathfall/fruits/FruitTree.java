@@ -1,55 +1,135 @@
 package oathfall.fruits;
 
+import com.google.gson.Gson;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
+import java.util.function.Predicate;
 import java.util.stream.Collectors;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.event.entity.living.LivingDeathEvent;
+import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.event.server.ServerStoppedEvent;
+import net.minecraftforge.eventbus.api.EventPriority;
+import net.minecraftforge.registries.ForgeRegistries;
 import net.puffish.skillsmod.api.Category;
 import net.puffish.skillsmod.api.Skill;
 import net.puffish.skillsmod.api.SkillsAPI;
 import net.skill_tree_rpgs.utils.SkillHelper;
-import spmovesets.spmovesets.movesets.artifacts.CastContext;
 import spmovesets.spmovesets.movesets.FruitUtils;
+import spmovesets.spmovesets.movesets.artifacts.CastContext;
+import spmovesets.spmovesets.movesets.artifacts.SummonBond;
 import spmovesets.spmovesets.movesets.cooldowns.CooldownManager;
+import spmovesets.spmovesets.movesets.energy.EnergyManager;
 
 /**
- * The trees of the fruits: one for each, and a player sees only that of the fruit they have. The trees and their texts are in
- * fruit_trees.py, what an upgrade does is here and in the LectroMoves mixins. The first point goes to the fruit, the next to Weapon and
- * Body, and so on. Every fruit's tree gets the same points, so changing fruit costs nothing and each tree is kept as it was.
+ * The trees of the fruits: one for each, and a player sees only that of the fruit they have. The trees, their texts and what every upgrade
+ * does are in fruit_trees.py; the kinds of effects are carried out here, and changed numbers in Tuning. The first point goes to the fruit,
+ * the next to Weapon and Body, and so on. Every fruit's tree gets the same points, so changing fruit costs nothing and each tree is kept
+ * as it was.
  */
 public final class FruitTree {
-  /** The fruits that have a tree. */
-  private static final List<String> TREES = List.of("lectro");
+  /**
+   * What an upgrade does. It is for one move, or for all when that is 0.
+   * HIT: hits are `by` stronger, only those from the methods in `within` and `when` something is so. WAIT and COST: times `by`; with `shift`,
+   * only the move's Shift version. CHARGES: two uses, `only` for the wait of that name. SOONER, ENERGY, HEAL: each hit brings the move back
+   * `by` seconds sooner, or gives `by` energy or health, up to `most` for each use. FOE: whom it hits gets an `effect`. AFTER: the player
+   * gets one when the move starts. RAGE: after a hit, and STATIC: after 5 static charges, all moves hit `by` harder for `seconds`. KILL_...:
+   * for each enemy defeated.
+   */
+  private enum Kind {
+    HIT, WAIT, COST, CHARGES, SOONER(true), ENERGY(true), HEAL(true), FOE(true), AFTER, RAGE(true), STATIC, KILL_SOONER, KILL_HEAL;
+
+    /** It gives something for every hit. HIT itself only changes how hard that is. */
+    final boolean onHit;
+
+    Kind() {
+      this(false);
+    }
+
+    Kind(boolean onHit) {
+      this.onHit = onHit;
+    }
+  }
+
+  private record Effect(String upgrade, String kind, int move, double by, double most, String within, String when, Boolean shift, String only, String effect, int seconds, int level) {
+    Kind type() {
+      return Kind.valueOf(kind.toUpperCase(Locale.ROOT));
+    }
+
+    boolean isFor(int used) {
+      return move == 0 || move == used;
+    }
+
+    boolean isFor(MoveHit hit) {
+      return isFor(hit.move()) && (within == null || Arrays.stream(within.split(" ")).anyMatch(hit.within()::contains));
+    }
+
+    MobEffectInstance potion(boolean seen) {
+      MobEffect potion = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(effect));
+      return new MobEffectInstance(potion, seconds * SECOND, level - 1, false, seen);
+    }
+  }
+
+  private record Table(List<String> trees, List<Effect> effects) {}
+
+  private static final Table TABLE = table();
   private static final ResourceLocation GENERAL = new ResourceLocation("skill_tree_rpgs", "weapon_skills"), SHARE = new ResourceLocation("oathfall_fruits", "share");
 
-  private static final int SECOND = 20;
-  private static final double POWER = 0.08, SEED = 0.04, SOONER = 0.05, CHEAPER = 0.05;
+  private static final int SECOND = 20, FULL_STATIC = 5;
   /** A second use waits this long, so one press never spends both. */
   private static final long BETWEEN_CHARGES = 25;
-  private static final int MOST_OVERRUN = 8, OVERLOAD_TIME = 5 * SECOND, SPEED_TIME = 4 * SECOND, FULL_STATIC = 5;
+  private static final double LOW_HEALTH = 0.5, HIGH_HEALTH = 0.8, FAR = 8;
 
   private static final class State {
     Set<String> upgrades = Set.of();
+    List<Effect> effects = List.of();
     /** For a move with two charges: when both are back. */
     final Map<String, Long> full = new HashMap<>();
-    int overrun, overload;
+    /** What an effect with a limit has given since its move was last used. */
+    final Map<Effect, Double> given = new HashMap<>();
+    /** Until when all moves hit harder, by the effect that does it. */
+    final Map<Effect, Integer> rage = new HashMap<>();
+
+  }
+
+  /** The player's effects of a kind that count now. */
+  private static List<Effect> effects(ServerPlayer player, Kind kind, Predicate<Effect> fits) {
+    List<Effect> found = state(player).effects.stream().filter(effect -> effect.type() == kind && fits.test(effect)).toList();
+    for (Effect effect : found) log(player, effect.upgrade, kind);
+    return found;
   }
 
   private static final Map<UUID, State> STATES = new HashMap<>();
 
   private FruitTree() {}
+
+  private static Table table() {
+    try (var in = new InputStreamReader(FruitTree.class.getResourceAsStream("/oathfall_fruits/fruit_trees.json"), StandardCharsets.UTF_8)) {
+      Table table = new Gson().fromJson(in, Table.class);
+      table.effects.forEach(Effect::type);   // a kind we don't know stops the start
+      return table;
+    } catch (IOException e) {
+      throw new IllegalStateException(e);
+    }
+  }
 
   static void register() {
     SkillsAPI.registerSkillUnlockEvent((player, category, skill) -> read(player));
@@ -59,8 +139,10 @@ public final class FruitTree {
     });
     MinecraftForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedOutEvent event) -> STATES.remove(event.getEntity().getUUID()));
     MinecraftForge.EVENT_BUS.addListener((ServerStartingEvent event) -> {   // the Orb of Oblivion gives these points back too
-      for (String fruit : TREES) if (!SkillHelper.RESET_CATEGORIES.contains(id(fruit))) SkillHelper.RESET_CATEGORIES.add(id(fruit));
+      for (String fruit : TABLE.trees) if (!SkillHelper.RESET_CATEGORIES.contains(id(fruit))) SkillHelper.RESET_CATEGORIES.add(id(fruit));
     });
+    MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, FruitTree::summonHit);
+    MinecraftForge.EVENT_BUS.addListener(EventPriority.LOWEST, FruitTree::kill);
     MinecraftForge.EVENT_BUS.addListener((ServerStoppedEvent event) -> STATES.clear());
   }
 
@@ -74,14 +156,17 @@ public final class FruitTree {
 
   private static String fruit(ServerPlayer player) {
     String fruit = FruitUtils.getPlayerFruitType(player);
-    return fruit == null ? "" : fruit.toLowerCase(java.util.Locale.ROOT);
+    return fruit == null ? "" : fruit.toLowerCase(Locale.ROOT);
   }
 
   private static void read(ServerPlayer player) {
     String fruit = fruit(player);
-    Category tree = TREES.contains(fruit) ? SkillsAPI.getCategory(id(fruit)).orElse(null) : null;
-    state(player).upgrades = tree == null || !tree.isUnlocked(player) ? Set.of()
-        : tree.streamUnlockedSkills(player).map(Skill::getId).collect(Collectors.toCollection(HashSet::new));
+    Category tree = TABLE.trees.contains(fruit) ? SkillsAPI.getCategory(id(fruit)).orElse(null) : null;
+    State state = state(player);
+    Set<String> upgrades = tree == null || !tree.isUnlocked(player) ? Set.of() : tree.streamUnlockedSkills(player).map(Skill::getId).collect(Collectors.toSet());
+    if (upgrades.equals(state.upgrades)) return;
+    state.upgrades = upgrades;
+    state.effects = TABLE.effects.stream().filter(effect -> upgrades.contains(effect.upgrade)).toList();
   }
 
   /** Shows the tree of the player's fruit and shares out the points. Weapon and Body is where they are earned. */
@@ -91,7 +176,7 @@ public final class FruitTree {
     String fruit = fruit(player);
     int earned = general.getPointsTotal(player) - general.getPoints(player, SHARE), forFruit = (earned + 1) / 2;
     if (general.getPoints(player, SHARE) != -forFruit) general.setPointsSilently(player, SHARE, -forFruit);
-    for (String name : TREES) SkillsAPI.getCategory(id(name)).ifPresent(tree -> {
+    for (String name : TABLE.trees) SkillsAPI.getCategory(id(name)).ifPresent(tree -> {
       if (tree.getPoints(player, SHARE) != forFruit) tree.setPointsSilently(player, SHARE, forFruit);
       boolean own = name.equals(fruit);
       if (own && !tree.isUnlocked(player)) tree.unlock(player);
@@ -100,69 +185,154 @@ public final class FruitTree {
     read(player);
   }
 
-  public static boolean has(ServerPlayer player, String upgrade) {
-    return state(player).upgrades.contains(upgrade);
+  private static boolean has(Object who, String upgrade, Number better) {
+    ServerPlayer player = MoveHit.owner(who);
+    boolean has = player != null && state(player).upgrades.contains(upgrade);
+    if (has) log(player, upgrade, better);
+    return has;
   }
 
-  /** What the tree adds to the hit of a move, as a share of it. */
-  static double hit(ServerPlayer player) {
+  private static void log(ServerPlayer player, String upgrade, Object what) {
+    if (OathfallFruits.settings().logHits) OathfallFruits.LOG.info("{} uses {}: {}", player.getScoreboardName(), upgrade, what);
+  }
+
+  /** A number in the mod's code (see Tuning): the better one if the player it works for has the upgrade. */
+  public static int tuned(int number, Object who, String upgrade, int better) {
+    return has(who, upgrade, better) ? better : number;
+  }
+
+  public static long tuned(long number, Object who, String upgrade, long better) {
+    return has(who, upgrade, better) ? better : number;
+  }
+
+  public static float tuned(float number, Object who, String upgrade, float better) {
+    return has(who, upgrade, better) ? better : number;
+  }
+
+  public static double tuned(double number, Object who, String upgrade, double better) {
+    return has(who, upgrade, better) ? better : number;
+  }
+
+  /** What the tree adds to a hit of a move, as a share of it. What a hit gives the player is given here too. */
+  static double hit(ServerPlayer player, LivingEntity target, MoveHit hit, boolean summon) {
     State state = state(player);
-    if (state.upgrades.isEmpty()) return 0;
-    MoveSource source = MoveSource.current();
-    double more = state.upgrades.contains("lectro_seed") ? SEED : 0;
-    if (state.overload > player.server.getTickCount()) more += 0.2;
-    if (source == null || !source.of(player)) return more;
-    for (int step = 1; step <= 2; step++) if (state.upgrades.contains("lectro_" + source.move() + "_power_" + step)) more += POWER;
-    if (source.move() == 2 && source.part() == MoveSource.RINGS && has(player, "lectro_rings")) more += 0.25;
-    if (source.move() == 3 && source.part() == MoveSource.FINISH && has(player, "lectro_meteor")) more += 0.25;
-    if (source.move() == 6 && source.part() == MoveSource.FINISH && has(player, "lectro_critical")) more += 0.25;
-    if (source.move() == 3 && source.part() == MoveSource.START && has(player, "lectro_overrun") && state.overrun < MOST_OVERRUN) {
-      state.overrun++;
-      sooner(player, state, "electric_charge", SECOND);
+    int now = player.server.getTickCount();
+    double more = 0;
+    for (Effect effect : effects(player, Kind.HIT, effect -> effect.isFor(hit) && holds(effect.when, player, target, summon))) more += effect.by;
+    for (Map.Entry<Effect, Integer> rage : state.rage.entrySet()) if (rage.getValue() > now) more += rage.getKey().by;
+    for (Effect effect : state.effects) {
+      if (!effect.isFor(hit) || !effect.type().onHit) continue;
+      log(player, effect.upgrade, effect.type());
+      switch (effect.type()) {
+        case SOONER -> sooner(player, state, effect.move, Math.round(give(state, effect) * SECOND));
+        case ENERGY -> EnergyManager.addEnergy(player, (float) give(state, effect));
+        case HEAL -> player.heal((float) give(state, effect));
+        case FOE -> target.addEffect(effect.potion(true), player);
+        case RAGE -> state.rage.put(effect, now + effect.seconds * SECOND);
+        default -> {}
+      }
     }
+    if (OathfallFruits.settings().logHits) OathfallFruits.LOG.info("{} tree adds {} to move {} {}", player.getScoreboardName(), more, hit.move(), hit.within());
     return more;
   }
 
-  private static void sooner(ServerPlayer player, State state, String move, long ticks) {
-    state.full.computeIfPresent(move, (name, full) -> full - ticks);
-    CooldownManager.shorten(player, move, ticks);
+  private static boolean holds(String when, ServerPlayer player, LivingEntity target, boolean summon) {
+    if (when == null) return true;
+    float mine = player.getHealth() / player.getMaxHealth();
+    return switch (when) {
+      case "low" -> target.getHealth() < target.getMaxHealth() * LOW_HEALTH;
+      case "hurt" -> mine < LOW_HEALTH;
+      case "healthy" -> mine > HIGH_HEALTH;
+      case "burning" -> target.isOnFire();
+      case "frozen" -> target.getTicksFrozen() > 0;
+      case "slowed" -> target.hasEffect(MobEffects.MOVEMENT_SLOWDOWN);
+      case "airborne" -> !target.onGround() && !target.isInWater();
+      case "far" -> target.distanceTo(player) > FAR;
+      case "summon" -> summon;
+      default -> throw new IllegalArgumentException(when);
+    };
+  }
+
+  /** How much a hit still gives, up to the limit for each use of the move. */
+  private static double give(State state, Effect effect) {
+    double given = state.given.getOrDefault(effect, 0.0), now = Math.min(effect.by, effect.most - given);
+    state.given.put(effect, given + now);
+    return now;
+  }
+
+  /** The hits of summons that fight by themselves are not in the player's name, so OathfallFruits.scale doesn't see them. */
+  private static void summonHit(LivingHurtEvent event) {
+    ServerPlayer owner = summoner(event.getSource());
+    if (owner == null || event.getEntity() == owner) return;
+    event.setAmount((float) (event.getAmount() * (1 + hit(owner, event.getEntity(), MoveHit.ofSummon(event.getSource()), true))));
+  }
+
+  private static ServerPlayer summoner(DamageSource source) {
+    return source.getEntity() instanceof ServerPlayer ? null : SummonBond.ownerOf(source.getEntity());
+  }
+
+  private static void kill(LivingDeathEvent event) {
+    ServerPlayer player = event.getSource().getEntity() instanceof ServerPlayer self ? self : summoner(event.getSource());
+    if (player == null || event.getEntity() == player) return;
+    State state = state(player);
+    for (Effect effect : effects(player, Kind.KILL_HEAL, effect -> true)) player.heal((float) effect.by);
+    for (Effect effect : effects(player, Kind.KILL_SOONER, effect -> true)) {
+      long ticks = Math.round(effect.by * SECOND);
+      state.full.replaceAll((name, full) -> full - ticks);
+      CooldownManager.reduceAll(player, ticks);
+    }
+  }
+
+  private static void sooner(ServerPlayer player, State state, int move, long ticks) {
+    if (ticks <= 0) return;
+    for (String name : Growth.waitsOf(fruit(player), move)) {
+      state.full.computeIfPresent(name, (same, full) -> full - ticks);
+      CooldownManager.shorten(player, name, ticks);
+    }
+  }
+
+  /** The key that is being pressed right now, 0 for none. The last move of a fruit takes its energy a little later. */
+  private static int pressed(ServerPlayer player) {
+    CastContext.Press press = CastContext.current(player);
+    return press == null ? 0 : press.slot;
   }
 
   /** A move started and its energy is paid. */
   static void moveStarted(ServerPlayer player) {
     State state = state(player);
-    CastContext.Press press = CastContext.current(player);
-    if (press != null && press.slot == 3) state.overrun = 0;
-    if (state.upgrades.contains("lectro_twin")) player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, SPEED_TIME, 0, false, false));
+    int move = pressed(player);
+    state.given.keySet().removeIf(effect -> effect.move == move);
+    for (Effect effect : effects(player, Kind.AFTER, effect -> effect.isFor(move))) player.addEffect(effect.potion(false));
   }
 
-  static double cost(ServerPlayer player) {
-    double cost = has(player, "lectro_storm") ? 1 - CHEAPER : 1;
-    CastContext.Press press = CastContext.current(player);
-    return press != null && press.slot == 2 && has(player, "lectro_fourth") ? cost * 0.75 : cost;
+  public static double cost(ServerPlayer player) {
+    int move = pressed(player);
+    return effects(player, Kind.COST, effect -> effect.isFor(move)).stream().mapToDouble(Effect::by).reduce(1, (a, b) -> a * b);
   }
 
   /** How long the player waits for a move, after everything else that changes it. */
-  public static long wait(ServerPlayer player, String move, long now, long wait) {
-    long changed = changed(player, move, now, wait);
-    if (OathfallFruits.settings().logHits) OathfallFruits.LOG.info("{} waits {} ticks for {}, {} without the tree", player.getScoreboardName(), changed, move, wait);
+  public static long wait(ServerPlayer player, String name, long now, long wait) {
+    long changed = changed(player, name, now, wait);
+    if (OathfallFruits.settings().logHits) OathfallFruits.LOG.info("{} waits {} ticks for {}, {} without the tree", player.getScoreboardName(), changed, name, wait);
     return changed;
   }
 
-  private static long changed(ServerPlayer player, String move, long now, long wait) {
+  private static long changed(ServerPlayer player, String name, long now, long wait) {
     State state = state(player);
-    if (wait <= 0 || state.upgrades.isEmpty()) return wait;
-    if (state.upgrades.contains("lectro_flash")) wait = Math.round(wait * (1 - SOONER));
-    if (move.equals("electric_cannon") && player.isShiftKeyDown() && has(player, "lectro_rings")) wait = Math.round(wait * 0.75);
-    boolean two = move.equals("thunder_clap") && has(player, "lectro_double") || move.equals("electric_charge") && has(player, "lectro_twin");
-    if (!two) return wait;
-    long full = Math.max(now, state.full.getOrDefault(move, 0L)) + wait;
-    state.full.put(move, full);
+    int move = Growth.moveOf(name);
+    state.given.keySet().removeIf(effect -> effect.move == move);
+    if (wait <= 0 || state.effects.isEmpty()) return wait;
+    for (Effect effect : effects(player, Kind.WAIT, effect -> effect.isFor(move) && (effect.shift == null || player.isShiftKeyDown()))) wait = Math.round(wait * effect.by);
+    if (effects(player, Kind.CHARGES, effect -> effect.move == move && (effect.only == null || effect.only.equals(name))).isEmpty()) return wait;
+    long full = Math.max(now, state.full.getOrDefault(name, 0L)) + wait;
+    state.full.put(name, full);
     return Math.max(BETWEEN_CHARGES, full - now - wait);
   }
 
-  /** The static charge of melee hits was spent on a move. */
+  /** The static charge of Lectro's melee hits was spent on a move. */
   public static void staticSpent(ServerPlayer player, int charge) {
-    if (charge >= FULL_STATIC && has(player, "lectro_overload")) state(player).overload = player.server.getTickCount() + OVERLOAD_TIME;
+    if (charge < FULL_STATIC) return;
+    State state = state(player);
+    for (Effect effect : effects(player, Kind.STATIC, effect -> true)) state.rage.put(effect, player.server.getTickCount() + effect.seconds * SECOND);
   }
 }

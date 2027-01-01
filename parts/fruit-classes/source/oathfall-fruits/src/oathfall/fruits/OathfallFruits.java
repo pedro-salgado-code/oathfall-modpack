@@ -168,7 +168,7 @@ public class OathfallFruits {
     double awakened = Growth.strength(player);
     double talents = Mastery.moveHit(player, event.getEntity());
     factor *= fruitPower * awakened * talents;
-    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {}, talents {}, {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened, talents, MoveSource.current());
+    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {}, talents {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened, talents);
     event.setAmount((float) (event.getAmount() * factor));
     Spells.fruitHit(player, event.getEntity());
   }
