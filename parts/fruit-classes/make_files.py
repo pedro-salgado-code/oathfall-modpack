@@ -112,6 +112,36 @@ QUIET_MIND = '''		{
 		}
 '''
 
+REBIRTH_PRICE = 30   # must be a price of an Act 1 plate in the market picture, see rebirth()
+REBIRTH_TABLE = "5B1D7C0E92A4F36B"
+
+def rebirth(shop):
+    """The Fruit of Rebirth: pay, and choose the exact fruit. The cabinet has no free niche, so a second copy of the Act 1 niche with the
+    same price hangs on the curtain. Players have the picture already, and FTB Quests can show a part of it, so only the server changes."""
+    image = re.search(r"images: \[\n(\t\t\{\n.*?\n\t\t\}\n)", shop, re.S)[1]
+    def value(text, key): return float(re.search(rf"^\t+{key}: (-?[\d.]+)d$", text, re.M)[1])
+    w, h = value(image, "width") * 6 / 7, value(image, "height") * 6 / 7   # pictures are sized without the gap that missions have
+    left, top = value(image, "x") - w / 2, value(image, "y") - h / 2
+    niche = next(q for q in re.split(r"(?<=\n\t\t\}\n)", shop) if f'"{REBIRTH_PRICE} coins"' in q and "\t\t\ty: 0.0d\n" in q)
+    half, up, down, x = 1.05, 1.2, 1.27, left + 1.07
+    u0, u1 = ((value(niche, "x") + side * half - left) / w for side in (-1, 1))
+    v0, v1 = ((edge - top) / h for edge in (-up, down))
+    hung = image
+    for key, new in dict(x=x, y=(down - up) / 2, width=2 * half * 7 / 6, height=(up + down) * 7 / 6).items():
+        hung = re.sub(rf"(?m)^(\t+{key}: ).*$", lambda m: f"{m[1]}{new:.4f}d", hung)
+    hung = hung.replace('.png"', f'.png; u0={u0:.5f}; v0={v0:.5f}; u1={u1:.5f}; v1={v1:.5f}"')
+    quest = niche
+    for key, new in dict(id='"5B1D7C0E92A4F368"', title='"Fruit of Rebirth"', icon='"spmovesets:maxear_fruta"', x=f"{x:.4f}d").items():
+        quest = re.sub(rf"(?m)^(\t\t\t{key}: ).*$", lambda m: m[1] + new, quest, count=1)
+    lines = [f"Choose the exact fruit you want, one of {len(fruit_trees.TREES)}. Your Fruit Handbook shows the moves of each.", "",
+             "Then eat it to make it yours. Your earned moves stay, and the tree of your old fruit waits as you left it.", "",
+             "Your old fruit is used up when you change.", ""]
+    quest = re.sub(r'\t{4}"You choose one of \d+\."\n\t{4}""\n', lambda m: "".join(f"\t\t\t\t{json.dumps(l)}\n" for l in lines), quest)
+    for old, new in zip(re.findall(r'^\t{5}id: "(\w+)"', quest, re.M), ("5B1D7C0E92A4F369", "5B1D7C0E92A4F36A"), strict=True): quest = quest.replace(old, new)
+    quest = re.sub(r"table_id: \d+L", f"table_id: {int(REBIRTH_TABLE, 16)}L", quest)
+    quest = quest.replace('title: "Choose one"', 'title: "Choose your fruit"')
+    return shop.replace(image, image + hung, 1).replace(niche, niche + quest, 1)
+
 SWAP = [(r'"(?:runes|more_rpg_classes):\w+_stone"', '"minecraft:experience_bottle"'),
         (r'"runes:\w+_rune_pouch"', '"minecraft:golden_apple"'),
         (r"skill_tree_rpgs:class_skills", "skill_tree_rpgs:weapon_skills"),
@@ -158,7 +188,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
         text = mission(text, "Choose your path", dict(title="Choose your fruit", icon="spmovesets:gacha_fruta_key", subtitle="Your fruit is your class",
             place={"x": 0.0, "y": -2.5}, after="129CE50DD90BF244",
             text=["The village where you start has a shrine with a &dfruit altar&r. Right click it with your 5 altar keys. Each key gives you a different fruit.",
-                  "", "Look them up in your &dFruit Handbook&r, then eat the one you like. Keep the others and eat one whenever you want to change. &6The Oath Market&r sells more keys.",
+                  "", "Look them up in your &dFruit Handbook&r, then eat the one you like. Keep the others and eat one whenever you want to change. &6The Oath Market&r sells more keys, and the &dFruit of Rebirth&r if you want one exact fruit.",
                   "", keys("{ability_1} and {ability_2} are your moves. Hold {charge_energy} to charge energy. {toggle_fruit} switches the fruit off when you need your hotbar."),
                   keys("{dodge} dodges and {lock_on} locks on to an enemy."),
                   "", "You start with two moves. Every two different bosses give you one more, and the last one waits in Act 3. From then on, fruit bosses make your moves stronger."],
@@ -172,7 +202,7 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
     if f.name == "act_2.snbt": text = also_give(text, "Ashlord, the Infernal Dragon", ("5B1D7C0E92A4F367", BOWL + "4", 1))
     if f.name == "shop.snbt":   # the two goods that were runes
         text = good(text, "32 experience bottles", "5 altar keys", "spmovesets:gacha_fruta_key", 5, 4, 12,
-                    ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. Keep the other fruits to change again later.", ""])
+                    ["Draw new fruits at an altar, then eat the one you want.", "Your earned moves stay. Keep the other fruits to change again later.", "If you want one exact fruit, buy the Fruit of Rebirth beside this shelf.", ""])
         text = text.replace("64 experience bottles", "Supplies of your choice")   # its icon and price stay
         text = text.replace("textures/market_2.png", "textures/market_3.png")
     if f.name == "act_1_side.snbt":
@@ -181,8 +211,19 @@ for f in sorted((base / BOOK).rglob("*.snbt"), key=lambda f: (f.name == "shop.sn
                   "", "Try each of your moves once on a zombie, then tick this."],
             task={"type": "checkmark", "title": "I tried my moves"}))
     if f.name == "act_5_side.snbt": text = place_files.relic_mission(text)
-    if f.name == "shop.snbt": text = true_counts(text)
+    if f.name == "shop.snbt": text = rebirth(true_counts(text))
     if text != old: put(rel, text)
+
+FRUIT_NAMES = re.findall(r"^  (\w+): \{ name: '([^']+)'", (here / "kubejs/server_scripts/oathfall_fruits.js").read_text(), re.M)   # the list shows no tooltips, so it says what each is
+assert {f for f, _ in FRUIT_NAMES} == set(fruit_trees.TREES)
+put(f"{BOOK}/reward_tables/shop_rebirth.snbt", f'''{{
+	id: "{REBIRTH_TABLE}"
+	order_index: 1019
+	title: "Fruit of Rebirth"
+	icon: "spmovesets:maxear_fruta"
+	loot_size: 1
+	rewards: [
+''' + "".join(f'\t\t{{\n\t\t\titem: "spmovesets:fruta_{fruit}"\n\t\t\ttitle: "{name}"\n\t\t}}\n' for fruit, name in FRUIT_NAMES) + "\t]\n}\n")
 
 # The new tab, its group and the compass places come from the quest sources
 for rel in (f"{BOOK}/chapters/fruit_bosses.snbt", f"{BOOK}/chapter_groups.snbt"): put(rel, (quests / rel).read_text())

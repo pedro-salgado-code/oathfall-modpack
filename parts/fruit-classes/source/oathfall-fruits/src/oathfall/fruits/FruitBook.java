@@ -178,6 +178,7 @@ public class FruitBook {
                 "The Oath Market in your mission book sells them. The chest in a village shrine has a few, and other chests hold one now and then."),
             new Step(new ItemStack(Spmovesets.GACHA_BLOCK_ITEM.get()), "Draw at any altar", "You never draw the fruit you have or one you carry."),
             new Step(ManualBook.fruitStack("nowy"), "Eat the new one", "It takes the place of your old fruit, which is used up. Fruits you kept from earlier work too, without an altar."))),
+        new Callout(Tone.TIP, "One exact fruit", "The Oath Market also sells the Fruit of Rebirth. It costs more than altar keys, and you choose which of the fruits you get."),
         new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your skill points. The tree of your old fruit waits as you left it.")));
   }
 
