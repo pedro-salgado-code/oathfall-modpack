@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="fake_white"
+version="1.0.0"
+displayName="Fake white"
+description="Test only, never ship."
+displayTest="IGNORE_ALL_VERSION"
