@@ -252,6 +252,8 @@ for fruit, about in fruit_trees.TREES.items():
                  "background": {"texture": f"spmovesets:textures/gui/skilltree/{fruit}.png", "width": 320, "height": 180, "position": "fill"}}
     for name, data in ({"category": category} | fruit_trees.tree(fruit).files()).items():
         put(f"{pack}/data/oathfall_fruits/puffish_skills/categories/{fruit}/{name}.json", json.dumps(data))
+# The server no longer pulls back fast flyers after a hang
+put("kubejs/server_scripts/wings_keep_speed.js", (here / "kubejs/server_scripts/wings_keep_speed.js").read_text())
 # What only served spells cannot be made any more
 put("kubejs/server_scripts/oathfall_no_spell_items.js", (here / "kubejs/server_scripts/oathfall_no_spell_items.js").read_text())
 # The mage gear and the worse copies of weapons go: no crafting (the script), no loot or trades (our jar), not in the item list, and no magic power
