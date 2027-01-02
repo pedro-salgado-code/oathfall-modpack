@@ -29,6 +29,7 @@ import oathfall.fruits.mixin.FruitColumn;
 import oathfall.fruits.mixin.RaceIcons;
 import spmovesets.spmovesets.client.settings.ClientSettings;
 import spmovesets.spmovesets.movesets.HUD.AbilityHUD;
+import spmovesets.spmovesets.movesets.awakening.client.AwakeningCinematicCamera;
 import spmovesets.spmovesets.movesets.energy.ClientEnergyData;
 
 /**
@@ -109,7 +110,8 @@ public class RaceColumn {
   public static void onDraw(RenderGuiEvent.Post event) {
     Minecraft game = Minecraft.getInstance();
     if (game.player == null || game.options.hideGui || game.player.isSpectator() || !game.player.isAlive() || !HudSettings.current().enabled
-        || game.screen != null && !(game.screen instanceof ChatScreen) || ClientTalents.snapshot() == null) return;
+        || game.screen != null && !(game.screen instanceof ChatScreen) || ClientTalents.snapshot() == null
+        || AwakeningCinematicCamera.active()) return;
     GuiGraphics g = event.getGuiGraphics();
     float scale = ClientSettings.hudScale(), time = System.currentTimeMillis() % 600000L / 1000f;
     boolean fruit = ClientEnergyData.fruitType != null && !ClientEnergyData.fruitType.equals("NONE");
