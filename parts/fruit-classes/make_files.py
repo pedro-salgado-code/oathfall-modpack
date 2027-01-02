@@ -216,7 +216,10 @@ put(f"{pack}/data/druids/puffish_skills/config.json", json.dumps({"version": 3, 
 put(f"{pack}/data/oathfall/advancements/fruit_chosen.json", json.dumps({"criteria": {"chosen": {"trigger": "minecraft:impossible"}}}))
 scrolls = json.loads((base / "config/rpg_series/loot_scrolls_v2.json").read_text())
 scrolls["injectors"] = {}
+scrolls["fallback"]["entries"] = []   # what fills every chest that has no list of its own
 put("config/rpg_series/loot_scrolls_v2.json", json.dumps(scrolls, indent=1))
+put(f"{pack}/data/spell_engine/loot_tables/blocks/spell_binding.json", json.dumps({"type": "minecraft:block", "pools": []}))
+put(f"{pack}/data/spell_engine/curios/entities/spell_engine.json", json.dumps({"entities": ["minecraft:player"], "slots": ["spell_quiver", "spell_trinket"]}))   # no place for a spell book
 # Bowls and the book are craftable. The mod only has these recipes in its Survival mode, which this pack never uses
 RECIPES = {BOWL + "1": ([" R ", "M M", " M "], dict(R="amethyst_shard", M="copper_ingot")), BOWL + "2": ([" R ", "M M", " M "], dict(R="amethyst_block", M="gold_ingot")),
            BOWL + "3": ([" R ", "M M", " M "], dict(R="calibrated_sculk_sensor", M="diamond")), BOWL + "4": ([" E ", "G G", " N "], dict(E="echo_shard", G="gold_ingot", N="netherite_ingot")),
@@ -264,7 +267,8 @@ put("kubejs/client_scripts/oathfall_fruit_armor.js", f"JEIEvents.hideItems(event
 put(f"{pack}/data/tarsendgamearmor/worldgen/structure/altar.json", json.dumps({"type": "tarsendgamearmor:altar", "biomes": [], "step": "surface_structures", "terrain_adaptation": "none", "spawn_overrides": {}}))
 # Things of the mod with no use here stay out of the item list
 UNUSED = [f"spmovesets:orbe_{fruit}" for fruit in "nowy pyro lectro nebu zyra atsu ope sonna nita vita fryda goddy darky".split()] + [
-    "spmovesets:" + i for i in ("dark_root", "fragmento_llave", "manual_survival", "maxear_fruta")]
+    "spmovesets:" + i for i in ("dark_root", "fragmento_llave", "manual_survival", "maxear_fruta")] + [
+    "spell_engine:" + i for i in ("spell_scroll", "spell_book", "spell_binding")]
 put("kubejs/client_scripts/oathfall_fruit_items.js", f"const UNUSED_FRUIT_ITEMS = {json.dumps(UNUSED)}\nJEIEvents.hideItems(event => UNUSED_FRUIT_ITEMS.forEach(id => event.hide(id)))\n")
 put("config/openloader/data/wizard_armor/data/rpgpack_wizard_armor/item_attributes/armor.json", "{}")
 
