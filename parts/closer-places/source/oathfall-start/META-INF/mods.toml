@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_start"
+version="1.1.0"
+displayName="Oathfall Start"
+description="Structurify's distances from the world's middle are counted from where players start. Plans places for the quest compass."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_start]]
+modId="structurify"
+mandatory=true
+versionRange="[2.0.43,)"
+ordering="NONE"
+side="BOTH"
