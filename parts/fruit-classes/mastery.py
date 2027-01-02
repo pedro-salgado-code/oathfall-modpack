@@ -1,0 +1,125 @@
+"""The Weapon and Body tree: one seed, two branches, and on each branch a fork into two paths. Taking one side of a fork closes the other.
+The fruits have trees of their own (fruit_trees.py), which use the Tree class from here.
+A path has two lanes that end in a choice between two talents, and a last upgrade below them. make_files.py writes it with files().
+
+The stats and talents are attributes. Ours are registered in FruitPower.java and Mastery.java, and Mastery.java says what a talent does.
+Times and limits in the texts below stand in Mastery.java too, so change both. Change PREFIX when the shape of the tree changes:
+the skills mod counts only upgrades that exist, so new names give everyone their points back (oathfall_fruits.js tells them)."""
+import re
+
+PREFIX, BUYABLE, LAST_COST = "tree_", 15, 3
+OURS, BOW = "oathfall_fruits:", "ranged_weapon:"
+LANE, PATH, ROW = 20, 92, 38   # half the distance between two lanes, the distance between two paths, and between two rows
+TOP = -58   # the screen opens with its middle at 0, so the seed is the first thing in view
+
+STATS = {  # attribute, operation, how a line says it
+    "nimble": ("combatroll:recharge", "multiply_base", "Your dodge comes back {:g}% {}", ("sooner", "later")),
+    "attack": ("generic.attack_damage", "addition", "{:g} {} attack damage", ("more", "less")),
+    "swing": ("generic.attack_speed", "multiply_base", "You swing {:g}% {}", ("faster", "slower")),
+    "aim": (BOW + "damage", "multiply_base", "Bows and crossbows hit {:g}% {}", ("harder", "softer")),
+    "draw": (BOW + "haste", "multiply_base", "You draw bows and crossbows {:g}% {}", ("faster", "slower")),
+    "health": ("generic.max_health", "addition", "{:g} {}", ("more hearts", "fewer hearts")),
+    "armor": ("generic.armor", "addition", "{:g} {} armor", ("more", "less")),
+    "speed": ("generic.movement_speed", "multiply_base", "You move {:g}% {}", ("faster", "slower")),
+}
+
+def path(id, name, about, gives, left, right, talents, last):
+    return dict(id=id, name=name, about=about, gives=gives, lanes=(left, right), talents=talents, last=last)
+
+# A lane is (name, stat, value). A talent is (id, name, what it says, value); {} in the text is the value.
+SEED = ("The Seed", dict(health=2))
+BRANCHES = [
+    dict(id="weapon", name="Weapon", about="For those who fight between their moves.", gives=dict(swing=.03), paths=[
+        path("blade", "Blade", "Stay close and never stop swinging.", dict(attack=1, aim=-.10),
+             ("Power", "attack", 1), ("Tempo", "swing", .03),
+             [("strike_energy", "Soul Drinker", "Hitting with a melee weapon gives you {} energy, at most twice a second.", 4),
+              ("spellblade", "Spellblade", "After you start a move, your next melee hit within 5 seconds does {}% more.", .4)],
+             ("blade_dance", "Blade Dance", "Every melee hit stores {}% for your next move, up to 5 times. The move then hits that much harder for 4 seconds.", .06)),
+        path("hunter", "Hunter", "Keep your distance and pick your prey.", dict(aim=.08, swing=-.05),
+             ("Aim", "aim", .04), ("Draw", "draw", .04),
+             [("mark", "Marked Prey", "Your arrows mark an enemy for 6 seconds. Fruit moves hit it {}% harder.", .2),
+              ("shot_energy", "Siphon Shot", "Hitting with an arrow gives you {} energy, at most twice a second.", 6)],
+             ("long_shot", "Eagle Eye", "Arrows hit {}% harder on enemies more than 12 blocks away.", .25))]),
+    dict(id="body", name="Body", about="For those who want to stay standing.", gives=dict(armor=1), paths=[
+        path("mountain", "Mountain", "Take the hit and stay where you are.", dict(health=4, speed=-.04),
+             ("Vigor", "health", 2), ("Guard", "armor", 1),
+             [("last_stand", "Last Stand", "Below 35% of your health you take {}% less damage.", .2),
+              ("iron_will", "Iron Will", "While you charge energy you take {}% less damage.", .35)],
+             ("undying", "Undying", "A hit that would kill you leaves you with a quarter of your health. Works once every 5 minutes.", 1)),
+        path("wind", "Wind", "What cannot be caught cannot be hurt.", dict(speed=.05, health=-2),
+             ("Swift", "speed", .03), ("Nimble", "nimble", .05),
+             [("slipstream", "Slipstream", "Every dodge gives you {} energy.", 8),
+              ("riposte", "Riposte", "For 3 seconds after a dodge, your moves and weapons hit {}% harder.", .15)],
+             ("ghost_step", "Ghost Step", "For 2 seconds after a dodge you take {}% less damage.", .3))]),
+]
+MIDDLE = PATH * (2 * len(BRANCHES) - 1) // 2
+
+def number(value):
+    return f"{round(value * 100, 1):g}" if value < 1 else f"{value:g}"
+
+def line(stat, value):
+    _, operation, text, (up, down) = STATS[stat]
+    shown = value / 2 if stat == "health" else value * 100 if "%" in text else value
+    said = text.format(round(abs(shown), 1), up if value > 0 else down)
+    return re.sub(r"^1 (\w+) hearts", r"1 \1 heart", said).replace("fewer heart", "less heart") if abs(shown) == 1 else said
+
+def give(attribute, operation, value):
+    return {"type": "puffish_skills:attribute", "data": {"attribute": attribute, "operation": operation, "value": value}}
+
+class Tree:
+    """Collects upgrades and gives the definitions, skills and connections as the skills mod reads them. x and y are in lanes and rows."""
+    def __init__(self, prefix, middle):
+        self.prefix, self.middle, self.definitions, self.skills, self.links, self.rivals = prefix, middle, {}, {}, [], []
+
+    def node(self, id, title, icon, x, y, *parents, about=None, stats=None, talent=None, choice=None, notes=(), **more):
+        stats, id = stats or {}, self.prefix + id
+        text = [{"text": t, "color": c} if isinstance(t, str) else t | {"color": c} for t, c in (
+            [(about, "gray" if stats else "white")] if about else []) + [(line(s, v) + ".", "green" if v > 0 else "red") for s, v in stats.items()]
+            + ([(f"Choose one: this closes {choice}.", "gold")] if choice else [])
+            + ([(f"Costs {more['cost']} points.", "gold")] if more.get("cost", 1) > 1 else []) + [(t, "gold") for t in notes]]
+        text = [part for t in text for part in (t, {"text": "\n"})][:-1]
+        rewards = [give(STATS[s][0], STATS[s][1], v) for s, v in stats.items()] + ([give(OURS + talent[0], "addition", talent[1])] if talent else [])
+        picture = {"type": "texture", "data": {"texture": icon}} if icon.endswith(".png") else {"type": "item", "data": {"item": icon if ":" in icon else "minecraft:" + icon}}
+        self.definitions[id] = {"title": title, "description": ["", *text], "icon": picture, "rewards": rewards, **more}
+        self.skills[id] = {"definition": id, "x": round(x - self.middle), "y": round(TOP + y * ROW), **({} if parents else {"root": True})}
+        self.links.extend([self.prefix + p, id] for p in parents)
+
+    def rival(self, *ids):
+        self.rivals.append([self.prefix + id for id in ids])
+
+    def files(self):
+        return {"definitions": self.definitions, "skills": self.skills,
+                "connections": {"normal": {"unidirectional": self.links}, "exclusive": {"bidirectional": self.rivals}}}
+
+    def show(self, points):
+        print(len(self.definitions), "upgrades,", points, "points to spend")
+        for id, d in self.definitions.items(): print(f"  {id}: {d['title']}: " + "".join(t.get("text", t.get("translate", "")) for t in d["description"][1:]).replace("\n", " "))
+
+def tree():
+    tree = Tree(PREFIX, MIDDLE)
+    node = tree.node
+    name, gives = SEED
+    picture = "oathfall_fruits:textures/tree/mastery/{}.png".format   # drawn by tree_icons.py
+    node("seed", name, picture("seed"), MIDDLE, 0, about="Everything grows from here.", stats=gives, frame="goal", size=1.25)
+    for b, branch in enumerate(BRANCHES):
+        center = PATH * (2 * b) + PATH // 2
+        node(branch["id"], branch["name"], picture(branch["id"]), center, 1.4, "seed", about=branch["about"], stats=branch["gives"], frame="goal", size=1.15)
+        for side, p in enumerate(branch["paths"]):
+            x, other = PATH * (2 * b + side), branch["paths"][1 - side]
+            node(p["id"], "Path: " + p["name"], picture(p["id"]), x, 2.6, branch["id"], about=p["about"], stats=p["gives"], choice="the path " + other["name"], frame="goal", size=1.15)
+            ends = []
+            for lane, ((title, stat, value), talent) in enumerate(zip(p["lanes"], p["talents"])):
+                at, id = x + (LANE if lane else -LANE), p["id"] + "_" + stat
+                node(id + "_1", title, picture(id), at, 3.8, p["id"], stats={stat: value})
+                node(id + "_2", title, picture(id), at, 4.8, id + "_1", stats={stat: value})
+                key, title2, text, much = talent
+                node(key, title2, picture(key), at, 5.8, id + "_2", about=text.format(number(much)), talent=(key, much), choice=p["talents"][1 - lane][1], frame="challenge")
+                node(id + "_3", title, picture(id), at, 6.8, key, stats={stat: value})
+                ends.append(id + "_3")
+            key, title, text, much = p["last"]
+            node(key, title, picture(key), x, 8, *ends, about=text.format(number(much)), talent=(key, much), cost=LAST_COST, frame="challenge", size=1.35)
+            tree.rival(*(t[0] for t in p["talents"]))
+        tree.rival(*(p["id"] for p in branch["paths"]))
+    return tree
+
+if __name__ == "__main__": tree().show(BUYABLE)

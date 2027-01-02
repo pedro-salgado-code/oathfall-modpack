@@ -112,5 +112,93 @@
    "spmovesets.fryda.moon_palace.description"
   ]
  },
- "goddy_passive": "Con la vida sobre el 80% regeneras energía sin cargar. Por debajo del 40%, +15% de daño cuerpo a cuerpo. Cada muerte carga el demonio un 20%: desde el 50%, pulsa V para convertirte (la carga se gasta siendo demonio y se vacía al morir). En Modo Demonio esta pasiva se apaga entera."
+ "goddy_passive": "Con la vida sobre el 80% regeneras energía sin cargar. Por debajo del 40%, +15% de daño cuerpo a cuerpo. Cada muerte carga el demonio un 20%: desde el 50%, pulsa V para convertirte (la carga se gasta siendo demonio y se vacía al morir). En Modo Demonio esta pasiva se apaga entera.",
+ "passives": {
+  "pyro": [
+   [
+    "Corazón de Brasa",
+    "Pegar a un enemigo en llamas te da 5 de energía; si es con una habilidad, además alarga su fuego 2 s (hasta 8 s). En tu elemento (ardiendo, Nether o bioma cálido): -50% de daño de fuego y +20% al tuyo."
+   ]
+  ],
+  "nebu": [
+   [
+    "Forma Difusa",
+    "Por debajo de la mitad de tu vida te deshaces en niebla: -20% de daño recibido y +50% de velocidad."
+   ]
+  ],
+  "lectro": [
+   [
+    "Sobrecarga Acumulada",
+    "Cada golpe melee te da una carga, hasta 5, que caducan a los 8 s. La siguiente habilidad que conecte las gasta todas: +10% de daño por carga."
+   ]
+  ],
+  "nowy": [
+   [
+    "Sangre Fría",
+    "Inmune a la congelación y al daño por frío. Más rápido sobre nieve y hielo, y +20% de daño a enemigos congelados."
+   ]
+  ],
+  "darky": [
+   [
+    "Alma del Nigromante",
+    "Cada enemigo que muere a menos de 8 bloques te da 10 de energía y te cura 1 de vida, lo haya matado quien lo haya matado."
+   ]
+  ],
+  "goddy": [
+   [
+    "Juicio Dual",
+    "Con la vida sobre el 80% regeneras energía sin cargar. Por debajo del 40%, +15% de daño cuerpo a cuerpo. Cada muerte carga el demonio un 20%: desde el 50%, pulsa V para convertirte (la carga se gasta siendo demonio y se vacía al morir). En Modo Demonio esta pasiva se apaga entera."
+   ]
+  ],
+  "nita": [
+   [
+    "Horizonte de Sucesos",
+    "El primer golpe que recibes cada 20 s se reduce un 40%, y un 5% de tus habilidades no gastan energía. INFINITO: con su tecla (V por defecto) lo enciendes y lo apagas cuando quieras; nada te toca mientras está puesto, pero gasta 6 de energía por segundo y se apaga solo al llegar a 5."
+   ]
+  ],
+  "zyra": [
+   [
+    "Espíritu de Combate",
+    "A puño limpio pegas +5 de daño (vale cualquier cosa que no sea un arma). Cada golpe físico te devuelve 3 de energía."
+   ]
+  ],
+  "atsu": [
+   [
+    "Inestabilidad Cuántica",
+    "Un 10% de las veces la habilidad no gasta energía Y sale con la mitad de cooldown: las dos cosas al mismo dado."
+   ]
+  ],
+  "vita": [
+   [
+    "Ciclo Natural",
+    "Regeneras vida fuera de combate sobre hierba, hojas o flores espóricas. Con un compañero de party a 10 bloques, ambos generáis +20% de energía."
+   ]
+  ],
+  "sonna": [
+   [
+    "Partitura",
+    "Cada golpe escribe una nota sobre ese enemigo. A las 5 su partitura queda descifrada 12 s: +30% de daño contra él y -25% del suyo. Solo una a la vez."
+   ]
+  ],
+  "ope": [
+   [
+    "Silencio Atento",
+    "Dentro de tu Esfera ves a todo ser vivo a través de las paredes (solo tú), tus técnicas llegan un 20% más lejos y apuntan solas un poco más, y recuperas 1 de energía por segundo."
+   ]
+  ],
+  "fryda": [
+   [
+    "Impulso de Proyección",
+    "spmovesets.fryda.passive.momentum.description"
+   ],
+   [
+    "Ruptura de Fotograma",
+    "spmovesets.fryda.passive.frame_break.description"
+   ],
+   [
+    "Fallo de Proyección",
+    "spmovesets.fryda.passive.failure.description"
+   ]
+  ]
+ }
 }

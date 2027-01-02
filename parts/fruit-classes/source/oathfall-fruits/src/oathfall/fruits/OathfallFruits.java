@@ -114,6 +114,8 @@ public class OathfallFruits {
   public OathfallFruits() {
     settings();
     FruitPower.register(FMLJavaModLoadingContext.get().getModEventBus());
+    Mastery.register(FMLJavaModLoadingContext.get().getModEventBus());
+    FruitTree.register();
     FruitGear.register(FMLJavaModLoadingContext.get().getModEventBus());
     MinecraftForge.EVENT_BUS.addListener(Altar::keysInChests);
     MinecraftForge.EVENT_BUS.addListener(this::fruitOn);
@@ -127,7 +129,7 @@ public class OathfallFruits {
   }
 
   /** Whether this damage is a fruit move's. "generic" with a player behind it only comes from one (see OwnedDamageMixin). */
-  private static boolean fromFruit(DamageSource source) {
+  static boolean fromFruit(DamageSource source) {
     ResourceLocation type = source.typeHolder().unwrapKey().map(key -> key.location()).orElse(null);
     return source.getEntity() instanceof ServerPlayer && type != null && (type.getNamespace().equals("spmovesets") || type.toString().equals("minecraft:generic"));
   }
@@ -164,8 +166,9 @@ public class OathfallFruits {
         * s.moveDamage * s.fruitDamage.getOrDefault(FruitUtils.getPlayerFruitType(player), 1.0);
     double fruitPower = FruitPower.of(player);
     double awakened = Growth.strength(player);
-    factor *= fruitPower * awakened;
-    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened);
+    double talents = Mastery.moveHit(player, event.getEntity());
+    factor *= fruitPower * awakened * talents;
+    if (s.logHits) LOG.info("{} {} on {}: {} x {} (gear {}, fruit power {}, awakened {}, talents {})", player.getScoreboardName(), type, event.getEntity().getType(), event.getAmount(), factor, power, fruitPower, awakened, talents);
     event.setAmount((float) (event.getAmount() * factor));
     Spells.fruitHit(player, event.getEntity());
   }

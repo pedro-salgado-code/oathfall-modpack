@@ -24,7 +24,7 @@ function fruitBosses(player) {
 // Names the moves from this one on and says how to use them (the same lines as the one above the hotbar)
 function tellMoves(player, fruit, from) {
   for (let i = from; i <= Growth.moves(player); i++) player.tell(Text.yellow(i + ' ').append(Text.translate('oathfall_fruits.hint.' + fruit + '.' + i).white()))
-  player.tell(Text.gray('To read all about a move, press U, open Abilities and point at it.'))
+  player.tell(Text.gray('To read all about a move, press K and point at it in your fruit tree.'))
 }
 // Takes away every fruit and gives back the chosen one with the moves earned
 function fruitApply(player) {
@@ -51,10 +51,24 @@ function fruitApply(player) {
   // The energy level is raised by meditating and stays when the fruit changes. A first fruit starts at 1.
   run('advancement grant ' + who + ' only spmovesets:energylvl1')
 }
+const SkillsAPI = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
+const MASTERY_SHAPE = 4   // raise it when mastery.py or fruit_trees.py gets another shape: everyone gets their points back and is told so
+function newMastery(player) {
+  const data = player.persistentData
+  const had = data.getInt('mastery_shape')
+  if (had == MASTERY_SHAPE) return
+  data.putInt('mastery_shape', MASTERY_SHAPE)
+  const mastery = SkillsAPI.getCategory('skill_tree_rpgs:weapon_skills').get()
+  if (had < 3) mastery.resetSkills(player)   // Weapon and Body is the same since 3
+  Object.keys(FRUITS).forEach(f => SkillsAPI.getCategory('oathfall_fruits:' + f).get().resetSkills(player))
+  const points = mastery.getPointsTotal(player) - mastery.getPoints(player, 'oathfall_fruits:share')
+  if (points > 0) player.tell(Text.gold('Your fruit has one tree now: its moves, and what makes them stronger. You have the points of your fruit back' + (had < 3 ? ', and those of Weapon and Body too' : '') + '. Press K to spend them.'))
+}
 const START_KEYS = 5   // one key draws one fruit, and the altar never repeats one you carry
 
 PlayerEvents.loggedIn(event => {
   const player = event.player, data = player.persistentData
+  newMastery(player)
   if (String(data.getString('fruit'))) return fruitApply(player)   // brings a fruit chosen in an earlier version up to date
   if (!data.getBoolean('altar_keys')) {
     data.putBoolean('altar_keys', true)
@@ -93,7 +107,7 @@ EntityEvents.death(event => {
     const beaten = fruitBosses(p)
     if (beaten.indexOf(id) >= 0) return
     const chosen = !!FRUITS[String(p.persistentData.getString('fruit'))]
-    const moves = Growth.moves(p), awake = Growth.awakenings(p)
+    const moves = Growth.moves(p), awake = Growth.awakenings(p), points = Growth.points(p)
     beaten.push(id)
     p.persistentData.putString('fruit_bosses', beaten.join(' '))
     if (Growth.isFruitBoss(id)) giveRune(p)
@@ -103,6 +117,7 @@ EntityEvents.death(event => {
       p.tell(Text.gold(Growth.moves(p) > moves + 1 ? 'Your fruit grows stronger. You have new moves:' : 'Your fruit grows stronger. You have a new move:'))
       tellMoves(p, String(p.persistentData.getString('fruit')), moves + 1)
     }
+    if (Growth.points(p) > points) p.tell(Text.gold('Your fruit tree has one more point. Press K to spend it.'))
     if (Growth.awakenings(p) > awake) p.tell(Text.gold('Your fruit awakens: ').append(Text.translate(Growth.latest(p)).yellow()).append(Text.gold(' comes back sooner, and all your moves hit harder.')))
   })
 })

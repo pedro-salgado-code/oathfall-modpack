@@ -5,6 +5,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 ## Files
 - `source/oathfall-fruits/`: our add-on. `build.sh <libraries> <spell_engine jar in the pack's mods folder> <spmovesets jar> <out.jar>` finds the other jars beside the first
 - A player starts with 5 altar keys (`oathfall_fruits.js`, once) and gets the first fruit at the altar. The start village always has a shrine (`safe_start.js`, our copy of the pack's script), or a bare altar beside the start if none is found in time; its place is in `start_altar`, and a line above the hotbar points there until a fruit is eaten.
+- Flying players are not pulled back after a server hang: `wings_keep_speed.js` sets `disableElytraMovementCheck` to true, once per world, so an operator can turn it off again. It also reaches worlds that exist.
 - Altars (mod shrines): every village the land allows, also ChoiceTheorem's (`Altar.withShrine`, `VillageShrineMixin`, `EveryVillageMixin`). A key always gives a fruit, all equally likely, never your own or one you carry (`Altar.draw`). Eating one makes it yours, uses that fruit up and keeps the earned moves. The other fruits you carry stay, to change again later. The altar cannot be broken except with a diamond pickaxe (`AltarStaysMixin`).
 - Keys: 5 for 12 coins in the shop (`make_files.py`, `market_3.png`), shrine chests, 1.5% of other chests (`altarKeyChance`).
 - `kubejs/server_scripts/oathfall_fruits.js`: remembers the beaten bosses and gives moves and runes; `/fruit choose` is for operators.
@@ -43,8 +44,27 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - All class spells of Spell Engine are off (`Spells.java` says which powers stay: relics, legendary weapons, armor sets, enchantments), the class skill tree and spell scroll loot are removed, rune rewards are now experience bottles, fruit gems, altar keys or supplies.
 - 22 fruit bosses (four behind portals that open without keys), one tab in the quest book, by act. Health and hardest hit follow `balance/acts.json`. Their arenas are built
   while the world stays in SPMovesets' Server mode (mixins), closer together and in more biomes than the mod's own.
-- The weapon skill tree (nearly all spells) is replaced by "Fruit Mastery", a tree of plain stats with three branches (fruit, weapon,
-  body): 48 upgrades, and a player can buy 36. The druids' own tree is gone.
+- The skill screen (K) has two trees. The first is the player's fruit's own: a seed, two groups of three or four moves, for each move two
+  upgrades and a choice between two talents, and below each group a last upgrade, of which only one can be had.
+  - `fruit_trees.py` says all of it: the places, the texts, and what every upgrade does. `build.sh` puts that into the jar.
+  - Every upgrade has a picture of its own, no Minecraft items. `tree_art.py` says what it shows and `tree_pen.py` draws the shapes, each in the colors of its fruit.
+    `build.sh` runs `tree_icons.py`, which needs Pillow and stops if an upgrade has no picture.
+  - `FruitTree.java` carries out the effects (harder hits, shorter waits, charges, energy, healing, and so on). `MoveHit` tells which move a
+    hit comes from. The end of a move is told apart by the name of the mod's method that hits (`within`).
+  - `Tuning.java` is for the numbers inside a move, such as how far it reaches. `number(...)` in `fruit_trees.py` names the class, the
+    method, the number and the variable that holds the player. The game does not start if one is missing, so a new version of
+    SPMovesets shows at once what has moved.
+- It is the only tree of a fruit. The mod's own ability screen only showed which moves are unlocked, so U > Abilities opens ours too
+  (`OneTreeMixin`). `FruitTree.showMoves` unlocks the passive and the earned moves in it, without points. `TreeScreen` adds the bosses
+  until the next move and the button to the element reactions, which were on that screen. The names and texts of the passives are in
+  `move_keys.json`, and those of the moves come from `move_texts.py`.
+- The second is "Weapon and Body" (`mastery.py`), in place of the weapon skill tree, which was nearly all spells. Its talents are attributes that
+  `Mastery.java` reads.
+- `FruitTree.share` shares the points out: the first goes to the fruit, the next to Weapon and Body, and so on. On top of that, every two different bosses
+  give the fruits one more, up to 5 (`Growth.points`). A fruit takes 20 points and Weapon and Body 15, and no tree can be filled. Every fruit's tree
+  gets the same points and keeps what was bought, so a change of fruit costs nothing. An Orb of Oblivion resets all trees.
+  `python3 mastery.py` and `python3 fruit_trees.py` print the trees. After a change of their shape, raise `MASTERY_SHAPE` in
+  `oathfall_fruits.js`, so everyone gets their points back. The druids' own tree is gone.
 - Moves spare tamed animals and villagers, including the burning and frost they leave.
 - Shoulder Surfing camera (coupled to the player, dynamic crosshair).
 - Moves do not hit other players (`friendlyFire`), with or without a party. Fruit bosses have no extra health of their own per
@@ -67,7 +87,9 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - A relic with a use is used with C. Powers that start on a spell hit start on a fruit hit, and the ones that start on a roll start on the fruit's dodge.
 - Energy leaks half as fast at levels 1 to 3 (`EnergyLeakMixin`). Cult of Azazel's Preachers and Believers give no Bad Omen when killed (`NoOmenMixin`).
 - Any weapon works with Zyra's punches and passive (SPMovesets alone stops them with a sword, axe, bow or trident).
-- Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted.
+- Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted. Spell scrolls are in no
+  chest (`loot_scrolls_v2.json`: its lists and its fallback for all other chests are empty), and the accessories screen has no spell book slot.
+  The table still stands in villages as decoration: it does not open and drops nothing (`oathfall_no_spell_items.js`). Owned scrolls and books stay.
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
   outfits, and runes. So are 54 weak copies of better weapons, two villager outfits and four crystals that made nothing.
   Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay.

@@ -83,7 +83,7 @@ public class FruitBook {
                 "Look up your fruits in this book first. The one you eat is your fruit. Keep the others: eat one whenever you want to change, and your earned moves stay."),
             new Step(new ItemStack(Items.NETHER_STAR), "Fight",
                 "Your moves are on " + key(keys.ability(1)) + " to " + key(keys.ability(7)) + ". They cost energy: hold " + key(keys.charge())
-                    + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again. A line above the hotbar says how each move works, and " + key(keys.menu()) + ", then Abilities, explains it in full."),
+                    + " to charge it. " + key(keys.toggle()) + " switches the fruit off, so the number keys pick your hotbar again. A line above the hotbar says how each move works, and your fruit tree (" + key(keys.menu()) + ", then Abilities) explains it in full and makes it stronger."),
             new Step(ManualBook.bowl(MeditationTrial.AGUJA), "Meditate",
                 "Your first Resonance Bowl comes from the mission \"Choose your fruit\". Pass its trial to raise your energy level for good."),
             new Step(new ItemStack(Items.WITHER_SKELETON_SKULL), "Beat bosses",
@@ -112,7 +112,7 @@ public class FruitBook {
       if (block instanceof Hero hero) return new Hero(hero.stack(), hero.tagline(), hero.facts().stream()
           .filter(fact -> !fact.label().equals(t("spmovesets.manual.fruit.2")) && !fact.label().equals(t("spmovesets.manual.fruit.3"))).toList());
       if (section.equals(moves) && block instanceof Paragraph)
-        return new Paragraph("Every move and how to use it. " + key(keys.menu()) + ", then Abilities, says the same about the moves you have. You start with the first " + Growth.START_MOVES + ", and the others come as you beat different bosses.");
+        return new Paragraph("Every move and how to use it. Your fruit tree (" + key(keys.menu()) + ", then Abilities) says the same, and there you make them stronger. You start with the first " + Growth.START_MOVES + ", and the others come as you beat different bosses.");
       if (section.equals(moves) && block instanceof Entries list) {
         List<Entry> rows = new ArrayList<>();
         for (Entry entry : list.entries()) {
@@ -143,7 +143,7 @@ public class FruitBook {
     return new Chapter(old.id(), old.group(), "New moves", "How your fruit grows", old.accent(), new ItemStack(Items.WITHER_SKELETON_SKULL), List.of(
         new Paragraph("In Acts 1 to 3 you earn your moves. From Act 3 to Act 6 they grow stronger."),
         new Heading("Acts 1 to 3: new moves", GOLD),
-        new Paragraph("You start with " + Growth.START_MOVES + " moves. Every " + Growth.BOSSES_PER_MOVE + " different bosses you beat give you the next one by themselves."),
+        new Paragraph("You start with " + Growth.START_MOVES + " moves. Every " + Growth.BOSSES_PER_MOVE + " different bosses you beat give you the next one by themselves, and a point for your fruit tree, up to " + Growth.MOST_POINTS + "."),
         new Bullets(List.of(
             "Act bosses and fruit bosses both count. Beating the same kind twice counts once.",
             "Everyone near the boss when it dies gets the credit.",
@@ -162,7 +162,7 @@ public class FruitBook {
         new Heading("What else makes you stronger", GOLD),
         new Bullets(List.of(
             "Gear: your moves hit harder with a better weapon in your hand. Its tooltip says how much.",
-            "Fruit Mastery: skill points make your fruit, your weapon or your body stronger. You cannot buy everything.",
+            "Skill trees (K): one of your fruit, and one for Weapon and Body. Where a branch forks, taking one side closes the other. Your points go to them in turn. An Orb of Oblivion gives them back.",
             "Energy level: meditation makes energy leak less and charge faster.",
             "Runes: up to 3 that change how your fruit works."))));
   }
@@ -178,7 +178,7 @@ public class FruitBook {
                 "The Oath Market in your mission book sells them. The chest in a village shrine has a few, and other chests hold one now and then."),
             new Step(new ItemStack(Spmovesets.GACHA_BLOCK_ITEM.get()), "Draw at any altar", "You never draw the fruit you have or one you carry."),
             new Step(ManualBook.fruitStack("nowy"), "Eat the new one", "It takes the place of your old fruit, which is used up. Fruits you kept from earlier work too, without an altar."))),
-        new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your Fruit Mastery.")));
+        new Callout(Tone.INFO, "What you keep", "Your number of moves, your awakenings, your energy level, your runes and your skill points. The tree of your old fruit waits as you left it.")));
   }
 
   private static Chapter meditation(Chapter old) {

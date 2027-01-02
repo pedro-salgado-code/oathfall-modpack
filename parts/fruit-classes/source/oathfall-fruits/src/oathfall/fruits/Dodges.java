@@ -29,6 +29,7 @@ public class Dodges {
   }
 
   public static void dodged(ServerPlayer player, Vec3 direction) {
+    Mastery.dodged(player);
     ((Event.Proxy<ServerSideRollEvents.PlayerStartRolling>) ServerSideRollEvents.PLAYER_START_ROLLING).handlers
         .forEach(handler -> handler.onPlayerStartedRolling(player, direction));
   }
