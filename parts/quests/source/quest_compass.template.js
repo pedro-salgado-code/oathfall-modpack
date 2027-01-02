@@ -15,11 +15,13 @@ const QC_Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 const QC_ChunkPos = Java.loadClass('net.minecraft.world.level.ChunkPos')
 const QC_Blocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
 const QC_Ticket = Java.loadClass('net.minecraft.server.level.TicketType')
-const QC_Planner = Java.loadClass('oathfall.start.Planner')   // oathfall-start (parts/act-distances)
+const QC_Planner = Java.loadClass('oathfall.start.Planner')   // oathfall-start (parts/closer-places)
 const QC_Box = Java.loadClass('net.minecraft.world.level.levelgen.structure.BoundingBox')
 // A place with `near` that is farther away than `far` is built this close to the player instead (questBuildNear).
+// apart: blocks between two places built this way. small, open, flat: a place narrower than `small`, like a single sleeping boss,
+// needs `open` blocks of free land around it, and ground around its middle that differs by no more than `flat`.
 // lived: ticks a player may have spent around that land. ground and more: what bare land is made of.
-const QUEST_NEAR = { far: 1000, from: 250, to: 900, steep: 9, seconds: 90, lived: 12000,
+const QUEST_NEAR = { far: 1000, from: 250, to: 900, steep: 9, apart: 150, small: 24, open: 24, flat: 4, seconds: 150, lived: 12000,
   wet: ['minecraft:is_ocean', 'minecraft:is_river', 'minecraft:is_beach'],
   ground: ['minecraft:dirt', 'minecraft:sand', 'minecraft:terracotta', 'minecraft:base_stone_overworld', 'minecraft:snow', 'minecraft:ice'],
   trees: ['minecraft:logs', 'minecraft:leaves'],
@@ -178,7 +180,7 @@ function questNear(player, search) {
   const natural = nbt.getInt('State') == QC_FOUND ? away(nbt.getInt('FoundX'), nbt.getInt('FoundZ')) : 1000000
   if (natural <= QUEST_NEAR.far) return false
   if (!saved.contains(name)) {
-    if (!search.build) player.tell(Text.aqua('The nearest is far away. Looking for a closer spot, this can take a minute...'))
+    if (!search.build) player.tell(Text.aqua('The nearest is far away. Looking for a closer spot, this can take a minute or two...'))
     if (!search.build) search.build = { spots: questSpots(player, search), step: 'pick', began: Date.now(), why: {} }
     let built = questBuildStep(player.level, search)
     if (built === undefined) return true
@@ -198,15 +200,18 @@ function questIs(thing, tags) {
   return thing.getTags().anyMatch(tag => tags.indexOf(String(tag.location())) >= 0)
 }
 
-// Chunks all around the player: first those with the place's own kind of land, then any dry land, nearest first.
+// Chunks all around the player: first those with the place's own kind of land, then any dry land (any land at all when the
+// place lies under the ground), nearest first.
 function questSpots(player, search) {
-  const own = [], other = [], turn = Math.random() * 6.283, biomes = search.structures.get(0).biomes()
+  const own = [], other = [], turn = Math.random() * 6.283, structure = search.structures.get(0), under = search.near == 'under'
+  const saved = player.server.persistentData, built = Object.keys(QUEST_PLACES).filter(k => saved.contains('quest_place_' + k)).map(k => String(saved.getString('quest_place_' + k)).split(' ').map(n => parseInt(n)))
   const source = player.level.getChunkSource(), map = source.getGenerator().getBiomeSource(), sampler = source.randomState().sampler()
   for (let far = QUEST_NEAR.from; far <= QUEST_NEAR.to; far += 65) for (let a = 0; a < 16; a++) {
     let x = Math.round(player.x + Math.cos(turn + a * 0.3927) * far) >> 4, z = Math.round(player.z + Math.sin(turn + a * 0.3927) * far) >> 4
-    let biome = map.getNoiseBiome(x * 4 + 2, 20, z * 4 + 2, sampler)
-    if (biomes.contains(biome)) own.push([x, z])
-    else if (search.near == 'any' && !biome.tags().anyMatch(tag => QUEST_NEAR.wet.indexOf(String(tag.location())) >= 0)) other.push([x, z])
+    if (built.some(b => Math.abs(b[0] - x * 16) < QUEST_NEAR.apart && Math.abs(b[1] - z * 16) < QUEST_NEAR.apart)) continue
+    let biome = map.getNoiseBiome(x * 4 + 2, under ? 0 : 20, z * 4 + 2, sampler)
+    if (QC_Planner.likes(structure, biome)) own.push([x, z])
+    else if (under || search.near == 'any' && !biome.tags().anyMatch(tag => QUEST_NEAR.wet.indexOf(String(tag.location())) >= 0)) other.push([x, z])
   }
   return own.concat(other)
 }
@@ -219,7 +224,7 @@ function questLand(level, job) {
 }
 
 function questArea(job, x0, z0, x1, z1) {
-  job.chunks = []; job.reach = 0; job.wait = 0; job.look = { tops: [], columns: 0, wet: 0, built: 0 }
+  job.chunks = []; job.reach = 0; job.wait = 0; job.look = { tops: [], middle: [], columns: 0, wet: 0, built: 0 }
   for (let cx = x0 >> 4; cx <= x1 >> 4; cx++) for (let cz = z0 >> 4; cz <= z1 >> 4; cz++) {
     job.chunks.push([cx, cz])
     job.reach = Math.max(job.reach, Math.abs(cx - job.pos.x) + 1, Math.abs(cz - job.pos.z) + 1)
@@ -227,15 +232,17 @@ function questArea(job, x0, z0, x1, z1) {
 }
 
 // What is wrong with the land in job.chunks, or null when a place can stand there.
-function questFault(level, job, boxes) {
-  if (job.chunks.some(c => questTaken(level, c[0], c[1], boxes, job.look))) return 'taken'
+function questFault(level, job, boxes, under) {
+  if (job.chunks.some(c => questTaken(level, c[0], c[1], boxes, job))) return 'taken'
+  if (under) return null
   const look = job.look, tops = look.tops.sort((m, n) => m - n), edge = Math.floor(tops.length * 0.05)
   if (look.wet > look.columns * 0.03) return 'water'
   if (look.built > look.columns * 0.08) return 'built'
+  if (job.small && Math.max.apply(null, look.middle) - Math.min.apply(null, look.middle) > QUEST_NEAR.flat) return 'steep'
   return tops[tops.length - 1 - edge] - tops[edge] > QUEST_NEAR.steep ? 'steep' : null
 }
 
-// A little of the work each tick, so that the server never stands still: look at the middle of a spot, plan the place in the
+// A little of the work each tick, so that the server never stands still: glance at the shape of a spot, look at its middle, plan the place in the
 // background, look at all of its land, build it. (KubeJS fails on a const in a block that runs again.)
 // Gives back undefined while there is more to do, then the chunk of the new place as [x, z], or null.
 function questBuildStep(level, search) {
@@ -243,30 +250,39 @@ function questBuildStep(level, search) {
   const next = why => { job.why[why] = (job.why[why] || 0) + 1; job.step = 'pick' }
   if (job.step == 'pick') {
     if (job.spots.length == 0 || Date.now() - job.began > QUEST_NEAR.seconds * 1000) return null
+    if (search.near != 'under') {
+      job.spots.slice(0, 12).forEach(s => { if (!s[2]) s[2] = QC_Planner.glance(level, new QC_ChunkPos(s[0], s[1]), QUEST_NEAR.steep + 3) })
+      if (!job.spots[0][2].isDone()) return undefined
+      let wrong = job.spots[0][2].join()
+      if (wrong != null) { job.spots.shift(); next('far ' + wrong); return undefined }
+    }
     let spot = job.spots.shift(), x = spot[0] * 16 + 8, z = spot[1] * 16 + 8
     job.pos = new QC_ChunkPos(spot[0], spot[1])
     questArea(job, x - 24, z - 24, x + 24, z + 24)
     // the next spots can get ready meanwhile
-    job.spots.slice(0, 4).forEach(s => { let pos = new QC_ChunkPos(s[0], s[1]); level.getChunkSource().addRegionTicket(QC_Ticket.PORTAL, pos, job.reach, pos.getWorldPosition()) })
+    job.spots.slice(0, 8).filter(s => s[2] && s[2].isDone() && s[2].join() == null).slice(0, 4).forEach(s => { let pos = new QC_ChunkPos(s[0], s[1]); level.getChunkSource().addRegionTicket(QC_Ticket.PORTAL, pos, job.reach, pos.getWorldPosition()) })
     job.step = 'middle'
   } else if (job.step == 'plan') {
     if (!job.plan.isDone()) return undefined
     job.start = job.plan.join()
     if (!job.start.isValid()) { next('refused'); return undefined }
     let box = job.start.getBoundingBox()
-    job.boxes = questBoxes(job.start.getPieces()).map(b => b.inflatedBy(4))
-    questArea(job, box.minX() - 4, box.minZ() - 4, box.maxX() + 4, box.maxZ() + 4)
+    job.rooms = questBoxes(job.start.getPieces()).map(b => b.inflatedBy(4))
+    job.small = search.near != 'under' && Math.max(box.getXSpan(), box.getZSpan()) < QUEST_NEAR.small
+    let pad = job.small ? QUEST_NEAR.open : 4
+    job.boxes = job.small ? [new QC_Box(box.minX() - pad, box.minY() - 4, box.minZ() - pad, box.maxX() + pad, box.maxY() + 4, box.maxZ() + pad)] : job.rooms
+    questArea(job, box.minX() - pad, box.minZ() - pad, box.maxX() + pad, box.maxZ() + pad)
     // tents can stand far apart, and what lies between them stays as it is
     job.chunks = job.chunks.filter(c => job.boxes.some(b => b.intersects(c[0] * 16, c[1] * 16, c[0] * 16 + 15, c[1] * 16 + 15)))
     job.step = 'land'
   } else if (!questLand(level, job)) {
     if (job.wait > 1200) next('slow')
   } else {
-    let fault = questFault(level, job, job.step == 'land' ? job.boxes : [])
+    let fault = questFault(level, job, job.step == 'land' ? job.boxes : [], search.near == 'under')
     if (fault != null) next(fault)
     else if (job.step == 'middle') { job.plan = QC_Planner.plan(level, structure, job.pos); job.step = 'plan' }
     else {
-      job.boxes.forEach(b => questClear(level, b))
+      if (search.near != 'under') job.rooms.forEach(b => questClear(level, b))
       questPlace(level, structure, job.start, job.pos)
       return [job.pos.x * 16 + 8, job.pos.z * 16 + 8]
     }
@@ -276,8 +292,8 @@ function questBuildStep(level, search) {
 
 // True when something else stands where the new place's rooms go: another place, chests or beds, or land where players have lived.
 // Otherwise it notes how high the ground is, and how much of it is water or was made by someone.
-function questTaken(level, cx, cz, boxes, look) {
-  const chunk = level.getChunk(cx, cz)
+function questTaken(level, cx, cz, boxes, job) {
+  const chunk = level.getChunk(cx, cz), look = job.look, midX = job.pos.x * 16 + 8, midZ = job.pos.z * 16 + 8
   let taken = chunk.getInhabitedTime() > QUEST_NEAR.lived
   chunk.getBlockEntities().keySet().forEach(p => { if (boxes.some(b => b.isInside(p))) taken = true })
   level.structureManager().startsForStructure(new QC_ChunkPos(cx, cz), s => true).forEach(start => {
@@ -288,6 +304,7 @@ function questTaken(level, cx, cz, boxes, look) {
     let x = cx * 16 + i, z = cz * 16 + j, y = level.getHeight(QC_Heights.MOTION_BLOCKING_NO_LEAVES, x, z) - 1, block = level.getBlockState(new QC_BlockPos(x, y, z))
     if (boxes.length > 0 && !boxes.some(b => b.intersects(x, z, x, z))) continue
     look.columns++
+    if (Math.abs(x - midX) < 12 && Math.abs(z - midZ) < 12) look.middle.push(y)
     if (!block.getFluidState().isEmpty()) look.wet++
     else if (questIs(block, QUEST_NEAR.ground) || QUEST_NEAR.more.indexOf(String(block.block.id)) >= 0) look.tops.push(y)
     else if (!questIs(block, QUEST_NEAR.trees)) look.built++
