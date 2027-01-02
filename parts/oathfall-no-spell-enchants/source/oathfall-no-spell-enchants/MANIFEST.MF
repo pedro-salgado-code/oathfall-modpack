@@ -1,0 +1,2 @@
+Manifest-Version: 1.0
+MixinConfigs: oathfall_no_spell_enchants.mixins.json
