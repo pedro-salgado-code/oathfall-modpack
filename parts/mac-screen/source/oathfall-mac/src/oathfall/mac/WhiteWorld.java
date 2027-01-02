@@ -26,9 +26,11 @@ final class WhiteWorld {
     private static final String FRUIT_LIGHT = "spmovesets.spmovesets.client.fx.FxLights";
 
     private static final List<String> steps = new ArrayList<>();
-    private static String firstWhite, lastStep, fog;
-    private static boolean close;
-    private static long nextLook, nextReport;
+    private static String firstWhite, lastStep, view;
+    static boolean close, inWorld;
+    static String culprit;
+    private static boolean wasWhite;
+    private static long nextLook, nextReport, nextView;
 
     static void start() {
         try {
@@ -42,18 +44,20 @@ final class WhiteWorld {
     }
 
     private static void step(RenderLevelStageEvent e, String when) {
+        if (when.equals("before ") && e.getStage() == RenderLevelStageEvent.Stage.AFTER_SKY) { inWorld = true; wasWhite = true; }
+        if (when.equals("after ") && e.getStage() == RenderLevelStageEvent.Stage.AFTER_LEVEL) inWorld = false;
+        if (when.equals("before ") && e.getStage() == RenderLevelStageEvent.Stage.AFTER_SOLID_BLOCKS) view(e);
         boolean last = e.getStage() == RenderLevelStageEvent.Stage.AFTER_LEVEL && when.equals("after ");
         long now = System.currentTimeMillis();
         if (close) {
             String name = when + e.getStage();
             int[] seen = look();
-            if (white(seen)) {
+            wasWhite = white(seen);
+            if (wasWhite) {
                 if (firstWhite == null) firstWhite = name + ", last good step: " + lastStep;
             } else firstWhite = null;
             lastStep = name;
             steps.add(name + " " + hex(seen));
-            if (fog == null && e.getStage() == RenderLevelStageEvent.Stage.AFTER_SOLID_BLOCKS)
-                fog = Arrays.toString(RenderSystem.getShaderFogColor()) + " from " + RenderSystem.getShaderFogStart() + " to " + RenderSystem.getShaderFogEnd();
             if (last) {
                 if (firstWhite != null) report();
                 close = false;
@@ -63,9 +67,34 @@ final class WhiteWorld {
             if (now >= nextReport && white(look())) {
                 close = true;
                 steps.clear();
-                firstWhite = lastStep = fog = null;
+                firstWhite = lastStep = view = culprit = null;
             }
         }
+    }
+
+    /** The camera, the lens and the fog of this picture. One broken number in them makes the whole world vanish or turn into one color. */
+    private static void view(RenderLevelStageEvent e) {
+        var camera = e.getCamera();
+        float[] color = RenderSystem.getShaderFogColor(), behind = new float[4];
+        GL11.glGetFloatv(GL11.GL_COLOR_CLEAR_VALUE, behind);
+        float start = RenderSystem.getShaderFogStart(), end = RenderSystem.getShaderFogEnd(), sum = start + end + camera.getXRot() + camera.getYRot();
+        for (float c : color) sum += c;
+        boolean broken = !Float.isFinite(sum) || !e.getProjectionMatrix().isFinite() || !e.getPoseStack().last().pose().isFinite()
+            || !Double.isFinite(camera.getPosition().x + camera.getPosition().y + camera.getPosition().z) || end < 4 || color[0] > 1.01F || color[1] > 1.01F || color[2] > 1.01F;
+        if (!broken && !close) return;
+        view = "camera " + camera.getPosition() + " pitch " + camera.getXRot() + " yaw " + camera.getYRot() + ", lens " + e.getProjectionMatrix().toString().replaceAll("\\s+", " ")
+            + ", turn " + e.getPoseStack().last().pose().toString().replaceAll("\\s+", " ") + ", fog " + Arrays.toString(color) + " from " + start + " to " + end + ", behind everything " + Arrays.toString(behind);
+        if (broken && System.currentTimeMillis() >= nextView) {
+            nextView = System.currentTimeMillis() + REPORT_EVERY;
+            LOG.warn("[Oathfall Mac] BROKEN VIEW: {}", view);
+        }
+    }
+
+    /** True when the picture was not white at the last look and is now. */
+    static boolean turnedWhite() {
+        boolean now = white(look()), turned = now && !wasWhite;
+        wasWhite = now;
+        return turned;
     }
 
     private static void report() {
@@ -73,10 +102,17 @@ final class WhiteWorld {
         Minecraft mc = Minecraft.getInstance();
         LOG.warn("[Oathfall Mac] WHITE WORLD. First white: {}", firstWhite);
         LOG.warn("[Oathfall Mac] Steps: {}", String.join(" | ", steps));
-        LOG.warn("[Oathfall Mac] Fog: {}. Far land on: {}. Fruit light on: {}. Lights: {}", fog, farLand(), read(FRUIT_LIGHT, "enabled"), lights());
+        LOG.warn("[Oathfall Mac] View: {}. Shapes: {}. Far land on: {}. Fruit light on: {}. Lights: {}", view, BadShapes.summary(), farLand(), read(FRUIT_LIGHT, "enabled"), lights());
         LOG.warn("[Oathfall Mac] At {} in {}, effects {}, holding {}", mc.gameRenderer.getMainCamera().getPosition(),
             mc.level.getBiome(mc.player.blockPosition()).unwrapKey().map(k -> k.location().toString()).orElse("?"), mc.player.getActiveEffects(), mc.player.getMainHandItem());
-        mc.player.sendSystemMessage(Component.literal("[Oathfall Mac] White world. First white: " + firstWhite));
+        mc.player.sendSystemMessage(Component.literal("[Oathfall Mac] White world. " + (culprit != null ? "Painted by " + shortName(culprit) + ". It is left out for 10 minutes." : "First white: " + firstWhite)));
+    }
+
+    /** The name of a drawing type and its picture file, without the rest of its settings. */
+    static String shortName(String type) {
+        var name = java.util.regex.Pattern.compile("RenderType\\[([^:\\]]+)").matcher(type);
+        var file = java.util.regex.Pattern.compile("[a-z0-9_.-]+:[a-z0-9_./-]+\\.png").matcher(type);
+        return (name.find() ? name.group(1) : type) + (file.find() ? " " + file.group() : "");
     }
 
     /** Nine points of the picture, without the hands and the HUD, which come later. */

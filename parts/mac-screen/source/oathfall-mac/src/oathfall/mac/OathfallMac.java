@@ -13,7 +13,7 @@ public final class OathfallMac {
 
     static final class Client {
         static void start() {
-            if (Minecraft.ON_OSX || Boolean.getBoolean("oathfall.mac")) WhiteWorld.start();
+            if (Minecraft.ON_OSX || Boolean.getBoolean("oathfall.mac")) { WhiteWorld.start(); BadShapes.on = true; }
         }
     }
 }

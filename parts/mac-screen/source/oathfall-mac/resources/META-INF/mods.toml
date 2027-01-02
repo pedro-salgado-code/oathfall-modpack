@@ -3,9 +3,9 @@ loaderVersion="[47,)"
 license="Private pack use"
 [[mods]]
 modId="oathfall_mac"
-version="1.0.0"
+version="1.1.0"
 displayName="Oathfall Mac"
-description="For players on a Mac. Turns off the light that fruit moves throw on the world, and names what painted the world when it turns white. Does nothing on other computers."
+description="For players on a Mac. When the world turns white, it finds the shape that did it, stops drawing it and names it in the chat. Also turns off the light that fruit moves throw on the world. Does nothing on other computers."
 displayTest="IGNORE_ALL_VERSION"
 [[dependencies.oathfall_mac]]
 modId="spmovesets"
