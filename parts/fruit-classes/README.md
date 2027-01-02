@@ -90,6 +90,7 @@ Your fruit (SPMovesets) is your class. Built on 0.9.3.
 - Spell lines are hidden from tooltips, and runes, rune pouches, spell books and the spell binding table cannot be crafted. Spell scrolls are in no
   chest (`loot_scrolls_v2.json`: its lists and its fallback for all other chests are empty), and the accessories screen has no spell book slot.
   The table still stands in villages as decoration: it does not open and drops nothing (`oathfall_no_spell_items.js`). Owned scrolls and books stay.
+- The ten enchantments that only help spells are not offered any more, owned ones stay (`parts/oathfall-no-spell-enchants`).
 - Mage gear is gone (`gen_removed.py` writes the list): staffs, wands, lutes, lyres, mage, healer and druid robes, bard
   outfits, and runes. So are 54 weak copies of better weapons, two villager outfits and four crystals that made nothing.
   Not craftable, not in loot, trades, shop rewards or the item list. Owned pieces stay.

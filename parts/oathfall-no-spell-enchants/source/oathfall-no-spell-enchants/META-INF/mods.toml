@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Private pack use"
+[[mods]]
+modId="oathfall_no_spell_enchants"
+version="1.0.0"
+displayName="Oathfall No Spell Enchants"
+description="Enchantments that only help spells are not offered any more, because fruit moves never use them."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.oathfall_no_spell_enchants]]
+modId="spell_power"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_no_spell_enchants]]
+modId="spell_engine"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.oathfall_no_spell_enchants]]
+modId="more_rpg_classes"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
