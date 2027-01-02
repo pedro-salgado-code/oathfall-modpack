@@ -23,7 +23,7 @@ import spmovesets.spmovesets.movesets.progression.FruitAbilityRegistry;
  * one move, in order, twice around. oathfall_fruits.js keeps the list of beaten bosses and asks here what it is worth.
  */
 public class Growth {
-  public static final int START_MOVES = 2, BOSSES_PER_MOVE = 2, ACT_1_MOVES = 4, LAST_MOVE_ACT = 3, MOST_LEVELS = 2;
+  public static final int START_MOVES = 2, BOSSES_PER_MOVE = 2, ACT_1_MOVES = 4, LAST_MOVE_ACT = 3, MOST_LEVELS = 2, MOST_POINTS = 5;
   private static final String FRUIT_BOSS = "spmovesets:";
 
   /** Every boss that counts, and its act. Written by gen.py. */
@@ -104,6 +104,11 @@ public class Growth {
   public static int towardsNextMove(Player player) {
     int bosses = beaten(player).size();
     return START_MOVES + bosses / BOSSES_PER_MOVE > allowed(player) ? BOSSES_PER_MOVE - 1 : bosses % BOSSES_PER_MOVE;
+  }
+
+  /** Points for the fruit trees alone: one for every two different bosses, as the moves come. */
+  public static int points(Player player) {
+    return Math.min(MOST_POINTS, beaten(player).size() / BOSSES_PER_MOVE);
   }
 
   /** Different bosses to beat before this move is yours. */

@@ -3,7 +3,7 @@ loaderVersion="[47,)"
 license="Private pack use"
 [[mods]]
 modId="oathfall_fruits"
-version="0.7.0"
+version="0.7.1"
 displayName="Oathfall Fruit Classes"
 description="Fruit moves grow with your gear, and the old class spells are switched off."
 [[dependencies.oathfall_fruits]]

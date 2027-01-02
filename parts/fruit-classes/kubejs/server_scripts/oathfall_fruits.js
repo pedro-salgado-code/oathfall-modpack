@@ -107,7 +107,7 @@ EntityEvents.death(event => {
     const beaten = fruitBosses(p)
     if (beaten.indexOf(id) >= 0) return
     const chosen = !!FRUITS[String(p.persistentData.getString('fruit'))]
-    const moves = Growth.moves(p), awake = Growth.awakenings(p)
+    const moves = Growth.moves(p), awake = Growth.awakenings(p), points = Growth.points(p)
     beaten.push(id)
     p.persistentData.putString('fruit_bosses', beaten.join(' '))
     if (Growth.isFruitBoss(id)) giveRune(p)
@@ -117,6 +117,7 @@ EntityEvents.death(event => {
       p.tell(Text.gold(Growth.moves(p) > moves + 1 ? 'Your fruit grows stronger. You have new moves:' : 'Your fruit grows stronger. You have a new move:'))
       tellMoves(p, String(p.persistentData.getString('fruit')), moves + 1)
     }
+    if (Growth.points(p) > points) p.tell(Text.gold('Your fruit tree has one more point. Press K to spend it.'))
     if (Growth.awakenings(p) > awake) p.tell(Text.gold('Your fruit awakens: ').append(Text.translate(Growth.latest(p)).yellow()).append(Text.gold(' comes back sooner, and all your moves hit harder.')))
   })
 })

@@ -11,7 +11,7 @@ number() changes a number in the mod's code for players who have the upgrade; Tu
 import json, os, sys
 from mastery import Tree
 
-BUYABLE, TALENT_COST, LAST_COST = 15, 2, 3
+BUYABLE, TALENT_COST, LAST_COST = 20, 2, 3   # 15 from the sharing and 5 from bosses, see Growth.java
 PATH, LANE = 58, 15   # narrower than Weapon and Body: six or seven moves side by side
 ICONS = "spmovesets:textures/ui/abilities/{}.png"
 POWER = 0.08
